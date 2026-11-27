@@ -14,6 +14,8 @@ A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado 
 
 4. **Archive every shipped version.** Before overwriting `index.html` with a new version, copy the current file to `archive/html-versions/karate-handbook-v{current}.html`. The archive preserves every shipped version. Never delete from `archive/html-versions/`.
 
+5. **Keep `portfolio/` true.** A change that alters anything stated in `portfolio/` (version, counts, status, screens) updates it in the same commit; a decision worth telling goes into `portfolio/notes.md`. Its shape is `docs/CONTRACT.md` in `apcanario/portfolio`.
+
 ---
 
 ## Directory Structure
@@ -42,6 +44,9 @@ images/                                     # Extracted source images (already e
   kata/                                     # Kata photos & diagrams
   kumite/                                   # Sanbon, Ohyo, Kihon Kumite photos
   weapons/                                  # Tanto Dori, Idori, Tachi Dori, Nage-Waza photos
+
+portfolio/                                  # This project's case study, fetched daily by apcanario/portfolio (not part of the app)
+  case.toml, case.md, notes.md, diagrams/, shots/
 
 archive/                                    # Historical / legacy files
   html-versions/                            # Shipped handbook versions (karate-handbook-v{N}.html)
