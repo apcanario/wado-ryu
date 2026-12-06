@@ -16,6 +16,8 @@ A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado 
 
 5. **Keep `portfolio/` true.** A change that alters anything stated in `portfolio/` (version, counts, status, screens) updates it in the same commit; a decision worth telling goes into `portfolio/notes.md`. Its shape is `docs/CONTRACT.md` in `apcanario/portfolio`.
 
+6. **Record everything.** Every session and every change to this repo gets a `docs/CHANGELOG.md` entry (what was done, decided, rejected and why, models that ran) in the same commit as the work, and every artifact a chat produces (spec pages, mockups, plans, reviews, prompts) is saved dated under `archive/` (`YYYY-MM-DD-<what>.<ext>`), never edited or deleted. Nothing lives only in a chat. Every session prompt written for this repo carries this rule as a RULE line right after its clone line (Pedro, 6 Dec 2026, standing for every project in the Learning Project).
+
 ---
 
 ## Directory Structure
@@ -31,6 +33,7 @@ docs/                                       # Plans, prompts, blueprints
   PLAN.md                                   # Build plan with phase status
   PROMPTS.md                                # Prompts for remaining phases
   WAY_OF_WORKING.md                         # Workflow reference
+  CHANGELOG.md                              # Every session and change, newest first (rule 6)
   start-here.html                           # Build tracker
   karate-app-blueprint-v3.html              # Sport Kumite drill/session data source
 
