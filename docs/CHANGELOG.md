@@ -2,6 +2,14 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 11 Dec 2026 · Portfolio folder rewritten to the new shape (portfolio row T3e)
+
+- From Pedro, 11 Dec 2026: "Let's do the rest of the projects before going back and reviewing". `portfolio/` rewritten to the portfolio's new shape and tone (its `docs/CONTRACT.md` and `docs/TONE.md` at b1034be): `why` unchanged (the passage); `[outcome].use` is Pedro's line, dictated that day, cleaned of voice-to-text noise and approved by him; four calls (three key), three changes of course, result, learned, next; `case.md` 119 words; six shots (no new capture, cropped 1 px to 720 x 1600).
+- Decided: a new key call, "One source, checked with the people who teach it", from Pedro's words of 11 Dec (quoted in `portfolio/notes.md`); `[[checks]]` and `[shows]` kept (the portfolio's habit I and its home tiles read them).
+- Rejected: keeping the nine decisions with verdicts, "Where it went wrong" and the four other diagrams (no place in the new shape; all in `archive/2026-12-11-portfolio-before-t3e/`). Rereading PLAN.md and PROMPTS.md for new figures (the app has not changed since June).
+- Report: `archive/2026-12-11-t3e-portfolio-rewrite.md`. Checks: portfolio `tools/check.py` on the folder, 0 errors, 0 warnings. `index.html` not touched, no version bump. No temporary file left.
+- Models: Fable 5.2 (one design chat in the Learning Project, no agents).
+
 ## 6 Dec 2026 · Record rule
 
 - Added rule 6, "Record everything", to CLAUDE.md at Pedro's request, standing for every project in the Learning Project: a changelog entry for every session and change in the same commit, every chat artifact saved dated under archive/, a RULE line after the clone line of every session prompt. This file created for it.
