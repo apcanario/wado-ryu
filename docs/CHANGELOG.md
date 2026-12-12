@@ -2,6 +2,13 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 12 Dec 2026 · One field of the portfolio folder (portfolio row S1)
+
+- From Pedro, 12 Dec 2026, in the Personal Assistant chat: review and fine-tune every case study of the portfolio. Here one field changed: `portfolio/case.toml` `[role].me` is "Everything but the code: the plan, the structure, the content, the look, and the testing on my phone." It was a list of six job titles ("Product owner, strategist, information architect, designer, content curator and QA."), the one line of the case that did not read as he talks. `updated` is 12 Dec.
+- Decided: nothing else changes; the rest of the folder reads true and to the portfolio's tone. `why` and `[outcome].use` untouched.
+- Checks: portfolio `tools/check.py` on the folder, 0 errors, 0 warnings. `index.html` not touched, no version bump.
+- Models: Fable 5.2 (one chat, no agents).
+
 ## 11 Dec 2026 · Portfolio folder rewritten to the new shape (portfolio row T3e)
 
 - From Pedro, 11 Dec 2026: "Let's do the rest of the projects before going back and reviewing". `portfolio/` rewritten to the portfolio's new shape and tone (its `docs/CONTRACT.md` and `docs/TONE.md` at b1034be): `why` unchanged (the passage); `[outcome].use` is Pedro's line, dictated that day, cleaned of voice-to-text noise and approved by him; four calls (three key), three changes of course, result, learned, next; `case.md` 119 words; six shots (no new capture, cropped 1 px to 720 x 1600).
