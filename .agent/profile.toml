@@ -1,0 +1,19 @@
+# Repo profile for wado-ryu. Format: apcanario/personal-assistant-vault system/pipeline/profile.md. Restructure step D3, 2026-12-22.
+type = "code"                    # AGENTS.md: one HTML app; every edit is a Python script on it
+skills = []                      # no doc of this repo names a skill
+modules = []                     # no doc of this repo lists one
+
+[commands]
+check = ""                       # no source: portfolio/case.toml: "There are no automated tests"
+gate = ""                        # no gate tool in this repo
+full = ""                        # no full run exists
+
+[paths]
+spec = ""                        # no source: no spec file
+backlog = "docs/PLAN.md"         # AGENTS.md, Phase Status Summary: "Full details in PLAN.md"
+changelog = "docs/CHANGELOG.md"  # AGENTS.md rule 6
+next = "docs/NEXT.md"
+
+[budget]
+full_minutes = 0                 # empty: no source; there is no full run
+code_lines = 0                   # empty: no source; 0 = no budget
