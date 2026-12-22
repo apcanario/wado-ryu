@@ -316,6 +316,8 @@ After every script completes:
 7. ☐ Working directory root matches the permanent file list in CLAUDE.md
 8. ☐ Pedro tests on S25 Ultra before proceeding
 
+Close of a row: write docs/NEXT.md.
+
 ---
 
 ## Handling Errors
