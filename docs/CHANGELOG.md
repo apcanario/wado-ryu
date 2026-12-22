@@ -2,6 +2,18 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 22 Dec 2026 · Blank search and category pages repaired (v74)
+
+Asked by the conductor session of Pedro's restructure run, with a fresh review of pull request 7 in the same session. Models: not named here, by a rule of this run (one session; one forked agent for the review).
+
+- Done: `const CM` is back in `index.html` with the two categories that `EX` holds (Sport Kumite, Wado-Ryū Drills), icon and colour from the tiles that open them; the selected filter pill takes the `-faint` token; footer v74.
+- Done: `tests/names.test.mjs` fails on any name the page's scripts use and do not define; `typescript` as the one development package, `package-lock.json`; the deploy workflow runs `npm ci`, the tests, then removes `node_modules` before the upload.
+- Done: the page before the repair archived as `archive/html-versions/karate-handbook-v73-tokens.html` (the name `v73` was taken by the page before the token change).
+- Found: `CM` went in commit `9da30e6` (22 May 2026, v51) as "now-dead" while two views still read it; every version from v51 to v73 had the blank pages. No other undefined name.
+- Rejected: a copy of the old `CM` (12 categories, ten without data now, emoji, dark-only hex, red for a tile that is blue today); a browser test in CI (no browser step, CDN libraries).
+- Proof: `npm test` red before (two uses of `CM`), green after; browser sweep 292 views with 8 blank before, 288 with 0 after. See `archive/2026-12-22-blank-pages.md`.
+- Comes after pull request 7 (branch from its head). Not verified: a phone, the live site, the workflow in GitHub Actions.
+
 ## 22 Dec 2026 · Restructure G4: the CSS custom properties come from design/tokens.json
 
 Asked by the conductor session of Pedro's restructure run. Models: Claude Sonnet (one worker session, no agents). Toolkit commit 5ca5644.

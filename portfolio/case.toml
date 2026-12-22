@@ -32,7 +32,7 @@ label = "from a voice-note idea to a live site"
 source = "planning chats of 20 May 2026; first commit 22 May 2026 (git log)"
 
 [[stats]]
-value = "73"
+value = "74"
 label = "numbered versions shipped across 14 planned phases"
 source = "the live app's version; docs/PLAN.md, Phase Status; archive/html-versions/"
 
@@ -84,7 +84,7 @@ what = "Never load the full file; one script per change with exact string anchor
 
 [[checks]]
 name = "A phone, in my hand"
-what = "Every phase was tested on a phone before the next began. The only automated test checks the design tokens."
+what = "Every phase was tested on a phone before the next began. The automated tests check the design tokens and that every name the code uses is defined."
 
 [[checks]]
 name = "Contrast"

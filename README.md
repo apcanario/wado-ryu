@@ -55,7 +55,7 @@ The handbook was developed iteratively across 64 numbered versions (v7 → v64),
 ### Tech, in one breath
 
 - **One HTML file** (~10 MB) and **`tokens.css`** beside it — no bundler, no server. A copy of `index.html` alone has no colours or sizes; take both files.
-- **Design values** come from [`design/tokens.json`](design/tokens.json). Edit it, run `npm run tokens`, commit both files. `npm test` fails on drift or a missing link, and runs before each deploy.
+- **Design values** come from [`design/tokens.json`](design/tokens.json). Edit it, run `npm run tokens`, commit both files. `npm test` fails on drift or a missing link, and on any name the page's scripts use and do not define (`npm ci` first); it runs before each deploy.
 - **React 18** via CDN (`esm.sh`), JSX compiled in-browser by Babel Standalone. Chosen so the file stays human-editable forever, with no toolchain rot.
 - **All images base64-embedded** as JPEGs inside JS data structures (`KATA_IMAGES`, `KUMITE_FORMS`, `WEAPONS_DATA`, etc.) — the site works fully offline once loaded.
 - **Hash-based router** with browser back-button support, swipe-from-edge back gesture, and `popstate` plumbing so every navigation path is reversible.

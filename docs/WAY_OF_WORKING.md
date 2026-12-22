@@ -318,7 +318,7 @@ After every script completes:
 
 Close of a row: write docs/NEXT.md.
 
-Design values: change `design/tokens.json`, run `npm run tokens`, commit it with `tokens.css`. `npm test` before a push.
+Design values: change `design/tokens.json`, run `npm run tokens`, commit it with `tokens.css`. `npm ci` once, then `npm test` before a push: it also fails on a name the page uses and does not define.
 
 ---
 
