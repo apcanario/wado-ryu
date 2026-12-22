@@ -13,6 +13,14 @@ Asked by the conductor session of Pedro's restructure run. Models: Claude Sonnet
 - Rejected: changing CSS to fix the contrast or to name the fonts (the lane changes no CSS, JS or HTML); committing the showcase page (checked in a scratch folder; `archive/` is published with the site).
 - Seen, not changed: `var(--text-floor)` is used and never defined.
 
+### Part 2 · deploy filter
+
+- Done: `design/**` added to `paths-ignore` in `.github/workflows/deploy.yml`.
+- Seen: the upload takes the whole repo but `.git` and `.github` (log of run 50949670192), so `design/` is published with the site at `/design/`. The app reads nothing from it and it holds no private data, the repo being public.
+- Rejected: an exclude in the upload (the action has none; it needs a build step, outside this lane).
+- Not verified: that a design-only push starts no run.
+- Report: `archive/2026-12-22-restructure-lane2.md`.
+
 ## 22 Dec 2026 · Restructure lane: deploy filter (B6) and standard set (D3), one pull request
 
 Asked by the conductor session of Pedro's restructure run. Models: Claude Sonnet (one worker session, no agents).
