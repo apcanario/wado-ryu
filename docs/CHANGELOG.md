@@ -6,7 +6,7 @@ Every session and every change to this repo, newest first: date, what was done, 
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run (one session, no agents).
 
-- Done: `apcanario/toolkit` 0.26.1 through `template/adopt.py`: guard, `gate` and `guard` workflows, gate file, template files; actions of the deploy workflow pinned by commit.
+- Done: `apcanario/toolkit` 0.26.1 through `template/adopt.py`: guard, `gate` and `guard` workflows, gate file, template files; actions of the deploy workflow pinned by commit; its checkout keeps no token (the first `gate` run failed on that, zizmor `artipacked`).
 - Done: the board in `backlog/` (8 items: 2 ready, 6 inbox); `docs/PLAN.md` kept whole, with one line that points to the board; AGENTS.md says branch and pull request, `npm ci`, board commands.
 - Decided: `archive/`, `data/`, `images/`, `sources/` run no test; no nightly run; a Markdown change still deploys (`[on_purpose]`). The upload stays the whole folder.
 - Rejected: a list of files to publish (all of the folder has public addresses today, and no list proves that none is used). Items for phase 7C, 8 and 9: the page holds their data.
