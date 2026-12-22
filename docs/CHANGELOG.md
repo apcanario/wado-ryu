@@ -2,6 +2,17 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 22 Dec 2026 · Restructure G4: the CSS custom properties come from design/tokens.json
+
+Asked by the conductor session of Pedro's restructure run. Models: Claude Sonnet (one worker session, no agents). Toolkit commit 5ca5644.
+
+- Done: `tokens.css`, built by `tools/tokens.mjs`, loaded by `index.html`; the custom properties are out of the page; literals equal to a token in every theme they paint in now use the token.
+- Done: `package.json`, `tests/page.test.mjs` (the link and no local custom property), `npm test` in the deploy workflow before the upload.
+- Done: page before the change archived as `archive/html-versions/karate-handbook-v73.html`; README, AGENTS, profile, portfolio updated, because the app is now two files.
+- Decided: no version bump (nothing on screen changes). Rejected: renaming tokens; contrast repair; changing inline literals that only equal a dark value.
+- Proof: computed styles equal in 132 captures; exact pixel result with the animated background off. See `archive/2026-12-22-restructure-g4.md`.
+- Found, not fixed: the search page and the category page are blank (`CM is not defined`), on main before this change.
+
 ## 22 Dec 2026 · Restructure lane 2: token file and deploy filter, one pull request
 
 Asked by the conductor session of Pedro's restructure run. Models: Claude Sonnet (one worker session, no agents).

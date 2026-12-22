@@ -14,7 +14,7 @@ The process is defined in `apcanario/personal-assistant-vault`, `system/pipeline
 
 ## What This Is
 
-A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado Internacional Karate-do Portugal) dojos. Built as a single HTML file. First in English, later translated to Portuguese.
+A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado Internacional Karate-do Portugal) dojos. Built as a single HTML file, plus `tokens.css` for its design values. First in English, later translated to Portuguese.
 
 ## The Rules That Cannot Be Broken
 
@@ -37,6 +37,9 @@ A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado 
 ```
 index.html                                  # THE deliverable (served by GitHub Pages)
 CLAUDE.md                                   # This file
+tokens.css                                  # Built from design/tokens.json by `npm run tokens`; never edit by hand
+design/                                     # tokens.json (the one source of CSS custom properties) and its report
+tools/tokens.mjs, tests/, package.json      # Token build and check; `npm test`
 README.md                                   # Repo homepage
 .gitignore
 
@@ -80,6 +83,7 @@ archive/                                    # Historical / legacy files
 |------|---------|---------|
 | `sources/WIKFhandboek.PDF` | Rasterize with `pdftoppm` for image extraction | ✅ Yes — the ONLY image source |
 | `sources/WIKFhandboek__1_-english-translation.PDF` | Read for technique descriptions and text | ❌ No — plain text despite .PDF extension. NEVER rasterize |
+| `design/tokens.json` | Every CSS custom property. Edit here, then `npm run tokens` and commit `tokens.css` with it | N/A |
 | `index.html` | The output (root, served by Pages). Surgical Python edits only. Prior versions live in `archive/html-versions/` | N/A — base64 images in JS objects |
 | `sources/logo_peito_-_pa_ssaro.svg` | Inline SVG logo. Bird fill switches by theme; red circle #FF1943 constant | N/A |
 | `docs/karate-app-blueprint-v3.html` | Sport Kumite drills (30) and sessions (3) data source | N/A |

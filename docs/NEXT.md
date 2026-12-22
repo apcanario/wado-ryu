@@ -1,12 +1,12 @@
-Restructure lane 2 (token file, design/ filter): DONE_WITH_CONCERNS
+Restructure G4 (tokens.css from design/tokens.json): DONE_WITH_CONCERNS
 Ran in: C-cloud, Sonnet
-Did: design/tokens.json and report; design/** in the deploy filter; one pull request, not merged. No app change.
-Evidence: docs/CHANGELOG.md, 22 Dec 2026; archive/2026-12-22-restructure-lane2.md.
-Not verified: that a design-only push starts no run.
-Rulings: in archive/2026-12-22-restructure-lane2.md.
-For Pedro: 4 text pairs are under 4.5:1 (design/tokens-report.md). design/ is published with the site. The phase table in AGENTS.md and docs/PLAN.md still does not match the shipped app.
-NEXT: merge the pull request. After that nothing is queued. portfolio/case.toml: "Nothing planned. If it reopens: an offline layer, then the session generator."
+Did: tokens.css, npm test before the deploy; one pull request, not merged. No visible change.
+Evidence: docs/CHANGELOG.md, 22 Dec 2026; archive/2026-12-22-restructure-g4.md.
+Not verified: a real phone; the live site; the new workflow step in GitHub Actions.
+Rulings: in archive/2026-12-22-restructure-g4.md.
+For Pedro: index.html alone no longer has its styles (needs tokens.css). Search and category pages are blank on main (CM is not defined).
+NEXT: merge the pull request. Then fix the blank search and category pages.
 Where: C-cloud | Model: Sonnet
 Paste:
-  Read AGENTS.md. Work the step I give you.
+  Read AGENTS.md. Fix "CM is not defined" in SearchView and CategoryView.
 Notes:

@@ -318,6 +318,8 @@ After every script completes:
 
 Close of a row: write docs/NEXT.md.
 
+Design values: change `design/tokens.json`, run `npm run tokens`, commit it with `tokens.css`. `npm test` before a push.
+
 ---
 
 ## Handling Errors
