@@ -2,6 +2,16 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 22 Dec 2026 · Restructure lane: deploy filter (B6) and standard set (D3), one pull request
+
+Asked by the conductor session of Pedro's restructure run. Models: Claude Sonnet (one worker session, no agents).
+
+### B6 · deploy filter
+
+- Done: `.github/workflows/deploy.yml` ignores `docs/**`, `portfolio/**`, `.agent/**`, `.agents/**`, `.claude/**`, `AGENTS.md`, `CLAUDE.md` on push to main. `workflow_dispatch` was already there.
+- Decided: the app (`index.html`) reads none of these (no reference in the file), so none is a site input.
+- Rejected: `**/*.md` (the toolkit's text excludes it for this repo); `README.md` in the filter (not asked for).
+
 ## 12 Dec 2026 · One field of the portfolio folder (portfolio row S1)
 
 - From Pedro, 12 Dec 2026, in the Personal Assistant chat: review and fine-tune every case study of the portfolio. Here one field changed: `portfolio/case.toml` `[role].me` is "Everything but the code: the plan, the structure, the content, the look, and the testing on my phone." It was a list of six job titles ("Product owner, strategist, information architect, designer, content curator and QA."), the one line of the case that did not read as he talks. `updated` is 12 Dec.
