@@ -39,7 +39,8 @@ index.html                                  # THE deliverable (served by GitHub 
 CLAUDE.md                                   # This file
 tokens.css                                  # Built from design/tokens.json by `npm run tokens`; never edit by hand
 design/                                     # tokens.json (the one source of CSS custom properties) and its report
-tools/tokens.mjs, tests/, package.json      # Token build and check; `npm test`
+tools/tokens.mjs, tests/, package.json      # Token build and check, undefined-name check; `npm ci`, then `npm test`
+package-lock.json                           # The one development package of the tests (typescript)
 README.md                                   # Repo homepage
 .gitignore
 
@@ -276,6 +277,7 @@ To modify: find the declaration by string search, then inject/replace entries. N
 | 8D Translate Syllabus + WKF + Audit | ✅ | v39 |
 | 9 Kata + Kumite Video Embeds | ✅ | v41 |
 | 12 CSS Consolidation + WCAG | ✅ | v58-v60 |
+| Blank search and category pages (`CM`) | ✅ | v74 |
 | TBD PWA + Android | 🔲 | TBD |
 
 Full details in `PLAN.md`. Prompts in `PROMPTS.md`.

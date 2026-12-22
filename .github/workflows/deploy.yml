@@ -38,8 +38,14 @@ jobs:
         with:
           node-version: 22
 
-      - name: Test (page links and tokens.css)
+      - name: Install the test tools
+        run: npm ci
+
+      - name: Test (page links, tokens.css, undefined names)
         run: npm test
+
+      - name: Remove the test tools (the upload takes the whole folder)
+        run: rm -rf node_modules
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
