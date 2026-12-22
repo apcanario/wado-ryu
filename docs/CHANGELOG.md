@@ -2,6 +2,17 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 22 Dec 2026 · Restructure lane 2: token file and deploy filter, one pull request
+
+Asked by the conductor session of Pedro's restructure run. Models: Claude Sonnet (one worker session, no agents).
+
+### Part 1 · token file
+
+- Done: `design/tokens.json` and `design/tokens-report.md`, made with toolkit `tokens/extract.py` from the CSS in `index.html` (line numbers kept). `extract.py --check` passes. 43 text and ground pairs declared; 4 of 86 checks are under 4.5:1 (listed in the report).
+- Decided: semantic only for ground, text and accent colours, as the CSS names them. No font token: no custom property names a font.
+- Rejected: changing CSS to fix the contrast or to name the fonts (the lane changes no CSS, JS or HTML); committing the showcase page (checked in a scratch folder; `archive/` is published with the site).
+- Seen, not changed: `var(--text-floor)` is used and never defined.
+
 ## 22 Dec 2026 · Restructure lane: deploy filter (B6) and standard set (D3), one pull request
 
 Asked by the conductor session of Pedro's restructure run. Models: Claude Sonnet (one worker session, no agents).
