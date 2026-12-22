@@ -265,6 +265,7 @@ Approach: parallel `_PT` data constants. Toggle switches which constants the app
 
 ### Phase TBD — PWA + Android App 🔲
 - manifest.json, service worker, app icons, offline caching
+- The service worker list must hold `tokens.css` (22 Dec 2026)
 - Host + TWA APK wrapper — deferred
 
 ---

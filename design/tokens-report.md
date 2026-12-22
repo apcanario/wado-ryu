@@ -1,5 +1,7 @@
 # Token report: index.html
 
+Made before 22 Dec 2026 (G4). Line numbers are those of `archive/html-versions/karate-handbook-v73.html`; the custom properties now live in `tokens.css`.
+
 Made by toolkit `tokens/extract.py` from the two `<style>` blocks of `index.html` (lines 14-311 and 315-419), in a scratch copy with every other line blank, so the line numbers below are the lines of `index.html`. No CSS, JS or HTML changed. Notes added by hand are in the last section.
 
 ## Themes

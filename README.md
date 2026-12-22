@@ -1,6 +1,6 @@
 # Wado-Ryū Handbook
 
-A comprehensive Wado-Ryū karate training reference, built as a single, self-contained web app for the students and instructors of **AWIKP** — Associação Wado Internacional Karate-do Portugal.
+A comprehensive Wado-Ryū karate training reference, built as a single web page for the students and instructors of **AWIKP** — Associação Wado Internacional Karate-do Portugal.
 
 **Live site:** https://apcanario.github.io/wado-ryu/
 
@@ -10,7 +10,7 @@ A comprehensive Wado-Ryū karate training reference, built as a single, self-con
 
 ## What it is
 
-A bilingual (English / Portuguese) field manual for the AWIKP curriculum and a wider Wado-Ryū knowledge base. It bundles, in a single offline-capable HTML file:
+A bilingual (English / Portuguese) field manual for the AWIKP curriculum and a wider Wado-Ryū knowledge base. It bundles, in one HTML file and its token stylesheet:
 
 - **468 exercises** across 12 categories — Kihon, Keri Waza, Kata work, Sport Kumite, Strength & Mobility, Playful Kumite & Games, and more.
 - **Kata library** — Pinan series and the advanced kata (Naihanchi, Kushanku, Seishan, Chinto, Bassai, Jion, Jitte, Niseishi, Rohai, Wanshu), each with embedded photo sequences and embusen diagrams.
@@ -54,13 +54,14 @@ The handbook was developed iteratively across 64 numbered versions (v7 → v64),
 
 ### Tech, in one breath
 
-- **Single HTML file** (~10 MB) — no build step, no bundler, no server. Open it in a browser.
+- **One HTML file** (~10 MB) and **`tokens.css`** beside it — no bundler, no server. A copy of `index.html` alone has no colours or sizes; take both files.
+- **Design values** come from [`design/tokens.json`](design/tokens.json). Edit it, run `npm run tokens`, commit both files. `npm test` fails on drift or a missing link, and runs before each deploy.
 - **React 18** via CDN (`esm.sh`), JSX compiled in-browser by Babel Standalone. Chosen so the file stays human-editable forever, with no toolchain rot.
 - **All images base64-embedded** as JPEGs inside JS data structures (`KATA_IMAGES`, `KUMITE_FORMS`, `WEAPONS_DATA`, etc.) — the site works fully offline once loaded.
 - **Hash-based router** with browser back-button support, swipe-from-edge back gesture, and `popstate` plumbing so every navigation path is reversible.
 - **Bilingual at runtime** — a single `LANG` flag toggles between English and Portuguese; every component reads `EX_PT`, `LABELS_PT`, `_PT`-suffixed data when active.
 - **Brutalist dark design** — zero border-radius, animated contour-line background, giant AWIKP bird-logo watermark, DM Sans + Space Mono. Mobile-first, 44px minimum touch targets.
-- **Hosted on GitHub Pages** straight from `main` — `index.html` at the repo root is the entire deployment.
+- **Hosted on GitHub Pages** straight from `main` — `index.html` and `tokens.css` at the repo root are the app.
 
 ### How edits actually work
 
