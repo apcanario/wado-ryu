@@ -1,0 +1,16 @@
+# Lines that the fact gate needs, proposed on 22 December 2026. Pedro moves a line to portfolio/facts-allow.txt, or refuses it.
+# Each one is on the page today, in text that no proposal changes. A line with # is a reason and is not read.
+# The name of the handbook. The record has it in headings, which the ledger does not read as a row.
+Wado-Ryū Handbook
+# `line`: the country and the style side by side. The record has both, not together.
+Portuguese Wado-Ryū
+# `[outcome].result`: the name of the lineage. The rows that hold the name of the person were left out of the ledger.
+Suzuki-lineage
+# `started`: the day of the planning chats. They are not in this repo. Only the page states the day.
+2026-05-20
+# The number €0. No document of this repo states a budget, README.md included. Pedro is the only source.
+€0
+# `[method].biggest_cut`: the archived report of 11 December has it. The ledger does not read older copies of the case.
+SEO
+# The loop diagram: the first word of "Decide the phase". It is a verb, and the gate reads it as a name. On no page.
+Decide

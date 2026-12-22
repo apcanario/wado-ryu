@@ -2,6 +2,19 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 22 Dec 2026 · The case study read against the record (portfolio row PF2)
+
+Asked by the conductor session of Pedro's restructure run, on his word of 22 Dec 2026 ("All of this using the new text process"). Models: not named here, by a rule of this run (one session; fresh agents for the check and the reading).
+
+- Done: `portfolio/ledger.jsonl`, the record of this repo as evidence rows, and `last_read` in `portfolio/case.toml`; private rows left out.
+- Done: `portfolio/proposed/2026-12-22.md`, one numbered proposal for each text that the record contradicts, that is out of date or that breaks a voice rule; `portfolio/proposed/facts-allow.txt`. No text of the page changed; `why` and `use` have no proposal.
+- Found: the exercise list went from 468 in 12 categories (version 42) to 449 (version 45), 368 (version 51) and 47 in 2 categories (version 53). The prompts of versions 51 and 53 order the last two cuts; the first has no reason on record. See `archive/2026-12-22-pf2.md`.
+- Found: the archive holds 37 different versions, not each one.
+- Found: README.md credits the sport kumite drills and the conditioning content to a coach, and the case gave all of the content to Pedro.
+- Decided: the pull request stays open until Pedro answers, because the portfolio's build would judge the old text by the new ledger.
+- Rejected: a repair of README.md, which still says 468 exercises (this row only proposes).
+- Not changed: `index.html`, `tokens.css`, the version (v74).
+
 ## 22 Dec 2026 · The shared pipeline (restructure step P12)
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run (one session, no agents).
