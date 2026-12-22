@@ -1,5 +1,7 @@
 # Karate Handbook — Build Plan
 
+> Open work is in `backlog/` since 22 Dec 2026. This file is the record of the phases; nothing below was removed.
+
 > **Version mapping note:** Two interludes have shifted phase→version targets. The
 > browser back-button fix shipped as v15 (Priority 0, +1), and v19 was spent completing
 > the kihon-5 & kihon-10 photo grids found on image-only pages (74,75,81) after 2C/2D

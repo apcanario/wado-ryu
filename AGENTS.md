@@ -10,6 +10,13 @@
 
 The process is defined in `apcanario/personal-assistant-vault`, `system/pipeline/`. This repo holds only what is special to it.
 
+## Branch, check, board
+- Work on a branch and open a pull request: the checks `gate` and `guard` run there. A merge to `main` deploys to GitHub Pages.
+- A new session runs `npm ci` first. `npm test` is the whole check; the Stop hook of the guard runs it.
+- `npm run gate` runs it only when a changed file can break it (`.agent/gate.toml`). `sh scripts/guard/verify.sh` is what the check `gate` runs on a pull request.
+- `backlog/` is the queue, one file per item; `docs/BACKLOG.md` is made from it, never edited. `python3 .agent/board.py next --agent` names the item. `board.py add`, `claim`, `done <id>`, then `board.py view`.
+- The guard files (`scripts/guard/`, `.claude/`, `.agent/`, `.github/`) change with the label `guard-change` on the pull request. Change them in `apcanario/toolkit`, not here.
+
 # CLAUDE.md — Karate Handbook Build Instructions
 
 ## What This Is
@@ -42,6 +49,9 @@ design/                                     # tokens.json (the one source of CSS
 tools/tokens.mjs, tests/, package.json      # Token build and check, undefined-name check; `npm ci`, then `npm test`
 package-lock.json                           # The one development package of the tests (typescript)
 README.md                                   # Repo homepage
+backlog/                                    # The queue, one file per item (docs/BACKLOG.md is made from it)
+scripts/guard/, .agent/, .github/           # The shared pipeline of apcanario/toolkit
+marketing/, docs/decisions/, design/README.md, .copier-answers.yml, .gitleaks.toml   # From the toolkit template
 .gitignore
 
 data/                                       # JSON libraries (embedded into index.html at build time)

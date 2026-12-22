@@ -25,3 +25,4 @@ venv/
 *.log
 tmp/
 temp/
+.gate/
