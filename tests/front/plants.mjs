@@ -19,13 +19,13 @@ export const PLANTS = [
   { name: 'the text face does not come', broken: ['/dmsans/'], looks: [D + '#/kata'] },
   { name: 'the icon face does not come', broken: ['materialsymbols'], looks: [D + '#/kata'] },
   // ---- words ----
-  { name: 'one word on the start page, in Portuguese alone', files: page('"Os 15 kata do programa"', '"Os 15 katas do programa"'), looks: [D + '#/'] },
-  { name: 'one word on the start page, in English alone', files: page('"All 15 kata of the syllabus"', '"All 15 katas of the syllabus"'), looks: [E + '#/'] },
+  { name: 'one word on the start page, in Portuguese alone', files: page(`desc={LANG==='pt'?"Os 15 kata do programa"`, `desc={LANG==='pt'?"Os 15 katas do programa"`), looks: [D + '#/'] },
+  { name: 'one word on the start page, in English alone', files: page(`"Os 15 kata do programa":"All 15 kata of the syllabus"} color`, `"Os 15 kata do programa":"All 15 katas of the syllabus"} color`), looks: [E + '#/'] },
   { name: 'the footer of every page', files: each('AWIKP (EN+PT)', 'AWIKP (PT+EN)'), looks: [D + '#/credits'] },
-  { name: 'the words of a picture for a screen reader', files: page('alt={k.name+" embusen diagram"}', 'alt=""'), looks: [D + '#/kata/chinto'] },
+  { name: 'the words of a picture for a screen reader', files: page('alt={k.name+" embusen diagram"}', 'alt=""'), looks: [D + '#/kata/pinan-godan'] },
   { name: 'the text of the page has another language in English', files: page("(LANG==='pt'&&typeof GLOSSARY_PT!=='undefined')?GLOSSARY_PT:GLOSSARY;", 'GLOSSARY_PT;'), looks: [E + '#/glossary'] },
   // ---- pictures ----
-  { name: 'one picture is another one', files: page('src={KATA_IMAGES[photoKey]}', 'src={KATA_IMAGES[k.id==="kushanku"?"bassai_photo":photoKey]}'), looks: [D + '#/kata/kushanku'] },
+  { name: 'one picture is another one', files: page('src={KATA_IMAGES[photoKey]}', 'src={KATA_IMAGES[k.id==="chinto"?"bassai_photo":photoKey]}'), looks: [D + '#/kata/chinto'] },
   { name: 'one picture does not load: a file that is not there', files: page('src={KATA_IMAGES[photoKey]}', 'src={k.id==="bassai"?"images/none.jpg":KATA_IMAGES[photoKey]}'), looks: [D + '#/kata/bassai'] },
   { name: 'one picture does not load: broken bytes', files: page('src={WKF_IMAGES[it.key]}', 'src={i===2?"data:image/jpeg;base64,/9j/AAAA":WKF_IMAGES[it.key]}'), looks: [E + '#/wkf-gestures'] },
   { name: 'one byte of one picture', files: { 'index.html': t => { const i = t.indexOf(';base64,', t.indexOf('const HISTORY_IMAGES=')) + 5000; return t.slice(0, i) + (t[i] === 'A' ? 'B' : 'A') + t.slice(i + 1); } }, looks: [D + '#/history/otsuka', D + '#/history/suzuki', D + '#/history/karate-origins', D + '#/history/wikf', D + '#/history/joaquim'] },

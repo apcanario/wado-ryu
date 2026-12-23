@@ -2,7 +2,7 @@
 // Needs an open network, so it runs on GitHub (the part `live` of the gate). A host that gives no answer is told and is no failure: it says
 // nothing about the change. A wrong file, a page that does not open or a picture that does not load is a failure.
 //   node tests/front/front.mjs live          the four scripts, the faces, one address of each kind
-//   node tests/front/front.mjs live site     also each file of the repo on the live site, each film, and the live page with the network cut
+//   node tests/front/front.mjs live site     also each file of the repo on the live site, each film, and the live page with the network cut (eleven minutes)
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
@@ -37,11 +37,11 @@ export async function live(ADDRESSES, KINDS, see, id, site) {
     await pool(files, 8, async f => { const r = await ask(SITE + f.p.split('/').map(encodeURIComponent).join('/'), { method: 'HEAD', headers: { 'accept-encoding': 'identity' } }); l.push({ ...f, status: r.status, is: Number(r.headers?.get('content-length') ?? -1) }); });
     l.sort((x, y) => (x.p < y.p ? -1 : 1)); console.log(`SITE ${files.length} files of the repo: ${l.filter(x => x.status === 200).length} on the live site`); for (const x of l) console.log(`SITE\t${x.status}\t${x.is}\t${x.size}\t${x.p}`);
     for (const p of ['', '.github/workflows/deploy.yml', 'node_modules/typescript/package.json', 'docs/', 'nope']) { const r = await ask(SITE + p); console.log(`SITE HEAD ${p || 'the page'}: ${r.status} ${['cache-control', 'etag', 'content-length', 'content-encoding', 'last-modified'].map(h => `${h}=${r.headers?.get(h)}`).join(' ')}`); }
-    const page = readFileSync(join(ROOT, 'index.html'), 'utf8'), v = page.slice(page.indexOf('const KATA_VIDEOS'), page.indexOf('function KataDetailView')), films = [...new Set([...v.matchAll(/"([\w-]{11})"/g)].map(m => m[1]))];
+    const page = readFileSync(join(ROOT, 'index.html'), 'utf8'), v = page.slice(page.indexOf('const KATA_VIDEOS'), page.indexOf('function KataDetailView')), films = [...new Set([...v.matchAll(/(?:id:|":)"([\w-]{11})"/g)].map(m => m[1]))];
     for (const f of films) { const r = await ask(`https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${f}&format=json`); console.log(`FILM ${f} ${r.status} ${r.ok ? (await r.json()).title : ''}`); }
-    const a = await open(b, SITE, {}); try { await a.load('#/kata'); console.log(`CUT the live page opens: ${await a.page.evaluate(() => document.querySelector('h1').innerText)}`); await a.context.setOffline(true);
+    const a = await open(b, SITE, { lasting: true }); try { await a.load('#/kata'); console.log(`CUT the live page opens: ${await a.page.evaluate(() => document.querySelector('h1').innerText)}`); await a.context.setOffline(true);
       const how = async (w, p, go) => console.log(`CUT ${w}: ${await go().then(() => 'opens', e => /ERR_\w+/.exec(e.message)?.[0] ?? e.message)}; ${await p.evaluate(() => `${document.querySelector('#root')?.innerText.length ?? 'no'} letters, faces ${[...document.fonts].filter(f => f.status === 'loaded').length}`).catch(() => 'no page')}`);
-      const p = await a.context.newPage(); await how('a new tab, 10 s later', p, () => p.goto(SITE + '#/kata', { waitUntil: 'load' })); await how('a reload', p, () => p.reload({ waitUntil: 'load' }));
-      await new Promise(d => setTimeout(d, 630000 * Number(process.env.FRONT_WAIT ?? 0))); } finally { await a.close(); }
+      const p = await a.context.newPage(); await how('a new tab at once', p, () => p.goto(SITE + '#/kata', { waitUntil: 'load' })); await how('  its reload', p, () => p.reload({ waitUntil: 'load' }));
+      await new Promise(d => setTimeout(d, 630000)); const q = await a.context.newPage(); await how('a new tab after ten minutes', q, () => q.goto(SITE + '#/kata', { waitUntil: 'load' })); } finally { await a.close(); }
   }
 }

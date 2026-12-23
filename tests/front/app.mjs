@@ -97,12 +97,14 @@ export async function open(b, url, { screen = 'p390', saved = {}, low = false, f
     if (flat) delete Document.prototype.startViewTransition; // the change of a view, without its film: faster, the same end
   }, { saved, flat, blocked });
   await context.addInitScript(PAGE);
-  const call = (f, ...a) => page.evaluate(([f, a]) => window.__t[f](...a), [f, a]);
-  const app = { context, page, cdp, said, asked, failed, call, url,
+  // A page that draws no more frames gives no answer and no error: then this says so, and the run goes on.
+  const soon = (work, what) => { let clock; return Promise.race([work, new Promise((_, no) => { clock = setTimeout(() => no(new Error(`no answer in 60 s: ${what}`)), 60000); })]).finally(() => clearTimeout(clock)); };
+  const call = (f, ...a) => soon(page.evaluate(([f, a]) => window.__t[f](...a), [f, a]), f);
+  const app = { context, page, cdp, said, asked, failed, call, soon, url,
     /** A new load of an address, as from a link in a message. */
     load: async (hash = '#/') => { await page.goto('about:blank'); await page.goto(url + hash, { waitUntil: 'load' }); await call('settle'); },
     /** The same page goes to an address. */
-    go: async hash => { await page.evaluate(h => new Promise(done => { if (location.hash === h) return done(); addEventListener('hashchange', done, { once: true }); location.hash = h; }), hash); await call('settle'); },
+    go: async hash => { await soon(page.evaluate(h => new Promise(done => { if (location.hash === h) return done(); addEventListener('hashchange', done, { once: true }); location.hash = h; }), hash), `go to ${hash}`); await call('settle'); },
     click: async at => { await page.evaluate(at => window.__t.find(at).click(), at); await call('settle'); },
     where: () => page.evaluate(() => location.hash),
     stored: () => page.evaluate(() => { try { return Object.entries(localStorage).map(([k, v]) => `${k}=${v}`).sort().join(' ') || 'nothing'; } catch { return 'blocked'; } }),

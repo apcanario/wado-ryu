@@ -40,8 +40,8 @@ const groups = (jobs, n) => { const by = new Map(); for (const j of jobs) { cons
 const between = hash => (/^#\/exam/.test(hash) ? '#/kata/nope' : '#/exam/nope');
 /** Each job in its state: { id: { look, text, pictures, broken, shot } } */
 async function see(b, url, jobs, full = false) {
-  const out = {};
-  await pool(groups(jobs, 12), WORKERS, async g => { const a = await open(b, url, { screen: g[0].screen, saved: saved(g[0]), low: !!g[0].fresh, flat: true });
+  const out = {}; let done = 0; const t = Date.now();
+  await pool(groups(jobs, 12), WORKERS, async g => { if (++done % 10 === 0 && process.env.GITHUB_ACTIONS) console.log(`  group ${done} of ${groups(jobs, 12).length}, ${Math.round((Date.now() - t) / 1000)} s`); const a = await open(b, url, { screen: g[0].screen, saved: saved(g[0]), low: !!g[0].fresh, flat: true });
     try { if (!g[0].fresh) await a.load();
       for (const j of g) { try { if (j.fresh) await a.load(j.hash); else { await a.go(between(j.hash)); await a.go(j.hash); } await a.call('walk'); const x = await a.call('look', full);
         if (await a.call('empty')) { x.broken.push('THE PAGE IS EMPTY'); await a.load(); }
@@ -49,7 +49,7 @@ async function see(b, url, jobs, full = false) {
       } catch (e) { out[id(j)] = { look: 'none', text: '', pictures: [], broken: [`it does not open: ${e.message.split('\n')[0].slice(0, 150)}`], rows: [], props: [] }; } }
       // After a picture that is longer than the screen this browser says that a phone has a mouse (@media(hover:hover)); the touch is switched on again.
       for (const j of g.filter(j => j.shot && out[id(j)].look !== 'none')) { await a.go(between(j.hash)); await a.go(j.hash); await a.call('walk');
-        const [w, h] = await a.page.evaluate(async () => { const e = document.documentElement; for (const x of document.querySelectorAll('#root *')) if (getComputedStyle(x).position === 'sticky') Object.assign(x.style, { position: 'relative', top: 'auto' }); for (const z of ['1.01', '']) { e.style.zoom = z; await window.__t.frame(); } await window.__t.settle(); return [innerWidth, e.scrollHeight]; }); // a bar that stands still while the page moves is a layer of its own, drawn on this or that half pixel: here at the top it is made a plain part, then one new layout
+        const [w, h] = await a.soon(a.page.evaluate(async () => { const e = document.documentElement; for (const x of document.querySelectorAll('#root *')) if (getComputedStyle(x).position === 'sticky') Object.assign(x.style, { position: 'relative', top: 'auto' }); for (const z of ['1.01', '']) { e.style.zoom = z; await window.__t.frame(); } await window.__t.settle(); return [innerWidth, e.scrollHeight]; }), 'the bars'); // a bar that stands still while the page moves is a layer of its own, drawn on this or that half pixel: here at the top it is made a plain part, then one new layout
         const png = await a.page.screenshot({ fullPage: true, clip: { x: 0, y: 0, width: w, height: Math.min(3000, h) } }); if (j.screen !== 'd1440') await a.cdp.send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 1 }); Object.assign(out[id(j)], { png, shot: sha(pixels(png)) }); }
     } catch (e) { for (const j of g) out[id(j)] ??= { look: 'none', text: '', pictures: [], broken: [`it does not open: ${e.message.split('\n')[0].slice(0, 150)}`], rows: [], props: [] }; } finally { await a.close(); } });
   return Object.fromEntries(jobs.map(j => [id(j), out[id(j)]]));
