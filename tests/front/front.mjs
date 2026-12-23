@@ -30,7 +30,8 @@ const looks = (list, screen, lang, mode, how) => list.map(({ hash }) => ({ scree
 const LOOKS = {
   first: [...looks(ADDRESSES, 'p390', 'pt', 'dark', { fresh: true }).map(j => ({ ...j, shot: one.has(j.hash) }))], // each address is opened as from a link in a message, by a person who was never here
   again: [...looks(ADDRESSES, 'p390', 'en', 'dark'), ...looks(ADDRESSES, 'p390', 'pt', 'light'), ...looks(ADDRESSES, 'p390', 'en', 'light')], // in the page, one address after the other
-  wide: ['t768', 'd1440'].flatMap(s => [...looks(KINDS, s, 'pt', 'dark', { shot: true }), ...looks(KINDS, s, 'en', 'light', { shot: true })]),
+  wide: ['t768', 'd1440'].flatMap(s => [...looks(KINDS, s, 'pt', 'dark', { shot: true }), ...looks(KINDS, s, 'en', 'light', { shot: true })]).concat(looks(ADDRESSES.filter(a => !one.has(a.hash)), 'd1440', 'pt', 'dark'), // a rule for wide screens can hit one address alone
+    looks(KINDS, 'w580', 'pt', 'dark'), looks(KINDS, 'w1000', 'pt', 'dark')), // between the three: the page has rules at 560, 599, 600, 640, 900, 980, 1024 and 1100 px
 };
 const saved = j => ({ ...(j.lang !== 'pt' && { 'wrh-lang': j.lang }), ...(j.mode !== 'dark' && { 'wrh-theme': j.mode }) }); // Portuguese and dark are what a new person gets
 const chunks = (l, n) => Array.from({ length: Math.ceil(l.length / n) }, (_, i) => l.slice(i * n, i * n + n));
@@ -50,7 +51,7 @@ async function see(b, url, jobs, full = false) {
       // After a picture that is longer than the screen this browser says that a phone has a mouse (@media(hover:hover)); the touch is switched on again.
       for (const j of g.filter(j => j.shot && out[id(j)].look !== 'none')) { await a.go(between(j.hash)); await a.go(j.hash); await a.call('walk');
         const [w, h] = await a.soon(a.page.evaluate(async () => { const e = document.documentElement; for (const x of document.querySelectorAll('#root *')) if (getComputedStyle(x).position === 'sticky') Object.assign(x.style, { position: 'relative', top: 'auto' }); for (const z of ['1.01', '']) { e.style.zoom = z; await window.__t.frame(); } await window.__t.settle(); return [innerWidth, e.scrollHeight]; }), 'the bars'); // a bar that stands still while the page moves is a layer of its own, drawn on this or that half pixel: here at the top it is made a plain part, then one new layout
-        const png = await a.page.screenshot({ fullPage: true, clip: { x: 0, y: 0, width: w, height: Math.min(3000, h) } }); if (j.screen !== 'd1440') await a.cdp.send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 1 }); Object.assign(out[id(j)], { png, shot: sha(pixels(png)) }); }
+        const png = await a.page.screenshot({ fullPage: true, clip: { x: 0, y: 0, width: w, height: Math.min(3000, h) } }); if (j.screen === 'p390' || j.screen === 't768') await a.cdp.send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 1 }); Object.assign(out[id(j)], { png, shot: sha(pixels(png)) }); }
     } catch (e) { for (const j of g) out[id(j)] ??= { look: 'none', text: '', pictures: [], broken: [`it does not open: ${e.message.split('\n')[0].slice(0, 150)}`], rows: [], props: [] }; } finally { await a.close(); } });
   return Object.fromEntries(jobs.map(j => [id(j), out[id(j)]]));
 }
@@ -76,14 +77,17 @@ const PRESS = ['pt', 'en'].flatMap(lang => ADDRESSES.filter(a => a.kind !== 'unk
 async function press(b, url, jobs) {
   const out = {}, list = jobs.flatMap(j => (j.hash === '#/sport-kumite/drills' ? [0, 1, 2, 3, 4, 5] : [0]).map(share => ({ ...j, share, of: j.hash === '#/sport-kumite/drills' ? 6 : 1 })));
   await pool(list.sort((x, y) => y.of - x.of), WORKERS, async j => { const key = `${j.lang} ${j.hash}`, lines = [], a = await open(b, url, { saved: j.lang === 'pt' ? {} : { 'wrh-lang': j.lang }, low: true, flat: true });
-    try { await a.load(j.hash); const seen = new Set(), all = (await a.call('controls')).filter(c => { const k = `${c.tag} ${c.label}`; if (seen.has(k) || c.nested || BACK.test(c.label) || (TOP.test(c.label) && !one.has(j.hash))) return false; seen.add(k); return true; });
+    try { await a.load(j.hash); const base = await a.call('words'), light = () => a.page.evaluate(async () => { const e = document.documentElement; e.dataset.theme = 'light'; await window.__t.settle(); const l = (await window.__t.look()).look; delete e.dataset.theme; await window.__t.settle(); return l; }); const seen = new Set(), all = (await a.call('controls')).filter(c => { const k = `${c.tag} ${c.label}`; if (seen.has(k) || c.nested || BACK.test(c.label) || (TOP.test(c.label) && !one.has(j.hash))) return false; seen.add(k); return true; });
       for (const c of all.filter((_, i) => i % j.of === j.share)) { const over = await a.call('meets', c.at), was = await a.stored(); await a.click(c.at); const now = await a.where(), st = await a.stored(); let x = '';
         if (await a.call('empty')) { lines.push(`${all.indexOf(c)}\t${c.label} -> THE PAGE IS EMPTY: ${a.said.splice(0).filter(l => !KNOWN.test(l)).at(-1)?.slice(0, 160)}`); await a.load(j.hash); continue; }
         if (now === j.hash) { // The browser holds the place while a card opens, by a pixel more or less: the look is taken from the top (the case "scroll" has the place)
-          if (await a.page.evaluate(() => { scrollTo({ top: 0, behavior: 'instant' }); return document.images.length; })) await a.call('walk'); else await a.call('settle'); const l = await a.call('look'); x = `${l.look} ${l.broken.length ? `BROKEN ${l.broken}` : ''}`; } // another address has its own look
+          if (await a.page.evaluate(() => { scrollTo({ top: 0, behavior: 'instant' }); return document.images.length; })) await a.call('walk'); else await a.call('settle'); const l = await a.call('look'); x = `${l.look} ${l.broken.length ? `BROKEN ${l.broken} ` : ''}`;
+          if (j.lang === 'en' && !TOP.test(c.label) && all.indexOf(c) % 3 === 0 || c.label === 'Menu') x += `light ${await light()} `; } // another address has its own look
         lines.push(`${all.indexOf(c)}\t${c.label}${over ? ` (${over})` : ''} -> ${now === j.hash ? x : `${now} `}${sha(await a.call('words'))}${st === was ? '' : ` stored ${st}`}`);
+        let back = false; if (now === j.hash && !TOP.test(c.label)) { // the same control a second time: a card shuts, a pill lets go
+          const there = await a.page.evaluate(at => !!window.__t.find(at), c.at); if (there) { await a.click(c.at); const w = await a.call('words'); back = w === base; lines[lines.length - 1] += back ? ', again: as before' : `, again: ${sha(w)}`; } }
         if (/^Switch|^Toggle/.test(c.label)) await a.click(c.at); else if (c.label === 'Menu') { await a.page.evaluate(() => document.elementFromPoint(innerWidth - 4, innerHeight / 2).click()); await a.call('settle'); }
-        await a.go(between(j.hash)); await a.go(j.hash); }
+        if (!back) { await a.go(between(j.hash)); await a.go(j.hash); } }
       const bad = a.said.filter(l => !KNOWN.test(l)); if (bad.length) lines.push(`999\t${[...new Set(bad)].join(' | ')}`);
     } catch (e) { lines.push(`999\tit does not open: ${e.message.split('\n')[0].slice(0, 150)}`); } finally { await a.close(); }
     out[key] = [...(out[key] ?? []), ...lines]; });

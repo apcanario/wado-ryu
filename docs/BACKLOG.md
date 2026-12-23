@@ -37,10 +37,12 @@ Source: docs/PLAN.md, Phase TBD: manifest, service worker, icons, offline cache,
 
 Source: docs/PLAN.md, What's Missing. The source PDF has no portrait for either (Phase 4A), so a picture must come from elsewhere.
 
-### 09-five-cards-of-strength-and-mobility-empty-the-wh · Five cards of Strength and Mobility empty the whole page (S)
-
-Found by the front end proof (step 0 of the refactor), on the live page. `contraindications` is a list in STRENGTH_MOBILITY; `smL(e.contraindications)` (index.html lines 3471 and 3568) gives React a list of objects, React stops and the page stays empty until a reload. Five cards, both languages: two in Strength, three in Mobility, exactly those with a warning about injuries.
-
 ### 10-a-second-search-from-the-drawer-shows-the-first · A second search from the drawer shows the first one (S)
 
 Found by the front end proof. SearchView keeps its first word (useState(query)), so on a search page a new search from the drawer changes the address and not the list. The same screen keeps an open card by its number from one kihon section or category to the next. And html lang stays "en" in Portuguese; no control leads to #/category/Sport+Kumite (21 exercises).
+
+## Done
+
+### 09-five-cards-of-strength-and-mobility-empty-the-wh · Five cards of Strength and Mobility empty the whole page (S · closed 2026-12-23)
+
+Found by the front end proof (step 0 of the refactor), on the live page. `contraindications` is a list in STRENGTH_MOBILITY; `smL(e.contraindications)` (index.html lines 3471 and 3568) gives React a list of objects, React stops and the page stays empty until a reload. Five cards, both languages: two in Strength, three in Mobility, exactly those with a warning about injuries.

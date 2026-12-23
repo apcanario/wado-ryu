@@ -2,7 +2,7 @@
 id: 09-five-cards-of-strength-and-mobility-empty-the-wh
 type: code
 size: S
-state: inbox
+state: done
 blocked_by: []
 touches:
 needs_pedro:
@@ -10,6 +10,7 @@ place:
 model:
 done_when: each card with contraindications opens in both languages, and the press record says so
 claim:
+closed: 2026-12-23
 ---
 
 # Five cards of Strength and Mobility empty the whole page

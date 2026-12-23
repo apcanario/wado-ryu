@@ -12,14 +12,14 @@ A comprehensive Wado-Ryū karate training reference, built as a single web page 
 
 A bilingual (English / Portuguese) field manual for the AWIKP curriculum and a wider Wado-Ryū knowledge base. It bundles, in one HTML file and its token stylesheet:
 
-- **468 exercises** across 12 categories — Kihon, Keri Waza, Kata work, Sport Kumite, Strength & Mobility, Playful Kumite & Games, and more.
+- **47 exercises** in two groups (21 Sport Kumite, 26 Wado-Ryū drills). The search of the menu looks in these. The larger libraries are below.
 - **Kata library** — Pinan series and the advanced kata (Naihanchi, Kushanku, Seishan, Chinto, Bassai, Jion, Jitte, Niseishi, Rohai, Wanshu), each with embedded photo sequences and embusen diagrams.
 - **Kumite forms** — Sanbon Kumite, Ohyo Kumite, and Kihon Kumite 1–10 with full photo breakdowns.
 - **Weapons defence** — Tanto Dori, Idori, Tachi Dori, and Funakoshi's nine Nage-Waza throws.
 - **Sport Kumite** — 88 drills, 5 sessions, footwork / arms / kicks / tactics, all WKF-aligned.
 - **WKF Kumite Competition Rules** — 2026 edition summaries (Articles 5, 7–12) with referee gesture illustrations.
 - **Strength & Mobility** — 13 movement patterns × 3 exercises each, 10 body zones × 3 mobility exercises each, plus the RAMP-framework warmup library.
-- **Japanese glossary** — ~250 terms organised by domain (stances, tsuki, uchi, geri, uke, kumite, etiquette, counting, ranks).
+- **Japanese glossary** — 202 terms organised by domain (stances, tsuki, uchi, geri, uke, kumite, etiquette, counting, ranks).
 - **History & lineage** — Ōtsuka, Suzuki, Wicks, Gonçalves, and the WIKF / AWIKP story.
 - **AWIKP exam syllabus** — full Kyu (8th → 1st) and Dan grade requirements.
 
@@ -32,7 +32,7 @@ Everything is bilingual. Switch language at any time with the in-app toggle; all
 AWIKP students and instructors needed one trustworthy reference that pulls together what's normally scattered across PDFs, DVDs, websites, dojo notes, and oral tradition. The goal was a single document that:
 
 1. Respects the lineage and doesn't sanitise the chain of teachers.
-2. Works on any phone, in any dojo, with no install and no data connection once loaded.
+2. Works on any phone, in any dojo, with no install. An open page needs no data connection; a new visit does (see below).
 3. Lives in two languages from the start, so Portuguese students aren't reading machine-translated English.
 4. Stays editable and forkable by anyone in the community — no proprietary CMS, no database, no build pipeline.
 
@@ -50,17 +50,17 @@ Wicks and Gonçalves are both direct students of Suzuki — peers, not sequentia
 
 ## How it was built
 
-The handbook was developed iteratively across 64 numbered versions (v7 → v64), pair-programmed between **Pedro Canário** (project owner, AWIKP karateka) and **Claude** (Anthropic), one phase at a time. Each phase landed a concrete chunk — a kata batch, a kumite form, a redesign, a translation pass — and then the version bumped. The full plan and the prompts that drove it live in [`docs/PLAN.md`](docs/PLAN.md) and [`docs/PROMPTS.md`](docs/PROMPTS.md).
+The handbook was developed iteratively in numbered versions (v7 → v75 today), pair-programmed between **Pedro Canário** (project owner, AWIKP karateka) and **Claude** (Anthropic), one phase at a time. Each phase landed a concrete chunk — a kata batch, a kumite form, a redesign, a translation pass — and then the version bumped. The full plan and the prompts that drove it live in [`docs/PLAN.md`](docs/PLAN.md) and [`docs/PROMPTS.md`](docs/PROMPTS.md).
 
 ### Tech, in one breath
 
-- **One HTML file** (~10 MB) and **`tokens.css`** beside it — no bundler, no server. A copy of `index.html` alone has no colours or sizes; take both files.
+- **One HTML file** (11 MB) and **`tokens.css`** beside it — no bundler, no server. A copy of `index.html` alone has no colours or sizes; take both files.
 - **Design values** come from [`design/tokens.json`](design/tokens.json). Edit it, run `npm run tokens`, commit both files. `npm test` fails on drift or a missing link, and on any name the page's scripts use and do not define (`npm ci` first); it runs before each deploy.
-- **React 18** via CDN (`esm.sh`), JSX compiled in-browser by Babel Standalone. Chosen so the file stays human-editable forever, with no toolchain rot.
-- **All images base64-embedded** as JPEGs inside JS data structures (`KATA_IMAGES`, `KUMITE_FORMS`, `WEAPONS_DATA`, etc.) — the site works fully offline once loaded.
+- **React 18** via CDN (cdnjs), JSX compiled in-browser by Babel Standalone. Chosen so the file stays human-editable forever, with no toolchain rot.
+- **All images base64-embedded** as JPEGs inside JS data structures (`KATA_IMAGES`, `KUMITE_FORMS`, `WEAPONS_DATA`, etc.) — all of them are there when the page has loaded. With the network cut an open page goes on; a reload fails, and a new tab opens only within the ten minutes that GitHub Pages lets a browser keep the page. The films need the network.
 - **Hash-based router** with browser back-button support, swipe-from-edge back gesture, and `popstate` plumbing so every navigation path is reversible.
 - **Bilingual at runtime** — a single `LANG` flag toggles between English and Portuguese; every component reads `EX_PT`, `LABELS_PT`, `_PT`-suffixed data when active.
-- **Brutalist dark design** — zero border-radius, animated contour-line background, giant AWIKP bird-logo watermark, DM Sans + Space Mono. Mobile-first, 44px minimum touch targets.
+- **Brutalist dark design** — rounded cards, animated contour-line background, AWIKP bird logo, DM Sans + Space Mono. Mobile-first, 44px minimum touch targets.
 - **Hosted on GitHub Pages** straight from `main` — `index.html` and `tokens.css` at the repo root are the app.
 
 ### How edits actually work
@@ -78,7 +78,7 @@ Because the file is enormous and full of base64 blobs, editors never read the fu
 ├── README.md                  You are here
 ├── .gitignore
 │
-├── data/                      Source-of-truth JSON libraries (embedded into index.html at build time)
+├── data/                      JSON libraries as they were imported; index.html holds newer texts (only the warm-up file is equal)
 │   ├── karate-warmup.json                          RAMP warmup framework
 │   ├── kumite-drills-library-bilingual.json        Sport kumite drills (v1)
 │   ├── kumite-drills-library-v1.2-bilingual.json   Sport kumite drills (v1.2, 88 drills)
@@ -98,13 +98,13 @@ Because the file is enormous and full of base64 blobs, editors never read the fu
 │   ├── WKF_2026_Kumite_Competition_Rules.pdf
 │   └── logo_peito_-_pa_ssaro.svg                    AWIKP bird logo
 │
-├── images/                    Extracted source photos (already embedded as base64 in index.html)
+├── images/                    Extracted source photos (55 of the 72 are in index.html, byte for byte)
 │   ├── kata/                  Pinan + advanced kata diagrams
 │   ├── kumite/                Sanbon, Ohyo, Kihon Kumite sequences
 │   └── weapons/               Tanto Dori, Idori, Tachi Dori, Nage-Waza
 │
 └── archive/                   Historical / legacy files
-    ├── html-versions/         Old handbook versions v7–v64
+    ├── html-versions/         Old handbook versions v7–v74 (not each number)
     │   └── prototypes/        Earliest concept HTML
     ├── data/                  Old JSON exports and UI concepts
     └── misc/                  Old diagrams, trackers, duplicate assets
@@ -131,7 +131,7 @@ python3 -m http.server 8000
 # then visit http://localhost:8000
 ```
 
-That's it. The page loads React + Babel from a CDN on first run, then caches; subsequent loads are offline-capable.
+That's it. The page loads React + Babel from a CDN on each visit (a browser keeps them), so opening it needs a network.
 
 ---
 
@@ -167,7 +167,7 @@ Associação Wado Internacional Karate-do Portugal — founded on **15 February 
 AWIKP operates across three pillars: traditional karate (Wado-Ryū, Shotokan, Gojū-Ryū, Shūkōkai, Shitō-Ryū), competition, and recreational practice. Website: [wadoryu-portugal.com](https://wadoryu-portugal.com).
 
 **Project**
-Created and curated by **Pedro Canário**, built collaboratively with **Claude** (Anthropic) across 64 iterative versions.
+Created and curated by **Pedro Canário**, built collaboratively with **Claude** (Anthropic) across 75 numbered versions.
 
 ---
 

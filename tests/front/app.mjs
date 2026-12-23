@@ -79,7 +79,7 @@ export async function browser({ live = false, broken = [], many = 8 } = {}) {
 }
 
 const phone = (width, height) => ({ viewport: { width, height }, isMobile: true, hasTouch: true });
-export const SCREENS = { p390: phone(390, 844), t768: phone(768, 1024), d1440: { viewport: { width: 1440, height: 900 } } };
+export const SCREENS = { p390: phone(390, 844), w580: phone(580, 900), t768: phone(768, 1024), w1000: { viewport: { width: 1000, height: 800 } }, d1440: { viewport: { width: 1440, height: 900 } } };
 
 /** One person with one browser: a screen, a language, a mode. A new page has an empty storage but for `saved`. */
 export async function open(b, url, { screen = 'p390', saved = {}, low = false, flat = false, blocked = false, held = true, lasting = false } = {}) {

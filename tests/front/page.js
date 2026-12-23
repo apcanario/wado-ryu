@@ -52,7 +52,8 @@
         const q = getComputedStyle(el, p); if (/before|after/.test(p) && q.content === 'none') continue; rows.push([key + p, p, '', q.content, '', style(q)]); }
     }
     const faces = [...document.fonts].filter(f => f.status === 'error').map(f => f.family); if (faces.length) broken.push(`face ${faces}`);
-    rows.push(['page', 'page', `title ${document.title}`, '', `${D.scrollWidth} ${D.scrollHeight} at ${scrollX} ${scrollY}`, '']);
+    for (const p of ['::selection', '::-webkit-scrollbar', '::-webkit-scrollbar-thumb']) rows.push([`body${p}`, p, '', '', '', style(getComputedStyle(document.body, p))]);
+    rows.push(['page', 'page', `title ${document.title} ${[...document.querySelectorAll('meta')].map(m => `${m.name || 'charset'}=${m.content || m.getAttribute('charset')}`).join(' ')}`, '', `${D.scrollWidth} ${D.scrollHeight} at ${scrollX} ${scrollY}`, '']);
     return { look: hash(rows.map(r => r.join('\t')).join('\n')), text: text.join('\n'), pictures, broken, ...(full && { props, rows }) };
   }
 
@@ -66,6 +67,6 @@
   const words2 = () => document.querySelector('#root').innerText, empty = () => !document.querySelector('#root').firstElementChild;
 
   // ---- motion: the words of each transition and animation that runs now ----
-  const moves = () => [...new Set(document.getAnimations().map(a => { const e = a.effect, x = e.getTiming(); return `${e.target.id ? '#' + e.target.id : e.target.localName}${e.target.className && typeof e.target.className === 'string' ? '.' + e.target.className.trim().split(/\s+/)[0] : ''}${e.pseudoElement ?? ''} ${a.transitionProperty ?? a.animationName ?? 'other'} ${x.duration}ms${x.delay ? ` after ${x.delay}ms` : ''}${x.iterations === Infinity ? ' for ever' : ''} ${x.easing}`; }))].sort();
+  const moves = () => [...new Set(document.getAnimations().map(a => { const e = a.effect, x = e.getTiming(); return `${e.target.id ? '#' + e.target.id : e.target.localName}${e.target.className && typeof e.target.className === 'string' ? '.' + e.target.className.trim().split(/\s+/)[0] : ''}${e.pseudoElement ?? ''} ${a.transitionProperty ?? a.animationName ?? 'other'} ${x.duration}ms${x.delay ? ` after ${x.delay}ms` : ''}${x.iterations === Infinity ? ' for ever' : ''} ${x.easing}${/^-ua-/.test(a.animationName) ? '' : `: ${e.getKeyframes().map(({ offset, computedOffset, easing, composite, ...k }) => `${computedOffset} ${Object.entries(k).sort().map(([p, v]) => `${p} ${v}`).join(', ')}`).join(' > ').slice(0, 300)}`}`; }))].sort();
   window.__t = { frame, settle, walk, look, controls, find, meets, name, label, moves, calm, hash, empty, words: words2 };
 })();

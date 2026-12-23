@@ -2,6 +2,22 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 23 Dec 2026 · Five cards that emptied the page repaired (v75), and the records (row W0b)
+
+Asked by the conductor session of Pedro's restructure run; Pedro approved the repair on 23 December. Models: not named here, by a rule of this run.
+
+- Done: `smNote` in `index.html` draws a list as a list (`smList`, the form of the cues) and a text as before. `contraindications` is a list of texts in both languages, and React stopped on it: the whole page went empty until a reload. It was there since v50 (22 May 2026). The cards: Plyometric Push-Up, Single-Leg Landing-and-Stick / Lateral Hop-and-Stick (Strength); Pigeon Stretch, Modified Cross-Body Stretch + Band Shoulder Dislocates, Eccentric Calf Drop (Mobility). No text is missing in Portuguese.
+- Done: no other place gives a list where the page expects one text: each control on each address was pressed in both languages, and only these five cards emptied the page.
+- Done: the page before the repair is `archive/html-versions/karate-handbook-v74.html`; footer v75.
+- Done: the proof has the case `cards with a warning` and closes 12 blind places that a fresh reader proved (the 30 drills under the sessions, a second press, the word Back on each screen, light mode with a card open, two more widths, each address on a desk, and others); 14 more planted faults.
+- Proof: a copy with the repair and the old footer, against the record of v74: only these five cards differ, in two languages. Then the record was made again from the commit of v75.
+- Corrected: README and AGENTS said 468 exercises (47 and the libraries), about 250 terms (202), `esm.sh` (cdnjs), 64 versions, "fully offline", no rounded corners, and `data/` as the source of the texts.
+- Not changed: `portfolio/case.toml` still says version 74, and `case.md` 74 versions: pull request 10 holds the case and waits for Pedro.
+
+## 23 Dec 2026 · Guard v0.27.0, v0.28.0, v0.28.1 and the project template (pull requests 11, 13, 14, 15)
+
+- Done: the guard files (`scripts/guard/`, `.agent/gate.py`, `.agent/guard.lock`, `gate.yml`) from `apcanario/toolkit` at v0.27.0, v0.28.0 and v0.28.1, and `.copier-answers.yml` at the newest template. No change to the app; none of the four started a deploy. This entry was written after them, in row W0b.
+
 ## 23 Dec 2026 · The proof before the refactor (step 0, row W0)
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.

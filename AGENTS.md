@@ -56,7 +56,7 @@ scripts/guard/, .agent/, .github/           # The shared pipeline of apcanario/t
 marketing/, docs/decisions/, design/README.md, .copier-answers.yml, .gitleaks.toml   # From the toolkit template
 .gitignore
 
-data/                                       # JSON libraries (embedded into index.html at build time)
+data/                                       # JSON libraries as imported; index.html holds newer texts (only karate-warmup.json is equal)
 docs/                                       # Plans, prompts, blueprints
   PLAN.md                                   # Build plan with phase status
   PROMPTS.md                                # Prompts for remaining phases
@@ -71,7 +71,7 @@ sources/                                    # Source materials — never modifie
   WKF_2026_Kumite_Competition_Rules.pdf     # WKF 2026 rules for Phase 7
   logo_peito_-_pa_ssaro.svg                 # AWIKP bird logo (black body + #FF1943 red)
 
-images/                                     # Extracted source images (already embedded in HTML)
+images/                                     # Extracted source images (55 of the 72 are in the HTML)
   kata/                                     # Kata photos & diagrams
   kumite/                                   # Sanbon, Ohyo, Kihon Kumite photos
   weapons/                                  # Tanto Dori, Idori, Tachi Dori, Nage-Waza photos
@@ -244,7 +244,7 @@ Text-only phases (4C, 5) use a single prompt.
 3. **Supporting Exercises** (purple) — Kihon & Fundamentals, Keri Waza, Playful Kumite & Games, Programmes & Assessment
 
 ### Key JS Data Structures
-- `EX` — 468 exercises across 12 categories
+- `EX` — 47 exercises in 2 categories (Sport Kumite, Wado-Ryū Drills); `KUMITE_DRILLS` 88, `STRENGTH_MOBILITY` 39 + 30, `WARMUP_DATA` 29 options
 - `KATA` / `KATA_IMAGES` — Kata list + base64 images
 - `KUMITE_FORMS` — `.sanbon`, `.ohyo`, `.kihon` sub-objects
 - `WEAPONS_DATA` — Tanto Dori, Idori, Tachi Dori, Nage-Waza arrays
@@ -290,6 +290,7 @@ To modify: find the declaration by string search, then inject/replace entries. N
 | 9 Kata + Kumite Video Embeds | ✅ | v41 |
 | 12 CSS Consolidation + WCAG | ✅ | v58-v60 |
 | Blank search and category pages (`CM`) | ✅ | v74 |
+| Cards with contraindications emptied the page | ✅ | v75 |
 | TBD PWA + Android | 🔲 | TBD |
 
 Full details in `PLAN.md`. Prompts in `PROMPTS.md`.
