@@ -2,6 +2,17 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 23 Dec 2026 · The proof before the refactor (step 0, row W0)
+
+Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
+
+- Done: `tests/front/` and `npm run front`: each of 160 addresses opened in both languages and both modes, 128 looks on a tablet and a desk, 2,070 presses, 23 cases of behaviour, against a record of 9ac063a (`tests/front/record/`, hashes and text). In the gate, in seven parts.
+- Done: `tools/archive_check.mjs` and `docs/plans/w0/`: the map of the page, the 167 pictures, the archive, the files of the live site. The plan for steps 1 to 4: `docs/plans/2026-12-23-refactor.md`.
+- Decided: the outside files of the page (React, Babel, marked, the faces) are stand-ins from the lock file and from `tests/front/outside/`; the part `live` compares them with the real hosts. The record is hashes; the words of a difference come from the page of the record, drawn again from its commit.
+- Decided: `docs/plans/w0/` holds the reports, not `archive/` (rule 6): this row changes nothing in `archive/`.
+- Found, not repaired: five cards of Strength and Mobility empty the whole page (board item 09); a second search from the drawer shows the first one (item 10).
+- Not changed: `index.html`, `tokens.css`, the version (v74), `portfolio/`, `archive/`, `sources/`, the deploy.
+
 ## 22 Dec 2026 · The shared pipeline (restructure step P12)
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run (one session, no agents).

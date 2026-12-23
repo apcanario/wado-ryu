@@ -1,5 +1,6 @@
 # Gate config. Format: toolkit gate/README.md. First version by toolkit `template/adopt.py`, from the tracked files.
-# One step: commands.check of the profile. A docs-only change runs nothing; a change of each other file runs all of it.
+# Two steps: commands.check of the profile, and the front end proof (`npm run front`, tests/front/front.mjs) in seven parts.
+# A docs-only change runs nothing; a change of each other file runs all of it.
 [gate]
 docs = ["**/*.md", "docs/**", "portfolio/**", "backlog/**", "marketing/**", ".agent/**", ".agents/**", ".claude/**", "scripts/guard/**", ".copier-answers.yml", ".gitignore", "archive/**", "data/**", "images/**", "sources/**"]
 # design/ is here, not in docs: a change of design/tokens.json must run the checks.
@@ -12,8 +13,22 @@ shared = []
 full = "npm test"
 slow = []
 
+# first: each address opened alone. again: the same in the other language and mode. wide: a tablet and a desk. press: each control.
+# cases: what a person does. live: the real cdnjs, Google and YouTube.
 [smoke]
-parts = []
+command = "node tests/front/front.mjs"
+parts_env = "GATE_PART"
+parts = ["first", "again", "wide", "press-pt", "press-en", "cases", "live"]
+
+[split.seconds]
+unit = 10
+first = 110
+again = 130
+wide = 60
+press-pt = 150
+press-en = 150
+cases = 150
+live = 60
 
 [seed]
 small = {}

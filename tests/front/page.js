@@ -1,0 +1,71 @@
+// Runs in the page beside the app (an init script). It waits, reads the look and presses; it changes nothing of the app.
+// The parts of the page have no ids, so a part is named by its place: root/0/2/1 is the second child of the third child of ...
+(() => {
+  const raf = window.requestAnimationFrame.bind(window), frame = () => new Promise(d => raf(() => raf(d)));
+  let drawn = false, busy = 0, last = ''; // changes of the page since the last question
+  const watch = () => new MutationObserver(l => { busy += l.length; const m = l.at(-1); last = `${m.type} ${m.attributeName ?? ''} of ${m.target.localName ?? 'a text'} ${m.target.id ?? ''}`; }).observe(document, { subtree: true, childList: true, attributes: true, characterData: true });
+  if (document.documentElement) watch(); else new MutationObserver((l, o) => { if (document.documentElement) { o.disconnect(); watch(); } }).observe(document, { childList: true });
+
+  // ---- waiting: React has drawn one time (an error can empty the page after that: then it is empty, and that is what a person sees), each face that the page asked for is there, nothing moves ----
+  const ends = a => { const e = a.effect?.getComputedTiming().endTime; return e !== Infinity && e != null; };
+  function calm() { // a motion that ends is at its end; one that never ends stands at its first moment
+    for (const a of document.getAnimations()) { if (ends(a)) { try { a.finish(); } catch { a.cancel(); } } else { a.pause(); a.currentTime = 0; } } }
+  async function settle() {
+    for (let quiet = 0, n = 0; quiet < 2; n++) { if (n > 400) throw new Error(`the page does not come to rest: ${last}, faces ${document.fonts.status}, at ${scrollY}`); busy = 0; await frame(); calm(); await null;
+      const still = !busy && document.fonts.status === 'loaded' && (drawn ||= !!document.querySelector('#root')?.firstElementChild); quiet = still ? quiet + 1 : 0; } }
+  /** Down the page as a person goes, one screen at a time: each picture that waits for its turn loads, each card that waits comes. Then the start again. */
+  async function walk() {
+    const step = Math.max(200, innerHeight * .8), was = scrollY;
+    for (let y = 0; y < document.documentElement.scrollHeight; y += step) { scrollTo({ top: y, behavior: 'instant' }); await frame(); }
+    await Promise.all([...document.images].map(i => (i.complete ? 0 : new Promise(d => { i.addEventListener('load', d, { once: true }); i.addEventListener('error', d, { once: true }); setTimeout(d, 4000); }))));
+    scrollTo({ top: was, behavior: 'instant' }); await settle(); }
+
+  // ---- what the page looks like ----
+  const hash = s => { let a = 0xdeadbeef, b = 0x41c6ce57; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); }
+    a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909); b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
+    return (b >>> 0).toString(16).padStart(8, '0') + (a >>> 0).toString(16).padStart(8, '0'); };
+  // `style` and `class` are left out: what they do is in the computed values. `src` of a picture is its bytes, not its address.
+  const LEFT = /^(style|class|src|srcset|xmlns|data-rv)$/, styles = new Map(), bytes = new Map();
+  const name = el => (el === document.documentElement ? 'html' : el === document.body ? 'body' : el.id ? `#${el.id}` : `${name(el.parentElement)}/${[...el.parentElement.children].indexOf(el)}`);
+  let props;
+  const PSEUDO = ['::before', '::after', '::marker', '::placeholder'];
+  const round = v => Math.round(v * 100) / 100;
+  async function picture(img) {
+    const src = img.currentSrc || img.src;
+    if (!bytes.has(src)) bytes.set(src, fetch(src).then(async r => { if (!r.ok) throw 0; const b = await r.arrayBuffer(); return [...new Uint8Array(await crypto.subtle.digest('SHA-256', b))].slice(0, 8).map(x => x.toString(16).padStart(2, '0')).join('') + ' ' + b.byteLength; }).catch(() => 'no bytes'));
+    return `${await bytes.get(src)} ${img.naturalWidth}x${img.naturalHeight}`; }
+  /** rows: one for each part. full: with each computed value, for the words of a difference; else the values are one hash. */
+  async function look(full = false) {
+    props ??= [...getComputedStyle(document.body)].filter(p => !p.startsWith('--')).sort();
+    const rows = [], text = [], pictures = [], broken = [], D = document.documentElement;
+    const style = s => { let v = ''; for (const p of props) v += s.getPropertyValue(p) + '\n'; if (full) return v; let h = styles.get(v); if (!h) styles.set(v, h = hash(v)); return h; };
+    for (const el of [D, document.body, ...document.body.querySelectorAll('*:not(script)')]) {
+      const s = getComputedStyle(el), r = el.getBoundingClientRect(), key = name(el);
+      const own = [...el.childNodes].filter(n => n.nodeType === 3 && el.localName !== 'style').map(n => n.data.trim()).filter(Boolean).join('|');
+      let more = [...el.attributes].filter(a => !LEFT.test(a.name)).map(a => `${a.name}=${a.value}`).sort().join(' ');
+      if (el.localName === 'img') { const p = await picture(el); pictures.push(p); more += ` picture=${p}`; if (!el.complete || !el.naturalWidth || p.startsWith('no bytes')) broken.push(`${key} ${el.alt}`); }
+      if (el.localName === 'iframe') more += ` src=${el.src}`;
+      if ('value' in el && el.localName === 'input') more += ` value=${el.value}`;
+      if (own) text.push(own); for (const a of ['alt', 'title', 'placeholder', 'aria-label']) if (el.getAttribute(a)) text.push(`[${el.getAttribute(a)}]`);
+      rows.push([key, el.localName, more, own, `${round(r.x)} ${round(r.y)} ${round(r.width)} ${round(r.height)}${el.scrollWidth > el.clientWidth + 1 && s.overflowX !== 'visible' ? ` wide ${el.scrollWidth} at ${el.scrollLeft}` : ''}`, style(s)]);
+      for (const p of PSEUDO) { if (p === '::marker' ? s.display !== 'list-item' : p === '::placeholder' ? el.localName !== 'input' : false) continue;
+        const q = getComputedStyle(el, p); if (/before|after/.test(p) && q.content === 'none') continue; rows.push([key + p, p, '', q.content, '', style(q)]); }
+    }
+    const faces = [...document.fonts].filter(f => f.status === 'error').map(f => f.family); if (faces.length) broken.push(`face ${faces}`);
+    rows.push(['page', 'page', `title ${document.title}`, '', `${D.scrollWidth} ${D.scrollHeight} at ${scrollX} ${scrollY}`, '']);
+    return { look: hash(rows.map(r => r.join('\t')).join('\n')), text: text.join('\n'), pictures, broken, ...(full && { props, rows }) };
+  }
+
+  // ---- what can be pressed: a part with the hand over it, or a button, a link, a field ----
+  const label = el => (el.getAttribute('aria-label') || el.innerText || el.placeholder || el.value || el.localName).trim().replace(/\s+/g, ' ').slice(0, 70);
+  const controls = () => [...document.querySelectorAll('#root *')].filter(el => /^(button|a|input|select|summary|textarea|label)$/.test(el.localName) || (getComputedStyle(el).cursor === 'pointer' && getComputedStyle(el.parentElement).cursor !== 'pointer')).map(el => ({ at: name(el), label: label(el), tag: el.localName, nested: getComputedStyle(el.parentElement).cursor === 'pointer' }));
+  const find = at => { const [root, ...way] = at.split('/'); let el = root === 'html' ? document.documentElement : root === 'body' ? document.body : document.getElementById(root.slice(1)); for (const i of way) el = el?.children[i]; return el ?? null; };
+  /** Bring it into view and ask the browser what a finger there would meet. */
+  function meets(at) { const el = find(at); if (!el) return 'gone'; el.scrollIntoView({ block: 'center', inline: 'center', behavior: 'instant' }); const r = el.getBoundingClientRect(), hit = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2);
+    return !hit ? 'nothing there' : el.contains(hit) ? '' : `${name(hit)} is over it`; }
+  const words2 = () => document.querySelector('#root').innerText, empty = () => !document.querySelector('#root').firstElementChild;
+
+  // ---- motion: the words of each transition and animation that runs now ----
+  const moves = () => [...new Set(document.getAnimations().map(a => { const e = a.effect, x = e.getTiming(); return `${e.target.id ? '#' + e.target.id : e.target.localName}${e.target.className && typeof e.target.className === 'string' ? '.' + e.target.className.trim().split(/\s+/)[0] : ''}${e.pseudoElement ?? ''} ${a.transitionProperty ?? a.animationName ?? 'other'} ${x.duration}ms${x.delay ? ` after ${x.delay}ms` : ''}${x.iterations === Infinity ? ' for ever' : ''} ${x.easing}`; }))].sort();
+  window.__t = { frame, settle, walk, look, controls, find, meets, name, label, moves, calm, hash, empty, words: words2 };
+})();
