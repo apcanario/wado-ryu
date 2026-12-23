@@ -1,0 +1,1048 @@
+## addresses: each one alone, its title
+#/ home: MANUAL DE WADO-RYŪ; the page says red -
+#/exams exams: Programa de Exames; the page says red 段
+#/exam/8th+Kyu exam: 8.º Kyu; the page says red 段
+#/exam/7th+Kyu exam: 7.º Kyu; the page says red 段
+#/exam/6th+Kyu exam: 6.º Kyu; the page says red 段
+#/exam/5th+Kyu exam: 5.º Kyu; the page says red 段
+#/exam/4th+Kyu exam: 4.º Kyu; the page says red 段
+#/exam/3rd+Kyu exam: 3.º Kyu; the page says red 段
+#/exam/2nd+Kyu exam: 2.º Kyu; the page says red 段
+#/exam/1st+Kyu exam: 1.º Kyu; the page says red 段
+#/exam/Shodan exam: Shodan; the page says red 段
+#/exam/Nidan exam: Nidan; the page says red 段
+#/exam/Sandan exam: Sandan; the page says red 段
+#/exam/Yondan exam: Yondan; the page says red 段
+#/exam/Godan exam: Godan; the page says red 段
+#/syllabus syllabus: Programa WIKF; the page says red 段
+#/kata kata: Biblioteca de Kata; the page says red 型
+#/kata/pinan-nidan kataDetail: Pinan Nidan; the page says red 型
+#/kata/pinan-shodan kataDetail: Pinan Shodan; the page says red 型
+#/kata/pinan-sandan kataDetail: Pinan Sandan; the page says red 型
+#/kata/pinan-yondan kataDetail: Pinan Yondan; the page says red 型
+#/kata/pinan-godan kataDetail: Pinan Godan; the page says red 型
+#/kata/kushanku kataDetail: Kūshankū; the page says red 型
+#/kata/naihanchi kataDetail: Naihanchi; the page says red 型
+#/kata/seishan kataDetail: Seishān; the page says red 型
+#/kata/chinto kataDetail: Chintō; the page says red 型
+#/kata/jihon kataDetail: Jion; the page says red 型
+#/kata/jitte kataDetail: Jitte; the page says red 型
+#/kata/bassai kataDetail: Bassai; the page says red 型
+#/kata/niseishi kataDetail: Niseishi; the page says red 型
+#/kata/rohai kataDetail: Rōhai; the page says red 型
+#/kata/wanshu kataDetail: Wanshū; the page says red 型
+#/kihon kihon: Referência Kihon; the page says red 基本
+#/kihon/stances kihonSection: Shisei — Posicoes; the page says red 基本
+#/kihon/punches kihonSection: Tsuki — Socos; the page says red 基本
+#/kihon/strikes kihonSection: Uchi — Golpes; the page says red 基本
+#/kihon/kicks kihonSection: Geri — Pontapes; the page says red 基本
+#/kihon/blocks kihonSection: Uke — Defesas; the page says red 基本
+#/kihon/surfaces kihonSection: Superficies de Impacto; the page says red 基本
+#/kihon/kyusho kihonSection: Kyūsho — Pontos Vitais; the page says red 基本
+#/kihon/junbi-undo kihonSection: Junbi Undō — Preparação; the page says red 基本
+#/kihon/body-zones kihonSection: Zonas e Posicoes do Corpo; the page says red 基本
+#/kihon/movements kihonSection: Unsoku — Trabalho de Pes; the page says red 基本
+#/kumite-forms kumiteForms: Formas de Kumite; the page says red 組手
+#/kumite-forms/sanbon/chudan-uchi-uke kumiteFormDetail: Chudan Uchi Uke; the page says red 組手
+#/kumite-forms/sanbon/chudan-soto-uke kumiteFormDetail: Chudan Soto Uke; the page says red 組手
+#/kumite-forms/sanbon/maegeri-uke-1 kumiteFormDetail: Maegeri Uke Ipponme; the page says red 組手
+#/kumite-forms/sanbon/maegeri-uke-2 kumiteFormDetail: Maegeri Uke Nihonme; the page says red 組手
+#/kumite-forms/sanbon/maegeri-uke-3 kumiteFormDetail: Maegeri Uke Sanbonme; the page says red 組手
+#/kumite-forms/sanbon/maegeri-uke-4 kumiteFormDetail: Maegeri Uke Yonhonme; the page says red 組手
+#/kumite-forms/sanbon/maegeri-uke-5 kumiteFormDetail: Maegeri Uke Gohonme; the page says red 組手
+#/kumite-forms/sanbon/maegeri-uke-6 kumiteFormDetail: Maegeri Uke Ropponme; the page says red 組手
+#/kumite-forms/sanbon/jodan-uke-1 kumiteFormDetail: Jōdan Uke Ipponme; the page says red 組手
+#/kumite-forms/sanbon/jodan-uke-2 kumiteFormDetail: Jōdan Uke Nihonme; the page says red 組手
+#/kumite-forms/sanbon/jodan-uke-3 kumiteFormDetail: Jōdan Uke Sanbonme; the page says red 組手
+#/kumite-forms/sanbon/jodan-uke-4 kumiteFormDetail: Jōdan Uke Yonhonme; the page says red 組手
+#/kumite-forms/ohyo/ohyo-1 kumiteFormDetail: Ohyo Kumite Ipponme; the page says red 組手
+#/kumite-forms/ohyo/ohyo-2 kumiteFormDetail: Ohyo Kumite Nihonme; the page says red 組手
+#/kumite-forms/ohyo/ohyo-3 kumiteFormDetail: Ohyo Kumite Sanbonme; the page says red 組手
+#/kumite-forms/ohyo/ohyo-4 kumiteFormDetail: Ohyo Kumite Yonhonme; the page says red 組手
+#/kumite-forms/ohyo/ohyo-5 kumiteFormDetail: Ohyo Kumite Gohonme; the page says red 組手
+#/kumite-forms/ohyo/ohyo-6 kumiteFormDetail: Ohyo Kumite Ropponme; the page says red 組手
+#/kumite-forms/ohyo/ohyo-7 kumiteFormDetail: Ohyo Kumite Nanahonme; the page says red 組手
+#/kumite-forms/ohyo/ohyo-8 kumiteFormDetail: Ohyo Kumite Hachihonme; the page says red 組手
+#/kumite-forms/kihon/kihon-1 kumiteFormDetail: Kihon Kumite Ipponme; the page says red 組手
+#/kumite-forms/kihon/kihon-2 kumiteFormDetail: Kihon Kumite Nihonme; the page says red 組手
+#/kumite-forms/kihon/kihon-3 kumiteFormDetail: Kihon Kumite Sanbonme; the page says red 組手
+#/kumite-forms/kihon/kihon-4 kumiteFormDetail: Kihon Kumite Yonhonme; the page says red 組手
+#/kumite-forms/kihon/kihon-5 kumiteFormDetail: Kihon Kumite Gohonme; the page says red 組手
+#/kumite-forms/kihon/kihon-6 kumiteFormDetail: Kihon Kumite Ropponme; the page says red 組手
+#/kumite-forms/kihon/kihon-7 kumiteFormDetail: Kihon Kumite Nanahonme; the page says red 組手
+#/kumite-forms/kihon/kihon-8 kumiteFormDetail: Kihon Kumite Hachihonme; the page says red 組手
+#/kumite-forms/kihon/kihon-9 kumiteFormDetail: Kihon Kumite Kyūhonme; the page says red 組手
+#/kumite-forms/kihon/kihon-10 kumiteFormDetail: Kihon Kumite Jipponme; the page says red 組手
+#/weapons weapons: Armas e Defesa; the page says gold 武
+#/weapons/tanto-dori/tanto-1 weaponDetail: Tanto Dori Ipponme; the page says gold 武
+#/weapons/tanto-dori/tanto-2 weaponDetail: Tanto Dori Nihonme; the page says gold 武
+#/weapons/tanto-dori/tanto-3 weaponDetail: Tanto Dori Sanbonme; the page says gold 武
+#/weapons/tanto-dori/tanto-4 weaponDetail: Tanto Dori Yonhonme; the page says gold 武
+#/weapons/tanto-dori/tanto-5 weaponDetail: Tanto Dori Gohonme; the page says gold 武
+#/weapons/tanto-dori/tanto-6 weaponDetail: Tanto Dori Ropponme; the page says gold 武
+#/weapons/tanto-dori/tanto-7 weaponDetail: Tanto Dori Nanahonme; the page says gold 武
+#/weapons/tanto-dori/tanto-8 weaponDetail: Tanto Dori Hachihonme; the page says gold 武
+#/weapons/tanto-dori/tanto-9 weaponDetail: Tanto Dori Kyuhonme; the page says gold 武
+#/weapons/tanto-dori/tanto-10 weaponDetail: Tanto Dori Jupponme; the page says gold 武
+#/weapons/idori/idori-1 weaponDetail: Idori Ipponme; the page says gold 武
+#/weapons/idori/idori-2 weaponDetail: Idori Nihonme; the page says gold 武
+#/weapons/idori/idori-3 weaponDetail: Idori Sanbonme; the page says gold 武
+#/weapons/idori/idori-4 weaponDetail: Idori Yonhonme; the page says gold 武
+#/weapons/idori/idori-5 weaponDetail: Idori Gohonme; the page says gold 武
+#/weapons/tachi-dori/tachi-1 weaponDetail: Tachi Dori Ipponme; the page says gold 武
+#/weapons/tachi-dori/tachi-2 weaponDetail: Tachi Dori Nihonme; the page says gold 武
+#/weapons/tachi-dori/tachi-3 weaponDetail: Tachi Dori Sanbonme; the page says gold 武
+#/weapons/tachi-dori/tachi-4 weaponDetail: Tachi Dori Yonhonme; the page says gold 武
+#/weapons/tachi-dori/tachi-5 weaponDetail: Tachi Dori Gohonme; the page says gold 武
+#/weapons/nage-waza/nage-1 weaponDetail: Byōbu Daoshi; the page says gold 武
+#/weapons/nage-waza/nage-2 weaponDetail: Koma Nage; the page says gold 武
+#/weapons/nage-waza/nage-3 weaponDetail: Kubi Wa; the page says gold 武
+#/weapons/nage-waza/nage-4 weaponDetail: Katawa Guruma; the page says gold 武
+#/weapons/nage-waza/nage-5 weaponDetail: Tsubame Gaeshi; the page says gold 武
+#/weapons/nage-waza/nage-6 weaponDetail: Yari Dama; the page says gold 武
+#/weapons/nage-waza/nage-7 weaponDetail: Tani Otoshi; the page says gold 武
+#/weapons/nage-waza/nage-8 weaponDetail: Ude Wa; the page says gold 武
+#/weapons/nage-waza/nage-9 weaponDetail: Gyaku Tsuchi; the page says gold 武
+#/history history: ; the page says gold 歴史
+#/history/karate-origins historyDetail: ; the page says gold 歴史
+#/history/karate-schools-japan historyDetail: ; the page says gold 歴史
+#/history/otsuka historyDetail: ; the page says gold 歴史
+#/history/suzuki historyDetail: ; the page says gold 歴史
+#/history/wikf historyDetail: ; the page says gold 歴史
+#/history/joaquim historyDetail: ; the page says gold 歴史
+#/history/awikp historyDetail: ; the page says gold 歴史
+#/principles principles: ; the page says gold 道
+#/principles/what-is-karate principleDetail: ; the page says gold 道
+#/principles/kihon-foundations principleDetail: ; the page says gold 道
+#/principles/dojo-kun principleDetail: ; the page says gold 道
+#/principles/three-principles principleDetail: ; the page says gold 道
+#/principles/san-mi-ittai principleDetail: ; the page says gold 道
+#/principles/taisabaki principleDetail: ; the page says gold 道
+#/principles/timing principleDetail: ; the page says gold 道
+#/principles/shu-ha-ri principleDetail: ; the page says gold 道
+#/principles/kata-principles principleDetail: ; the page says gold 道
+#/principles/kumite-principles principleDetail: ; the page says gold 道
+#/principles/budo-principles principleDetail: ; the page says gold 道
+#/sport-kumite sportKumite: ; the page says red 試合
+#/sport-kumite/sessions sportKumiteSessions: Sessões de Kumite Desportivo; the page says red 試合
+#/sport-kumite/drills kumiteDrills: Exercícios de Kumite; the page says red 試合
+#/strength-mobility strengthMobility: ; the page says teal 体
+#/strength-mobility/strength strengthLibrary: Força; the page says teal 体
+#/strength-mobility/mobility mobilityLibrary: Mobilidade; the page says teal 体
+#/strength-mobility/warmup warmupLibrary: Aquecimento; the page says teal 体
+#/category/Sport+Kumite category: Kumite Desportivo; the page says teal 技
+#/category/Wado-Ry%C5%AB+Drills category: Drills de Wado-Ryū; the page says teal 技
+#/wkf-rules wkfRules: Regras de Competição WKF; the page says red 試合
+#/wkf-rules/art5 wkfRuleDetail: Artigo 5 — Duração do Combate; the page says red 試合
+#/wkf-rules/art7 wkfRuleDetail: Artigo 7 — Início, Suspensão e Fim; the page says red 試合
+#/wkf-rules/art8 wkfRuleDetail: Artigo 8 — Pontuação; the page says red 試合
+#/wkf-rules/art9 wkfRuleDetail: Artigo 9 — Comportamento Proibido; the page says red 試合
+#/wkf-rules/art10 wkfRuleDetail: Artigo 10 — Avisos e Penalizações; the page says red 試合
+#/wkf-rules/art11 wkfRuleDetail: Artigo 11 — Lesões; the page says red 試合
+#/wkf-rules/art12 wkfRuleDetail: Artigo 12 — Critérios de Decisão; the page says red 試合
+#/wkf-rules/terminology wkfRuleDetail: Terminologia de Arbitragem; the page says red 試合
+#/wkf-rules/categories wkfRuleDetail: Categorias e Divisões de Peso; the page says red 試合
+#/wkf-gestures wkfGestures: Sinais de Árbitro; the page says red 試合
+#/glossary glossary: Japanese Glossary; the page says teal 語
+#/credits credits: Créditos e Agradecimentos; the page says red 礼
+#/search/ search: no title; the page says teal 技
+#/search/kick search: no title; the page says teal 技
+#/search/p%C3%A9 search: no title; the page says teal 技
+#/library old: ; the page says teal 体
+#/nope unknown: MANUAL DE WADO-RYŪ; the page says red -
+#/kata/nope unknown: Not Found; the page says red 型
+#/kihon/nope unknown: Not Found; the page says red 基本
+#/exam/nope unknown: Not Found; the page says red 段
+#/history/nope unknown: Not Found; the page says gold 歴史
+#/principles/nope unknown: Not Found; the page says gold 道
+#/weapons/tanto-dori/nope unknown: Not Found; the page says gold 武
+#/kumite-forms/ohyo/nope unknown: Not Found; the page says red 組手
+#/wkf-rules/nope unknown: Não Encontrado; the page says red 試合
+#/category/nope unknown: nope; the page says teal 技
+## deep link: other ways to write an address
+"" -> (no #) "MANUAL DE WADO-RYŪ" at 0, 2 in the history
+"#" -> (no #) "MANUAL DE WADO-RYŪ" at 0, 4 in the history
+"#/" -> #/ "MANUAL DE WADO-RYŪ" at 0, 6 in the history
+"#kata" -> #kata "Biblioteca de Kata" at 0, 8 in the history
+"#/kata/" -> #/kata/ "Not Found" at 0, 10 in the history
+"#/exam/8th%20Kyu" -> #/exam/8th%20Kyu "8.º Kyu" at 0, 12 in the history
+"#/exam/8th+Kyu" -> #/exam/8th+Kyu "8.º Kyu" at 0, 14 in the history
+"#/exam/8TH+KYU" -> #/exam/8TH+KYU "Not Found" at 0, 16 in the history
+"#/category/Wado-Ryū Drills" -> #/category/Wado-Ry%C5%AB%20Drills "Drills de Wado-Ryū" at 0, 18 in the history
+"#/search/" -> #/search/ "no title" at 0, 20 in the history
+"#/search/k" -> #/search/k "no title" at 0, 22 in the history
+"#/search/mae%20geri" -> #/search/mae%20geri "no title" at 0, 24 in the history
+"#/kumite-forms/ohyo" -> #/kumite-forms/ohyo "Formas de Kumite" at 0, 26 in the history
+"#/weapons/idori" -> #/weapons/idori "Armas e Defesa" at 0, 28 in the history
+"#/sport-kumite/none" -> #/sport-kumite/none "" at 0, 30 in the history
+"#/%E0%A4%A" -> #/%E0%A4%A "MANUAL DE WADO-RYŪ" at 0, 32 in the history
+## history: forward, back, forward, a reload
+start: (no #) "MANUAL DE WADO-RYŪ" at 0, 2 in the history
+tile Kata: #/kata "Biblioteca de Kata" at 0, 3 in the history
+tile Kūshankū: #/kata/kushanku "Kūshankū" at 0, 4 in the history
+back: #/kata "Biblioteca de Kata" at 0, 4 in the history
+back: (no #) "MANUAL DE WADO-RYŪ" at 0, 4 in the history
+forward: #/kata "Biblioteca de Kata" at 0, 4 in the history
+forward: #/kata/kushanku "Kūshankū" at 0, 4 in the history
+reload at 400: #/kata/kushanku "Kūshankū" at 0, 4 in the history
+the word Back: #/kata "Biblioteca de Kata" at 0, 4 in the history
+the name of the site: #/ "MANUAL DE WADO-RYŪ" at 0, 4 in the history
+back: #/kata "Biblioteca de Kata" at 0, 4 in the history
+## scroll: the place after a link, back and a filter
+before: 1500
+after a tile: #/kumite-forms/ohyo/ohyo-2 "Ohyo Kumite Nihonme" at 0, 3 in the history
+after back: 0
+after forward: 0
+a card opens: 900
+the language: 776
+the mode: 776
+the bar at 0: 0.0 %
+the bar at 0.25: 25.0 %
+the bar at 0.5: 50.0 %
+the bar at 1: 100.0 %
+## one kind, two addresses: what stays open
+as it comes: Shisei — Posicoes, 1066 letters
+the third card open: Shisei — Posicoes, 1205 letters
+the next address: Tsuki — Socos, 1169 letters
+the same, from the list: Tsuki — Socos, 971 letters
+a card of a category open: Kumite Desportivo, 1779 letters
+the other category: Drills de Wado-Ryū, 2491 letters
+a second search: the field says "kick"
+## swipe: from the left edge, and those that do nothing
+edge, 100 px: #/kata
+edge, 75 px: #/kata
+edge, 60 px: #/kata/chinto
+from 40 px: #/kata/chinto
+edge, down: #/kata/chinto
+edge, a little down: #/kata
+on the start page: #/
+## drawer: open, shut, its links
+open, 319.796875 wide at 0, field ""
+its links: home Início, sports_mma Kumite Desportivo, fitness_center Força e Mobilidade, description Programa WIKF Completo, school Programa de Exames
+Escape: open, 319.796875 wide at 0, field ""
+a tap beside it: shut #/kihon
+home Início -> #/ "MANUAL DE WADO-RYŪ", shut
+sports_mma Kumite Desportivo -> #/sport-kumite "", shut
+fitness_center Força e Mobilidade -> #/strength-mobility "", shut
+description Programa WIKF Completo -> #/syllabus "Programa WIKF", shut
+school Programa de Exames -> #/exams "Programa de Exames", shut
+its head -> #/, shut
+a swipe over it: #/, open, 319.796875 wide at 0, field ""
+## search: from the drawer, and in the page
+one letter: #/, open, 319.796875 wide at 0, field "k"
+"  mão ": #/search/m%C3%A3o, 9 results, shut
+the drawer again: open, 319.796875 wide at 0, field "  mão "
+"": 0 results, the address stays #/search/m%C3%A3o; 
+"k": 0 results, the address stays #/search/m%C3%A3o; 
+"ki": 20 results, the address stays #/search/m%C3%A3o; Cones — Entrada Simples em Passo (e 2 Tempos + Gyaku) / Velocidade de Oi-zuki — Sem Carga / Explosão de Gyaku / Salto Lateral com Gyaku (v1 e v2) / Kumite — Circuito de Braço/Tsuki / Kizami + Gyaku na Escada / Kette Junzuki — Contraste Elástico (Sem Carga / Resistido / Assistido) / Kette Gyakuzuki — Contraste Elástico (Sem Carga / Resistido / Assistido) / Velocidade de Nagashizuki — Sem Carga / Co
+"KICK": 0 results, the address stays #/search/m%C3%A3o; 
+"mae geri": 1 result, the address stays #/search/m%C3%A3o; Circuito de Pernas Geri
+"mão": 9 results, the address stays #/search/m%C3%A3o; Velocidade de Gyaku — Elástico (resistido e assistido) e com Peso / Kumite — Circuito de Braço/Tsuki / Trabalho Técnico de Mawashi Geri e Reforço com Cadeira / Kizami + Gyaku na Escada / Defesa de Zona — Estática / Regras do Karaté — Sistema de Pontuação do Kumite (WKF) / Velocidade de Nagashizuki — Sem Carga / Colete com Peso / Elástico / Chudan Ushirogeri — Progressão com Wall Drive / Tanto Dori
+"xyzzy": 0 results, the address stays #/search/m%C3%A3o; 
+".*": 0 results, the address stays #/search/m%C3%A3o; 
+"a": 0 results, the address stays #/search/m%C3%A3o; 
+in English: "pé" 0 results
+"kick": 12 results
+the first one open: ← Back | 12 results | Plastron Reaction — Punch/Kick Combinations | Sport Kumite | Reacting to a coach's body-shield cues with combinations: punch, punch+punch, punch+kick, kick+kick. | Leg Speed — Unloaded / Elastic / Weighted | Sport Kumite | Geri Technique — Skill and Control | Sport Kumite | Mawashi Geri Technical Work & Reinforcement with Chair | Sport Kumite | Mawashi and Ura Mawashi (Partners) | Sport Kumite | Geri Leg Circuit | Sport Kumite | Plastron Reaction — Leg and Arm Attacks | Sport Kumite | Karate Rules — What Is Kumite (Olympic Committee) | Sport Kumite | Surikomi Jodan Sokuto — Chair Support Technical Drill | Wado-Ryū Drills | Jodan Mawashigeri — Hoop Chamber Drill | Wado-R
+a link with the word: "kick" 12 results, the cursor is in the field: input
+## search: glossary and category
+#/glossary: 443 lines, no field: 0
+  a field with the cursor: Search Japanese or English...
+  "geri": 52 lines, de cima para baixo | Mikazuki geri | Pontape em crescente | Ura mawashi geri | Pontape circular invertido | Kansetsu geri | Pontape ao joelho com o gume do pe | Kin geri | Pontape a virilha | Kizami geri | Pontape seco com a perna da frente | Mae tobi geri | Pontape frontal saltado | Mae r
+  "DACHI": 58 lines,  cerca de 90% do peso na perna de tras | Sanchin dachi | Posicao em ampulheta | Hangetsu dachi | Posicao de meia-lua | Fudo dachi | Posicao enraizada e imovel | Kosa dachi | Posicao de pernas cruzadas | Tsuru ashi dachi | Posicao da grua sobre uma perna | Renoji dachi | Posicao em forma de
+  "pé": 28 lines, ltar | All | Posicoes (Dachi) | Socos e Estocadas (Tsuki) | Golpes (Uchi) | Pontapes (Geri) | Defesas (Uke) | Corpo e Superficies de Impacto | Combate (Kumite) | Treino e Kata | Graus e Titulos | Zonas e Direcoes | Comandos e Etiqueta | Contagem (Numeros) | Cores dos Cintos | Budo e Concei
+  "zz": 28 lines, ltar | All | Posicoes (Dachi) | Socos e Estocadas (Tsuki) | Golpes (Uchi) | Pontapes (Geri) | Defesas (Uke) | Corpo e Superficies de Impacto | Combate (Kumite) | Treino e Kata | Graus e Titulos | Zonas e Direcoes | Comandos e Etiqueta | Contagem (Numeros) | Cores dos Cintos | Budo e Concei
+  the field away: 28 lines
+#/category/Wado-Ry%C5%AB+Drills: 70 lines, no field: 0
+  a field with the cursor: Filter...
+  "g": 70 lines,  de Arranque Explosivo de Seiza para a Ação | ▼ | San Mi-Ittai — Exercício de Contra-Ataque em Três Fases | ▼ | Go no Sen / Sen no Sen / Sen Sen no Sen — Escada de Timing | ▼ | Estabilidade de Kiba-dachi — Exercício de Empurrar a Pares (Posições Wado-Ryū) | ▼ | Potência de Empi-uchi — Lanç
+  "geri": 24 lines,  e Keri | Taisabaki e Princípios | Preparação para Formas de Kumite | Renraku Waza | Condição Física para Kata | Preparação para Nage-Waza | Defesa contra Armas | Jodan Mawashigeri — Exercício de Armar com Arco | ▼ | Chudan Ushirogeri — Progressão com Wall Drive | ▼ | Renraku Waza Ipponme 
+  "KIHON": 24 lines, isabaki e Princípios | Preparação para Formas de Kumite | Renraku Waza | Condição Física para Kata | Preparação para Nage-Waza | Defesa contra Armas | Kihon Kumite Ipponme — Rotação Kaishin Isolada | ▼ | Entrada de Kihon Kumite — Exercício de Nijiri-ashi com Cones | ▼ | San Mi-Ittai — Exer
+  "zz": 18 lines, tune | exercise | Drills de Wado-Ryū | 0 | ← Voltar | All | Kihon Tsuki e Keri | Taisabaki e Princípios | Preparação para Formas de Kumite | Renraku Waza | Condição Física para Kata | Prepara
+  the field away: 18 lines
+#/category/Sport+Kumite: 58 lines, no field: 0
+  a field with the cursor: Filter...
+  "speed": 16 lines, tune | sports_mma | Kumite Desportivo | 0 | ← Voltar | All | Trabalho de Pés | Braços 
+  "ma": 50 lines, ircuito de Pernas Geri | ▼ | Reação ao Plastrão — Ataques de Perna e Braço | ▼ | Kizami + Gyaku na Escada | ▼ | Defesa de Zona — Estática | ▼ | Defesa de Zona + Movimento — Oito | ▼ | Reação ao Ataque NKS | ▼ | Regras do Karaté — O Que É o Kumite (Comité Olímpico) | ▼ | Regras do Karaté — 
+  the field away: 50 lines
+## filters: sport-kumite/drills
+rows 6,4,3, 88 cards
+All + All + All: 88, 06657b5cbe838920; the page says 88 drills
+All + All + Solo Drill: 30, da89b5d61a6157ef; the page says 30 drills
+All + All + Partnered Drill: 58, 56d95189f3243cd5; the page says 58 drills
+All + Beginner + All: 30, e573e48de52b2140; the page says 30 drills
+All + Beginner + Solo Drill: 12, 274109bd2b04648b; the page says 12 drills
+All + Beginner + Partnered Drill: 18, 7ba1cde3848acfcb; the page says 18 drills
+All + Intermediate + All: 33, ca3a7acfb3c3ccbd; the page says 33 drills
+All + Intermediate + Solo Drill: 12, b62ad653439588ed; the page says 12 drills
+All + Intermediate + Partnered Drill: 21, 7b5f4f23dc003296; the page says 21 drills
+All + Advanced + All: 25, f8b9120d6b4f99ca; the page says 25 drills
+All + Advanced + Solo Drill: 6, be9f3a6bd6107e8a; the page says 6 drills
+All + Advanced + Partnered Drill: 19, 4a8e2fb2f695232a; the page says 19 drills
+Attack (Sen) + All + All: 21, fd6c8cdbbf19d695; the page says 21 drills
+Attack (Sen) + All + Solo Drill: 9, 4883d4717cf7e556; the page says 9 drills
+Attack (Sen) + All + Partnered Drill: 12, 3b15be4f6dddaa86; the page says 12 drills
+Attack (Sen) + Beginner + All: 7, 64cb77d874f408e3; the page says 7 drills
+Attack (Sen) + Beginner + Solo Drill: 3, 8ba193f4c4022181; the page says 3 drills
+Attack (Sen) + Beginner + Partnered Drill: 4, 2cac1bf06e6d1a5a; the page says 4 drills
+Attack (Sen) + Intermediate + All: 8, 4b35e3bd6197f705; the page says 8 drills
+Attack (Sen) + Intermediate + Solo Drill: 4, 4c8bdcec9d9d9c6b; the page says 4 drills
+Attack (Sen) + Intermediate + Partnered Drill: 4, 0f59aac786004e77; the page says 4 drills
+Attack (Sen) + Advanced + All: 6, 8fefc5fdf849d426; the page says 6 drills
+Attack (Sen) + Advanced + Solo Drill: 2, 9863973c9890bdf4; the page says 2 drills
+Attack (Sen) + Advanced + Partnered Drill: 4, 46c9f61bb05ec7b0; the page says 4 drills
+Defence (Uke) + All + All: 15, b02ae3f2fa9482c0; the page says 15 drills
+Defence (Uke) + All + Solo Drill: 5, 67ee94010304342d; the page says 5 drills
+Defence (Uke) + All + Partnered Drill: 10, d69dd6f117a4d8c6; the page says 10 drills
+Defence (Uke) + Beginner + All: 6, 1e3b0323bda35829; the page says 6 drills
+Defence (Uke) + Beginner + Solo Drill: 2, 3b30cce1e088d25e; the page says 2 drills
+Defence (Uke) + Beginner + Partnered Drill: 4, 7ee3cbac3420da4f; the page says 4 drills
+Defence (Uke) + Intermediate + All: 5, ae2b601ecc7b1169; the page says 5 drills
+Defence (Uke) + Intermediate + Solo Drill: 2, 019a6a456d6475e7; the page says 2 drills
+Defence (Uke) + Intermediate + Partnered Drill: 3, 0739f918069bb0b3; the page says 3 drills
+Defence (Uke) + Advanced + All: 4, 082059bd1e8c6343; the page says 4 drills
+Defence (Uke) + Advanced + Solo Drill: 1, 28ee8413c8266a91; the page says 1 drill
+Defence (Uke) + Advanced + Partnered Drill: 3, 8db35e6d03a35faf; the page says 3 drills
+Counter-Attack (Go no Sen) + All + All: 17, 76fe2a3719ce070f; the page says 17 drills
+Counter-Attack (Go no Sen) + All + Solo Drill: 5, 222124f73e53ba14; the page says 5 drills
+Counter-Attack (Go no Sen) + All + Partnered Drill: 12, d4dedf7393d2b3f6; the page says 12 drills
+Counter-Attack (Go no Sen) + Beginner + All: 5, e9e03b3bdb610749; the page says 5 drills
+Counter-Attack (Go no Sen) + Beginner + Solo Drill: 2, b5567af707eef84b; the page says 2 drills
+Counter-Attack (Go no Sen) + Beginner + Partnered Drill: 3, db5030c1ab33376f; the page says 3 drills
+Counter-Attack (Go no Sen) + Intermediate + All: 8, 332cd92da9dc16b9; the page says 8 drills
+Counter-Attack (Go no Sen) + Intermediate + Solo Drill: 2, e6e47a456e17572f; the page says 2 drills
+Counter-Attack (Go no Sen) + Intermediate + Partnered Drill: 6, b8a6c834ae3d2fd2; the page says 6 drills
+Counter-Attack (Go no Sen) + Advanced + All: 4, 811fc5e16a852939; the page says 4 drills
+Counter-Attack (Go no Sen) + Advanced + Solo Drill: 1, 7c0209176f6428ce; the page says 1 drill
+Counter-Attack (Go no Sen) + Advanced + Partnered Drill: 3, 9119977876ff9477; the page says 3 drills
+Anticipation (Sen no Sen) + All + All: 17, 862bd479e7753070; the page says 17 drills
+Anticipation (Sen no Sen) + All + Solo Drill: 5, 48dd70187f067a3f; the page says 5 drills
+Anticipation (Sen no Sen) + All + Partnered Drill: 12, 4828ff621ced3bb5; the page says 12 drills
+Anticipation (Sen no Sen) + Beginner + All: 6, 2441913497083bc7; the page says 6 drills
+Anticipation (Sen no Sen) + Beginner + Solo Drill: 2, e628826fb7fabcfe; the page says 2 drills
+Anticipation (Sen no Sen) + Beginner + Partnered Drill: 4, 0ac81aa6cc3d9085; the page says 4 drills
+Anticipation (Sen no Sen) + Intermediate + All: 6, 21b67f153453dfa7; the page says 6 drills
+Anticipation (Sen no Sen) + Intermediate + Solo Drill: 2, efe32179f9e4389f; the page says 2 drills
+Anticipation (Sen no Sen) + Intermediate + Partnered Drill: 4, ce25ebebfce0d16d; the page says 4 drills
+Anticipation (Sen no Sen) + Advanced + All: 5, 6b233523426c0eb1; the page says 5 drills
+Anticipation (Sen no Sen) + Advanced + Solo Drill: 1, dd7ef596ab813dda; the page says 1 drill
+Anticipation (Sen no Sen) + Advanced + Partnered Drill: 4, 7140ac97e3416743; the page says 4 drills
+Positional & Strategic (Ma-ai) + All + All: 18, e70353c2ad7428ed; the page says 18 drills
+Positional & Strategic (Ma-ai) + All + Solo Drill: 6, 6dfd232d97533d9c; the page says 6 drills
+Positional & Strategic (Ma-ai) + All + Partnered Drill: 12, 7b2aa4b66a0bfaa7; the page says 12 drills
+Positional & Strategic (Ma-ai) + Beginner + All: 6, 199e7899a2eabe88; the page says 6 drills
+Positional & Strategic (Ma-ai) + Beginner + Solo Drill: 3, eb0ecfba66c5d378; the page says 3 drills
+Positional & Strategic (Ma-ai) + Beginner + Partnered Drill: 3, ccc642b737aea68c; the page says 3 drills
+Positional & Strategic (Ma-ai) + Intermediate + All: 6, c94dd504522acbf7; the page says 6 drills
+Positional & Strategic (Ma-ai) + Intermediate + Solo Drill: 2, 90290e9e7c9a0f93; the page says 2 drills
+Positional & Strategic (Ma-ai) + Intermediate + Partnered Drill: 4, 1d8cb567c75c0032; the page says 4 drills
+Positional & Strategic (Ma-ai) + Advanced + All: 6, 5eec0557643ad0ee; the page says 6 drills
+Positional & Strategic (Ma-ai) + Advanced + Solo Drill: 1, 26fab66d80800da5; the page says 1 drill
+Positional & Strategic (Ma-ai) + Advanced + Partnered Drill: 5, d42e42a971e2e7eb; the page says 5 drills
+the same pill two times: 19
+shut: 0 high, beside it: tune Filters ⌄ CATEGORY All 88 Attack (Sen) 21 Defence (Uke)
+open: 343 high, beside it: tune Filters ⌄ CATEGORY All 88 Attack (Sen) 21 Defence (Uke)
+one pill, shut: 0 high, beside it: tune Filters 1 ⌄ CATEGORY All 88 Attack (Sen) 21 Defence (Uk; after it Attack (Sen) ✕
+the pill taken away: 88 cards
+clear all: 88 cards
+## filters: strength-mobility/strength
+rows 4,14, 39 cards
+All + All: 39, 59eab8cad303d8e3; the page says 39 exercises
+All + Hip Hinge: 3, 9b9269d74e721be2; the page says 3 exercises
+All + Bilateral Squat: 3, 8ce3d56ca9ea0605; the page says 3 exercises
+All + Unilateral Lunge: 3, c70edb07ff310d28; the page says 3 exercises
+All + Horizontal Push: 3, 1d2a337a5ca92534; the page says 3 exercises
+All + Horizontal Pull: 3, 924d62dff90de520; the page says 3 exercises
+All + Vertical Push: 3, a1eac7e56359ab37; the page says 3 exercises
+All + Vertical Pull: 3, c454d671d851241c; the page says 3 exercises
+All + Anti-Rotation & Anti-Extension Core: 3, e2cd5d60aa4eb067; the page says 3 exercises
+All + Rotation Power: 3, e44c77a18415f5bc; the page says 3 exercises
+All + Hamstring Eccentric: 3, 837c147582c24039; the page says 3 exercises
+All + Hip Adduction: 3, 30d76027f2477d5c; the page says 3 exercises
+All + Calf & Ankle Stiffness: 3, 5aeccd1b251d28ec; the page says 3 exercises
+All + Proprioception & Single-Leg Balance: 3, 837f7a2a6d81b169; the page says 3 exercises
+Foundation + All: 13, 9abb0e880778189e; the page says 13 exercises
+Foundation + Hip Hinge: 1, 2b5b1dd07732617d; the page says 1 exercise
+Foundation + Bilateral Squat: 1, f6bc026084853856; the page says 1 exercise
+Foundation + Unilateral Lunge: 1, d1ef781ec08bf1a5; the page says 1 exercise
+Foundation + Horizontal Push: 1, 4d2d772fef04bfb5; the page says 1 exercise
+Foundation + Horizontal Pull: 1, f6b33af5f1337b00; the page says 1 exercise
+Foundation + Vertical Push: 1, 2aa84634f40e2c7a; the page says 1 exercise
+Foundation + Vertical Pull: 1, 5b632f8a41eb07e1; the page says 1 exercise
+Foundation + Anti-Rotation & Anti-Extension Core: 1, 031d24a6b8f124d4; the page says 1 exercise
+Foundation + Rotation Power: 1, 2cc36af64074bbe9; the page says 1 exercise
+Foundation + Hamstring Eccentric: 1, 07b4607cd3e9bdfb; the page says 1 exercise
+Foundation + Hip Adduction: 1, 9ac61972aa65548f; the page says 1 exercise
+Foundation + Calf & Ankle Stiffness: 1, ecb49fcf33c68d95; the page says 1 exercise
+Foundation + Proprioception & Single-Leg Balance: 1, e9f5d981eaff3e0e; the page says 1 exercise
+Performance + All: 13, 5d6b4f31832123a8; the page says 13 exercises
+Performance + Hip Hinge: 1, 3e0abcab17191cf6; the page says 1 exercise
+Performance + Bilateral Squat: 1, b6029d53737278b0; the page says 1 exercise
+Performance + Unilateral Lunge: 1, 279ce935ad8b6a67; the page says 1 exercise
+Performance + Horizontal Push: 1, 13e5e040e81fadf9; the page says 1 exercise
+Performance + Horizontal Pull: 1, cd7d1b8a38a87508; the page says 1 exercise
+Performance + Vertical Push: 1, d2546006db441591; the page says 1 exercise
+Performance + Vertical Pull: 1, d31b403fe3e50494; the page says 1 exercise
+Performance + Anti-Rotation & Anti-Extension Core: 1, 3e7975ca3b85a9f3; the page says 1 exercise
+Performance + Rotation Power: 1, 19aabbb9eec23891; the page says 1 exercise
+Performance + Hamstring Eccentric: 1, 0780d1055cb1eee5; the page says 1 exercise
+Performance + Hip Adduction: 1, 16426c09f6a51c7c; the page says 1 exercise
+Performance + Calf & Ankle Stiffness: 1, 1da0854ad3df59d1; the page says 1 exercise
+Performance + Proprioception & Single-Leg Balance: 1, 11b52e320543b4fb; the page says 1 exercise
+Competition + All: 13, 53792bb34eed69b8; the page says 13 exercises
+Competition + Hip Hinge: 1, cc02e24961ac0ca0; the page says 1 exercise
+Competition + Bilateral Squat: 1, fe429fac82977ac7; the page says 1 exercise
+Competition + Unilateral Lunge: 1, 111a5d6fec3c4539; the page says 1 exercise
+Competition + Horizontal Push: 1, f035c3db48e29b13; the page says 1 exercise
+Competition + Horizontal Pull: 1, 7be8ffc464f4b73a; the page says 1 exercise
+Competition + Vertical Push: 1, 8c7ffbbae3dd45c0; the page says 1 exercise
+Competition + Vertical Pull: 1, 9af46abe203bafb5; the page says 1 exercise
+Competition + Anti-Rotation & Anti-Extension Core: 1, 2a27f43237bd7bff; the page says 1 exercise
+Competition + Rotation Power: 1, 8d90bcd6519023e3; the page says 1 exercise
+Competition + Hamstring Eccentric: 1, a9bd30059cc96638; the page says 1 exercise
+Competition + Hip Adduction: 1, 6ada1cd2f3a90131; the page says 1 exercise
+Competition + Calf & Ankle Stiffness: 1, 41653ab1692bc355; the page says 1 exercise
+Competition + Proprioception & Single-Leg Balance: 1, 23085d96f644062d; the page says 1 exercise
+the same pill two times: 3
+shut: 0 high, beside it: tune Filters ⌄ LEVEL All 39 Foundation 13 Performance 13 Com
+open: 254 high, beside it: tune Filters ⌄ LEVEL All 39 Foundation 13 Performance 13 Com
+one pill, shut: 0 high, beside it: tune Filters 1 ⌄ LEVEL All 39 Foundation 13 Performance 13 C; after it Foundation ✕
+the pill taken away: 39 cards
+clear all: 39 cards
+## filters: strength-mobility/mobility
+rows 4,11, 30 cards
+All + All: 30, eaea6faa4efd38b3; the page says 30 exercises
+All + Hip Flexors: 3, 628a349ff79202df; the page says 3 exercises
+All + Adductors (Groin): 3, e0a5b78c6febf186; the page says 3 exercises
+All + Hip External Rotators (Glutes & Piriformis): 3, e41e7ba922b66588; the page says 3 exercises
+All + Hamstrings: 3, 4882b7d0d66dd6f1; the page says 3 exercises
+All + Quadriceps & Anterior Chain: 3, b0279fb4838fd285; the page says 3 exercises
+All + Thoracic Spine: 3, 5bf7bb5688795600; the page says 3 exercises
+All + Shoulders: 3, e6a161c50ac31284; the page says 3 exercises
+All + Ankle Dorsiflexion: 3, 19665602167f7f51; the page says 3 exercises
+All + Calves & Achilles: 3, f008466b78dd44f6; the page says 3 exercises
+All + Wrists & Forearms: 3, 33844c91d1a81169; the page says 3 exercises
+Foundation + All: 10, 880ba03c9a2a05df; the page says 10 exercises
+Foundation + Hip Flexors: 1, 14622639342e43b6; the page says 1 exercise
+Foundation + Adductors (Groin): 1, 735a5f216898cf16; the page says 1 exercise
+Foundation + Hip External Rotators (Glutes & Piriformis): 1, 9678bac140524ea4; the page says 1 exercise
+Foundation + Hamstrings: 1, 638641c82445fe4b; the page says 1 exercise
+Foundation + Quadriceps & Anterior Chain: 1, 53ba018d1190e654; the page says 1 exercise
+Foundation + Thoracic Spine: 1, 974ea9ea495c0cc9; the page says 1 exercise
+Foundation + Shoulders: 1, 3dbdf6e545083770; the page says 1 exercise
+Foundation + Ankle Dorsiflexion: 1, 7d1365f5401c7fbd; the page says 1 exercise
+Foundation + Calves & Achilles: 1, 0129a8ef675e4bf2; the page says 1 exercise
+Foundation + Wrists & Forearms: 1, ddfe70d3b2f84971; the page says 1 exercise
+Performance + All: 10, 7fb920a222cfc804; the page says 10 exercises
+Performance + Hip Flexors: 1, a7027c66a9b5d53b; the page says 1 exercise
+Performance + Adductors (Groin): 1, c9d9874573e2dce6; the page says 1 exercise
+Performance + Hip External Rotators (Glutes & Piriformis): 1, cc57ee479805ebcc; the page says 1 exercise
+Performance + Hamstrings: 1, 7ffd17bbb0730e13; the page says 1 exercise
+Performance + Quadriceps & Anterior Chain: 1, 3f08edf5ab39b629; the page says 1 exercise
+Performance + Thoracic Spine: 1, e154b7240c9ce1ed; the page says 1 exercise
+Performance + Shoulders: 1, a96c569796e621f4; the page says 1 exercise
+Performance + Ankle Dorsiflexion: 1, 21a2159723337bbb; the page says 1 exercise
+Performance + Calves & Achilles: 1, fa3d73a1ebe532e0; the page says 1 exercise
+Performance + Wrists & Forearms: 1, 342eb8f04bb024f3; the page says 1 exercise
+Competition + All: 10, 731748ae6357e8a1; the page says 10 exercises
+Competition + Hip Flexors: 1, 077fc3a3b78fde85; the page says 1 exercise
+Competition + Adductors (Groin): 1, 18afa8bb78dcd8f1; the page says 1 exercise
+Competition + Hip External Rotators (Glutes & Piriformis): 1, 1218be828773bcb1; the page says 1 exercise
+Competition + Hamstrings: 1, e85b7b0a9c4f1dee; the page says 1 exercise
+Competition + Quadriceps & Anterior Chain: 1, 3fd696ecc7149d81; the page says 1 exercise
+Competition + Thoracic Spine: 1, 3c9de11e06fe5b2a; the page says 1 exercise
+Competition + Shoulders: 1, 62527bcbacca0674; the page says 1 exercise
+Competition + Ankle Dorsiflexion: 1, e655a8170543a832; the page says 1 exercise
+Competition + Calves & Achilles: 1, 6a12a99ccdb5c03e; the page says 1 exercise
+Competition + Wrists & Forearms: 1, 91e6e72f99ddd42c; the page says 1 exercise
+the same pill two times: 3
+shut: 0 high, beside it: tune Filters ⌄ LEVEL All 30 Foundation 10 Performance 10 Com
+open: 254 high, beside it: tune Filters ⌄ LEVEL All 30 Foundation 10 Performance 10 Com
+one pill, shut: 0 high, beside it: tune Filters 1 ⌄ LEVEL All 30 Foundation 10 Performance 10 C; after it Foundation ✕
+the pill taken away: 30 cards
+clear all: 30 cards
+## filters: each tag
+Kizami-Zuki: 3, 61e96707ccc963ec
+Entrada: 6, 1bed771a6fafa318
+Deslocamento: 11, b2567ed636bc6550
+Senshu: 5, e9721056da4148ff
+Tsugi-Ashi: 1, 83dc653f0e56b6b4
+Gyaku-Zuki: 6, 6e6d67ad72422019
+Rotação da Anca: 1, f34a4303d114147f
+Chudan: 3, 3bfc83b2a4b4e315
+Jodan: 3, 062110294437529b
+Mawashi-Geri: 8, 94a12c9cd1fd1132
+Chuto: 3, db11801517ec5607
+Waza-Ari: 2, d61bb9c0cc862903
+Camara da Anca: 1, 8ae44997acda2984
+Combinação: 2, 59eae86649f786b2
+Trabalho de Mitt: 5, 1195b8ef8c0726dd
+Reação: 11, 46d6c9c946d081ac
+Timing: 6, 03c97b2812b4c478
+Alimentado pelo Treinador: 2, 87edb13c450c6aa0
+Soco-Chuto: 1, 86f17fa7e2b2caa2
+Mudança de Nível: 3, b51c5bdf1d41cf9d
+Sombra: 8, 5481b5063eb0ae5e
+Combinações: 5, 0b33e00ff5666ede
+Ciclo: 3, db62373d2943deef
+Multi-Técnica: 1, f23204e4d49cef57
+Ritmo: 3, 5dca2bd25ebc3922
+Trabalho de Saco: 1, 1a8e02bdada672d4
+Impacto: 1, 1a8e02bdada672d4
+Condicionamento: 5, 038e9d8f86de2988
+Finta: 8, ab59af764f42446a
+Engano: 3, cef99ecb2dd24e6a
+Quebra de Ritmo: 1, ad2b817b7f3704d0
+Menu Completo: 1, 73bdd2ea016d1554
+Kizami: 3, a839642720f9c92e
+Gyaku: 1, 73bdd2ea016d1554
+Ura-Mawashi-Geri: 3, 34eb7ed414b0f939
+Exercício em Linha: 1, 80748c042185be3a
+Rotação: 1, 80748c042185be3a
+Grupo: 1, 80748c042185be3a
+Sen: 2, b88d3fb36d442294
+Iniciativa: 2, 84575740f1d618f6
+Te-Waza: 4, ecd6a074ece3b2c7
+Nishimura: 9, 208457fbe8e52eff
+Forma Livre: 1, f939a8427216f94a
+Ângulo: 5, ba33c892c9ba8b22
+Avancado: 5, 9960eb79f2f29907
+Estimulo Visual: 2, 8213b443884f4608
+Tomada de Decisao: 2, 3a38f09b925c9697
+Velocidade: 3, 551071be19112b3b
+HIIT: 1, 902f5094e6757016
+Combate Restrito: 1, 902f5094e6757016
+Area Reduzida: 1, 902f5094e6757016
+Tsuki Jodan: 1, 902f5094e6757016
+Gestao de Combate: 4, 42b0f0dbcd6c9224
+Recuperação: 4, 756fc62394cb0bce
+Pressão: 6, ddf8414e2861b6d7
+Desvantagem: 1, 96459f57ba1ad8a0
+Ashi-Waza: 5, 5e20bf21f84afcad
+Guarda: 2, 6f1027d195e479d3
+Passo-Pulso: 2, 04739a4530b07961
+Newby: 9, 880c806e5e075725
+Price: 1, 903b69e757be4393
+Ma-ai: 3, f37780c3c27dad89
+Distância: 5, dc746e458cc34f79
+Recuo: 1, 6f02c40454d35452
+Tai-Sabaki: 3, dc3100163c6305b6
+Evasao: 4, c524426b6ad1eda3
+Fora da Linha: 1, 8eb208c899b17b68
+Bloqueio: 2, 98a19052430c7e03
+Nagashi-Uke: 3, 699d627f1b66e610
+Quadrado: 1, 6bd2dc20928de227
+Multidirecional: 1, 6bd2dc20928de227
+Drill em U: 1, 1e9b1dfda8f0111a
+Tomar a Linha: 2, f52cd118f5d55b5c
+Semi-Aberto: 2, 5dbc973a17f5bd30
+Anti-Agressor: 1, a8943ac4e8c85d26
+Atrair: 1, a8943ac4e8c85d26
+Tático: 3, 2e179e2069762b88
+Zona: 1, bffda4c3e2c98935
+Controlo do Tatami: 1, bffda4c3e2c98935
+Movimento Lateral: 1, bffda4c3e2c98935
+8 Direcoes: 1, 070dc73230258469
+3-contra-1: 1, 83b29cf1dc0f8a83
+RHKA: 3, da3b87d068556fff
+Defesa de Senshu: 1, 83b29cf1dc0f8a83
+Bordo: 1, 60b3d55a63eb1b30
+Jogai: 1, 60b3d55a63eb1b30
+Fronteira: 2, 5a61a14e88167e6c
+Fuga: 1, 60b3d55a63eb1b30
+Corredor: 2, 27fa5a05faead22c
+Misto: 1, e818e5c92ada0153
+Contra-Ataque: 7, 5ff4f2e4376e3df5
+Go-no-Sen: 7, 41c3a8237a422927
+Contra-Ataque Fixo: 1, a33a0cb8b97d9894
+Defesa ao Kizami: 1, a33a0cb8b97d9894
+Kotaka: 1, 9b1b71315c716b6f
+Defesa ao Chuto: 1, 9b1b71315c716b6f
+Mae-Geri: 1, 9b1b71315c716b6f
+Padrões de Contra-Ataque: 1, 45998e44cd977e44
+Multi-Resposta: 1, 45998e44cd977e44
+De-Ashi-Barai: 3, 42858040413f9a1b
+Varrimento: 4, c0ab098ac2ded185
+Pontuação: 3, 42858040413f9a1b
+IPPON: 5, ccee7a1b7e5bd1f6
+Selecao de Contra-Ataque: 1, e363f9907467c6b0
+Contra-Ataque de Chuto: 1, 97f804bba43728f1
+Luva-Drop: 1, 6c066457b6f0094f
+De-ai: 5, 466bf3d346f09832
+Fadiga: 1, dc25f0bc64e5f8fe
+Final de Combate: 2, c5b1336d436dbb55
+Defesa de Vantagem: 1, 136b026cbe6f0287
+Apenas Contra-Ataque: 2, caa6189a94fcd616
+TORIMASEN: 1, 136b026cbe6f0287
+Combate Aberto: 3, fe865fee20ea5a86
+Restricao: 3, fe865fee20ea5a86
+Timing ao Vivo: 1, b0f3ad17e67e4ba7
+Visual: 3, 26d21d1332d1a65b
+Processamento: 2, 769e346190d889aa
+Individual: 2, f61d750f9f37730d
+Espelho: 1, 91df7a3233e3ccd4
+Leitura: 5, 3ddd92a12a9f9194
+Copiar: 1, 91df7a3233e3ccd4
+Antecipação: 4, 1f99c422729d0a40
+Sen-no-Sen: 6, 5e649a5d762e8004
+Intercecao: 6, b90083902f90c42a
+Pre-Anunciado: 1, 6784d7b63e5c0e54
+Sinais: 1, c741f8572d501219
+Ombro: 1, c741f8572d501219
+Transferencia de Peso: 1, c741f8572d501219
+Visualização: 2, eeef9d1618dd38b5
+Estimulo Auditivo: 1, 9235114513cf535e
+Discriminação: 1, 67062ba532561eef
+Real: 1, 67062ba532561eef
+Explosao: 1, 01b4a47226ca03dd
+Relaxamento: 1, 01b4a47226ca03dd
+Datsu-Ryoku: 1, 01b4a47226ca03dd
+Apenas Intercecao: 1, 5467b0c9e8bde503
+Provocação: 1, 1117d9c4337b2131
+Armadilha: 1, 1117d9c4337b2131
+1-Ataque: 1, 33161f0f25e1c23e
+Paciencia: 1, 33161f0f25e1c23e
+Troca: 2, 55e16b66a121d463
+Mudança de Perna: 1, d9d448b4dd92c646
+Calibração: 1, 15e866f6d302f2ac
+Velocidade Variavel: 1, 89de4869b7d45a25
+Jogo: 1, 808078f0fa8bee8b
+Toque: 1, 808078f0fa8bee8b
+Mover: 1, 0c226c52094bcdab
+L4-L5: 1, 0c226c52094bcdab
+Mapa do Tatami: 1, 291f05af924968b7
+Espacial: 1, 291f05af924968b7
+Prevencao de Jogai: 1, 291f05af924968b7
+Posicional: 2, 8a908043e1d92898
+Anti-Contra-Ataque: 1, b87cc123ec90563a
+Forcar: 1, b87cc123ec90563a
+Corte do Tatami: 1, 3a49b6cfd268fb7c
+Controlo: 1, 3a49b6cfd268fb7c
+Mental: 1, c058736fcb7af7a2
+Ensaio: 1, c058736fcb7af7a2
+Ultimos 30s: 1, 20ecc5722c4c6cd4
+Empatado: 1, 20ecc5722c4c6cd4
+Cenarios: 1, 4ab0555aec9850ba
+Ciclo Completo: 1, 4ab0555aec9850ba
+Wack-a-Mole: 1, c6c8632d05a2552b
+Aleatório: 1, c6c8632d05a2552b
+Dupla: 1, 58031997032f9526
+Mudança de Linha: 1, 9384c1ff3381787f
+Ataque Posicional: 1, 9384c1ff3381787f
+Finta de Joelho: 1, 5f7d626c50a57e3b
+Ashi-Barai: 1, 5f7d626c50a57e3b
+Preparação: 1, 5f7d626c50a57e3b
+Interior: 1, 0d95c817b025f712
+Jodan-Zuki: 1, 0d95c817b025f712
+Kette: 1, 0d95c817b025f712
+Cabeça: 1, 8ed2b7ecf8764c03
+Ushiro-Geri: 1, 5373937d74ca9ff7
+Chuto para Trás: 1, 5373937d74ca9ff7
+Alto Risco: 1, 5373937d74ca9ff7
+Destruição: 1, c5679818a0682c57
+Evasão: 1, c5679818a0682c57
+Contra-Pontuação: 1, c5679818a0682c57
+Desvio de Cabeça: 1, c5679818a0682c57
+Disrupção: 1, c5679818a0682c57
+Gestão de Tatami: 1, 97da102d9504fedb
+Pressão ao Canto: 1, 97da102d9504fedb
+Mawashi: 1, 97da102d9504fedb
+Tração: 1, 97da102d9504fedb
+Controlo de Ângulo: 1, 97da102d9504fedb
+Preparação Tática: 1, 97da102d9504fedb
+Yori-Ashi: 1, 2f410c8908fa1b0e
+Alvo: 1, 2f410c8908fa1b0e
+Perceção de Espaço: 1, 2f410c8908fa1b0e
+Leitura de Entrada: 2, a8b116385e21c085
+Progressivo: 3, f6a6ca9783acd86c
+Defesa: 1, c5c675106d8373a9
+Derivação: 2, 5ac6279b0bbe5d21
+Esquiva: 1, c5c675106d8373a9
+Defesa de Sequência: 1, c5c675106d8373a9
+Resposta a Chutos: 1, 42c5373e95014708
+Projeção: 1, 42c5373e95014708
+Agarre: 1, 9f00703ca13a9461
+Impasse: 1, 9f00703ca13a9461
+Gestão de Faltas: 1, 9f00703ca13a9461
+Gestão de Resultado: 1, 9f00703ca13a9461
+Pulsação: 1, ca0d108552118ee6
+Perseguição: 1, ca0d108552118ee6
+Duplo Chuto: 1, ca0d108552118ee6
+Kizami-Zuki: 3, 832183d96ff975ff
+Entry: 6, 5569cdac7de7682e
+Footwork: 11, 200f65ff2c530558
+Senshu: 5, 760c0baf325dffe5
+Tsugi-Ashi: 1, 86048575669b7cb8
+Gyaku-Zuki: 6, 5918122177fa1878
+Hip Rotation: 1, 3b3bace245452e1e
+Chudan: 3, 849ba70883bcfce7
+Jodan: 3, d21a0ad7f1db3d3a
+Mawashi-Geri: 8, 51103698c65d0f4a
+Kick: 3, 4d6c005ec93dbb97
+Waza-Ari: 2, 28b4390b938b1e55
+Hip Chamber: 1, cb0dcc48470b8352
+Combination: 2, e43db7921e8809f9
+Pad Work: 5, 9159feef3fbc6736
+Reaction: 11, a27945be1b77cf2d
+Timing: 6, 1fc1f5ca7ddde98b
+Coach-Fed: 2, 85cfb62ef5d4f173
+Punch-Kick: 1, eaec8d29c88f956f
+Level Change: 3, 2351e1000ebf3333
+Shadow: 8, f47e807a570b8642
+Combinations: 5, c506fcd30037b30e
+Cycling: 3, 97dcff9dd23d98d6
+Multi-Technique: 1, 3b3c40af020ff983
+Rhythm: 3, 3d13738fc4e4c03d
+Bag Work: 1, 1e55c8ed18da1f07
+Impact: 1, 1e55c8ed18da1f07
+Conditioning: 5, 8114ef5839927b4b
+Feint: 8, 36137ad4bb2ef471
+Deception: 3, bb0f847277627979
+Rhythm-Breaking: 1, e680f877846327e9
+Full Menu: 1, e71dc641df077d6f
+Kizami: 3, d44a5608acbb9065
+Gyaku: 1, e71dc641df077d6f
+Ura-Mawashi-Geri: 3, 25b5df265517ef62
+Line Drill: 1, c66678fe506d8157
+Rotation: 1, c66678fe506d8157
+Group: 1, c66678fe506d8157
+Sen: 2, 2c7f2df417925e98
+Initiative: 2, 44ec92e3cc6f8921
+Te-Waza: 4, 1b46d8dba4a32251
+Nishimura: 9, 5ba401d74cfc60d3
+Free-Form: 1, c50ef480f1346eac
+Angle: 5, 2f72f6a556e7f107
+Advanced: 5, 5c2fd0408148eba5
+Visual Cue: 1, 388e78be2b3a1753
+Decision-Making: 2, 0e5c57acb9aa61b4
+Speed: 3, 518a3b0b2d8626be
+HIIT: 1, 1642c406d87989e3
+Constrained Sparring: 1, 1642c406d87989e3
+Reduced Area: 1, 1642c406d87989e3
+Jodan Tsuki: 1, 1642c406d87989e3
+Match Management: 4, ca64311565410506
+Comeback: 1, b14eef817fb85f9a
+Pressure: 6, c84e21b2326c771a
+Disadvantage: 1, b14eef817fb85f9a
+Ashi-Waza: 5, c98c4dce55dd725f
+Guard: 2, 95e77a05fb55492b
+Pulse Step: 2, 3b30cce1e088d25e
+Newby: 9, 106b0835058194ad
+Price: 1, 7b2a3d8fd962d795
+Ma-ai: 3, b3da27b58a24ade4
+Distance: 5, b40195715e0486bf
+Retreat: 1, 8b53205c36d5ae85
+Tai-Sabaki: 3, b382aef9bf8cfac6
+Evasion: 6, 0d6a6e70d286b7b9
+Offline: 1, c5ebff6a4f81c961
+Block: 2, 28d53473ddc5b43f
+Nagashi-Uke: 3, 10b14437c6ce97fe
+Recovery: 3, 17549ec53863c464
+Square: 1, 8441d73921731684
+Multi-Direction: 1, 8441d73921731684
+U-Drill: 1, 2fc72e01b697b38a
+Taking Line: 2, c9d075308b929e79
+Semi-Open: 2, 3948e8f2dd65c322
+Anti-Aggressor: 1, 6efa84a305b5db52
+Draw: 1, 6efa84a305b5db52
+Tactical: 3, 1e2c0735dbc1ffe5
+Zone: 1, 81cf7d6440e03520
+Ring Control: 1, 81cf7d6440e03520
+Lateral Movement: 1, 81cf7d6440e03520
+8-Direction: 1, 28ee8413c8266a91
+3-on-1: 1, 11f8b601c5d04826
+RHKA: 3, ccc2d89ed719f9fa
+Senshu Defence: 1, 11f8b601c5d04826
+Ring Edge: 1, 2a6952c15cedea5b
+Jogai: 1, 2a6952c15cedea5b
+Boundary: 2, 4539d10d5b0c945c
+Escape: 1, 2a6952c15cedea5b
+Gauntlet: 1, 9bd3ce085f7b7102
+Mixed: 1, 9bd3ce085f7b7102
+Counter: 6, ea6fa05683ce3405
+Go-no-Sen: 7, d5f41b3acccd168d
+Fixed Counter: 1, 4de273f0bd1f0657
+Kizami Defence: 1, 4de273f0bd1f0657
+Kotaka: 1, 06019d8d678d3616
+Kick Defence: 1, 06019d8d678d3616
+Mae-Geri: 1, 06019d8d678d3616
+Counter Patterns: 1, 603bf22482fc7f50
+Multi-Response: 1, 603bf22482fc7f50
+De-Ashi-Barai: 3, 44466aa8cd002082
+Sweep: 5, 8b4d3d92e71c7902
+Score: 3, 44466aa8cd002082
+IPPON: 5, 35b16306f66eca7b
+Counter Selection: 1, cdb00a01e8861f6f
+Kick Counter: 1, dfd7e0ccbf217ca7
+Glove Drop: 1, 67ac8e9d09b7dd29
+De-ai: 5, 5bf00554353e70e6
+Visual Trigger: 1, 67ac8e9d09b7dd29
+Fatigue: 1, 7c0209176f6428ce
+Late-Bout: 2, 977e1042d055b3f6
+Lead Defence: 1, 81d53df928561cbf
+Counter-Only: 2, e0ac318fbcc527c8
+TORIMASEN: 1, 81d53df928561cbf
+Open Sparring: 3, 0705be3b618b4fba
+Constraint: 3, 0705be3b618b4fba
+Live Timing: 1, cd7dafec8fc41237
+Visual: 3, eeac16615c3ed1fe
+Processing: 2, 4aa5b2fd36d923ff
+Solo: 2, e6a16772aa20f0f9
+Mirror: 1, 0e417c952ab63c8b
+Reading: 5, 9403f60c27bb7cbd
+Copy: 1, 0e417c952ab63c8b
+Anticipation: 4, 85b24119a384f05a
+Sen-no-Sen: 6, c7c0fb1b947d81c3
+Interception: 6, 50733afc8c75238a
+Pre-Announced: 1, 06f16154a55402b9
+Tells: 1, e4557530d0179d81
+Shoulder: 1, e4557530d0179d81
+Weight Shift: 1, e4557530d0179d81
+Visualisation: 2, f8d7f470d494ed18
+Audio Cue: 1, c3ed469bad55df25
+Discrimination: 1, de983cfe7889a7b1
+Real: 1, de983cfe7889a7b1
+Explosion: 1, dd7ef596ab813dda
+Relaxation: 1, dd7ef596ab813dda
+Datsu-Ryoku: 1, dd7ef596ab813dda
+Interception-Only: 1, 0564c824f91f153a
+Provocation: 1, ddbcf73697390504
+Trap: 1, ddbcf73697390504
+1-Attack: 1, abdf825f83409e38
+Patience: 1, abdf825f83409e38
+Stance Switch: 1, 245766b3be4b6591
+Lead Change: 1, 245766b3be4b6591
+Calibration: 1, 01ac4e09643da836
+Variable Speed: 1, d34a560d10db0660
+Game: 1, dee904b016dbba5d
+Touch: 1, dee904b016dbba5d
+Move: 1, 3b4bb7c1986e2ca0
+L4-L5: 1, 3b4bb7c1986e2ca0
+Tatami Map: 1, 794eb5736dc1ba9d
+Spatial: 1, 794eb5736dc1ba9d
+Jogai Prevention: 1, 794eb5736dc1ba9d
+Positional: 2, d21b92efa0bdf0c7
+Anti-Counter: 1, b12cb112f6f2757e
+Forcing: 1, b12cb112f6f2757e
+Corridor: 1, cebb01603d97d271
+Ring Cut: 1, cebb01603d97d271
+Control: 1, cebb01603d97d271
+Mental: 1, 26fab66d80800da5
+Rehearsal: 1, 26fab66d80800da5
+Last 30s: 1, 222e8e8461de6f35
+Tied: 1, 222e8e8461de6f35
+Scenários: 1, a92c5bfea3911f50
+Full Cycle: 1, a92c5bfea3911f50
+Wack-a-Mole: 1, 2fe74458cf7cb323
+Random: 1, 2fe74458cf7cb323
+Double: 1, bfeb33986d8b4e48
+Switch: 1, bc485026134a272b
+Line Change: 1, bc485026134a272b
+Positional Attack: 1, bc485026134a272b
+Knee Feint: 1, 393af2671cf3e052
+Ashi-Barai: 1, 393af2671cf3e052
+Setup: 1, 393af2671cf3e052
+Inside: 1, a28345bc57e8fa10
+Jodan-Zuki: 1, a28345bc57e8fa10
+Kette: 1, a28345bc57e8fa10
+Head: 1, ecee46b5133d8075
+Ushiro-Geri: 1, e26c32aae44d42bb
+Back Kick: 1, e26c32aae44d42bb
+High-Risk: 1, e26c32aae44d42bb
+Destruction: 1, d2c0fd2fb0759366
+Counter-Score: 1, d2c0fd2fb0759366
+Head Slip: 1, d2c0fd2fb0759366
+Disruption: 1, d2c0fd2fb0759366
+Ring Management: 1, 85c47ef2baa67946
+Corner Pressure: 1, 85c47ef2baa67946
+Mawashi: 1, 85c47ef2baa67946
+Angle Control: 1, 85c47ef2baa67946
+Tactical Setup: 1, 85c47ef2baa67946
+Yori-Ashi: 1, 3d0e9d3ccd5d0cb2
+Target: 1, 3d0e9d3ccd5d0cb2
+Space Perception: 1, 3d0e9d3ccd5d0cb2
+Entry Reading: 2, 92ad7b70b20f4df2
+Progressive: 3, 8b551454001d116b
+Defence: 1, a68469c64ec43b6e
+Deflection: 2, c321bea192779488
+Sequence Defence: 1, a68469c64ec43b6e
+Counter-Attack: 1, b9ea9afc116bf679
+Kick Response: 1, b9ea9afc116bf679
+Throw: 1, b9ea9afc116bf679
+Clinch: 1, 69acc258f60a8ac3
+Stalemate: 1, 69acc258f60a8ac3
+Foul Management: 1, 69acc258f60a8ac3
+Result Management: 1, 69acc258f60a8ac3
+Pulsing: 1, 33bcbd54ebf4b91f
+Pursuit: 1, 33bcbd54ebf4b91f
+Double Kick: 1, 33bcbd54ebf4b91f
+## filters: a tag, and two cards
+a tap on the second: 88 cards, 1 open
+then the fourth: 88 cards, 1 open
+the fourth again: 88 cards, 0 open
+tag Kizami-Zuki: 3 cards, 0 open
+the tag in Portuguese: 3 cards, 0 open
+the tag away: 88 cards, 0 open
+## language and mode: what is kept
+a new person: MANUAL DE WADO-RYŪ; stored nothing; mode none, ground rgb(10, 13, 14), lang=en; its buttons say PT (Português (toque para English)) light_mode ()
+the language: WADO-RYŪ HANDBOOK; stored wrh-lang=en; mode none, ground rgb(10, 13, 14), lang=en; its buttons say EN (English (tap for Português)) light_mode ()
+then a tile: Kihon Reference; stored wrh-lang=en; mode none, ground rgb(10, 13, 14), lang=en; its buttons say EN (English (tap for Português)) light_mode ()
+back: WADO-RYŪ HANDBOOK; stored wrh-lang=en; mode none, ground rgb(10, 13, 14), lang=en; its buttons say EN (English (tap for Português)) light_mode ()
+the mode: WADO-RYŪ HANDBOOK; stored wrh-lang=en wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
+a link of the drawer: Exam Syllabus; stored wrh-lang=en wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
+a reload: Exam Syllabus; stored wrh-lang=en wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
+a deep link: 8th Kyu; stored wrh-lang=en wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
+the language: 8.º Kyu; stored wrh-lang=pt wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say PT (Português (toque para English)) dark_mode ()
+the mode: 8.º Kyu; stored wrh-lang=pt wrh-theme=dark; mode dark, ground rgb(10, 13, 14), lang=en; its buttons say PT (Português (toque para English)) light_mode ()
+stored before: {"wrh-lang":"fr","wrh-theme":"pink"}: MANUAL DE WADO-RYŪ; stored wrh-lang=fr wrh-theme=pink; mode none, ground rgb(10, 13, 14), lang=en; its buttons say PT (Português (toque para English)) light_mode ()
+stored before: {"wrh-lang":"en"}: WADO-RYŪ HANDBOOK; stored wrh-lang=en; mode none, ground rgb(10, 13, 14), lang=en; its buttons say EN (English (tap for Português)) light_mode ()
+stored before: {"wrh-theme":"light"}: MANUAL DE WADO-RYŪ; stored wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say PT (Português (toque para English)) dark_mode ()
+the storage is blocked, both pressed: WADO-RYŪ HANDBOOK; stored blocked; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
+  no error
+a second tab stays in its language: Biblioteca de Kata PT
+## keys: the way of Tab, Enter, Space
+#/: Menu (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Toggle light or dark theme (solid 2px rgb(255, 77, 107)) > school Programa de Exames Requisitos de graduação Kyu e Dan — AWIKP /  (solid 2px rgb(255, 77, 107)) > account_balance História Ōtsuka · Suzuki · WIKF · AWIKP (solid 2px rgb(255, 77, 107)) > contrast Princípios Dojo Kun · San Mi-Ittai · Shu Ha Ri (solid 2px rgb(255, 77, 107)) > sports_martial_arts Kihon Posições, golpes, pontapés, defesas (solid 2px rgb(255, 77, 107)) > dry_cleaning Kata Os 15 kata do programa (solid 2px rgb(255, 77, 107)) > sports_martial_arts Formas de Kumite Sanbon · Ohyo 1–8 · Kihon Kumite  (solid 2px rgb(255, 77, 107))
+#/kata: Menu (solid 2px rgb(255, 77, 107)) > Home (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Toggle light or dark theme (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > 1 Pinan Nidan 平安二段 7.º Kyu (solid 2px rgb(255, 77, 107)) > 2 Pinan Shodan 平安初段 6.º Kyu (solid 2px rgb(255, 77, 107)) > 3 Pinan Sandan 平安三段 6.º Kyu (solid 2px rgb(255, 77, 107)) > 4 Pinan Yondan 平安四段 5.º Kyu (solid 2px rgb(255, 77, 107))
+#/kihon/stances: Menu (solid 2px rgb(255, 77, 107)) > Home (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Toggle light or dark theme (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > 1 Heisoku-dachi Posicao de pes juntos › (solid 2px rgb(255, 77, 107)) > 2 Musubi-dachi (Fudo-Tai) Posicao do no / corpo imovel › (solid 2px rgb(255, 77, 107)) > 3 Hachiji-dachi (Shizentai / Yoi) Posicao natural / de prontidao › (solid 2px rgb(255, 77, 107)) > 4 Zenkutsu-dachi (Junzuki-dachi) Posicao avancada › (solid 2px rgb(255, 77, 107))
+#/sport-kumite/drills: Menu (solid 2px rgb(255, 77, 107)) > Home (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Toggle light or dark theme (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > tune Filtros ⌄ (solid 2px rgb(255, 77, 107)) > Todos 88 (solid 2px rgb(255, 77, 107)) > Ataque (Sen) 21 (solid 2px rgb(255, 77, 107)) > Defesa (Uke) 15 (solid 2px rgb(255, 77, 107))
+#/exam/8th+Kyu: Menu (solid 2px rgb(255, 77, 107)) > Home (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Toggle light or dark theme (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > the page > Menu (solid 2px rgb(255, 77, 107)) > Home (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107))
+#/search/kick: the page > Menu (solid 2px rgb(63, 184, 168)) > Home (solid 2px rgb(63, 184, 168)) > Switch language / Mudar idioma (solid 2px rgb(63, 184, 168)) > Toggle light or dark theme (solid 2px rgb(63, 184, 168)) > ← Voltar (solid 2px rgb(63, 184, 168)) > Pesquisar… (none 3px rgb(240, 238, 235)) > the page > Menu (solid 2px rgb(63, 184, 168))
+Enter: #/exams "Programa de Exames" at 0, 15 in the history, focus on the page
+Tab, Space: open, 320 wide at 0, field "", focus on Menu (solid 2px rgb(255, 77, 107))
+Tab in the drawer: Home (solid 2px rgb(255, 77, 107))
+PageDown: down #/history/otsuka
+End: 528 #/history/otsuka
+Home: 0 #/history/otsuka
+ArrowDown: down #/history/otsuka
+Backspace: 40 #/history/otsuka
+Alt+ArrowLeft: 40 #/history/otsuka
+## mouse: what is under it, and what is pressed
+#/ .nav-tile: none; rgb(28, 33, 37); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, -1441.43, 0)
+  under the mouse: matrix(1, 0, 0, 1, 0, -3); color(srgb 1 0.0980392 0.262745 / 0.45); rgba(0, 0, 0, 0.3) 0px 4px 20px 0px, rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 2642.61, 0)
+  down: matrix(1, 0, 0, 1, 0, -3); color(srgb 1 0.0980392 0.262745 / 0.45); rgba(0, 0, 0, 0.3) 0px 4px 20px 0px, rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 2642.61, 0)
+#/kata .nav-tile: none; rgb(28, 33, 37); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, -468.075, 0)
+  under the mouse: matrix(1, 0, 0, 1, 0, -3); rgb(40, 45, 50); rgba(0, 0, 0, 0.3) 0px 4px 20px 0px, rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 858.138, 0)
+  down: matrix(1, 0, 0, 1, 0, -3); rgb(40, 45, 50); rgba(0, 0, 0, 0.3) 0px 4px 20px 0px, rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 858.138, 0)
+#/kata/chinto .content-card: none; rgba(255, 255, 255, 0.04); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, -1441.43, 0)
+  under the mouse: matrix(1, 0, 0, 1, 0, -3); color(srgb 1 0.0980392 0.262745 / 0.45); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 2642.61, 0)
+  down: matrix(1, 0, 0, 1, 0, -3); color(srgb 1 0.0980392 0.262745 / 0.45); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 2642.61, 0)
+#/kata/chinto .backlink: none; rgb(255, 77, 107); none; 0% 1px; 1; none / none
+  under the mouse: none; rgb(255, 77, 107); none; 100% 1px; 1; none / none
+  down: none; rgb(255, 77, 107); none; 100% 1px; 1; none / none
+#/sport-kumite/drills .lib-grid > div: none; rgba(255, 255, 255, 0.04); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / none
+  under the mouse: none; rgba(255, 255, 255, 0.04); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / none
+  down: matrix(0.97, 0, 0, 0.97, 0, 0); rgba(255, 255, 255, 0.04); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / none
+#/wkf-gestures .wkfg > *: none; rgba(255, 255, 255, 0.04); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, -350.456, 0)
+  under the mouse: matrix(1, 0, 0, 1, 0, -3); rgb(40, 45, 50); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 642.503, 0)
+  down: matrix(1, 0, 0, 1, 0, -3); rgb(40, 45, 50); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 642.503, 0)
+#/weapons .wpgrid > *: none; rgb(28, 33, 37); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, -711.412, 0)
+  under the mouse: matrix(1, 0, 0, 1, 0, -2); rgb(40, 45, 50); rgba(0, 0, 0, 0.3) 0px 4px 20px 0px, rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 1304.26, 0)
+  down: matrix(1, 0, 0, 1, 0, -2); rgb(40, 45, 50); rgba(0, 0, 0, 0.3) 0px 4px 20px 0px, rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 1304.26, 0)
+#/exams .nav-tile: none; rgb(28, 33, 37); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, -468.075, 0)
+  under the mouse: matrix(1, 0, 0, 1, 0, -3); rgb(40, 45, 50); rgba(0, 0, 0, 0.3) 0px 4px 20px 0px, rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 858.138, 0)
+  down: matrix(1, 0, 0, 1, 0, -3); rgb(40, 45, 50); rgba(0, 0, 0, 0.3) 0px 4px 20px 0px, rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 858.138, 0)
+#/credits .content-card: none; rgba(255, 255, 255, 0.04); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, -1441.43, 0)
+  under the mouse: matrix(1, 0, 0, 1, 0, -3); color(srgb 1 0.0980392 0.262745 / 0.45); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 2642.61, 0)
+  down: matrix(1, 0, 0, 1, 0, -3); color(srgb 1 0.0980392 0.262745 / 0.45); rgba(0, 0, 0, 0.2) 0px 2px 12px 0px, rgba(255, 255, 255, 0.02) 0px 1px 0px 0px inset; auto; 1; none / matrix(1, 0, 0, 1, 2642.61, 0)
+## motion: what moves at each step
+for ever, on the start page:
+  div pulse-glow 3000ms for ever linear
+  div.bgfx-topo topoDrift 18000ms for ever linear
+  div.hero::after hero-blob2 28000ms for ever linear
+  div.hero::before hero-blob1 22000ms for ever linear
+to #/kata:
+  button.nav-tile fadeSlideUp 280ms after 100ms linear
+  button.nav-tile fadeSlideUp 280ms after 120ms linear
+  button.nav-tile fadeSlideUp 280ms after 140ms linear
+  button.nav-tile fadeSlideUp 280ms after 160ms linear
+  button.nav-tile fadeSlideUp 280ms after 180ms linear
+  button.nav-tile fadeSlideUp 280ms after 200ms linear
+  button.nav-tile fadeSlideUp 280ms after 20ms linear
+  button.nav-tile fadeSlideUp 280ms after 40ms linear
+  button.nav-tile fadeSlideUp 280ms after 60ms linear
+  button.nav-tile fadeSlideUp 280ms after 80ms linear
+  div pulse-glow 3000ms for ever linear
+  div.bgfx-topo topoDrift 18000ms for ever linear
+  div.hero::after hero-blob2 28000ms for ever linear
+  div.hero::before hero-blob1 22000ms for ever linear
+  html.fonts-loaded::view-transition-group(root) -ua-view-transition-group-anim-root 250ms linear
+  html.fonts-loaded::view-transition-new(root) vtIn 260ms linear
+  html.fonts-loaded::view-transition-old(root) vtOut 180ms linear
+to #/kata/chinto:
+  div.bgfx-topo topoDrift 18000ms for ever linear
+  html.fonts-loaded::view-transition-group(root) -ua-view-transition-group-anim-root 250ms linear
+  html.fonts-loaded::view-transition-new(root) vtIn 260ms linear
+  html.fonts-loaded::view-transition-old(root) vtOut 180ms linear
+to #/history:
+  #wrh-scrollbar background-color 400ms ease
+  button.nav-tile fadeSlideUp 280ms after 20ms linear
+  button.nav-tile fadeSlideUp 280ms after 40ms linear
+  div.bgfx-topo topoDrift 18000ms for ever linear
+  div.subpage-hero::before kanjiIn 900ms linear
+  h1 titleFlow 9000ms for ever linear
+  html.fonts-loaded::view-transition-group(root) -ua-view-transition-group-anim-root 250ms linear
+  html.fonts-loaded::view-transition-new(root) vtIn 260ms linear
+  html.fonts-loaded::view-transition-old(root) vtOut 180ms linear
+to #/strength-mobility/strength:
+  #wrh-scrollbar background-color 400ms ease
+  div.bgfx-topo topoDrift 18000ms for ever linear
+  html.fonts-loaded::view-transition-group(root) -ua-view-transition-group-anim-root 250ms linear
+  html.fonts-loaded::view-transition-new(root) vtIn 260ms linear
+  html.fonts-loaded::view-transition-old(root) vtOut 180ms linear
+the filters open:
+  div.bgfx-topo topoDrift 18000ms for ever linear
+  div.lib-filter-panel max-height 200ms ease
+  span transform 200ms ease
+a card opens:
+  div.bgfx-topo topoDrift 18000ms for ever linear
+  span transform 200ms ease
+the drawer opens:
+  div slideIn 200ms linear
+  div.bgfx-topo topoDrift 18000ms for ever linear
+## motion: cards that come while a person goes down
+#/history/otsuka: 2 cards, 1 not there yet
+  after the way down: 2 cards, 0 not there yet
+#/credits: 13 cards, 12 not there yet
+  after the way down: 13 cards, 0 not there yet
+#/wkf-gestures: 66 cards, 62 not there yet
+  after the way down: 66 cards, 0 not there yet
+## motion: a person who wants less
+moves: nothing
+not there yet: 0
+## network: each file that is asked for
+at the start: the page
+at the start: https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.9/babel.min.js
+at the start: https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.1/marked.min.js
+at the start: https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js
+at the start: https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js
+at the start: https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;0,800&family=Space+Mono:wght@400;700&display=swap
+at the start: https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap
+at the start: https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2
+at the start: https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2
+at the start: https://fonts.gstatic.com/s/materialsymbolsrounded/v392/sykg-zNym6YjUruM-QrEh7-nyTnjDwKNJ_190Fjzag.woff2
+at the start: https://fonts.gstatic.com/s/spacemono/v17/i7dMIFZifjKcF5UAWdDRaPpZUFWaHg.woff2
+at the start: https://fonts.gstatic.com/s/spacemono/v17/i7dMIFZifjKcF5UAWdDRaPpZUFuaHjyV.woff2
+at the start: https://fonts.gstatic.com/s/spacemono/v17/i7dPIFZifjKcF5UAWdDRYE98RWq7.woff2
+at the start: https://fonts.gstatic.com/s/spacemono/v17/i7dPIFZifjKcF5UAWdDRYEF8RQ.woff2
+at the start: tokens.css
+later: https://www.youtube.com/embed/KfdAQnWqHtk
+later: https://www.youtube.com/embed/Q435vgXtmi8
+later: https://www.youtube.com/embed/Rs1qhnZ1jjA
+not answered: none
+in the page: 0 caches, 0 workers, manifest none, cookies none, session 0, stored 0
+## network cut: what is left
+cut while the page is open: 149 of 149 addresses still open, with their pictures
+its films: 2 frames, they do not load
+a reload while the network is cut: ERR_INTERNET_DISCONNECTED, no page
+a new tab within ten minutes, the network cut: it opens, 15 tiles, 0 faces
+  then a reload: ERR_INTERNET_DISCONNECTED
+a new tab after ten minutes, the network cut: ERR_INTERNET_DISCONNECTED, no page
+  then a reload: ERR_INTERNET_DISCONNECTED
+a person who was never here, the network cut: ERR_INTERNET_DISCONNECTED
+## network: an outside host that does not answer
+/react/: an empty page, 0 parts of the syllabus; error Cannot read properties of undefined (reading '__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED') error React is not defined
+/react-dom/: an empty page, 0 parts of the syllabus; error ReactDOM is not defined
+babel-standalone: an empty page, 0 parts of the syllabus; no error
+marked: the page draws, 0 parts of the syllabus; no error
+fonts.googleapis.com: the page draws, 207 parts of the syllabus; no error
+gstatic: the page draws, 207 parts of the syllabus; no error

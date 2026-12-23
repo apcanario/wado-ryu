@@ -14,6 +14,7 @@ The process is defined in `apcanario/personal-assistant-vault`, `system/pipeline
 - Work on a branch and open a pull request: the checks `gate` and `guard` run there. A merge to `main` deploys to GitHub Pages.
 - A new session runs `npm ci` first. `npm test` is the whole check; the Stop hook of the guard runs it.
 - `npm run gate` runs it only when a changed file can break it (`.agent/gate.toml`). `sh scripts/guard/verify.sh` is what the check `gate` runs on a pull request.
+- `npm run front` is the proof that the page looks and acts the same (`tests/front/`, about 10 minutes here; the gate shares it out). `--only '#/kata' --part first` for one place, `plant` for the planted faults. Plan of the refactor: `docs/plans/2026-12-23-refactor.md`.
 - `backlog/` is the queue, one file per item; `docs/BACKLOG.md` is made from it, never edited. `python3 .agent/board.py next --agent` names the item. `board.py add`, `claim`, `done <id>`, then `board.py view`.
 - The guard files (`scripts/guard/`, `.claude/`, `.agent/`, `.github/`) change with the label `guard-change` on the pull request. Change them in `apcanario/toolkit`, not here.
 
@@ -47,7 +48,8 @@ CLAUDE.md                                   # This file
 tokens.css                                  # Built from design/tokens.json by `npm run tokens`; never edit by hand
 design/                                     # tokens.json (the one source of CSS custom properties) and its report
 tools/tokens.mjs, tests/, package.json      # Token build and check, undefined-name check; `npm ci`, then `npm test`
-package-lock.json                           # The one development package of the tests (typescript)
+tests/front/, tools/archive_check.mjs       # The proof of the page (`npm run front`) with its record; is archive/ the same as on the branch archive-2026-12-23
+package-lock.json                           # The development packages of the tests
 README.md                                   # Repo homepage
 backlog/                                    # The queue, one file per item (docs/BACKLOG.md is made from it)
 scripts/guard/, .agent/, .github/           # The shared pipeline of apcanario/toolkit

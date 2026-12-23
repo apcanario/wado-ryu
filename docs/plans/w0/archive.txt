@@ -1,0 +1,131 @@
+The archive on 2026-12-23. Made by: node tools/archive_check.mjs HEAD --write
+The branch: archive-2026-12-23 at 9ac063aa00455bb9ec6a7986575e380b8f11e4e5. Compared by git hash with 9ac063aa00455bb9ec6a7986575e380b8f11e4e5.
+
+81 of 81 files (363.3 MB) of archive/ and sources/ are the same on both sides.
+Files that came after the branch: 0
+
+archive/html-versions/: 42 old copies of the page, 325.2 MB.
+  7 are byte for byte a version of index.html in the git history (77.6 MB): git holds them a second time.
+  35 were never index.html in this repo (247.6 MB): git has these bytes only as the file in archive/. A commit that takes them away leaves them
+  in the history of main and on the branch; a history that is written again, or a new repo, loses them.
+       998711  archive/html-versions/karate-handbook-v10.html
+      2081201  archive/html-versions/karate-handbook-v11.html
+      2976099  archive/html-versions/karate-handbook-v12.html
+      4243965  archive/html-versions/karate-handbook-v13.html
+      5007452  archive/html-versions/karate-handbook-v14.html
+      5007732  archive/html-versions/karate-handbook-v15.html
+      5643493  archive/html-versions/karate-handbook-v16.html
+      6040764  archive/html-versions/karate-handbook-v17.html
+      6422516  archive/html-versions/karate-handbook-v18.html
+      6811723  archive/html-versions/karate-handbook-v19.html
+      7964946  archive/html-versions/karate-handbook-v20.html
+      9106183  archive/html-versions/karate-handbook-v21.html
+      9461416  archive/html-versions/karate-handbook-v22.html
+      9489486  archive/html-versions/karate-handbook-v23.html
+      9491160  archive/html-versions/karate-handbook-v24.html
+      9502847  archive/html-versions/karate-handbook-v25.html
+      9520757  archive/html-versions/karate-handbook-v27.html
+      9524169  archive/html-versions/karate-handbook-v28.html
+      9571232  archive/html-versions/karate-handbook-v29.html
+      9572957  archive/html-versions/karate-handbook-v30.html
+     10609316  archive/html-versions/karate-handbook-v39.html
+     10659844  archive/html-versions/karate-handbook-v47.html
+     10836182  archive/html-versions/karate-handbook-v57.html
+     10836557  archive/html-versions/karate-handbook-v58.html
+     10833793  archive/html-versions/karate-handbook-v59.html
+     10833804  archive/html-versions/karate-handbook-v60.html
+     10874240  archive/html-versions/karate-handbook-v61.html
+     10893996  archive/html-versions/karate-handbook-v62.html
+     10894698  archive/html-versions/karate-handbook-v63.html
+     10897702  archive/html-versions/karate-handbook-v64.html
+       257005  archive/html-versions/karate-handbook-v7.html
+       107328  archive/html-versions/prototypes/coach-pedro-miguel-compendium.html
+       120464  archive/html-versions/prototypes/exercise-compendium.html
+       250944  archive/html-versions/prototypes/karate-handbook-2.html
+       257153  archive/html-versions/prototypes/karate-handbook-v5.html
+
+What happened to a file of the two folders in the history: nothing was changed, nothing was taken away.
+
+
+git hash (12)      bytes  in git since        path; for an old copy: the commit where index.html was these bytes
+a8fe38cad875       5236  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/case.md
+6f245df13510       9945  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/case.toml
+2742f5b5faa3        656  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/diagrams/edit-rule.json
+eb45e3c49184       2019  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/diagrams/ia.json
+921a0e520846        600  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/diagrams/loop.json
+7570f8ac4c4e        782  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/diagrams/scope-gate.json
+fb5921e0f734       1017  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/diagrams/system.json
+d8ad9edd0fa7      90269  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/shots/exams.jpg
+1c2bbfddc131      85071  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/shots/home.jpg
+9f834fc3e433     129497  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/shots/kata.jpg
+b8d5f5c3251e      75754  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/shots/sport-kumite.jpg
+f514b2664845      77132  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/shots/strength.jpg
+1432de5cf2b0      97593  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/shots/v47-home.jpg
+b4ff2b54f772      78902  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/shots/v60-home.jpg
+45a866521a5a      73972  9a2961a 2026-12-11  archive/2026-12-11-portfolio-before-t3e/shots/v7-home.jpg
+60c07427d7db       3433  9a2961a 2026-12-11  archive/2026-12-11-t3e-portfolio-rewrite.md
+efa375594915      84530  ef9a283 2026-12-22  archive/2026-12-22-blank-pages-after-category-dark.jpg
+9f6348b46366      89458  ef9a283 2026-12-22  archive/2026-12-22-blank-pages-after-category-light.jpg
+1518158ea397      91761  ef9a283 2026-12-22  archive/2026-12-22-blank-pages-after-search.jpg
+021c1700121a       7477  ef9a283 2026-12-22  archive/2026-12-22-blank-pages-before-category.jpg
+021c1700121a       7477  ef9a283 2026-12-22  archive/2026-12-22-blank-pages-before-search.jpg
+3262bf03c1bc       5309  ef9a283 2026-12-22  archive/2026-12-22-blank-pages-sweep.mjs
+7d5b49e358a5       5601  ef9a283 2026-12-22  archive/2026-12-22-blank-pages.md
+33720a5de57f        920  b3a7968 2026-12-22  archive/2026-12-22-lane-b6-d3.md
+963f5b956d91       3826  e93685f 2026-12-22  archive/2026-12-22-restructure-g4-states.mjs
+c42bbd6e8ef0       8183  e93685f 2026-12-22  archive/2026-12-22-restructure-g4.md
+250bfb8b35d5       2130  7691d52 2026-12-22  archive/2026-12-22-restructure-lane2.md
+57431bb61a84       1216  2be9853 2026-12-22  archive/2026-12-22-restructure-p12.md
+928e80fe8860      30502  25374ea 2026-05-24  archive/data/karate-ui-concept.jsx
+4b089370037f   11149098  de023ae 2026-06-12  archive/html-versions/index-v72-pre14R.html  =  e15b1ff3 2026-05-28
+90ae02eb5915     998711  25374ea 2026-05-24  archive/html-versions/karate-handbook-v10.html  =  only as this file
+189c044aae08    2081201  25374ea 2026-05-24  archive/html-versions/karate-handbook-v11.html  =  only as this file
+2a6a4b40d15f    2976099  25374ea 2026-05-24  archive/html-versions/karate-handbook-v12.html  =  only as this file
+d5d006eecc93    4243965  25374ea 2026-05-24  archive/html-versions/karate-handbook-v13.html  =  only as this file
+2e3790562496    5007452  25374ea 2026-05-24  archive/html-versions/karate-handbook-v14.html  =  only as this file
+63b199a261cd    5007732  25374ea 2026-05-24  archive/html-versions/karate-handbook-v15.html  =  only as this file
+6ea5a55455d0    5643493  25374ea 2026-05-24  archive/html-versions/karate-handbook-v16.html  =  only as this file
+ecf655a2baaf    6040764  25374ea 2026-05-24  archive/html-versions/karate-handbook-v17.html  =  only as this file
+417395481a7b    6422516  25374ea 2026-05-24  archive/html-versions/karate-handbook-v18.html  =  only as this file
+5a62fe0ccbe7    6811723  25374ea 2026-05-24  archive/html-versions/karate-handbook-v19.html  =  only as this file
+5e7f6c836d08    7964946  25374ea 2026-05-24  archive/html-versions/karate-handbook-v20.html  =  only as this file
+d94eaca72518    9106183  25374ea 2026-05-24  archive/html-versions/karate-handbook-v21.html  =  only as this file
+6a1f070df8e3    9461416  25374ea 2026-05-24  archive/html-versions/karate-handbook-v22.html  =  only as this file
+df12c9b7af91    9489486  25374ea 2026-05-24  archive/html-versions/karate-handbook-v23.html  =  only as this file
+9eb2b6ba6246    9491160  25374ea 2026-05-24  archive/html-versions/karate-handbook-v24.html  =  only as this file
+03c6d4f47e98    9502847  25374ea 2026-05-24  archive/html-versions/karate-handbook-v25.html  =  only as this file
+5cf5995d39c6    9520757  25374ea 2026-05-24  archive/html-versions/karate-handbook-v27.html  =  only as this file
+3b2db26e4c5d    9524169  25374ea 2026-05-24  archive/html-versions/karate-handbook-v28.html  =  only as this file
+c5ae1c078619    9571232  25374ea 2026-05-24  archive/html-versions/karate-handbook-v29.html  =  only as this file
+b37a83aff1a1    9572957  25374ea 2026-05-24  archive/html-versions/karate-handbook-v30.html  =  only as this file
+5a4c05662af7   10609316  25374ea 2026-05-24  archive/html-versions/karate-handbook-v39.html  =  only as this file
+8aeaa6a96b36   10659844  25374ea 2026-05-24  archive/html-versions/karate-handbook-v47.html  =  only as this file
+f1c8620d612e   10836182  25374ea 2026-05-24  archive/html-versions/karate-handbook-v57.html  =  only as this file
+66797924a499   10836557  25374ea 2026-05-24  archive/html-versions/karate-handbook-v58.html  =  only as this file
+0d0a9e285a58   10833793  25374ea 2026-05-24  archive/html-versions/karate-handbook-v59.html  =  only as this file
+6ef7499484e1   10833804  25374ea 2026-05-24  archive/html-versions/karate-handbook-v60.html  =  only as this file
+77b5f6ea6ec0   10874240  25374ea 2026-05-24  archive/html-versions/karate-handbook-v61.html  =  only as this file
+6753d82217d6   10893996  25374ea 2026-05-24  archive/html-versions/karate-handbook-v62.html  =  only as this file
+173b3a08bb1f   10894698  25374ea 2026-05-24  archive/html-versions/karate-handbook-v63.html  =  only as this file
+f3ee9894975c   10897702  25374ea 2026-05-24  archive/html-versions/karate-handbook-v64.html  =  only as this file
+4244e140214a   10927577  77c1180 2026-05-24  archive/html-versions/karate-handbook-v65.html  =  2bfe380d 2026-05-24
+dc32d41ec832   10927577  96120f7 2026-05-24  archive/html-versions/karate-handbook-v66.html  =  77c11800 2026-05-24
+f280878e4231     257005  25374ea 2026-05-24  archive/html-versions/karate-handbook-v7.html  =  only as this file
+af6e0c20284c   11148071  53e4914 2026-05-28  archive/html-versions/karate-handbook-v70.html  =  1f04ef3b 2026-05-27
+b3a620a49274   11148369  e15b1ff 2026-05-28  archive/html-versions/karate-handbook-v71.html  =  689b4600 2026-05-28
+8e7912431031   11154695  ef9a283 2026-12-22  archive/html-versions/karate-handbook-v73-tokens.html  =  e93685f4 2026-12-22
+f8d8fe349814   11156618  e93685f 2026-12-22  archive/html-versions/karate-handbook-v73.html  =  1b89a9ce 2026-06-12
+6e26317a0807     107328  25374ea 2026-05-24  archive/html-versions/prototypes/coach-pedro-miguel-compendium.html  =  only as this file
+7c126b21c590     120464  25374ea 2026-05-24  archive/html-versions/prototypes/exercise-compendium.html  =  only as this file
+cd92a73a8b0f     250944  25374ea 2026-05-24  archive/html-versions/prototypes/karate-handbook-2.html  =  only as this file
+4a6eda6c8824     257153  25374ea 2026-05-24  archive/html-versions/prototypes/karate-handbook-v5.html  =  only as this file
+cf92be47363e      11556  25374ea 2026-05-24  archive/misc/karate-ia-diagrams.jsx
+5e827eb8e226       7769  25374ea 2026-05-24  archive/misc/logo peito - pássaro.svg
+5d7e4f8a1854      11476  25374ea 2026-05-24  archive/misc/otsuka.jpg
+4cd4ba2829f1      46101  25374ea 2026-05-24  archive/misc/start-here.html
+cce4cea0c76f       8505  25374ea 2026-05-24  archive/misc/suzuki.jpg
+f4ce6415ac1a      30103  25374ea 2026-05-24  archive/misc/tracker.html
+8f42c410809d    7258536  25374ea 2026-05-24  sources/WIKFhandboek.PDF
+3ceb36e687e7   24921693  25374ea 2026-05-24  sources/WIKFhandboek__1_-english-translation.PDF
+921b4811f1a1    4703234  25374ea 2026-05-24  sources/WKF_2026_Kumite_Competition_Rules.pdf
+5e827eb8e226       7769  25374ea 2026-05-24  sources/logo_peito_-_pa_ssaro.svg
