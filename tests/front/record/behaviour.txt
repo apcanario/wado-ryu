@@ -236,6 +236,7 @@ the drawer again: open, 319.796875 wide at 0, field "  mão "
 "k": 0 results, the address stays #/search/m%C3%A3o; 
 "ki": 20 results, the address stays #/search/m%C3%A3o; Cones — Entrada Simples em Passo (e 2 Tempos + Gyaku) / Velocidade de Oi-zuki — Sem Carga / Explosão de Gyaku / Salto Lateral com Gyaku (v1 e v2) / Kumite — Circuito de Braço/Tsuki / Kizami + Gyaku na Escada / Kette Junzuki — Contraste Elástico (Sem Carga / Resistido / Assistido) / Kette Gyakuzuki — Contraste Elástico (Sem Carga / Resistido / Assistido) / Velocidade de Nagashizuki — Sem Carga / Co
 "KICK": 0 results, the address stays #/search/m%C3%A3o; 
+"TSUKI": 6 results, the address stays #/search/m%C3%A3o; Cones — Entrada Simples em Passo (e 2 Tempos + Gyaku) / Explosão de Gyaku / Salto Lateral com Gyaku (v1 e v2) / Kumite — Circuito de Braço/Tsuki / Kizami + Gyaku na Escada / Kette Gyakuzuki — Contraste Elástico (Sem Carga / Resistido / Assistido)
 "mae geri": 1 result, the address stays #/search/m%C3%A3o; Circuito de Pernas Geri
 "mão": 9 results, the address stays #/search/m%C3%A3o; Velocidade de Gyaku — Elástico (resistido e assistido) e com Peso / Kumite — Circuito de Braço/Tsuki / Trabalho Técnico de Mawashi Geri e Reforço com Cadeira / Kizami + Gyaku na Escada / Defesa de Zona — Estática / Regras do Karaté — Sistema de Pontuação do Kumite (WKF) / Velocidade de Nagashizuki — Sem Carga / Colete com Peso / Elástico / Chudan Ushirogeri — Progressão com Wall Drive / Tanto Dori
 "xyzzy": 0 results, the address stays #/search/m%C3%A3o; 
@@ -961,10 +962,7 @@ to #/kata:
   button.nav-tile fadeSlideUp 280ms after 40ms linear
   button.nav-tile fadeSlideUp 280ms after 60ms linear
   button.nav-tile fadeSlideUp 280ms after 80ms linear
-  div pulse-glow 3000ms for ever linear
   div.bgfx-topo topoDrift 18000ms for ever linear
-  div.hero::after hero-blob2 28000ms for ever linear
-  div.hero::before hero-blob1 22000ms for ever linear
   html.fonts-loaded::view-transition-group(root) -ua-view-transition-group-anim-root 250ms linear
   html.fonts-loaded::view-transition-new(root) vtIn 260ms linear
   html.fonts-loaded::view-transition-old(root) vtOut 180ms linear
@@ -1034,7 +1032,7 @@ in the page: 0 caches, 0 workers, manifest none, cookies none, session 0, stored
 cut while the page is open: 149 of 149 addresses still open, with their pictures
 its films: 2 frames, they do not load
 a reload while the network is cut: ERR_INTERNET_DISCONNECTED, no page
-a new tab within ten minutes, the network cut: it opens, 15 tiles, 0 faces
+a new tab within ten minutes, the network cut: it opens, 15 tiles, with its faces
   then a reload: ERR_INTERNET_DISCONNECTED
 a new tab after ten minutes, the network cut: ERR_INTERNET_DISCONNECTED, no page
   then a reload: ERR_INTERNET_DISCONNECTED

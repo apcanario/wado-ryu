@@ -39,7 +39,7 @@ const groups = (jobs, n) => { const by = new Map(); for (const j of jobs) { cons
 // A small page of another kind goes before each address: the page keeps the cards of one kind from one item to the next (what is open, what has come), so without it a look hangs on the address before.
 const between = hash => (/^#\/exam/.test(hash) ? '#/kata/nope' : '#/exam/nope');
 /** Each job in its state: { id: { look, text, pictures, broken, shot } } */
-async function see(b, url, jobs, full = false) {
+async function see(b, url, jobs, full = false, again = true) {
   const out = {}; let done = 0; const t = Date.now();
   await pool(groups(jobs, 12), WORKERS, async g => { if (++done % 10 === 0 && process.env.GITHUB_ACTIONS) console.log(`  group ${done} of ${groups(jobs, 12).length}, ${Math.round((Date.now() - t) / 1000)} s`); const a = await open(b, url, { screen: g[0].screen, saved: saved(g[0]), low: !!g[0].fresh, flat: true });
     try { if (!g[0].fresh) await a.load();
@@ -52,8 +52,11 @@ async function see(b, url, jobs, full = false) {
         const [w, h] = await a.soon(a.page.evaluate(async () => { const e = document.documentElement; for (const x of document.querySelectorAll('#root *')) if (getComputedStyle(x).position === 'sticky') Object.assign(x.style, { position: 'relative', top: 'auto' }); for (const z of ['1.01', '']) { e.style.zoom = z; await window.__t.frame(); } await window.__t.settle(); return [innerWidth, e.scrollHeight]; }), 'the bars'); // a bar that stands still while the page moves is a layer of its own, drawn on this or that half pixel: here at the top it is made a plain part, then one new layout
         const png = await a.page.screenshot({ fullPage: true, clip: { x: 0, y: 0, width: w, height: Math.min(3000, h) } }); if (j.screen !== 'd1440') await a.cdp.send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 1 }); Object.assign(out[id(j)], { png, shot: sha(pixels(png)) }); }
     } catch (e) { for (const j of g) out[id(j)] ??= { look: 'none', text: '', pictures: [], broken: [`it does not open: ${e.message.split('\n')[0].slice(0, 150)}`], rows: [], props: [] }; } finally { await a.close(); } });
+  // One time in some hundred pages the browser draws no more frames and a page gives no answer (seen on GitHub, 2026-12-23). Such an address is opened one more time, and that answer counts.
+  const mute = jobs.filter(j => MUTE.test(out[id(j)].broken.join())); if (mute.length && again) { console.log(`  no answer, opened again: ${mute.map(id)}`); Object.assign(out, await see(b, url, mute, full, false)); }
   return Object.fromEntries(jobs.map(j => [id(j), out[id(j)]]));
 }
+const MUTE = /no answer in 60 s/;
 const KNOWN = /\[BABEL\] Note/; // the one line that the page of 2026-12-23 writes in the console as an error: the compiler says that the script is large
 
 // The pixels of a PNG of the browser (8 bits, RGB or RGBA), without the alpha: the same picture can come as the one or the other.
@@ -75,7 +78,7 @@ const TOP = /^(Menu|Home|Switch language \/ Mudar idioma|Toggle light or dark th
 const PRESS = ['pt', 'en'].flatMap(lang => ADDRESSES.filter(a => a.kind !== 'unknown' || a.hash === '#/nope').map(a => ({ lang, ...a })));
 async function press(b, url, jobs) {
   const out = {}, list = jobs.flatMap(j => (j.hash === '#/sport-kumite/drills' ? [0, 1, 2, 3, 4, 5] : [0]).map(share => ({ ...j, share, of: j.hash === '#/sport-kumite/drills' ? 6 : 1 })));
-  await pool(list.sort((x, y) => y.of - x.of), WORKERS, async j => { const key = `${j.lang} ${j.hash}`, lines = [], a = await open(b, url, { saved: j.lang === 'pt' ? {} : { 'wrh-lang': j.lang }, low: true, flat: true });
+  await pool(list.sort((x, y) => y.of - x.of), WORKERS, async function turn(j, more = true) { const key = `${j.lang} ${j.hash}`, lines = [], a = await open(b, url, { saved: j.lang === 'pt' ? {} : { 'wrh-lang': j.lang }, low: true, flat: true });
     try { await a.load(j.hash); const seen = new Set(), all = (await a.call('controls')).filter(c => { const k = `${c.tag} ${c.label}`; if (seen.has(k) || c.nested || BACK.test(c.label) || (TOP.test(c.label) && !one.has(j.hash))) return false; seen.add(k); return true; });
       for (const c of all.filter((_, i) => i % j.of === j.share)) { const over = await a.call('meets', c.at), was = await a.stored(); await a.click(c.at); const now = await a.where(), st = await a.stored(); let x = '';
         if (await a.call('empty')) { lines.push(`${all.indexOf(c)}\t${c.label} -> THE PAGE IS EMPTY: ${a.said.splice(0).filter(l => !KNOWN.test(l)).at(-1)?.slice(0, 160)}`); await a.load(j.hash); continue; }
@@ -86,13 +89,14 @@ async function press(b, url, jobs) {
         await a.go(between(j.hash)); await a.go(j.hash); }
       const bad = a.said.filter(l => !KNOWN.test(l)); if (bad.length) lines.push(`999\t${[...new Set(bad)].join(' | ')}`);
     } catch (e) { lines.push(`999\tit does not open: ${e.message.split('\n')[0].slice(0, 150)}`); } finally { await a.close(); }
+    if (more && lines.some(l => MUTE.test(l))) { console.log(`  no answer, pressed again: ${key}`); return turn(j, false); }
     out[key] = [...(out[key] ?? []), ...lines]; });
   return jobs.map(j => { const k = `${j.lang} ${j.hash}`; return `## ${k}\n${out[k].sort((x, y) => parseInt(x) - parseInt(y)).map(l => l.slice(l.indexOf('\t') + 1)).join('\n')}`; }).join('\n') + '\n';
 }
 
 // ---- the cases: what a person does (cases.mjs) ----
 async function feel(b, url, names) { const list = Object.keys(CASES).filter(n => !names || names.some(o => n.startsWith(o)));
-  const got = await pool(list, WORKERS, async n => { try { return `## ${n}\n${(await CASES[n]({ b, url, ADDRESSES, KINDS, open: how => open(b, url, how) })).join('\n')}`; } catch (e) { return `## ${n}\nit stops: ${e.message.split('\n')[0].slice(0, 200)}`; } });
+  const got = await pool(list, WORKERS, async function turn(n, more = true) { try { return `## ${n}\n${(await CASES[n]({ b, url, ADDRESSES, KINDS, open: how => open(b, url, how) })).join('\n')}`; } catch (e) { if (more === true && MUTE.test(e.message)) return turn(n, false); return `## ${n}\nit stops: ${e.message.split('\n')[0].slice(0, 200)}`; } });
   return got.join('\n') + '\n'; }
 
 // ---- the words of a difference ----
