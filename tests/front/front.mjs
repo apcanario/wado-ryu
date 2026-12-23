@@ -148,7 +148,7 @@ const keep = (k, was, now) => { if (!shots) return; mkdirSync(shots, { recursive
 const NEAR = 2; // of 255: other rounding when a layer is put together in another order. Nobody sees it
 function far(a, b) { const p = pixels(a), q = pixels(b); if (p.length !== q.length) return 'all'; let n = 0; for (let i = 0; i < p.length; i += 3) if (Math.max(Math.abs(p[i] - q[i]), Math.abs(p[i + 1] - q[i + 1]), Math.abs(p[i + 2] - q[i + 2])) > NEAR) n++; return n; }
 
-if (parts.includes('live') || command === 'live') { process.exitCode = await live(ADDRESSES, KINDS, see, id, true); }
+if (parts.includes('live') || command === 'live') { process.exitCode = await live(ADDRESSES, KINDS, see, id, from === 'site'); }
 else { const b = await browser(); try {
   if (command === 'write') {
     if (!from || only) throw new Error('write <commit>: the whole record, from a commit of main (or --part press-pt,press-en or cases: that file alone)');

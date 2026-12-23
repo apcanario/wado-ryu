@@ -26,6 +26,9 @@ marketing/         1          495
 How GitHub Pages answers for the page: cache-control max-age=600, an etag, gzip. A folder (docs/) and an unknown file: 404.
 A file that has another size today than in this commit is marked with *: the guard and this row changed it after that deploy.
 
+The network cut, on the live site, in a browser that keeps its files (2026-12-23 22:31 UTC): a new tab at once opens; its reload: ERR_INTERNET_DISCONNECTED;
+a new tab after ten minutes: ERR_INTERNET_DISCONNECTED. The films: 60 of 60 answer.
+
 bytes on the site  path  (needed: the page asks for it)
      31991  .agent/board.py
       1021  .agent/check_skills_lock.py

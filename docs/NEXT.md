@@ -1,12 +1,12 @@
-The shared pipeline (restructure step P12): DONE_WITH_CONCERNS
+Step 0 of the refactor, the proof (row W0): DONE
 Ran in: C-cloud (model not named, by a rule of this run)
-Did: guard, gate, board and template of apcanario/toolkit 0.26.1; one pull request from restructure/P12.
-Evidence: docs/CHANGELOG.md, 22 Dec 2026; archive/2026-12-22-restructure-p12.md.
-Not verified: the check `guard` on GitHub (it reports after the ruleset script); the deploy run after the merge; the live site.
-Rulings: in archive/2026-12-22-restructure-p12.md.
-For Pedro: (1) read the pull request, set its label `guard-change`, merge it. (2) On the laptop, once, from a clone of apcanario/toolkit: `sh guard/ruleset.sh --apply wado-ryu`.
-NEXT: python3 .agent/board.py next --agent
-Where: C-cloud | Model: the cheapest that can edit index.html with a script
+Did: `tests/front/` with its record of 9ac063a, `tools/archive_check.mjs`, `docs/plans/w0/`, the plan for steps 1 to 4. The page did not change.
+Evidence: docs/CHANGELOG.md, 23 Dec 2026; the check `gate` of pull request 16; docs/plans/w0/.
+Not verified: a real phone; iOS Safari.
+Rulings: in the pull request.
+For Pedro: (1) read the pull request, set its label `guard-change` (`.agent/gate.toml` changed: the gate now runs the proof), merge it. (2) Five cards of Strength and Mobility empty the whole page today (board item 09): say if it is repaired before step 1. (3) Say yes or no, by name, to `archive/html-versions/` leaving `main` in step 1 (plan, part 3).
+NEXT: step 1 of docs/plans/2026-12-23-refactor.md
+Where: C-cloud | Model: one that can hold a build and a deploy in one session
 Paste:
-  Read AGENTS.md. Run `npm ci`, then `python3 .agent/board.py next --agent` and work that item.
+  Read AGENTS.md and docs/plans/2026-12-23-refactor.md. Run `npm ci`, then `npm run front`. Do step 1, one pull request.
 Notes:
