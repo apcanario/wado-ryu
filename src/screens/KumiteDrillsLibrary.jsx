@@ -87,7 +87,7 @@ export function KumiteDrillsLibrary({onMenu,onHome}){
             <span style={{fontSize:"var(--text-lg)",color:"var(--text-muted)",transform:isOpen?"rotate(180deg)":"none",transition:"transform .2s ease",flexShrink:0}}>⌄</span>
           </div>
           {dtags.length>0&&<div style={{display:"flex",flexWrap:"wrap",gap:"var(--sp-2)",marginTop:"0.45rem"}}>
-            {dtags.map(function(t,i){return <button key={i} onClick={function(e){e.stopPropagation();setTag(tag===t?null:t);}} style={{fontSize:"var(--text-xs)",fontFamily:"'DM Sans',sans-serif",padding:"4px 10px",minHeight:28,borderRadius:4,border:"none",background:tag===t?col:"rgba(255,255,255,0.03)",color:tag===t?"var(--bg)":"var(--text-muted)",cursor:"pointer",fontWeight:tag===t?700:500}}>{t}</button>;})}
+            {dtags.map(function(t,i){return <button key={i} aria-pressed={tag===t} onClick={function(e){e.stopPropagation();setTag(tag===t?null:t);}} style={{fontSize:"var(--text-xs)",fontFamily:"'DM Sans',sans-serif",padding:"4px 10px",minHeight:28,borderRadius:4,border:"none",background:tag===t?col:"rgba(255,255,255,0.03)",color:tag===t?"var(--bg)":"var(--text-muted)",cursor:"pointer",fontWeight:tag===t?700:500}}>{t}</button>;})}
           </div>}
           <div style={{display:"flex",flexWrap:"wrap",gap:"0.35rem",marginTop:"var(--sp-3)",alignItems:"center"}}>
             {d.scoring_value&&<span style={{fontFamily:mono,fontSize:"var(--text-xs)",fontWeight:700,color:"var(--accent-gold)",background:"rgba(233,196,106,0.08)",border:"none",borderRadius:4,padding:"2px 6px"}}>{d.scoring_value}</span>}
