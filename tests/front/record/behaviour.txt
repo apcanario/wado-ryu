@@ -234,67 +234,67 @@ old: #/wkf-rules
 unknown: no word Back
 ## sessions: the 30 drills under them
 pt: 30 more controls
-001 Kizami-tsuki — Entrada Deslizante Ofensivo 8–10 min ▼: 848 letters more, a7d81ed710021aae 3d4275f0f525e1a7, again: as before
-002 Gyaku-tsuki — Linha de Potência Ofensivo 10 min ▼: 735 letters more, 914fa32111bd905e e1fe9bdace9d51a1, again: as before
-003 Kizami → Gyaku — Soco Duplo Ofensivo 8 min ▼: 804 letters more, da23522d18191496 dc5881ed3012cacd, again: as before
-004 Gyaku-tsuki → Mawashi-geri Chudan Ofensivo 10 min ▼: 802 letters more, 67b791aaa82a9b7f 16a5b8ee8e3a4369, again: as before
-005 Kizami → Mawashi-geri Jodan da Perna da Frente Ofensivo 10 min ▼: 844 letters more, 14b4bf8262560790 46e6982a03f7d8bc, again: as before
-006 Finta Mae-geri → Mawashi-geri Jodan Ofensivo 10 min ▼: 821 letters more, c578403f2dffce23 94a38df322324665, again: as before
-007 Gyaku-tsuki em Avanço Longo Ofensivo 10 min ▼: 827 letters more, f9b82f058f15a6c3 09a2f89599eb5531, again: as before
-008 Troca de Passo Mae-geri → Kizami-tsuki Ofensivo 8 min ▼: 743 letters more, 1461dc2cc8e302a4 64a0e329d34c48f0, again: as before
-009 Deslize Gyaku → Saída Mawashi-geri Jodan Ofensivo 8 min ▼: 769 letters more, ff82448c7eb398d7 2a4984932f3914b6, again: as before
-010 Mawashi-geri de Recuo com Empurrão Transição 8 min ▼: 752 letters more, 20fd1d30bcb53c31 aab9976e38f9002f, again: as before
-011 Contra-ataque Nagashi-uke → Gyaku-tsuki Contra-ataque 12 min ▼: 911 letters more, 776999f89180eb3f 46b9f895d6f364e3, again: as before
-012 Interceção Tai-sabaki vs Mawashi Jodan Contra-ataque 10 min ▼: 860 letters more, 608d52ad4b6b5d8b a034254aa497f28d, again: as before
-013 Contra-ataque Mawashi-geri com Recuo Contra-ataque 10 min ▼: 889 letters more, e09137c85c794c84 dc0d2cf502bdfb7b, again: as before
-014 Bloqueio em Triângulo → Gyaku-tsuki Angulado Contra-ataque 10 min : 842 letters more, b590ea881cb1263c f999527498d76280, again: as before
-015 Contra-ataque Uraken-uchi com Esquiva Contra-ataque 10 min ▼: 891 letters more, 14c7c8112467d499 2a3881030cc4b255, again: as before
-016 Fluxo Contra-Contra (Kaeshi) Contra-ataque 12 min ▼: 751 letters more, 3835aec39b99d0cc e318450b89b98d54, again: as before
-017 Reação de Gyaku-tsuki à Luva Reativo 16 min ▼: 777 letters more, c010a4f25316a97a 2d1cac6aeab288d9, again: as before
-018 Exercício de Decisão Multi-Luva Reativo 10 min ▼: 772 letters more, 4f8ffeea0bfae9aa 6058ecc41ab7f453, again: as before
-019 Exercício de Reação à Queda da Bola Reativo 8 min ▼: 711 letters more, efa2a70a56636003 88d182ca580f4064, again: as before
-020 Exercício de Footwork em Espelho Defensivo 9 min ▼: 839 letters more, b5a0a21e88a9c636 a9aa619d36a75230, again: as before
-021 Técnica Chamada — Fogo Rápido Reativo 10 min ▼: 703 letters more, 783567fc1826fb5f 287ecd05a3902eeb, again: as before
-022 Precisão em Luva de Foco em Movimento Ofensivo 12 min ▼: 833 letters more, fd401815c72654d2 bf79ba69984b1c4e, again: as before
-023 Kabe Kumite (Combate à Parede) Defensivo 12 min ▼: 765 letters more, 0b02cc99cb7dc706 3aa43ad8198e8551, again: as before
-024 Exercício em U (Pressão de Corte de Ângulo) Posicional 8 min ▼: 783 letters more, 8ee95e97c7f273e8 fe0d3293084e57da, again: as before
-025 Exercício de Footwork em Pulsação Posicional 8 min ▼: 668 letters more, 58c2c3104a743180 247dbed2f96e89a9, again: as before
-026 Exercício do Cinto em Círculo Posicional 12 min ▼: 628 letters more, 534d1573000a6218 de8dc66725e6f46c, again: as before
-027 Happo Kumite (8 Direções) Reativo 15 min ▼: 760 letters more, 4e83a81e78a23cf7 394eeff0c290cc48, again: as before
-028 Exercício de Fuga do Canto Posicional 12 min ▼: 675 letters more, e33b2356a03b42de 0d74f7218f716659, again: as before
-029 Exercício em Linha de Jiyu Kumite Transição 15 min ▼: 696 letters more, 44a4d21aa74a8df4 374e6516998a36c9, again: as before
-030 Aquecimento Dinâmico com Banda Elástica Aquecimento 12 min ▼: 695 letters more, 4811aad31c7e9406 3ae2c59f43ea5103, again: as before
+001 Kizami-tsuki — Entrada Deslizante Ofensivo 8–10 min ▼: 848 letters more, a7d81ed710021aae 9389559656464222, again: as before
+002 Gyaku-tsuki — Linha de Potência Ofensivo 10 min ▼: 735 letters more, 914fa32111bd905e 542a9985b129a9ba, again: as before
+003 Kizami → Gyaku — Soco Duplo Ofensivo 8 min ▼: 804 letters more, da23522d18191496 db9d0ab828180bb7, again: as before
+004 Gyaku-tsuki → Mawashi-geri Chudan Ofensivo 10 min ▼: 802 letters more, 67b791aaa82a9b7f fd774446ba55bfc4, again: as before
+005 Kizami → Mawashi-geri Jodan da Perna da Frente Ofensivo 10 min ▼: 844 letters more, 14b4bf8262560790 14467f4ecb90f83d, again: as before
+006 Finta Mae-geri → Mawashi-geri Jodan Ofensivo 10 min ▼: 821 letters more, c578403f2dffce23 9f09de50fe87d18e, again: as before
+007 Gyaku-tsuki em Avanço Longo Ofensivo 10 min ▼: 827 letters more, f9b82f058f15a6c3 073179014adff5ae, again: as before
+008 Troca de Passo Mae-geri → Kizami-tsuki Ofensivo 8 min ▼: 743 letters more, 1461dc2cc8e302a4 98bc41d9f2acb6fd, again: as before
+009 Deslize Gyaku → Saída Mawashi-geri Jodan Ofensivo 8 min ▼: 769 letters more, ff82448c7eb398d7 01f2785538afd451, again: as before
+010 Mawashi-geri de Recuo com Empurrão Transição 8 min ▼: 752 letters more, 20fd1d30bcb53c31 fa2c98e02c9b61da, again: as before
+011 Contra-ataque Nagashi-uke → Gyaku-tsuki Contra-ataque 12 min ▼: 911 letters more, 776999f89180eb3f 547a026ebf0edc3e, again: as before
+012 Interceção Tai-sabaki vs Mawashi Jodan Contra-ataque 10 min ▼: 860 letters more, 608d52ad4b6b5d8b bda213b2ee6cd01b, again: as before
+013 Contra-ataque Mawashi-geri com Recuo Contra-ataque 10 min ▼: 889 letters more, e09137c85c794c84 b1ad8ac031a072d4, again: as before
+014 Bloqueio em Triângulo → Gyaku-tsuki Angulado Contra-ataque 10 min : 842 letters more, b590ea881cb1263c d823c24199b86cfe, again: as before
+015 Contra-ataque Uraken-uchi com Esquiva Contra-ataque 10 min ▼: 891 letters more, 14c7c8112467d499 13fb645a976a77f4, again: as before
+016 Fluxo Contra-Contra (Kaeshi) Contra-ataque 12 min ▼: 751 letters more, 3835aec39b99d0cc 06fb731b7acf9c20, again: as before
+017 Reação de Gyaku-tsuki à Luva Reativo 16 min ▼: 777 letters more, c010a4f25316a97a f53e98f240bf82a0, again: as before
+018 Exercício de Decisão Multi-Luva Reativo 10 min ▼: 772 letters more, 4f8ffeea0bfae9aa 7d1e368bcb37e45e, again: as before
+019 Exercício de Reação à Queda da Bola Reativo 8 min ▼: 711 letters more, efa2a70a56636003 8d9a35fba5fe000a, again: as before
+020 Exercício de Footwork em Espelho Defensivo 9 min ▼: 839 letters more, b5a0a21e88a9c636 dc8b0f188ecdce83, again: as before
+021 Técnica Chamada — Fogo Rápido Reativo 10 min ▼: 703 letters more, 783567fc1826fb5f 318a69a7a5312aa1, again: as before
+022 Precisão em Luva de Foco em Movimento Ofensivo 12 min ▼: 833 letters more, fd401815c72654d2 eb647d82434ab21a, again: as before
+023 Kabe Kumite (Combate à Parede) Defensivo 12 min ▼: 765 letters more, 0b02cc99cb7dc706 f9865d90dedf8e06, again: as before
+024 Exercício em U (Pressão de Corte de Ângulo) Posicional 8 min ▼: 783 letters more, 8ee95e97c7f273e8 2fe1ef6a3ed4fbba, again: as before
+025 Exercício de Footwork em Pulsação Posicional 8 min ▼: 668 letters more, 58c2c3104a743180 e98fef7198788efc, again: as before
+026 Exercício do Cinto em Círculo Posicional 12 min ▼: 628 letters more, 534d1573000a6218 4becf34a34930228, again: as before
+027 Happo Kumite (8 Direções) Reativo 15 min ▼: 760 letters more, 4e83a81e78a23cf7 49efc363ec3e89e4, again: as before
+028 Exercício de Fuga do Canto Posicional 12 min ▼: 675 letters more, e33b2356a03b42de 86d57f8356000d76, again: as before
+029 Exercício em Linha de Jiyu Kumite Transição 15 min ▼: 696 letters more, 44a4d21aa74a8df4 783ab271f7b8b288, again: as before
+030 Aquecimento Dinâmico com Banda Elástica Aquecimento 12 min ▼: 695 letters more, 4811aad31c7e9406 4b7ddbc21898ed8d, again: as before
 en: 30 more controls
-001 Kizami-tsuki Slide Entry Offensive 8–10 min ▼: 774 letters more, a2fe2cd9a26f762f c61149c1fcad9de1, again: as before
-002 Gyaku-tsuki Power Line Offensive 10 min ▼: 631 letters more, 30095c26ca14dabc 779590f7a54463e3, again: as before
-003 Kizami → Gyaku Double-Punch Offensive 8 min ▼: 707 letters more, 5d8f1cd2078cc04e 25ecac7ef3f969b5, again: as before
-004 Gyaku-tsuki → Chudan Mawashi-geri Offensive 10 min ▼: 678 letters more, 9b5cf1960a31eacc 8fabcbf4e4f86977, again: as before
-005 Kizami → Front-leg Jodan Mawashi-geri Offensive 10 min ▼: 684 letters more, 0a37167446aee09c 7b879efc0016d7d0, again: as before
-006 Feint Mae-geri → Jodan Mawashi-geri Offensive 10 min ▼: 728 letters more, c67daeda08807007 0451ed2e9b6dfd4c, again: as before
-007 Long Gyaku-tsuki Lunge Offensive 10 min ▼: 701 letters more, 6253b5a7b9a34d94 b94e3818849b4e2a, again: as before
-008 Switch-step Mae-geri → Kizami-tsuki Offensive 8 min ▼: 632 letters more, ca78d6facbe8248f 2df35e4f87ac9246, again: as before
-009 Slide Gyaku → Mawashi-geri Jodan Exit Offensive 8 min ▼: 664 letters more, 6de65eff4ed15542 9143d2efffdca42a, again: as before
-010 Push-off Retreat Mawashi-geri Transition 8 min ▼: 659 letters more, 15febf76836ab208 1244c7327aa7a35c, again: as before
-011 Nagashi-uke → Gyaku-tsuki Counter Counter 12 min ▼: 812 letters more, 634ed9f0de2e201b dbf670c60106102b, again: as before
-012 Tai-sabaki Interception vs Jodan Mawashi Counter 10 min ▼: 726 letters more, fd4ab2f26ad5bdc8 93c09437b371d130, again: as before
-013 Step-back Counter Mawashi-geri Counter 10 min ▼: 795 letters more, b646068836996203 b1e24e5ea183d6cb, again: as before
-014 Triangle Block → Angled Gyaku-tsuki Counter 10 min ▼: 719 letters more, 540cce4ecf288e71 21c0c201424edd63, again: as before
-015 Uraken-uchi Slip Counter Counter 10 min ▼: 763 letters more, c3f36ba8289892b7 ae9004b1fa43539b, again: as before
-016 Counter-Counter Flow (Kaeshi) Counter 12 min ▼: 666 letters more, 51622471148eb320 2c6fa04b7ece190d, again: as before
-017 Gyaku-tsuki Pad Reaction Reactive 16 min ▼: 668 letters more, ea5c396c8f23c24f 4e0832b2e1a29dde, again: as before
-018 Multi-Pad Decision Drill Reactive 10 min ▼: 701 letters more, b7fc32b2f43380ec e3b9ee1111993ec6, again: as before
-019 Ball-Drop Reaction Drill Reactive 8 min ▼: 635 letters more, cb567f7b12916259 3eccaf96ed80e962, again: as before
-020 Mirror Footwork Drill Defensive 9 min ▼: 747 letters more, 1b6de531368f7b4b a86a0bccf46c9cc7, again: as before
-021 Called-Technique Rapid Fire Reactive 10 min ▼: 606 letters more, 0910bc0c2e0a89f9 ecd264cd8bdd2974, again: as before
-022 Moving Focus-Mitt Accuracy Offensive 12 min ▼: 713 letters more, 675811e3047ac6b2 0aa467fedc707b55, again: as before
-023 Kabe Kumite (Wall Sparring) Defensive 12 min ▼: 663 letters more, 09100417aa8414e7 578a84544c12e41c, again: as before
-024 U-Drill (Angle-Cutting Pressure) Positional 8 min ▼: 717 letters more, cbffd0a58186d884 19975efea2a83511, again: as before
-025 Pulse Footwork Drill Positional 8 min ▼: 618 letters more, fdafb5fbffc9fa4c 3d0a1fae0fd14ea3, again: as before
-026 Circle Belt Drill Positional 12 min ▼: 542 letters more, fefc537a37051224 3d5d863c02ba9578, again: as before
-027 Happo Kumite (8-Direction) Reactive 15 min ▼: 699 letters more, a8e2944599a1e2be e2da562ec8a1da33, again: as before
-028 Corner Escape Drill Positional 12 min ▼: 605 letters more, c42921d68a622049 ce879895f3adde3e, again: as before
-029 Jiyu Kumite Line Drill Transition 15 min ▼: 628 letters more, f4071fca0c2d205c 4886f1ac742a9dd8, again: as before
-030 Resistance-Band Dynamic Warm-Up Warm-up 12 min ▼: 602 letters more, 5b5695c824fc5316 45935792234717f3, again: as before
+001 Kizami-tsuki Slide Entry Offensive 8–10 min ▼: 774 letters more, a2fe2cd9a26f762f f71e45f8303d7be5, again: as before
+002 Gyaku-tsuki Power Line Offensive 10 min ▼: 631 letters more, 30095c26ca14dabc c4b010c590c892ce, again: as before
+003 Kizami → Gyaku Double-Punch Offensive 8 min ▼: 707 letters more, 5d8f1cd2078cc04e 1da254bf07ff8457, again: as before
+004 Gyaku-tsuki → Chudan Mawashi-geri Offensive 10 min ▼: 678 letters more, 9b5cf1960a31eacc 9bbf9987919c65ba, again: as before
+005 Kizami → Front-leg Jodan Mawashi-geri Offensive 10 min ▼: 684 letters more, 0a37167446aee09c 2d4a351d41dfda20, again: as before
+006 Feint Mae-geri → Jodan Mawashi-geri Offensive 10 min ▼: 728 letters more, c67daeda08807007 5d0b20f199e3d6ef, again: as before
+007 Long Gyaku-tsuki Lunge Offensive 10 min ▼: 701 letters more, 6253b5a7b9a34d94 67b519729f86f70b, again: as before
+008 Switch-step Mae-geri → Kizami-tsuki Offensive 8 min ▼: 632 letters more, ca78d6facbe8248f 372f8dc41053bf80, again: as before
+009 Slide Gyaku → Mawashi-geri Jodan Exit Offensive 8 min ▼: 664 letters more, 6de65eff4ed15542 780df241084ee31f, again: as before
+010 Push-off Retreat Mawashi-geri Transition 8 min ▼: 659 letters more, 15febf76836ab208 61b3317731957015, again: as before
+011 Nagashi-uke → Gyaku-tsuki Counter Counter 12 min ▼: 812 letters more, 634ed9f0de2e201b f0f67de682a942e8, again: as before
+012 Tai-sabaki Interception vs Jodan Mawashi Counter 10 min ▼: 726 letters more, fd4ab2f26ad5bdc8 da5298b81d53440e, again: as before
+013 Step-back Counter Mawashi-geri Counter 10 min ▼: 795 letters more, b646068836996203 8af321e6a9595cce, again: as before
+014 Triangle Block → Angled Gyaku-tsuki Counter 10 min ▼: 719 letters more, 540cce4ecf288e71 44aaeb61b7968073, again: as before
+015 Uraken-uchi Slip Counter Counter 10 min ▼: 763 letters more, c3f36ba8289892b7 b49410c8574043c5, again: as before
+016 Counter-Counter Flow (Kaeshi) Counter 12 min ▼: 666 letters more, 51622471148eb320 b0a7be1b8ef3efe7, again: as before
+017 Gyaku-tsuki Pad Reaction Reactive 16 min ▼: 668 letters more, ea5c396c8f23c24f 71c561c685770e07, again: as before
+018 Multi-Pad Decision Drill Reactive 10 min ▼: 701 letters more, b7fc32b2f43380ec 238d10ed53c26e5e, again: as before
+019 Ball-Drop Reaction Drill Reactive 8 min ▼: 635 letters more, cb567f7b12916259 029f85f5968b92ff, again: as before
+020 Mirror Footwork Drill Defensive 9 min ▼: 747 letters more, 1b6de531368f7b4b dddf549e5a31ecc1, again: as before
+021 Called-Technique Rapid Fire Reactive 10 min ▼: 606 letters more, 0910bc0c2e0a89f9 503546aba1b662c1, again: as before
+022 Moving Focus-Mitt Accuracy Offensive 12 min ▼: 713 letters more, 675811e3047ac6b2 32f919cfb303522c, again: as before
+023 Kabe Kumite (Wall Sparring) Defensive 12 min ▼: 663 letters more, 09100417aa8414e7 8e3d9db7fed67af9, again: as before
+024 U-Drill (Angle-Cutting Pressure) Positional 8 min ▼: 717 letters more, cbffd0a58186d884 b0c1441b354a5e19, again: as before
+025 Pulse Footwork Drill Positional 8 min ▼: 618 letters more, fdafb5fbffc9fa4c 13c4743bd814bba1, again: as before
+026 Circle Belt Drill Positional 12 min ▼: 542 letters more, fefc537a37051224 ce3d7145f8a2623e, again: as before
+027 Happo Kumite (8-Direction) Reactive 15 min ▼: 699 letters more, a8e2944599a1e2be 729858d6aa0b15f4, again: as before
+028 Corner Escape Drill Positional 12 min ▼: 605 letters more, c42921d68a622049 e75115f3662660ec, again: as before
+029 Jiyu Kumite Line Drill Transition 15 min ▼: 628 letters more, f4071fca0c2d205c f44295a6a359a9f3, again: as before
+030 Resistance-Band Dynamic Warm-Up Warm-up 12 min ▼: 602 letters more, 5b5695c824fc5316 a9609553d5b55a7b, again: as before
 ## one kind, two addresses: what stays open
 as it comes: Shisei — Posicoes, 1066 letters
 the third card open: Shisei — Posicoes, 1205 letters
@@ -976,7 +976,7 @@ Double Kick: 1, the page fcc7c70b238f8fa6, 33bcbd54ebf4b91f
 a tap on the second: 88 cards, 1 open
 then the fourth: 88 cards, 1 open
 the fourth again: 88 cards, 0 open
-tag Kizami-Zuki: 3 cards, 0 open, looks like c5f6818b002235c4
+tag Kizami-Zuki: 3 cards, 0 open, looks like 1eb04a77a542bcc0
 the tag in Portuguese: 3 cards, 0 open
 the tag away: 88 cards, 0 open
 ## cards with a warning: each one opens and says it
@@ -1130,11 +1130,14 @@ at the start: assets/index.js
 at the start: assets/material-symbols-rounded.woff2
 at the start: assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2
 at the start: assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2
+later: assets/chinto_photo.jpg
+later: assets/ohyo-1.jpg
+later: assets/suzuki.jpg
 later: https://www.youtube.com/embed/KfdAQnWqHtk
 later: https://www.youtube.com/embed/Q435vgXtmi8
 later: https://www.youtube.com/embed/Rs1qhnZ1jjA
 not answered: none
-in the page: 1 caches, 1 workers, manifest none, cookies none, session 0, stored 0
+in the page: 2 caches, 1 workers, manifest none, cookies none, session 0, stored 0
 ## network cut: what is left
 cut while the page is open: 149 of 149 addresses say the same, with their pictures
 its films: 2 frames, they do not load
@@ -1155,14 +1158,15 @@ gstatic: the page draws, 207 parts of the syllabus; no error
 43 icons, drawn as a name: none
 one that is not in the face is drawn as its name
 ## offline: each address after a reload
-pt dark: a worker; all of its addresses open and look as with the network
-pt light: a worker; all of its addresses open and look as with the network
-en dark: a worker; all of its addresses open and look as with the network
-en light: a worker; all of its addresses open and look as with the network
+pt dark: a worker with 167 pictures; all of its addresses open and look as with the network
+pt light: a worker with 167 pictures; all of its addresses open and look as with the network
+en dark: a worker with 167 pictures; all of its addresses open and look as with the network
+en light: a worker with 167 pictures; all of its addresses open and look as with the network
 ## offline: what is asked for, and how often
 a worker
 11 files with the page
-the first visit: assets/i7dMIFZifjKcF5UAWdDRaPpZUFWaHg.woff2 200, assets/i7dMIFZifjKcF5UAWdDRaPpZUFqaHjyV.woff2 200, assets/i7dMIFZifjKcF5UAWdDRaPpZUFuaHjyV.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYE58RWq7.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYE98RWq7.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYEF8RQ.woff2 200, assets/index.js 200, assets/material-symbols-rounded.woff2 200, assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2 200, assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2 200, index.html 200 2 times
+167 pictures
+the first visit: a picture 200 167 times, assets/i7dMIFZifjKcF5UAWdDRaPpZUFWaHg.woff2 200, assets/i7dMIFZifjKcF5UAWdDRaPpZUFqaHjyV.woff2 200, assets/i7dMIFZifjKcF5UAWdDRaPpZUFuaHjyV.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYE58RWq7.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYE98RWq7.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYEF8RQ.woff2 200, assets/index.js 200, assets/material-symbols-rounded.woff2 200, assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2 200, assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2 200, index.html 200 2 times
 the second visit: index.html 304
 the third: index.html 304
 a second version: assets/index.js 200, index.html 200 2 times
@@ -1188,39 +1192,6 @@ the new worker with the old page file, its script is gone from the site: version
   then a cut: version 1, page file 1
 the network is good again: version 2, page file 2
   then a cut: version 2, page file 2
-## offline: the first visit is cut in the middle
-the script does not come: an empty page, tries again for ever: no
-  the network cut: an empty page
-the next visit: version 1, page file 1, a worker
-  the network cut: version 1, page file 1
-one face does not come: version 1, page file 1, a worker, 10 files with the page
-  the network cut: version 1, page file 1
-  the next visit: 11 files with the page
-## offline: a phone with a full store
-full at the first visit: version 1, page file 1, no worker comes, errors none
-  the network cut: version 1, page file 1
-  room again: a worker
-no room for the second version: version 2, page file 2, errors none
-  the stores: 11 files with the page
-  the network cut: version 1, page file 1
-## offline: a browser with no worker
-has none: version 1, page file 1, errors none
-  a second version, a reload: version 2, page file 2
-says no: version 1, page file 1, errors none
-  a second version, a reload: version 2, page file 2
-stops at the question: version 1, page file 1, errors none
-  a second version, a reload: version 2, page file 2
-## offline: the way back
-with the worker: a worker, the new site
-a revert alone: the old site, 1 workers
-  then a cut: the new site
-the way back: the old site
-  the store of another site stays: true
-  what is left: 0 workers, stores none
-the other tab: the old site
-a second visit: the old site, 0 workers, stores none
-  the network cut, a reload: ERR_INTERNET_DISCONNECTED
-the new site again: version 2, page file 2, a worker
 ## offline: a bad network, with a whole version in the store
 the new page comes, its script is cut, visit 1: version 1, page file 1, soon
 the new page comes, its script is cut, visit 2: version 1, page file 1, soon
@@ -1256,12 +1227,82 @@ the site says 503, visit 2: version 1, page file 1, soon
 the first visit: a worker, 10 files with the page
   the network cut: version 1, page file 1
 the way back while it hangs: the worker is gone
+## offline: the way back, while a script stands still
+the second version, half of its script: version 1, page file 1
+the way back: the worker is gone, stores none
 ## offline: a version that was taken back
 the first, the second, the first again, a third with no script, a cut: version 1, page file 1
   the stores: 11 files with the page + 9 files without the page
 ## offline: another site takes all stores away
 the next visit: version 1, page file 1
   the network cut: version 1, page file 1, 11 files with the page
-## offline: the way back, while a script stands still
-the second version, half of its script: version 1, page file 1
-the way back: the worker is gone, stores none
+## offline: the first visit is cut in the middle
+the script does not come: an empty page, tries again for ever: no
+  the network cut: an empty page
+the next visit: version 1, page file 1, a worker
+  the network cut: version 1, page file 1
+one face does not come: version 1, page file 1, a worker, 10 files with the page
+  the network cut: version 1, page file 1
+  the next visit: 11 files with the page
+## offline: a phone with a full store
+full at the first visit: version 1, page file 1, no worker comes, errors none
+  the network cut: version 1, page file 1
+  room again: a worker
+room for the page and some pictures: version 1, page file 1, a worker, some pictures, errors none
+  the next visit asks for a few again
+  a second version, a cut: version 2, page file 2
+no room for the second version: version 2, page file 2, errors none
+  the stores: 11 files with the page
+  the network cut: version 1, page file 1
+## offline: a browser with no worker
+has none: version 1, page file 1, errors none
+  a second version, a reload: version 2, page file 2
+says no: version 1, page file 1, errors none
+  a second version, a reload: version 2, page file 2
+stops at the question: version 1, page file 1, errors none
+  a second version, a reload: version 2, page file 2
+## offline: the pictures come after the page
+no picture ever comes: version 1, page file 1, a worker soon, 0 pictures
+  the network cut: version 1, page file 1, its picture is not there
+the next visit: 167 pictures
+  the network cut: version 1, page file 1, its picture is there
+## offline: a picture that fails does not stop the others
+five fail, each in its way: 162 pictures
+  the next visit: 167 pictures, asked for 5
+the site says 429: version 1, page file 1, 0 pictures, asked a few times
+  the next visit: 167 pictures
+the page of a hotel in place of each picture: version 1, page file 1, 0 pictures, asked a few times
+  the next visit: 167 pictures
+## offline: a picture that a person waits for
+no picture comes: is not there
+  the network is back, no reload: is there, 167 pictures
+one picture breaks off: is not there; some seconds later: is there
+the question of the worker stands still, 166 pictures: the picture for the person is there, then 167 pictures
+while a picture comes for the person, the worker gets no other; it is there; then 167 pictures
+## offline: the pictures and the next versions
+the version of step 2, its pictures in the script: 11 files with the page, 0 pictures
+one visit with the files: 167 pictures, asked for 167
+a second version, the same pictures: 167 pictures, asked for 0
+a third version, one picture is another one: 168 pictures, asked for assets/chinto_photo.jpg
+  a tab with the second version: its picture is there
+a fourth version: 167 pictures, asked for 0
+  the network cut: version 2, page file 2, its picture is there
+back to step 2, a cut: version 1, page file 1, its picture is there, 11 files with the page + 11 files with the page, 0 pictures
+## offline: a new version while pictures hang
+the second version comes, a cut: version 2, page file 2
+the way back: the worker is gone, stores none, 0 pictures
+## pictures: the place
+p390: 167 pictures on 87 addresses; nothing moves when they come: on all
+d1440: 167 pictures on 87 addresses; nothing moves when they come: on all
+167 different pictures
+## offline: the way back
+with the worker: a worker, the new site
+a revert alone: the old site, 1 workers
+  then a cut: the new site
+the way back: the old site
+  the store of another site stays: true
+  what is left: 0 workers, stores none
+the other tab: the old site
+a second visit: the old site, 0 workers, stores none
+  the network cut, a reload: ERR_INTERNET_DISCONNECTED
+the new site again: version 2, page file 2, a worker

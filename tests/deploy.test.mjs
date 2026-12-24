@@ -5,6 +5,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
+import ts from "typescript";
 
 const read = (file, how = "utf8") => readFileSync(new URL(`../${file}`, import.meta.url), how);
 const dist = readdirSync(new URL("../dist/", import.meta.url), { recursive: true, withFileTypes: true }).filter((f) => f.isFile()).map((f) => `${f.parentPath}/${f.name}`.split("/dist/").at(-1).replace(/^\/+/, "")).sort();
@@ -21,7 +22,9 @@ test("the workflow builds the site, then uploads dist/ and nothing else", () => 
 
 test("dist/ holds the files of the app and no other", () => {
   const faces = readdirSync(new URL("../src/fonts/", import.meta.url)).filter((f) => f.endsWith(".woff2")).map((f) => `assets/${f}`);
-  assert.deepEqual(dist.map(plain).sort(), [...faces, "assets/index.js", "index.html", "sw.js", "tokens.css"].sort());
+  const pictures = readdirSync(new URL("../src/pictures/", import.meta.url), { recursive: true }).filter((f) => f.endsWith(".jpg")).map((f) => `assets/${f.split("/").pop()}`);
+  assert.ok(pictures.length >= 167, "no pictures found: the search is broken");
+  assert.deepEqual(dist.map(plain).sort(), [...faces, ...pictures, "assets/index.js", "index.html", "sw.js", "tokens.css"].sort());
 });
 
 test("tokens.css stays at its address for a page of v75 in a cache", () => assert.equal(read("dist/tokens.css"), read("src/tokens.css")));
@@ -38,6 +41,13 @@ test("the page and its script name no outside host but YouTube", () => {
   const known = /^https?:\/\/(www\.w3\.org\/|reactjs\.org\/docs\/error-decoder|github\.com\/markedjs\/marked|www\.youtube\.com\/embed\/|$)/;
   const hosts = dist.filter((f) => /\.(html|js|css)$/.test(f)).flatMap((f) => read(`dist/${f}`).match(/https?:\/\/[\w./-]*/g) ?? []);
   assert.deepEqual(hosts.filter((h) => !known.test(h)), []);
+});
+
+// The build does not make the worker older, and a phone that cannot read a new worker keeps the one before, with its old site, for every visit with no network.
+test("the two workers hold no word that is newer than ES2019", () => {
+  const older = (text) => ts.transpileModule(text, { compilerOptions: { target: ts.ScriptTarget.ES2019 } }).outputText, same = (text) => ts.transpileModule(text, { compilerOptions: { target: ts.ScriptTarget.ESNext } }).outputText;
+  for (const f of ["dist/sw.js", "tools/way-back.js"]) assert.equal(older(read(f)), same(read(f)), f);
+  assert.notEqual(older("a ??= b"), same("a ??= b"), "the search is broken");
 });
 
 test("the worker has each file of the site in its list, with the bytes that are there", () => {

@@ -7,7 +7,7 @@ import { gunzipSync } from 'node:zlib';
 import { HERE, ROOT, site } from './app.mjs';
 
 const OUT = join(ROOT, 'docs/plans/w0'), read = f => readFileSync(f, 'utf8'), sha = b => createHash('sha256').update(b).digest('hex').slice(0, 16);
-const page = site(`git:${JSON.parse(read(join(HERE, 'record/looks.json'))).app}`).get('index.html').toString().split('\n'), slim = page.map(l => l.replace(/;base64,[A-Za-z0-9+/=]+/g, ';base64,'));
+const page = site('git:b32e9daa15fc7f50eef5cf409e988b41c640c1df').get('index.html').toString().split('\n'), slim = page.map(l => l.replace(/;base64,[A-Za-z0-9+/=]+/g, ';base64,'));
 const line = re => { const i = slim.findIndex(l => re.test(l)); return i < 0 ? '-' : i + 1; };
 const list = read(join(HERE, 'addresses.txt')).split('\n').filter(l => l && !/^# /.test(l)).map(l => l.split('\t'));
 const shown = new Map(read(join(HERE, 'record/pictures.txt')).split('\n').filter(l => l && l[0] !== '#').map(l => { const [k, v] = l.split('\t'); return [k.split(' ')[0], { size: k.split(' ')[2], on: v.split(' ') }]; }));

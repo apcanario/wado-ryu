@@ -59,7 +59,7 @@ The handbook was developed iteratively in numbered versions (v7 → v75 today), 
 - **React 18.2.0** and **marked 12.0.1** from npm, in the one script of the page. Until 24 December 2026 they came from cdnjs, and Babel compiled the page on each visit, on the phone.
 - **Faces** are files of the site: DM Sans and Space Mono (SIL Open Font License 1.1), and Material Symbols Rounded (Apache License 2.0) with only the icons of `src/fonts/icons.txt`. A new icon: put its name in that list, get the face again from Google Fonts with `icon_names=` and the list, put it in `src/fonts/` and `tests/front/outside/`. `npm test` fails while the list and `src/` differ.
 - **Works with no network** after the first visit: a service worker (`tools/sw.js`) keeps the page and its files. It asks the network first for the page, so a new version comes at the next visit. The films need the network. To take the worker away: [`docs/plans/w2/way-back.md`](docs/plans/w2/way-back.md).
-- **All images base64-embedded** as JPEGs inside JS data structures (`KATA_IMAGES`, `KUMITE_FORMS`, `WEAPONS_DATA`, etc.) — all of them are there when the page has loaded.
+- **167 pictures as files** in `src/pictures/<group>/<key>.jpg`; `src/pictures.js` gives each one its address and its size, so nothing moves when it comes. The page shows a picture when a person gets near it. After the page is open, the worker gets all the others in the background, four at a time, for a visit with no network.
 - **Hash-based router** with browser back-button support, swipe-from-edge back gesture, and `popstate` plumbing so every navigation path is reversible.
 - **Bilingual at runtime** — a single `LANG` flag toggles between English and Portuguese; every component reads `EX_PT`, `LABELS_PT`, `_PT`-suffixed data when active.
 - **Brutalist dark design** — rounded cards, animated contour-line background, AWIKP bird logo, DM Sans + Space Mono. Mobile-first, 44px minimum touch targets.
@@ -67,7 +67,7 @@ The handbook was developed iteratively in numbered versions (v7 → v75 today), 
 
 ### How edits actually work
 
-Because `src/data.js` is 10 MB and full of base64 blobs, editors never read it in full. Every change is a targeted, scripted string search/replace against named anchors (e.g. find `const KUMITE_FORMS = ` → splice in new entry → bump version footer). The workflow rules are written down in [`docs/WAY_OF_WORKING.md`](docs/WAY_OF_WORKING.md) and [`CLAUDE.md`](CLAUDE.md).
+`src/data.js` is 0.9 MB of text, with lines of up to 250 kB, so editors never read it in full. Every change is a targeted, scripted string search/replace against named anchors (e.g. find `const KUMITE_FORMS = ` → splice in new entry → bump version footer). The workflow rules are written down in [`docs/WAY_OF_WORKING.md`](docs/WAY_OF_WORKING.md) and [`CLAUDE.md`](CLAUDE.md).
 
 ---
 
@@ -78,7 +78,9 @@ Because `src/data.js` is 10 MB and full of base64 blobs, editors never read it i
 ├── index.html                 The page: its head, all the CSS, the bar on top
 ├── src/
 │   ├── app.jsx                The screens
-│   ├── data.js                The content, with the pictures as text (10 MB: never read it in full)
+│   ├── data.js                The content (0.9 MB: never read it in full)
+│   ├── pictures.js            The address and the size of each picture
+│   ├── pictures/              The 167 pictures, one folder for each group
 │   ├── tokens.css             The design values, built from design/tokens.json
 │   └── fonts/                 The faces, their style sheets, the list of the icons
 ├── tools/sw.js                The worker that keeps the page for a visit with no network (way-back.js takes it away)
@@ -150,7 +152,7 @@ Stalwarts of what Wado-Ryū is, was, and will continue to be — as a martial ar
 **Training partners** — *Rodrigo Pereira · Vasco Teixeira · Guilherme Gonçalves · Leonor Gonçalves.*
 Karatekas who every day try to improve themselves and their passion for the art. Their passion deeply influenced this project.
 
-**Sport kumite & strength** — *Pedro Gomes*, Performance Coach and founder of **NKS (Núcleo Karate Sangalhos)**, 3rd Dan AWIKP, Grau 1 Treinador de Desporto, Coordinator of the Sunlive Karate Academy, author of *O Treinador de Competição — Desafios e Leis* (FNKP). The sport-kumite drills, session design, and strength & conditioning content are his.
+**Sport kumite & strength** — *Pedro Gomes*, Performance Coach and founder of **NKS (Núcleo Karate Sangalhos)**, 3rd Dan AWIKP, Grau 1 Treinador de Desporto, Coordinator of the Sunlive Karate Academy, author of *O Treinador de Competição — Desafios e Leis* (FNKP). The session design and the strength & conditioning content are his. The sport-kumite drills are a collection that Pedro Canário gathered from multiple coaches, Pedro Gomes and himself included.
 
 **Content sources**
 

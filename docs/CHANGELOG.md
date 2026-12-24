@@ -2,6 +2,26 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 24 Dec 2026 · The pictures are files (step 3 of the refactor, row W3)
+
+Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run; one fresh reader tried to break the first visit, the update and the visit with no network.
+
+- Done: a script took the 167 pictures out of `src/data.js` and `src/app.jsx` into `src/pictures/<group>/<key>.jpg`, by the list of step 0 (`docs/plans/w0/pictures.txt`): the same bytes. `tests/pictures.test.mjs` holds that, and the size of each one.
+- Done: `src/pictures.js` gives each picture its address, width and height; the page keeps the place free, so nothing moves when it comes. Each picture has a `key`: without it the page showed the picture of the last kata until the next one came.
+- Done: the worker takes the pictures after it is at work, four at a time, with a low priority. They have one store for all versions. One that fails does not stop the others; a full phone, an answer 429, a hotel page and twelve failures in a row do, until the next visit. A new version may take their room, and the pictures of the version before stay for a tab that is still open.
+- Done: README says that the sport-kumite drills are a collection from multiple coaches (Pedro's words, 24 December 2026). The credit of the named coach stays.
+- Found by the proof, and repaired: with a picture in its place at once, cards below it came with a motion that they never had (39 looks on a phone, 56 on wide screens). A new picture counts as nothing there when the page decides that.
+- Found by the fresh reader, and repaired, each with a case or a test: a word in the worker that is newer than ES2019 (an older phone would keep the worker of step 2, and its old site, for ever); a picture that broke off stayed broken after the network was back, and the worker did not go on; the worker took the line from the picture that a person waits for (9.9 s in place of 2.1 s on a slow line); a stalled question of the worker held the same picture of the page for 20 seconds; an open tab lost the pictures that a new version does not have; one picture with wrong bytes stopped the others.
+- Found by the proof, explained and repaired: a visit that never gets its page. It is the hang that step 2 could not explain, and step 2 has it live. Chromium can leave a new worker waiting although the one before is done; the next visit then goes to the old worker, and Chromium ends that one in the middle of its answer. Now the new worker says `skipWaiting` again some times, and the old one leaves each request to the browser while a new one waits. Measured on a busy machine: a fast second load after an update hung 6 times in 138 before, 0 times in 180 after; a new worker stayed in the waiting state 7 times in about 280 changes before, 0 times in 660 after. The first update, from the worker of step 2, has the first half of the repair alone.
+- Done, on the word of Pedro that the conductor gave: four pairs of colours under 4.5:1 are repaired, in a commit of their own. The text of the chip of a tag is `--bg` (5.08 dark, 5.54 light; it was 3.31 and 2.88), light orange is `#9f5b1b` (4.51; 4.20), dark purple is `#9b5ee5` (4.53; 4.49). `tests/contrast.test.mjs` holds all pairs, and finds a pair that a style names and the list does not.
+- The record of the looks is made again, for these colours alone. Before that the whole proof was `EQUAL` with the old record. Then each look was compared value by value: 134 of 960 changed, and in them only the two colours, from their old value to the new one.
+- Found, not repaired: as the browser draws the page, texts in the literal colours of the belts and drills, and some on a tint, are under 4.5:1, most of them in light (board item 11). No pair of the list names them.
+- The proof: `width`, `height` and the form that the browser takes from them are left out of the look, on an `<img>` alone; the record of the looks did not change. New cases: `pictures: the place`, and five about the pictures and the network. New lines, by plan, in the cases of the network. Seven planted faults of the pictures are written new, eighteen more came.
+- Decided: the version stays v75, because no text of the site changes, and two shades and one chip are no new version. The credits page of the site still says that the drills are of one coach: a text of the site is a row of its own.
+- Rejected: a store for the pictures of each version (each update would copy 7.4 MB); the pictures in the install of the worker (a person who closes the page in the first minute would have no page with no network); an address made with `import.meta` (an older phone gets an empty page).
+- Measured (gzip): what the first visit needs is 0.63 MB, 7.7 MB before. The pictures, 7.4 MB, come after it. The script is 1.4 MB, 11.2 MB before; on the wire 0.41 MB, 7.5 MB before.
+- Not changed: `archive/`, `sources/`, `images/`, `data/`, the branch `archive-2026-12-23`, `portfolio/case.toml` and `case.md`.
+
 ## 24 Dec 2026 · The approved texts of the case study (row WADO-CASE)
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
