@@ -141,7 +141,7 @@ async function check(b, from, plant, { list = parts, pick = {}, quiet = false } 
         console.log(`${p}: ${jobs.length} looks, ${Object.values(got).reduce((m, g) => m + g.pictures.length, 0)} pictures shown, ${n.size} different ones, none broken; ${secs()} s`); } }
     const compare = async (name, now, run) => { const was = blocks(name), is = blocks(now); for (const x of Object.keys(is).filter(x => !(x in was))) say(`${x}: not in the record\n${show(0, is[x].split('\n').slice(1), 40)}`);
       const k = Object.keys(is).filter(k => k in was && was[k] !== is[k]); if (!k.length) return;
-      const own = /^(offline|network|faces|pictures)/; // these lines are of the built site: the page of the record has no worker and cannot say them again
+      const own = /^(offline|network|faces|pictures|one kind|search: a second)/; // nothing of a machine is in these lines, only words and numbers of the page: what differs is a fault, also when the page of the record has the same one
       for (const x of k.filter(x => own.test(x))) say(`${x}\n${show(0, lines(was[x], is[x]))}`);
       const rest = k.filter(x => !own.test(x)); if (!rest.length) return;
       const again = blocks(await run(await before(), rest)); for (const x of rest) if (again[x] === is[x]) other++; else say(`${x}\n${show(0, lines(again[x], is[x]))}`); };
