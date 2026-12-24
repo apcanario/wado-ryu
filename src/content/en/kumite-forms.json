@@ -1,0 +1,252 @@
+{
+  "sanbon": {
+    "name": "Sanbon Kumite",
+    "desc": "Three-step sparring — attacker delivers three consecutive attacks, defender blocks all three and counters.",
+    "items": [
+      {
+        "id": "chudan-uchi-uke",
+        "name": "Chudan Uchi Uke",
+        "desc": "Inside-outward block against three chudan junzuki attacks",
+        "attacker": "From yoi, steps back into hidari kamae and delivers three chudan junzuki (lunge punches).",
+        "defender": "Zenkutsu dachi, uchi uke (inside block) three times; on the third block drives in with right empi chudan (elbow strike), finishing in shiko dachi."
+      },
+      {
+        "id": "chudan-soto-uke",
+        "name": "Chudan Soto Uke",
+        "desc": "Outside-inward block against three chudan junzuki attacks",
+        "attacker": "From yoi, steps back into hidari kamae and delivers three chudan junzuki.",
+        "defender": "Zenkutsu dachi, soto uke (outside block) three times; on the third, grasps the attacker's right wrist and pulls, slides the back foot up and maegeri with the front foot, then pushes the arm aside and left gyakuzuki chudan."
+      },
+      {
+        "id": "maegeri-uke-1",
+        "name": "Maegeri Uke Ipponme",
+        "desc": "Front kick block, form 1",
+        "attacker": "Steps back into hidari hanme kamae and delivers three maegeri chudan (front kicks).",
+        "defender": "Hanme kamae, parrying uchi uke twice; on the third, turns clockwise and uchi harai uke (sweeps the kick aside with the open left hand), then turns back in with right gyakuzuki chudan."
+      },
+      {
+        "id": "maegeri-uke-2",
+        "name": "Maegeri Uke Nihonme",
+        "desc": "Front kick block, form 2",
+        "attacker": "Steps back into hidari hanme kamae and delivers three maegeri chudan.",
+        "defender": "Hanme kamae, uchi uke twice; on the third, steps back first, then turns clockwise uchi harai uke (open left hand) and turns back in with right gyakuzuki chudan."
+      },
+      {
+        "id": "maegeri-uke-3",
+        "name": "Maegeri Uke Sanbonme",
+        "desc": "Front kick block, form 3",
+        "attacker": "From hidari hanme kamae, delivers two maegeri chudan then a surikomi maegeri (sliding front kick).",
+        "defender": "Hanme kamae, uchi uke twice; on the third, steps back and turns left uchi harai uke (open right hand), then turns back in with left gyakuzuki chudan."
+      },
+      {
+        "id": "maegeri-uke-4",
+        "name": "Maegeri Uke Yonhonme",
+        "desc": "Front kick block, form 4",
+        "attacker": "From hidari hanme kamae, delivers two maegeri chudan then a stepping maegeri chudan.",
+        "defender": "Hanme kamae, uchi uke twice; on the third, comes in on deai timing, blocking the maegeri with the left arm while simultaneously delivering right gyakuzuki chudan."
+      },
+      {
+        "id": "maegeri-uke-5",
+        "name": "Maegeri Uke Gohonme",
+        "desc": "Front kick block, form 5",
+        "attacker": "Steps back into migi hanme kamae and delivers three maegeri chudan.",
+        "defender": "Hanme kamae, uchi uke twice; on the third, slip-steps diagonally back-left, turns the hip left and parries the kick with the right open palm (fingers down) while drawing the left fist to the side, then turns the hip back with left gyakuzuki chudan."
+      },
+      {
+        "id": "maegeri-uke-6",
+        "name": "Maegeri Uke Ropponme",
+        "desc": "Front kick block, form 6",
+        "attacker": "From hidari hanme kamae, delivers two maegeri chudan then a surikomi maegeri chudan.",
+        "defender": "Hanme kamae, uchi uke twice; on the third, slip-steps diagonally back-right, turns the hip clockwise and parries the kick with the left open palm (fingers down) while drawing the right fist to the side, then turns the hip back with right gyakuzuki chudan."
+      },
+      {
+        "id": "jodan-uke-1",
+        "name": "Jōdan Uke Ipponme",
+        "desc": "Upper-level block, form 1",
+        "attacker": "Steps back into hidari kamae and delivers three junzuki jodan.",
+        "defender": "Zenkutsu dachi, jodan uke twice; on the third, steps straight back then turns left with a rear-hand block, right fist ura-tsuki under the chin in a small shiko dachi with the upper body leaning back, then left empi chudan to the ribs."
+      },
+      {
+        "id": "jodan-uke-2",
+        "name": "Jōdan Uke Nihonme",
+        "desc": "Upper-level block, form 2",
+        "attacker": "Steps back into hidari kamae and delivers three junzuki jodan.",
+        "defender": "Zenkutsu dachi, jodan uke twice; on the third, steps diagonally back-right into kokutsu dachi with a rising diagonal left-arm block (fist toward the chin, right hand guarding the solar plexus), grabs the attacker's left upper arm, grips behind the neck with the right hand, and right hiza geri (knee strike) to the belly."
+      },
+      {
+        "id": "jodan-uke-3",
+        "name": "Jōdan Uke Sanbonme",
+        "desc": "Upper-level block, form 3",
+        "attacker": "Steps back into hidari kamae and delivers three junzuki jodan.",
+        "defender": "Zenkutsu dachi, jodan uke twice; on the third, left nagashi-tsuki (flowing punch) lightly deflecting the attacker's forearm, followed by right mawashi geri (roundhouse kick)."
+      },
+      {
+        "id": "jodan-uke-4",
+        "name": "Jōdan Uke Yonhonme",
+        "desc": "Upper-level block, form 4",
+        "attacker": "Steps back into hidari kamae and delivers three junzuki jodan.",
+        "defender": "Zenkutsu dachi, jodan uke twice; on the third, turns fully with a left bent-arm (elbow up) turning jodan block, turns back into shiko dachi with left uraken chudan, then turns in with a forward slip-step and right haito chudan (zenkutsu dachi, left fist on hip)."
+      }
+    ]
+  },
+  "ohyo": {
+    "name": "Ohyo Kumite",
+    "desc": "Applied sparring — prearranged semi-free fighting sequences developing individual timing. A specialty of Suzuki Sensei's WIKF.",
+    "items": [
+      {
+        "id": "ohyo-1",
+        "name": "Ohyo Kumite Ipponme",
+        "num": 1,
+        "desc": "Foot-sweep counter from a rearward-weighted stance.",
+        "attacker": "From musubi dachi into left-front hamne kamae: juntsuki jodan, then left gyakutsuki chudan on the spot, immediately withdrawing the fist to hamne kamae. Pulls the front (right) foot slightly toward the defender and sweeps the defender's front leg aside with the left foot (changing cover). Backward slip step, hamne kamae; bring the front foot up, musubi dachi.",
+        "defender": "From musubi dachi into right-rear hamne kamae: steps backward and right uchi uke jodan (open hand). As the sweep comes, turns away into hamne kamae, musubi dachi."
+      },
+      {
+        "id": "ohyo-2",
+        "name": "Ohyo Kumite Nihonme",
+        "num": 2,
+        "desc": "Hooking sweep that breaks the defender's forward balance.",
+        "attacker": "From musubi dachi into right-front hamne kamae: forward slip step, left gyakutsuki jodan. Places the right foot behind the front foot, hooks the defender and sweeps them forward (rotating the hip to the left), then turns back in with left gyakutsuki chudan. Backward slip step, hamne kamae, musubi dachi.",
+        "defender": "From musubi dachi into right-rear hamne kamae: pulls the front foot in, left uchi uke jodan (open hand), losing forward balance. Turns away, hamne kamae, musubi dachi."
+      },
+      {
+        "id": "ohyo-3",
+        "name": "Ohyo Kumite Sanbonme",
+        "num": 3,
+        "desc": "Circular two-arm takedown from shiko dachi.",
+        "attacker": "From musubi dachi into left-front hamne kamae: right juntsuki jodan, left gyakutsuki chudan. Moves the right foot to the right side, bending the body diagonally forward-left; enters with the left hand behind the defender's knee and the right hand in front of the chest, in shiko dachi rotating the hip clockwise with a circular motion of both arms so the defender falls. Right uraken jodan. Backward slip step, hamne kamae; bring the front foot forward, musubi dachi.",
+        "defender": "From musubi dachi into left-rear hamne kamae: steps backward, then a short backward skid step with the head tilted back and breaks the fall. Steps over into a low fighting stance, brings the front foot down and stands up. Musubi dachi."
+      },
+      {
+        "id": "ohyo-4",
+        "name": "Ohyo Kumite Yonhonme",
+        "num": 4,
+        "desc": "Shoulder grab into knee strike and dropping elbow.",
+        "attacker": "From musubi dachi into right-front hamne kamae: surikomi step, right uraken jodan, turning into shiko dachi and grabbing the defender's right shoulder with the left hand. Right gyakutsuki chudan; grabs behind the shoulder with the right hand, pulls down into right hiza geri, places the right foot forward (pulling the defender down) and finishes with right otoshi empi to the neck. Backward slip step, hamne kamae, musubi dachi.",
+        "defender": "From musubi dachi into left-rear hamne kamae: short skid step diagonally back-left, turning left out of the attack line; blocks the uraken with the right bent arm behind the head (left arm to the solar plexus). Turns away, hamne kamae, musubi dachi."
+      },
+      {
+        "id": "ohyo-5",
+        "name": "Ohyo Kumite Gohonme",
+        "num": 5,
+        "desc": "Defender sweeps and pulls the attacker over after a kick defence.",
+        "attacker": "From musubi dachi into left-front hamne kamae: steps forward, left gyakutsuki, then surikomi maegeri. Is caught and breaks the fall, crossing over to the left into a low fighting stance; brings the front foot down and stands up. Musubi dachi.",
+        "defender": "From musubi dachi: steps back with right uchi uke; steps back turning right uchi harai uke (as in maegeri uke 2), turns in with right haito chudan. Stands up with right uraken jodan, left hand on the right shoulder; catches the kick, strikes the attacker's front leg into the back of the knee with the back of the right hand and pulls the attacker over, finishing right shuto jodan. Backward slip step, hamne kamae; bring the front foot in, musubi dachi."
+      },
+      {
+        "id": "ohyo-6",
+        "name": "Ohyo Kumite Ropponme",
+        "num": 6,
+        "desc": "Leg-sweep set-up into mawashi geri chudan.",
+        "attacker": "From musubi dachi into left-front hamne kamae: surikomi maegeri, right gyakutsuki jodan. Skid step, sweeping the defender aside with the left foot against the front leg, then places the left foot out to the side and delivers right mawashi geri chudan. Backward slip step, hamne kamae, musubi dachi.",
+        "defender": "From musubi dachi into right-rear hamne kamae: steps backward, right uchi uke (open hand). Turns away, hamne kamae, musubi dachi."
+      },
+      {
+        "id": "ohyo-7",
+        "name": "Ohyo Kumite Nanahonme",
+        "num": 7,
+        "desc": "Shoulder grab into a back-of-knee front kick takedown.",
+        "attacker": "From musubi dachi into left-front hamne kamae: 2x tobikomitsuki jodan; avoids the maegeri counter (as in maegeri 1) and right gyakutsuki chudan. Grabs the defender's shoulder with the right hand, places the left foot forward, front-kicks the back of the defender's knee with the right foot to knock them over, finishing left gyakutsuki jodan. Backward slip step, hamne kamae; bring the front foot in, musubi dachi.",
+        "defender": "From musubi dachi into right-rear hamne kamae: 2x backward slip step with right uchi uke jodan (open hand), then right maegeri to the front. Is taken down and breaks the fall, stepping over into a low fighting stance; brings the front foot down and stands up. Musubi dachi."
+      },
+      {
+        "id": "ohyo-8",
+        "name": "Ohyo Kumite Hachihonme",
+        "num": 8,
+        "desc": "Double ashi barai into ushiro geri chudan.",
+        "attacker": "From musubi dachi into right-front hamne kamae: surikomi ashi barai with the right foot, ashi barai with the left foot and immediately right ushiro geri chudan. Turns in, blocks with the back of the right fist (uraken) and left gyakutsuki chudan. Backward slip step, hamne kamae, musubi dachi.",
+        "defender": "From musubi dachi into right-rear hamne kamae: steps backward, steps backward again. Backward slip step, hamne kamae, musubi dachi."
+      }
+    ]
+  },
+  "kihon": {
+    "name": "Kihon Kumite",
+    "desc": "Fundamental sparring sequences — the best examples of san mi-ittai (three-body unity: ten-i, ten-tai, ten-gi).",
+    "items": [
+      {
+        "id": "kihon-1",
+        "name": "Kihon Kumite Ipponme",
+        "num": 1,
+        "desc": "Right tobikomizuki jodan and left gyakutsuki notsukomi, met with a spinning evasion (kaishin) and a left ura tsuki counter.",
+        "attacker": "From musubi dachi into right-front hamne kamae: right tobikomizuki (jodan), then left gyakutsuki notsukomi. Backward slip step, musubi dachi.",
+        "defender": "From musubi dachi into left-rear hamne kamae: small slip step diagonally back-left, right arm folded along the head for protection in a small kiba dachi, left arm guarding the solar plexus. Turn the left foot to the left with a hip swing (taisabaki) to the right, parry the gyakutsuki with a bent right arm and counter with a left ura tsuki chudan. Turn back slightly, reverse slip step, musubi dachi.",
+        "taisabaki": "Kaishin"
+      },
+      {
+        "id": "kihon-2",
+        "name": "Kihon Kumite Nihonme",
+        "num": 2,
+        "desc": "Right sokuto chudan met with soto harai uke into a shiko dachi haito and teisho control.",
+        "attacker": "From musubi dachi into right-front hamne kamae: slip step with the left foot into right sokuto chudan. Backward slip step, musubi dachi.",
+        "defender": "From musubi dachi into left-rear hamne kamae: small slip step diagonally back-left, right arm folded along the head, small kiba dachi, left arm guarding the solar plexus. Step the left foot diagonally to the rear-left, rotate the hip counter-clockwise and bring the right foot into kake dachi with right soto harai uke (left arm protecting the solar plexus). Place the right foot back and slide into shiko dachi, shifting weight to the right: right haito at the floating rib, left teisho at the kidney, head held against the attacker's shoulder. Turn back slightly, reverse slip step, musubi dachi."
+      },
+      {
+        "id": "kihon-3",
+        "name": "Kihon Kumite Sanbonme",
+        "num": 3,
+        "desc": "Right tobikomizuki jodan into left maegeri, met by dropping in to block the knee with a simultaneous ura tsuki and tsuki.",
+        "attacker": "From musubi dachi into right-front hamne kamae: right tobikomizuki jodan, then pull the front right foot back slightly and begin maegeri with the left. Backward slip step, musubi dachi.",
+        "defender": "From musubi dachi into left-rear hamne kamae: small slip step diagonally back-left, right arm folded along the head, small kiba dachi, left arm guarding the solar plexus. Drop in (notsukomi stance), block the knee with the right arm while delivering a right ura tsuki to the stomach and a left tsuki to the knee. Backward slip step, musubi dachi."
+      },
+      {
+        "id": "kihon-4",
+        "name": "Kihon Kumite Yonhonme",
+        "num": 4,
+        "desc": "Tobikomizuki and gyakutsuki jodan evaded with soremi (upper body back) into nakadaka ippon ken to the armpit.",
+        "attacker": "From musubi dachi into front-left hamne kamae: left tobikomizuki jodan, then right gyakutsuki jodan. Backward slip step, musubi dachi.",
+        "defender": "From musubi dachi into left-rear hamne kamae: small slip step diagonally back-left, right arm folded along the head, small kiba dachi, left arm guarding the solar plexus. Rotate the hip clockwise, bring the front foot in and lean the upper body backward (soremi); left uchi uke jodan sweeps the attacker's arm aside with a right-turning open hand as the right fist draws to the side. Drop in with a right knuckle fist (nakadaka ippon ken) tsuki into the armpit of the attacker's arm, left shuto forward against the attacker's upper arm, in a small closed tate seishan stance. Backward slip step, musubi dachi.",
+        "taisabaki": "Soremi"
+      },
+      {
+        "id": "kihon-5",
+        "name": "Kihon Kumite Gohonme",
+        "num": 5,
+        "desc": "Tobikomizuki and gyakutsuki jodan controlled with hikimi into a standing wrist lock and arm-bar takedown.",
+        "attacker": "From musubi dachi into front-left hamne kamae: left tobikomizuki jodan, right gyakutsuki jodan; break the fall and step over into a low fighting stance. Bring the front foot down and stand up, musubi dachi.",
+        "defender": "From musubi dachi into left-rear hamne kamae: small slip step diagonally back-left, right arm folded along the head, small kiba dachi, left arm guarding the solar plexus. Place the left foot diagonally back-right with a right-arm chudan downward defence, weight on the back leg. Set the left hand against the attacker's right wrist (palm down) and enter right with haito jodan and empi chudan in shiko dachi. Add the right hand to the wrist, rotate and lock it by twisting the wrist down and back, lifting the arm with the right elbow while drawing the right leg in. Step right with the left foot, engage the hip and turn left, pulling the attacker's arm down against your side so he falls. Keep the arm in line with his body and place the right knee on his elbow; right shuto jodan, then right hand on the elbow. Stand with your body in line with the attacker, keeping a firm grip. Slip step backward into hamne kamae, bring the front foot down and stand up, musubi dachi.",
+        "taisabaki": "Hikimi"
+      },
+      {
+        "id": "kihon-6",
+        "name": "Kihon Kumite Ropponme",
+        "num": 6,
+        "desc": "Sokuto chudan and gyakutsuki jodan met with soto harai uke and kote uke into ura tsuki under the armpit.",
+        "attacker": "From musubi dachi into front-left hamne kamae: left tobikomizuki jodan, slip pass into left sokuto chudan, then right gyakutsuki jodan. Step over into a low fighting stance, musubi dachi.",
+        "defender": "From musubi dachi into left-rear hamne kamae: small slip step diagonally back-left, right arm folded along the head, small kiba dachi, left arm guarding the solar plexus. Soto harai uke; turn in with right kote uke jodan (open hand) while delivering a left ura tsuki under the attacker's armpit. Turn back slightly, reverse slip step, musubi dachi."
+      },
+      {
+        "id": "kihon-7",
+        "name": "Kihon Kumite Nanahonme",
+        "num": 7,
+        "desc": "Tobikomizuki jodan into right mawashi geri chudan, met with a counter-clockwise taisabaki, shuto to the chest and chudan barai against the kick.",
+        "attacker": "From musubi dachi into front-left hamne kamae: left tobikomizuki jodan, then right mawashi geri chudan. Backward slip step, musubi dachi.",
+        "defender": "From musubi dachi into left-rear hamne kamae: small slip step diagonally back-left, right arm folded along the head, small kiba dachi, left arm guarding the solar plexus. Place the left foot slightly diagonally back-right in a counter-clockwise taisabaki, simultaneously delivering a right shuto chudan against the attacker's chest and a left-forearm chudan barai (pointing down) against the mawashi geri. Backward slip step, musubi dachi."
+      },
+      {
+        "id": "kihon-8",
+        "name": "Kihon Kumite Hachihonme",
+        "num": 8,
+        "desc": "Tobikomizuki chudan and gyakutsuki jodan met by dropping the body (chinshin), uchi uke and empi into a shiko dachi leg control.",
+        "attacker": "From musubi dachi into right-front hamne kamae: right tobikomizuki chudan, then left gyakutsuki jodan. Backward slip step, musubi dachi.",
+        "defender": "From musubi dachi into left-rear hamne kamae: small slip step diagonally back-right (feet kept equal distance), rotate the hip slightly left and right uchi uke chudan with the right forearm. Move the left foot diagonally back-left, hip toward the attacker (right foot down, leg extended), right arm upward jodan defence. Bring the left foot back to the right in a counter-clockwise taisabaki. Right strike to the kneecap of the attacker's leg, then enter right empi chudan (right fist in left palm). Turn into shiko dachi, blocking the attacker's right leg outward with the right knee; with both hands rotating right, shuto chudan against the attacker's hand and chest, head kept low against the chest. Backward slip step, musubi dachi.",
+        "taisabaki": "Chinshin"
+      },
+      {
+        "id": "kihon-9",
+        "name": "Kihon Kumite Kyūhonme",
+        "num": 9,
+        "desc": "Tobikomizuki chudan and gyakutsuki jodan met with uchi uke and kote uke into ura tsuki under the chin.",
+        "attacker": "From musubi dachi into right-front hamne kamae: right tobikomizuki chudan, then left gyakutsuki jodan through the cover and the attacker's side. Backward slip step, musubi dachi.",
+        "defender": "From musubi dachi into left-rear hamne kamae: small slip step diagonally back-right (feet kept equal distance), rotate the hip slightly left and right uchi uke chudan with the right forearm. Turn in with a right open-hand kote uke and a left ura tsuki under the attacker's chin. Turn back slightly, reverse slip step, musubi dachi."
+      },
+      {
+        "id": "kihon-10",
+        "name": "Kihon Kumite Jipponme",
+        "num": 10,
+        "desc": "Tobikomizuki chudan and gyakutsuki jodan answered with shuto uchi uke and kote uke into a hip throw.",
+        "attacker": "From musubi dachi into right-front hamne kamae: right tobikomizuki chudan, then left gyakutsuki jodan; break the fall and step over into a low fighting stance. Bring the front foot down and stand up, musubi dachi.",
+        "defender": "From musubi dachi into left-rear hamne kamae: body slightly to the right and diagonally back with a right shuto uchi uke jodan. Right open-hand kote uke reaching behind the head (head and upper body held slightly forward-left). Enter and block the attacker's right arm against the chest with the left hand, then grab the kimono at the left shoulder with the right hand. Move the right foot to the right, pull the attacker in with the right hand, rotate the hip and strike the groin with the back of the left hand. Grab the kimono at the knee with the left hand, place the left foot forward to the attacker's right, turn 180 degrees and drop the hip under him. Lift slightly, lower and throw forward (pull with the right hand, lift the right leg, bend deeply forward). Immediately return the right foot to fighting stance and step the right foot to the right, musubi dachi."
+      }
+    ]
+  }
+}

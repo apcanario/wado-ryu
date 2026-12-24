@@ -1,0 +1,48 @@
+[
+  {
+    "id": "what-is-karate",
+    "name": "What is Karate?",
+    "desc": "Suzuki, 1967 — on Zen, the empty mind, and the essence of Budō.",
+    "icon": "self_improvement"
+  },
+  {
+    "id": "kihon-foundations",
+    "name": "Foundations of Karate",
+    "desc": "Suzuki, 1967 — how to train the basics, and the \"needle through paper\" principle.",
+    "icon": "foundation"
+  },
+  {"id":"dojo-kun","name":"Dojo Kun","desc":"The four rules of the dojo.","icon":"assignment"},
+  {
+    "id": "three-principles",
+    "name": "Three Basic Principles",
+    "desc": "Mudana no Chikara, Ugoki, Waza — no unnecessary force, movement, or technique.",
+    "icon": "looks_3"
+  },
+  {
+    "id": "san-mi-ittai",
+    "name": "San Mi-Ittai",
+    "desc": "Three-body unity: Ten-i, Ten-tai, Ten-gi. Best demonstrated in Kihon Kumite.",
+    "icon": "contrast"
+  },
+  {"id":"taisabaki","name":"Taisabaki","desc":"Five methods of body evasion: Sokushin, Kaishin, Chinshin, Soremi, Hikimi.","icon":"air"},
+  {"id":"timing","name":"Timing Tactics","desc":"Go no Sen, Sen no Sen, Sen Sen no Sen.","icon":"timer"},
+  {"id":"shu-ha-ri","name":"Shu Ha Ri","desc":"Protect, reflect, depart — the three stages of mastery.","icon":"my_location"},
+  {
+    "id": "kata-principles",
+    "name": "Kata no Rokugensoku",
+    "desc": "Six principles of kata performance in the WIKF tradition.",
+    "icon": "menu_book"
+  },
+  {
+    "id": "kumite-principles",
+    "name": "Kumite no Gogensoku",
+    "desc": "Five principles of kumite engagement in the WIKF tradition.",
+    "icon": "sports_mma"
+  },
+  {
+    "id": "budo-principles",
+    "name": "Japanese Budō Principles",
+    "desc": "Junanshin, Zanshin, Kiai, Kime, Metsuke, Ma-ai, and more.",
+    "icon": "temple_buddhist"
+  }
+]

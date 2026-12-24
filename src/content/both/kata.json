@@ -1,0 +1,25 @@
+[
+  {"id":"pinan-nidan","name":"Pinan Nidan","jp":"平安二段","series":"Pinan","grade":"7th Kyu","num":1},
+  {"id":"pinan-shodan","name":"Pinan Shodan","jp":"平安初段","series":"Pinan","grade":"6th Kyu","num":2},
+  {"id":"pinan-sandan","name":"Pinan Sandan","jp":"平安三段","series":"Pinan","grade":"6th Kyu","num":3},
+  {"id":"pinan-yondan","name":"Pinan Yondan","jp":"平安四段","series":"Pinan","grade":"5th Kyu","num":4},
+  {"id":"pinan-godan","name":"Pinan Godan","jp":"平安五段","series":"Pinan","grade":"4th Kyu","num":5},
+  {
+    "id": "kushanku",
+    "name": "Kūshankū",
+    "jp": "公相君",
+    "series": "Advanced",
+    "grade": "3rd Kyu",
+    "num": 6,
+    "desc": "Suzuki Sensei on Kūshankū, from his 1967 *Karate-Do*:\n\nIt is said that this form is named after a Chinese, Kung, Hsiang-chün, who introduced it to Okinawa. This is a wonderful exercise: it is one of the longest forms of all and has been designed very rationally. It consists of a variety of attacking and blocking techniques against imagined enemies in every direction.\n\nIf you practise only this form thoroughly, you will not need to learn many other forms. In this form, you can learn quick changes of technique, slowness and quickness, application and withdrawal of power, maintenance of balance, stretching and bending the body, correct breathing, body shifting, and combination of techniques of hands and feet."
+  },
+  {"id":"naihanchi","name":"Naihanchi","jp":"内畔血","series":"Advanced","grade":"2nd Kyu","num":7},
+  {"id":"seishan","name":"Seishān","jp":"十三","series":"Advanced","grade":"1st Kyu","num":8},
+  {"id":"chinto","name":"Chintō","jp":"鎮東","series":"Advanced","grade":"1st Kyu","num":9},
+  {"id":"jihon","name":"Jion","jp":"慈恩","series":"Advanced","grade":"Yondan","num":10},
+  {"id":"jitte","name":"Jitte","jp":"十手","series":"Advanced","grade":"Nidan","num":11},
+  {"id":"bassai","name":"Bassai","jp":"披塞","series":"Advanced","grade":"Sandan","num":12},
+  {"id":"niseishi","name":"Niseishi","jp":"二十四","series":"Advanced","grade":"Sandan","num":13},
+  {"id":"rohai","name":"Rōhai","jp":"鷺牌","series":"Advanced","grade":"Nidan","num":14},
+  {"id":"wanshu","name":"Wanshū","jp":"腕秀","series":"Advanced","grade":"Sandan","num":15}
+]

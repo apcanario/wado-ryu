@@ -1,0 +1,757 @@
+[
+  {
+    "id": "stances",
+    "name": "Shisei — Posicoes",
+    "icon": "footprint",
+    "count": 20,
+    "images": ["stances_grid","foot_positions_1","foot_positions_2"],
+    "techniques": [
+      {
+        "jp": "Heisoku-dachi",
+        "en": "Posicao de pes juntos",
+        "desc": "Pes juntos, dedos em contacto. Posicao formal de sentido usada na saudacao e no inicio/fim do kata."
+      },
+      {
+        "jp": "Musubi-dachi (Fudo-Tai)",
+        "en": "Posicao do no / corpo imovel",
+        "desc": "Calcanhares juntos, pontas dos pes abertas a cerca de 45°. A posicao padrao de prontidao para a saudacao (rei)."
+      },
+      {
+        "jp": "Hachiji-dachi (Shizentai / Yoi)",
+        "en": "Posicao natural / de prontidao",
+        "desc": "Pes à largura dos ombros, pontas ligeiramente abertas. A postura natural por defeito e a posicao inicial ao ser chamado a sentido (yoi)."
+      },
+      {
+        "jp": "Zenkutsu-dachi (Junzuki-dachi)",
+        "en": "Posicao avancada",
+        "desc": "Posicao longa com o joelho da frente sobre as pontas dos pes e a perna de tras esticada. Distribuicao de peso de cerca de 60/40 à frente. A posicao de ataque fundamental do Wado-Ryū, usada no jun-tsuki e em muitas tecnicas de kata."
+      },
+      {
+        "jp": "Kokutsu-dachi (Gyakuzuki-dachi)",
+        "en": "Posicao recuada",
+        "desc": "Peso deslocado para a perna de tras (cerca de 70/30 atras), pe da frente apoiado na planta, joelho de tras fletido. Usada no gyaku-tsuki e em tecnicas defensivas de recuo ou transferencia de peso para tras."
+      },
+      {
+        "jp": "Neko-ashi-dachi",
+        "en": "Posicao do gato",
+        "desc": "Quase todo o peso na perna de tras fletida; o pe da frente apoia levemente na planta. Existem tres variantes: Ma-hanme (semi-frontal), Hanme (de lado) e Shomen (de frente). Permite pontapes da perna da frente sem transferir o peso."
+      },
+      {
+        "jp": "Kiba-dachi",
+        "en": "Posicao do cavaleiro",
+        "desc": "Posicao lateral larga com ambos os joelhos fletidos, pes paralelos e peso centrado. Mais larga que a Naihanchi-dachi. Desenvolve forca e estabilidade nas pernas. Usada em kata e exercicios de condicao."
+      },
+      {
+        "jp": "Naihanchi-dachi",
+        "en": "Posicao de Naihanchi",
+        "desc": "Posicao lateral de largura media com pes paralelos e joelhos pressionados para fora. Mais compacta que a kiba-dachi. A posicao base do kata Naihanchi."
+      },
+      {
+        "jp": "Seishan-dachi",
+        "en": "Posicao de Seishan",
+        "desc": "Posicao em forma de ampulheta com os pes ligeiramente virados para dentro e os joelhos juntos. Duas formas: Yoko (lateral) e Tate (linear). Desenvolve a tensao interna das coxas e e a posicao principal do kata Seishān."
+      },
+      {
+        "jp": "Shiko-dachi",
+        "en": "Posicao de sumo",
+        "desc": "Posicao larga e profunda em agachamento com os pes abertos a 45°. Semelhante à kiba-dachi mas com os pes rodados para fora. Associada à postura classica da luta japonesa."
+      },
+      {
+        "jp": "Soeashi-dachi",
+        "en": "Posicao de pe de apoio",
+        "desc": "Um pe colocado ao lado do outro numa configuracao em L. Surge no Pinan Yodan e noutros kata em movimentos de transicao."
+      },
+      {
+        "jp": "Kosa-dachi",
+        "en": "Posicao de pernas cruzadas",
+        "desc": "Um pe cruza atras do outro. Posicao de transicao vista no Wanshū e noutros kata avancados. Exige bom equilibrio e e mantida apenas brevemente."
+      },
+      {
+        "jp": "Jigo-tai",
+        "en": "Postura defensiva do corpo",
+        "desc": "Postura baixa, larga e estavel usada em situacoes defensivas. Vista na abertura do kata Kūshankū. Peso distribuido por igual, centro de gravidade baixo."
+      },
+      {
+        "jp": "Heiko-dachi",
+        "en": "Posicao paralela",
+        "desc": "Pes paralelos, à largura dos ombros. Duas orientacoes: Yoko (lateral) e Tate (linear). Posicao neutra de prontidao usada em certas aberturas de kata."
+      },
+      {
+        "jp": "Teiji-dachi",
+        "en": "Posicao em T",
+        "desc": "Os pes formam um T, com o pe de tras perpendicular ao da frente. Posicao de transicao que da estabilidade permitindo mudancas rapidas de direcao."
+      },
+      {
+        "jp": "Katashi-dachi",
+        "en": "Posicao sobre uma perna",
+        "desc": "Apoio sobre uma perna. Surge com destaque no kata Chintō. Exige equilibrio e estabilidade do core excepcionais. O joelho elevado protege e prepara o pontape."
+      },
+      {
+        "jp": "Lenoji-dachi",
+        "en": "Posicao em L",
+        "desc": "Pes em L com o pe direito ou esquerdo à frente em posicao natural (shizentai). Posicao de transicao usada no movimento e nas viragens."
+      },
+      {
+        "jp": "Hanmi-gamae",
+        "en": "Postura de combate de meio corpo",
+        "desc": "A posicao de combate padrao do Wado-Ryū — corpo rodado cerca de 45° para reduzir a area de alvo, mao da frente avancada, mao de tras na anca ou em guarda. Peso equilibrado para mover rapidamente em qualquer direcao."
+      },
+      {
+        "jp": "Mahanmi-gamae",
+        "en": "Postura completa de meio corpo",
+        "desc": "Corpo rodado mais de lado que no hanmi, apresentando o menor alvo possivel. Usada em aplicacoes defensivas especificas e no kumite de competicao."
+      },
+      {
+        "jp": "Hidari gamae / Migi gamae",
+        "en": "Guarda esquerda / Guarda direita",
+        "desc": "As posicoes de guarda padrao com o lado esquerdo ou direito à frente. A hidari gamae (esquerda à frente) e a posicao ortodoxa; a migi gamae (direita à frente) e a equivalente canhota."
+      }
+    ]
+  },
+  {
+    "id": "punches",
+    "name": "Tsuki — Socos",
+    "icon": "sports_martial_arts",
+    "count": 18,
+    "images": ["tsuki_waza"],
+    "techniques": [
+      {
+        "jp": "Jun-tsuki",
+        "en": "Soco avancado",
+        "desc": "A mais básica das posturas e a mais frequentemente usada. Leva primeiro o peso para a frente e, depois, ao terminar o passo, soca. Postura: nota em particular a posição dos braços, os pulsos direitos, a formação do punho, o punho de trás pronto a partir, e a posição das pernas. Ao desferir o soco, o ombro do braço que ataca deve ficar ligeiramente à frente do outro ombro. Os ombros têm de estar completamente descontraídos durante o soco — a força do soco vem do estômago e do pulso. Peso uniformemente distribuído pelas duas pernas, costas direitas. Perna de trás esticada, mas sem tensão. O pé da frente aponta a direito; o de trás num ângulo de cerca de 45° para fora. Cabeça erguida, olhos focados em frente, num adversário imaginário. Em avanço (Zenshinshite Junzuki): o corpo desloca-se para a frente com o braço esquerdo estendido na posição de soco, dando um passo à frente com o pé direito, joelho esquerdo ligeiramente fletido enquanto o peso passa para a frente. Quando o pé direito avança o suficiente para adoptar a postura zenkutsu dachi, executa-se o soco com o punho direito. Em simultâneo, o braço esquerdo recolhe à posição de prontidão sobre a anca. Rotação do pulso: o polegar do punho que soca mantém-se para cima enquanto o punho viaja para a frente — só a poucos centímetros do alvo o pulso roda rapidamente no sentido anti-horário, de modo a que o polegar fique virado para baixo no momento do impacto. Nota: a força aplicada no braço que recolhe deve ser superior à do braço que soca — uma recolha forte acrescenta inércia ao soco. — Suzuki, 1967."
+      },
+      {
+        "jp": "Gyaku-tsuki",
+        "en": "Soco invertido",
+        "desc": "Soco inverso. A partir da postura de Junzuki, recolhe o punho esquerdo à posição de prontidão sobre a anca esquerda e, simultaneamente, soca com o punho direito. Ao mesmo tempo, roda ligeiramente o pé da frente para dentro e puxa-o um pouco para trás e para fora, com os dedos do pé de trás ligeiramente para dentro. Os movimentos do pé ocorrem no mesmo instante em que o soco atinge a sua extensão máxima — as ancas rodam na direção do soco, dando-lhe maior inércia. O braço que antes estava estendido recolhe à mesma velocidade que o soco avança. Peso uniformemente distribuído pelas pernas; corpo (em particular os ombros) descontraído; joelhos com ligeira tensão para dentro. Em avanço: ao dar o passo, roda o pé da frente para fora e roda também o corpo no mesmo sentido — o pé que avança descreve uma trajetória circular interna até à frente. Logo que os dedos do pé da frente tocam o solo, começa o soco: a anca esquerda gira para a frente e a anca direita roda para trás, levando o calcanhar direito para dentro e o pé ligeiramente para trás e para fora, no exato momento em que o soco atinge a sua extensão máxima. A potência do soco resulta da rotação rápida das ancas — sem isto e sem o movimento dos pés, a técnica não é correcta. — Suzuki, 1967."
+      },
+      {
+        "jp": "Tobikomi-tsuki",
+        "en": "Soco de entrada saltada",
+        "desc": "Soco em arranque que fecha a distancia rapidamente com uma entrada deslizante ou saltada. Usado como tecnica de ataque no kihon kumite e na competicao. Exige movimento comprometido para a frente."
+      },
+      {
+        "jp": "Yama-tsuki",
+        "en": "Soco montanha / em U",
+        "desc": "Soco duplo simultaneo — um a jōdan (nivel alto) e outro a chūdan (nivel medio). As maos formam a silhueta de uma montanha. Usado em kata e no combate a curta distancia."
+      },
+      {
+        "jp": "Hasami-tsuki",
+        "en": "Soco tesoura",
+        "desc": "Dois socos simultaneos de lados opostos, convergindo no alvo como uma tesoura. Tecnica de curta distancia que visa ambos os lados do corpo do adversario."
+      },
+      {
+        "jp": "Tetsui-tsuki",
+        "en": "Soco com punho-martelo",
+        "desc": "Golpe descendente ou lateral com a base do punho fechado (tetsui). Dado num movimento de soco e nao em arco oscilante. Eficaz a curta distancia."
+      },
+      {
+        "jp": "Mawashi-tsuki",
+        "en": "Soco circular",
+        "desc": "Soco circular que segue uma trajetoria em gancho. Visa o lado da cabeca ou do corpo do adversario. Menos comum no Wado-Ryū tradicional, mas surge em certas aplicacoes."
+      },
+      {
+        "jp": "Kagi-tsuki",
+        "en": "Soco em gancho",
+        "desc": "Gancho curto e fechado dado a curta distancia. O cotovelo mantem-se fletido a cerca de 90° e o punho percorre um arco horizontal. Usado no combate proximo."
+      },
+      {
+        "jp": "Teishō-tsuki",
+        "en": "Empurrao com a base da palma",
+        "desc": "Golpe direto com a base da palma (teishō). Os dedos sao recolhidos e o pulso estendido para expor o calcanhar da palma. Util quando socar implicaria risco de lesao na mao."
+      },
+      {
+        "jp": "Age-tsuki",
+        "en": "Soco ascendente",
+        "desc": "Soco ascendente que visa o queixo ou o plexo solar a partir de baixo. O punho descreve um arco ascendente. Eficaz contra um adversario mais alto ou por dentro da sua guarda."
+      },
+      {
+        "jp": "Ura-tsuki",
+        "en": "Soco curto / invertido",
+        "desc": "Soco curto dado com a palma para cima a curta distancia, tipicamente ao corpo. O punho permanece invertido em vez de rodar. Tecnica fechada e compacta."
+      },
+      {
+        "jp": "Nagashi-tsuki",
+        "en": "Soco fluido / de desvio",
+        "desc": "Soco dado em simultaneo com um deslocamento do corpo que desvia o ataque do adversario. Exemplifica o principio Wado-Ryū de defesa e contra-ataque simultaneos. Demonstrado em 6 passos na referencia tecnica da WIKF."
+      },
+      {
+        "jp": "Kette jun-tsuki",
+        "en": "Pontapé snap + Junzuki",
+        "desc": "Combinação de pontapé snap + Junzuki. A partir de zenkutsu dachi, dá um pontapé em frente com o pé de trás, recolhendo-o ligeiramente depois do pontapé concluído, leva o corpo à frente e executa o soco em avanço (Junzuki). Pontos-chave de Suzuki, 1967: ao pontapear, o pé tem de ser puxado primeiro à posição de pontapé; o corpo todo descontraído (sobretudo os ombros); o peito do pé bem esticado; os dedos do pé puxados para trás, pontapeando apenas com a planta do pé; aponta ao estômago do adversário imaginário; o joelho de apoio ligeiramente fletido — não estiques nem te inclines para trás."
+      },
+      {
+        "jp": "Kette gyaku-tsuki",
+        "en": "Pontapé snap + Gyakuzuki",
+        "desc": "Combinação de pontapé snap + Gyakuzuki. O pontapé parte de zenkutsu dachi com o pé de trás e o corpo ligeiramente rodado para fora. Repara no joelho de apoio fletido. Os principiantes tendem a pontapear para fora. Depois do pontapé desferido, o pé desce e o soco é completado como em Gyakuzuki. — Suzuki, 1967."
+      },
+      {
+        "jp": "Jun-tsuki no tsukkomi",
+        "en": "Soco em postura inclinada",
+        "desc": "Soco em postura inclinada (Jun-tsuki no tsukkomi). O peso do corpo transfere-se para a frente e apoia-se na perna da frente, que fica fletida. A perna de trás deve estar esticada; a parte inferior da perna da frente, vertical. O braço que soca aponta a direito à zona do rosto do adversário, com o punho mais ou menos à altura dos olhos. As ancas deslocam-se na linha do soco — mas o movimento das ancas não deve ser exagerado. O tronco inclina-se para a frente, sem comprometer o equilíbrio, mas numa postura natural. A distância entre os pés é cerca de 20 cm maior do que na postura básica de Junzuki. Em avanço: dá o passo de modo a que os pés cheguem à posição correta, com o corpo ligeiramente à frente; em seguida executa o soco. As ancas rodam ligeiramente na direção do soco para acrescentar potência. O braço que soca mantém-se em posição até começar o passo seguinte — recolhendo então ao mesmo tempo que o corpo avança e se desfere o soco oposto. — Suzuki, 1967."
+      },
+      {
+        "jp": "Kette jun-tsuki no tsukkomi",
+        "en": "Pontapé snap + soco em postura inclinada",
+        "desc": "Combinação de pontapé + soco em postura inclinada (Kette jun-tsuki no tsukkomi). Pontapear com o pé de trás a partir da postura básica de Junzuki-no-Tsukkomi é difícil, a menos que o corpo se rode para ficar de frente e o pontapé seja executado dessa posição. O pontapé é um snap; em seguida desce-se o pé para a postura do soco. — Suzuki, 1967."
+      },
+      {
+        "jp": "Gyaku-tsuki no tsukkomi",
+        "en": "Gyakuzuki em postura inclinada",
+        "desc": "Soco inverso em postura inclinada (Gyaku-tsuki no tsukkomi). O movimento parte de uma postura mais larga que zenkutsu dachi, com o corpo inclinado para a frente, quase como um kokutsu dachi torcido de lado, pés apontados em frente e o pé da frente virado para dentro. O calcanhar do pé da frente deve ficar alinhado com os dedos do pé de trás. A distância entre os pés é cerca do dobro da largura dos ombros. A perna de trás deve estar esticada, com os dedos ligeiramente para dentro. O tronco inclina-se ligeiramente para a frente; o soco é dirigido à parte baixa do estômago do adversário. Joelhos com tensão para dentro (como no Gyakuzuki). Em avanço: roda o pé da frente para fora à medida que o corpo gira na mesma direção; o pé de trás aponta na mesma direção que o da frente e completa depois o movimento à frente, descrevendo a trajetória de um 'V' profundo em ângulo recto em relação à direção da técnica, com o vértice perto do calcanhar do pé de apoio. Quando o calcanhar do pé da frente toca o solo, as ancas rodam na linha do soco, reforçando-o. O soco deve manter-se sempre dirigido em frente, sem oscilar durante o avanço. — Suzuki, 1967."
+      },
+      {
+        "jp": "Kette gyaku-tsuki no tsukkomi",
+        "en": "Pontapé snap + Gyakuzuki em postura inclinada",
+        "desc": "Combinação de pontapé + Gyakuzuki em postura inclinada. As ancas devem rodar para fora para se pontapear em snap à frente com o pé de trás. Os principiantes tendem a pontapear para o lado — usa as ancas para produzir um pontapé snap dirigido correctamente em frente. O corpo inclina-se ligeiramente para a frente para desferir o pontapé e nunca deve ficar erecto. Depois de pontapear, recolhe o pé ligeiramente, dá um passo lateral e executa então o soco. — Suzuki, 1967."
+      }
+    ]
+  },
+  {
+    "id": "strikes",
+    "name": "Uchi — Golpes",
+    "icon": "pan_tool",
+    "count": 9,
+    "images": ["uchi_waza"],
+    "techniques": [
+      {
+        "jp": "Uraken-uchi",
+        "en": "Golpe com o dorso do punho",
+        "desc": "Golpe com o dorso dos nós dos dedos, por vezes com o punho cerrado e também de mão aberta. Boa técnica, pois pode ser desferida com muita rapidez. O corpo está de frente; o braço direito atravessa o corpo com o dorso da mão virado para fora e, em seguida, as ancas rodam para a esquerda. Ao mesmo tempo, o punho sobe ao rosto do adversário e atinge-o com o dorso do punho. O braço esquerdo eleva-se a uma posição defensiva junto ao peito — sem chegar a tocá-lo. — Suzuki, 1967."
+      },
+      {
+        "jp": "Tetsui-uchi",
+        "en": "Golpe com punho-martelo",
+        "desc": "Golpe com o gume inferior do punho fechado num arco oscilante ou de martelo. Mais potente que o uraken devido à maior superficie de impacto e ao arco mais longo."
+      },
+      {
+        "jp": "Haitō-uchi",
+        "en": "Golpe com o gume interno da mao",
+        "desc": "Golpe com o gume interno da mao (oposto à mao em sabre). O polegar e recolhido. Visa a tempora, o pescoco ou as costelas com o gume interno entre o polegar e o indicador."
+      },
+      {
+        "jp": "Shutō-uchi",
+        "en": "Golpe com a mao em sabre",
+        "desc": "Golpe com o gume externo da mao aberta. Uma das tecnicas de karate mais reconheciveis. Pode ser dado de dentro para fora ou de fora para dentro, visando o pescoco, a clavicula ou a tempora."
+      },
+      {
+        "jp": "Mawashi empi-uchi",
+        "en": "Cotovelada circular",
+        "desc": "Cotovelada circular num arco horizontal. Extremamente potente a curta distancia. O cotovelo e uma das superficies de impacto mais duras do corpo."
+      },
+      {
+        "jp": "Otoshi empi-uchi",
+        "en": "Cotovelada descendente",
+        "desc": "Cotovelada descendente que visa o topo da cabeca de um adversario curvado ou as costas. Dada conduzindo o cotovelo para baixo com o peso do corpo."
+      },
+      {
+        "jp": "Tate empi-uchi",
+        "en": "Cotovelada vertical",
+        "desc": "Cotovelada ascendente ou vertical, tipicamente ao queixo a partir de baixo. O punho sobe em direcao ao proprio ombro enquanto o cotovelo impulsiona para cima."
+      },
+      {
+        "jp": "Ushiro empi-uchi",
+        "en": "Cotovelada para tras",
+        "desc": "Cotovelada dirigida para tras. Usada quando o adversario esta diretamente atras ou agarrou por tras. O cotovelo crava-se diretamente para tras no plexo solar ou nas costelas."
+      },
+      {
+        "jp": "Teishō-uchi",
+        "en": "Golpe com a base da palma",
+        "desc": "Golpe de mao aberta com o calcanhar da palma. Semelhante ao teishō-tsuki, mas dado num arco oscilante em vez de em linha reta."
+      }
+    ]
+  },
+  {
+    "id": "kicks",
+    "name": "Geri — Pontapes",
+    "icon": "sprint",
+    "count": 10,
+    "images": ["geri_waza","ashi_barai"],
+    "techniques": [
+      {
+        "jp": "Mae-geri",
+        "en": "Pontape frontal",
+        "desc": "Pontapé frontal. Notas sobre o pontapé, de Suzuki, 1967: (1) Ao pontapear, o pé deve ser primeiro puxado à posição de pontapé. (2) Descontrai os ombros — o corpo inteiro, na verdade, deve estar descontraído. Se houver tensão, sobretudo nos ombros, não se gera potência no soco nem no pontapé. (3) O peito do pé deve estar bem esticado. (4) Os dedos do pé que pontapeia têm de estar puxados para trás, golpeando apenas com a planta do pé. (5) Aponta sempre a planta do pé ao estômago do adversário imaginário. (6) Pontapeia com o joelho de apoio ligeiramente fletido e sem esticar ou inclinar o corpo para trás. Estes seis pontos são essenciais para o equilíbrio e a potência do pontapé."
+      },
+      {
+        "jp": "Mawashi-geri",
+        "en": "Pontape circular",
+        "desc": "Pontapé circular. De Suzuki, 1967: há várias formas de pontapear — pontapear com o pé de trás sem avançar, e também executar o pontapé circular com o pé da frente. Os pontapés circulares ao rosto e à virilha desferem-se habitualmente com o peito do pé, mas, para pontapés ao estômago, a planta do pé é mais forte. O peito do pé pode também ser usado para atacar o estômago — mais rápido e mais directo que a planta do pé, e mais fácil de executar. Notas: (1) Fica de frente e pontapeia rodando as ancas e levantando o joelho. (2) Não descrevas com o pé um círculo demasiado amplo. (3) Executa o pontapé em snap. (4) Depois do pontapé, mantém o equilíbrio."
+      },
+      {
+        "jp": "Ushiro-geri",
+        "en": "Pontape para tras",
+        "desc": "Pontapé posterior. Dobra o pé para dentro para que o impacto se faça com o calcanhar. Notas de Suzuki, 1967: (1) Levanta o joelho e puxa o pé junto ao corpo. (2) Ao pontapear, mantém a perna e o corpo direitos. (3) Mantém o rosto voltado em frente, sem o virares para olhar o adversário — virar a cabeça faz com que o pontapé saia para o lado e perca força. (4) Depois do pontapé, endireita rapidamente o corpo e roda-o de frente, mantendo o equilíbrio."
+      },
+      {
+        "jp": "Yoko-geri",
+        "en": "Pontape lateral",
+        "desc": "Pontapé lateral com o bordo do pé (Sokuto). Este pontapé serve para atacar o joelho, o meio do corpo e o rosto. Primeiro, de frente, levanta o joelho mantendo os dedos para cima; em seguida roda as ancas e pontapeia ao mesmo tempo. Notas de Suzuki, 1967: (1) Descontrai o corpo e executa o pontapé em snap, o mais rápido possível. (2) O timing é muito importante, assim como a distância correcta — se ambos falharem, o pontapé torna-se um empurrão sem potência. (3) O pé tem de estar rodado, com a sua parte da frente apontada para baixo e os dedos puxados para trás. Atinge com o bordo do pé abaixo do tornozelo; bater com o bordo perto do dedo mindinho não dá força e arrisca a lesão. (4) Quando se atinge proficiência, o pontapé pode ser desferido de lado e para cima num só movimento — muito mais rápido, eficaz em combate livre e em competição."
+      },
+      {
+        "jp": "Sokuto fumikomi",
+        "en": "Pontape lateral de pisao",
+        "desc": "Pontape de pisao com o gume do pe, dirigido para baixo ao joelho ou à canela do adversario. Tecnica destrutiva dirigida à base do adversario."
+      },
+      {
+        "jp": "Hiza-geri",
+        "en": "Joelhada",
+        "desc": "Golpe a curta distancia com o joelho. Tipicamente conduzido para cima no corpo do adversario quando se fecha a distancia de luta agarrada. Extremamente potente devido ao curto alcance e ao osso pesado."
+      },
+      {
+        "jp": "Mae tobi-geri",
+        "en": "Pontape frontal saltado",
+        "desc": "Pontape frontal dado em suspensao. O praticante salta e executa o mae-geri no ponto mais alto do salto. Acrescenta altura e impulso frontal ao pontape."
+      },
+      {
+        "jp": "Kakato-geri",
+        "en": "Pontape com o calcanhar / de machado",
+        "desc": "Pontape descendente com o calcanhar, dado num arco em crescente de cima para baixo. A perna sobe alto e o calcanhar cai sobre o ombro, a clavicula ou a cabeca do adversario."
+      },
+      {
+        "jp": "Ura mawashi-geri",
+        "en": "Pontape circular invertido / em gancho",
+        "desc": "Pontape circular no sentido inverso ao do mawashi-geri, golpeando com o calcanhar ou a planta do pe. A perna contorna a guarda do adversario pelo exterior."
+      },
+      {
+        "jp": "Komura ashi-barai",
+        "en": "Rasteira na barriga da perna",
+        "desc": "Rasteira com a sola do pe para varrer a perna de apoio do adversario. O sincronismo e critico — a rasteira tem de acertar quando o peso do adversario esta sobre a perna visada."
+      }
+    ]
+  },
+  {
+    "id": "blocks",
+    "name": "Uke — Defesas",
+    "icon": "shield",
+    "count": 22,
+    "images": ["uke_waza_1","uke_waza_2"],
+    "techniques": [
+      {
+        "jp": "Jōdan-uke",
+        "en": "Defesa alta",
+        "desc": "Bloqueio à Cabeça (Jodan Uke). Destina-se a bloquear um ataque à cabeça vindo de trás. A postura básica de partida é a das técnicas de soco de Junzuki, resultando numa volta completa para enfrentar o agressor com um movimento defensivo. A volta tem de ser rápida para ser eficaz. Na volta, o pé de trás cruza para o lado, ainda com o braço que tinha socado estendido. Pontos a observar: (1) O antebraço bloqueador ergue-se até à posição final com uma rotação para fora do pulso e protege a testa. A força vem desta rotação. (2) O pulso deve estar a direito e os ombros descontraídos. (3) A postura é a mesma de Junzuki. — Suzuki, 1967."
+      },
+      {
+        "jp": "Gedan-barai",
+        "en": "Varrimento descendente",
+        "desc": "Bloqueio Varredor Recuado (Gedan Barai). Explicação com a mão direita, partindo da posição de Gyakuzuki. O pé direito (atrás) desloca-se para a esquerda — apenas com o pé. A mão direita pousa levemente em frente ao peito esquerdo, com o polegar para cima. O joelho esquerdo deve manter-se fletido e as ancas baixas, para manter o equilíbrio. O rosto vira-se para o adversário que vem atrás, as ancas rodam, e o pontapé frontal de ataque é bloqueado com a mão direita, aproveitando ao máximo a rotação das ancas. Pontos a observar: (1) Se a rotação das ancas não for suficiente, o bloqueio não será eficaz. A postura é a mesma de Junzuki. (2) A mão que bloqueia não pode parar curta, sob pena de o ataque atingir a perna. (3) Não se deve usar demasiada força no bloqueio — isso quebra o equilíbrio. Todos os bloqueios devem ser suficientes para proteger o defensor com o mínimo de esforço: é preciso preservar a força para o contra-ataque. — Suzuki, 1967."
+      },
+      {
+        "jp": "Hiji-uke",
+        "en": "Defesa com o cotovelo",
+        "desc": "Defesa com o cotovelo. Eficaz a curta distancia, onde nao ha espaco para uma defesa completa de antebraco. O movimento compacto torna-a rapida e dificil de ler."
+      },
+      {
+        "jp": "Soto-uke",
+        "en": "Defesa de fora para dentro",
+        "desc": "Defesa de antebraco que varre de fora do corpo para dentro, desviando um ataque medio atraves da linha central. Uma das tres defesas chūdan fundamentais."
+      },
+      {
+        "jp": "Uchi-uke",
+        "en": "Defesa de dentro para fora",
+        "desc": "Defesa de antebraco que varre de dentro do corpo para fora, afastando o ataque da linha central. O principio espelhado da soto-uke."
+      },
+      {
+        "jp": "Shutō-uke",
+        "en": "Defesa com a mao em sabre",
+        "desc": "Defesa com a mao em sabre aberta (shutō) para desviar ataques. Mais refinada que as defesas de punho fechado. Surge com destaque nos kata e conduz naturalmente ao agarre ou aprisionamento."
+      },
+      {
+        "jp": "Jiji-uke",
+        "en": "Defesa em cruz",
+        "desc": "Ambos os antebracos cruzam à frente do corpo formando uma defesa em X. Usada contra ataques potentes quando uma defesa de um so braco pode ser insuficiente. Surge em varios kata."
+      },
+      {
+        "jp": "Uke gedan-barai",
+        "en": "Varrimento descendente de recepcao",
+        "desc": "Variante da gedan-barai que enfatiza o aspeto de recepcao/desvio em vez de uma defesa rigida. Segue o principio Wado de usar a forca minima."
+      },
+      {
+        "jp": "Mikazuki geri-uke",
+        "en": "Defesa com pontape em crescente",
+        "desc": "Usar um movimento de pontape em crescente para desviar um ataque — o pe varre num arco para afastar a tecnica do adversario. Aplicacao defensiva avancada do pontape."
+      },
+      {
+        "jp": "Morote soto-uke",
+        "en": "Defesa exterior reforcada",
+        "desc": "Defesa exterior reforcada usando ambas as maos. A mao de apoio sustenta o antebraco que defende para dar mais forca contra ataques potentes."
+      },
+      {
+        "jp": "Nagashi-uke",
+        "en": "Defesa fluida / de varrimento",
+        "desc": "Defesa suave e de redirecionamento que guia o ataque para alem do corpo em vez de o parar. Encarna o principio Wado-Ryū de nao opor forca à forca. Usada no kihon kumite."
+      },
+      {
+        "jp": "Shutō uke gedan",
+        "en": "Defesa baixa com a mao em sabre",
+        "desc": "Defesa baixa com a mao em sabre dirigida a ataques de nivel inferior. A mao aberta varre para baixo para desviar pontapes ou socos baixos."
+      },
+      {
+        "jp": "Teishō awase-uke",
+        "en": "Defesa combinada com as bases das palmas",
+        "desc": "Ambas as bases das palmas pressionadas uma contra a outra formando uma superficie de defesa combinada. Usada em kata contra ataques frontais fortes."
+      },
+      {
+        "jp": "Teishō-uke",
+        "en": "Defesa com a base da palma",
+        "desc": "Defesa simples com a base da palma. O calcanhar da palma aberta interceta e redireciona o ataque. Menos rigida que as defesas de antebraco, permitindo transicoes fluidas para o contra-ataque."
+      },
+      {
+        "jp": "Kake-uke",
+        "en": "Defesa em gancho",
+        "desc": "Acao em gancho que prende e controla o membro atacante do adversario. Transita naturalmente da defesa para a chave ou projecao — caracteristica da heranca de jūjutsu do Wado-Ryū."
+      },
+      {
+        "jp": "Mawashi uke (Tora-guchi)",
+        "en": "Defesa circular / boca de tigre",
+        "desc": "Defesa circular ampla usando ambas as maos num movimento fluido e redondo. Tambem chamada tora-guchi (boca de tigre) pela forma das maos. Tecnica de kata para defender e aprisionar em simultaneo."
+      },
+      {
+        "jp": "Teishō morote-uke",
+        "en": "Defesa dupla com as bases das palmas",
+        "desc": "Defesa reforcada com a base da palma usando ambas as maos. A segunda mao apoia a mao principal para potencia adicional."
+      },
+      {
+        "jp": "Sukomen awase-uke",
+        "en": "Defesa combinada da face lateral",
+        "desc": "Tecnica de defesa combinada que protege o lado da face. Usa ambos os bracos em coordenacao para cobrir a tempora e a mandibula vulneraveis."
+      },
+      {
+        "jp": "Manji-uke",
+        "en": "Defesa manji",
+        "desc": "Defesa dupla simultanea — um braco defende jōdan (alto) enquanto o outro defende gedan (baixo). Tem o nome do simbolo manji devido à posicao dos bracos. Surge nos kata Pinan."
+      },
+      {
+        "jp": "Haishu-uke",
+        "en": "Defesa com o dorso da mao",
+        "desc": "Defesa com o dorso da mao aberta. Desvio mais suave que permite transicao rapida para o agarre. A superficie de recepcao e o dorso da mao."
+      },
+      {
+        "jp": "Osae-uke",
+        "en": "Defesa de pressao",
+        "desc": "Defesa de pressao que empurra o ataque para baixo ou para o lado. Em vez de varrer, a mao pressiona contra o membro atacante para o redirecionar. Usada em tecnicas combinadas."
+      },
+      {
+        "jp": "Soto harai-uke",
+        "en": "Defesa exterior de varrimento",
+        "desc": "Defesa exterior de varrimento que afasta o ataque do corpo num movimento amplo. Eficaz contra ataques largos ou potentes."
+      }
+    ]
+  },
+  {
+    "id": "surfaces",
+    "name": "Superficies de Impacto",
+    "icon": "back_hand",
+    "count": 26,
+    "images": ["striking_surfaces_hand","striking_surfaces_foot"],
+    "techniques": [
+      {
+        "jp": "Seiken",
+        "en": "Frente do punho",
+        "desc": "O ponto de impacto é a zona sombreada, em particular a junta do meio. Os dedos têm de estar bem enrolados, expulsando todo o ar. O polegar deve atravessar os dedos, pressionando o dedo do meio. O dedo mindinho tem de estar sempre apertado. De todas as técnicas de mão, o seiken é a mais utilizada. O treino com o Makiwara é muito importante para desenvolver um seiken forte. — Suzuki, 1967."
+      },
+      {
+        "jp": "Uraken",
+        "en": "Dorso do punho",
+        "desc": "Golpe com o dorso dos nós dos dedos, por vezes com o punho cerrado e também com a mão aberta. Boa técnica, porque pode ser desferida com grande rapidez. — Suzuki, 1967."
+      },
+      {
+        "jp": "Tetsui",
+        "en": "Punho-martelo / martelo de ferro",
+        "desc": "Forma o punho de seiken, sendo a zona de impacto a parte mole entre o nó do dedo mindinho e o osso do pulso. — Suzuki, 1967."
+      },
+      {
+        "jp": "Ippon-ken",
+        "en": "Punho de um no",
+        "desc": "O punho com o no do indicador saliente. Visa areas pequenas e precisas, como o espaco entre as costelas ou o filtro do labio. Usado nos contra-ataques do kihon kumite."
+      },
+      {
+        "jp": "Nakadaka-ippon-ken",
+        "en": "Punho do no do dedo medio",
+        "desc": "Forma o punho de seiken e, em seguida, projecta o dedo do meio para a frente e coloca o polegar sobre a primeira articulação desse dedo, golpeando com a segunda articulação. Este soco serve para atingir o plexo solar, as costelas baixas e a axila. Se atinge o rosto, a rotação do soco pode rasgar a pele. — Suzuki, 1967."
+      },
+      {
+        "jp": "Hiraken",
+        "en": "Punho plano / dos segundos nos",
+        "desc": "A mesma formação do punho do seiken, mas com o polegar ao lado do indicador, golpeando com a articulação do meio do dedo. Também serve para bloquear um ataque de pontapé ou soco — o bloqueio faz-se com um movimento rápido do pulso. — Suzuki, 1967."
+      },
+      {
+        "jp": "Shutō",
+        "en": "Mao em sabre",
+        "desc": "A zona de impacto é a mesma do punho-martelo, mas com a mão aberta. Tanto o tetsui como o shuto são técnicas de impacto muito boas, mas é preciso ter cuidado para não bater com o nó do dedo mindinho nem com o osso do pulso, sob pena de lesão. São técnicas muito eficazes para atacar a garganta, a nuca ou a clavícula. Por vezes ficam expostas a contra-ataque com seiken, porque costumam ser desferidas em trajectória circular, enquanto o seiken é um soco direto. — Suzuki, 1967."
+      },
+      {
+        "jp": "Haitō",
+        "en": "Gume interno da mao",
+        "desc": "Dobra o indicador para dentro e empurra a primeira articulação com o polegar. Pode atacar-se o nariz do adversário golpeando para cima com a segunda articulação do indicador dobrado; pode também atacar-se eficazmente o pescoço, o estômago ou a virilha usando a zona entre o indicador e o polegar. — Suzuki, 1967."
+      },
+      {
+        "jp": "Teishō",
+        "en": "Base da palma",
+        "desc": "Os dedos e o polegar estão fortemente apertados para dentro, sendo a zona de impacto a parte inferior da palma da mão. Usa-se para atingir por baixo do queixo, as costelas ou o plexo solar com um movimento ascendente. Também serve de bloqueio contra um soco ou pontapé. — Suzuki, 1967."
+      },
+      {
+        "jp": "Empi (Hiji)",
+        "en": "Cotovelo",
+        "desc": "O cotovelo. Técnica de ataque muito forte, especialmente adequada aos praticantes mais pequenos para usar contra adversários maiores. Pode ser usada num movimento circular, ou ascendente, lateral e descendente. — Suzuki, 1967."
+      },
+      {
+        "jp": "Ippon nukite",
+        "en": "Lanca de um dedo",
+        "desc": "Mão em lança de um dedo — usada para atacar a cavidade do pescoço e o estômago. A família nukite pode ser usada com um, dois ou quatro dedos. Esta técnica é muito perigosa e não pode ser usada em combate livre nem em competição. — Suzuki, 1967."
+      },
+      {
+        "jp": "Nihon nukite",
+        "en": "Lanca de dois dedos",
+        "desc": "Mão em lança de dois dedos — usada para atacar o olho. A família nukite pode ser usada com um, dois ou quatro dedos. Esta técnica é muito perigosa e não pode ser usada em combate livre nem em competição. — Suzuki, 1967."
+      },
+      {
+        "jp": "Yonhon nukite",
+        "en": "Lanca de quatro dedos",
+        "desc": "Mão em lança de quatro dedos — usada para atacar os olhos e o estômago. A família nukite pode ser usada com um, dois ou quatro dedos. Esta técnica é muito perigosa e não pode ser usada em combate livre nem em competição. — Suzuki, 1967."
+      },
+      {
+        "jp": "Keito",
+        "en": "Pulso em cabeca de galinha",
+        "desc": "O pulso fletido com o no do polegar e o osso do pulso a formar a superficie de impacto. Usado em defesas e golpes em gancho nos kata."
+      },
+      {
+        "jp": "Washide",
+        "en": "Mao em aguia",
+        "desc": "As pontas dos dedos e o polegar unidos numa ponta, como o bico de uma aguia. Superficie de impacto de precisao para pontos vulneraveis."
+      },
+      {
+        "jp": "Kumade",
+        "en": "Mao em urso",
+        "desc": "Mao aberta com os dedos curvados como a pata de um urso, golpeando com a palma e as pontas curvadas. Visa a face e as orelhas."
+      },
+      {
+        "jp": "Kakuto",
+        "en": "Pulso em cabeca de grou",
+        "desc": "Pulso em cabeça de grou — bloqueio com o dorso do pulso, que está dobrado. — Suzuki, 1967."
+      },
+      {
+        "jp": "Seryuto",
+        "en": "Mao em mandibula de boi",
+        "desc": "O gume inferior da mao aberta junto ao pulso, usando a superficie da mao em sabre mais proxima da articulacao. Superficie de corte potente."
+      },
+      {
+        "jp": "Haishu",
+        "en": "Dorso da mao",
+        "desc": "A superficie dorsal da mao aberta. Usada em defesas de desvio (haishu-uke) e em certos movimentos de kata."
+      },
+      {
+        "jp": "Koshi",
+        "en": "Base dos dedos do pe",
+        "desc": "Planta do pé (Jōsokutei). Os dedos do pé devem ser puxados para trás, sendo a zona de impacto a planta do pé. É usada no pontapé frontal e no pontapé circular. — Suzuki, 1967."
+      },
+      {"jp":"Sokutō","en":"Gume do pe","desc":"Bordo do pé (lâmina do pé). Usa-se no pontapé lateral. — Suzuki, 1967."},
+      {
+        "jp": "Kakato",
+        "en": "Calcanhar",
+        "desc": "Impacto com o centro do calcanhar. Usa-se no pontapé posterior e também no pontapé descendente em estampa. — Suzuki, 1967."
+      },
+      {
+        "jp": "Haisoku",
+        "en": "Peito do pe",
+        "desc": "Peito do pé (Ashikubi). A zona de impacto é a parte de cima do pé. Um dos tipos de pontapé circular usa a planta do pé e o outro usa o peito do pé para atacar. — Suzuki, 1967."
+      },
+      {
+        "jp": "Teisoku",
+        "en": "Sola do pe",
+        "desc": "A sola plana do pe. Usada em rasteiras (ashi-barai) e tecnicas de pisao (fumikomi). A superficie ampla e eficaz para empurrar e varrer."
+      },
+      {"jp":"Hiza","en":"Joelho","desc":"O joelho. A zona de impacto é o próprio joelho, usado em distância curta. — Suzuki, 1967."},
+      {
+        "jp": "Hirabasami",
+        "en": "Mão em garra",
+        "desc": "Mão em garra. Esta técnica é usada para atacar o pescoço. Os dedos e o polegar fecham-se à volta do pescoço, agarrando com toda a força, enquanto a primeira junta do segundo dedo é projectada para a frente. — Suzuki, 1967."
+      }
+    ]
+  },
+  {
+    "id": "kyusho",
+    "name": "Kyūsho — Pontos Vitais",
+    "icon": "target",
+    "count": 25,
+    "intro": "Catálogo de Suzuki Sensei, de 1967, dos pontos vulneráveis do corpo humano e da arma natural recomendada para atacar cada um deles. Os alvos surgem emparelhados com as técnicas de mão e de pé indicadas no Capítulo 3 de *Karate-Do*. A secção das Superfícies de Impacto é a companheira desta: as superfícies dizem com *o que* golpear, os pontos vitais dizem *onde* golpear.",
+    "techniques": [
+      {"jp":"Tento","en":"Centro do Crânio","desc":"Mão: punho-martelo · cotovelo."},
+      {
+        "jp": "Kasumi",
+        "en": "Têmporas",
+        "desc": "Mão: punho · punho invertido · mão em lança · cotovelo · mão em sabre · punho de junta saliente (dedo médio). Pé: peito do pé (pontapé circular)."
+      },
+      {
+        "jp": "",
+        "en": "Cana do Nariz",
+        "desc": "Mão: punho · punho invertido · mão em sabre · punho de junta saliente (dedo médio) · mão em lança · testa."
+      },
+      {
+        "jp": "Jinchu",
+        "en": "Sulco Sublabial (Filtrum)",
+        "desc": "Mão: punho · punho invertido · punho de junta saliente (dedo médio) · mão em lança · testa. Pé: joelho · bordo do pé."
+      },
+      {"jp":"","en":"Lateral do Queixo","desc":"Mão: base da palma · punho · cotovelo. Pé: peito do pé (pontapé circular)."},
+      {
+        "jp": "",
+        "en": "Frente do Queixo",
+        "desc": "Mão: punho · base da palma. Pé: planta do pé (pontapé frontal) · joelho · bordo do pé · calcanhar (pontapé posterior)."
+      },
+      {
+        "jp": "Hichu",
+        "en": "Maçã de Adão",
+        "desc": "Mão: punho de junta saliente (dedo médio) · mão em lança de um dedo · mão em sabre · mão em lança."
+      },
+      {"jp":"","en":"Lateral do Pescoço","desc":"Mão: mão em sabre · punho-martelo · mão em lança. Pé: peito do pé (pontapé circular)."},
+      {"jp":"","en":"Cova do Pescoço (Fúrcula Esternal)","desc":"Mão: mão em lança de dois dedos."},
+      {"jp":"","en":"Axila","desc":"Mão: punho de junta saliente (dedo médio) · cotovelo."},
+      {
+        "jp": "",
+        "en": "Coração",
+        "desc": "Mão: punho · dorso da mão · punho invertido · base da palma · cotovelo · mão em lança. Pé: planta do pé · bordo do pé · peito do pé (pontapé circular) · joelho · calcanhar (pontapé posterior)."
+      },
+      {
+        "jp": "Suigetsu",
+        "en": "Plexo Solar",
+        "desc": "Mão: punho · punho invertido · punho de junta saliente (dedo médio) · mão em lança de quatro dedos · mão em lança · base da palma · cotovelo. Pé: planta do pé (frontal e circular) · joelho · calcanhar (pontapé posterior) · bordo do pé."
+      },
+      {
+        "jp": "",
+        "en": "Costelas Laterais",
+        "desc": "Mão: punho · punho de junta saliente (dedo médio) · cotovelo · base da palma. Pé: planta do pé (pontapé frontal) · bordo do pé."
+      },
+      {"jp":"","en":"Lateral do Braço","desc":"Mão: mão em sabre · punho-martelo."},
+      {
+        "jp": "Kinteki",
+        "en": "Virilha",
+        "desc": "Mão: mão em lança · punho invertido · punho · base da palma. Pé: planta do pé (pontapé frontal e circular) · peito do pé (pontapé circular) · joelho · calcanhar (pontapé posterior)."
+      },
+      {"jp":"","en":"Abaixo da Rótula","desc":"Pé: bordo do pé · planta do pé (pontapé frontal)."},
+      {"jp":"","en":"Lateral da Barriga da Perna","desc":"Pé: planta do pé · bordo do pé · calcanhar (pontapé posterior)."},
+      {"jp":"","en":"Peito do Pé (do adversário)","desc":"Pé: calcanhar (pontapé posterior)."},
+      {
+        "jp": "",
+        "en": "Base do Crânio",
+        "desc": "Mão: mão em sabre · punho-martelo · punho de junta saliente (dedo médio) · cotovelo. Pé: peito do pé (pontapé circular)."
+      },
+      {
+        "jp": "",
+        "en": "Centro das Omoplatas",
+        "desc": "Mão: punho · punho de junta saliente (dedo médio) · punho-martelo · cotovelo. Pé: planta do pé (pontapé frontal e circular)."
+      },
+      {
+        "jp": "Jinzo",
+        "en": "Rins",
+        "desc": "Mão: punho de junta saliente (dedo médio) · punho-martelo · base da palma · cotovelo · punho. Pé: planta do pé (pontapé frontal e circular) · joelho."
+      },
+      {"jp":"Bitei","en":"Cóccix","desc":"Pé: planta do pé · joelho."},
+      {"jp":"","en":"Cavidade Poplítea (Atrás do Joelho)","desc":"Pé: planta do pé · bordo do pé."},
+      {"jp":"","en":"Barriga da Perna","desc":"Pé: planta do pé."},
+      {"jp":"","en":"Tendão de Aquiles","desc":"Pé: bordo do pé · calcanhar · planta do pé."}
+    ]
+  },
+  {
+    "id": "junbi-undo",
+    "name": "Junbi Undō — Preparação",
+    "icon": "fitness_center",
+    "count": 5,
+    "intro": "Preparação tradicional de Suzuki Sensei para o treino de karate — alongamentos, agilidade em saltos, fortalecimento das ancas em kibadachi e o poste de makiwara. Capítulo 3 de *Karate-Do* (1967). Estes exercícios trabalham músculos que não são usados noutros desportos; pratica-os antes das técnicas, para que estas saiam mais depressa.",
+    "techniques": [
+      {
+        "jp": "Junbi Undō",
+        "en": "Preparação",
+        "desc": "Exercícios preparatórios especiais, ginástica ligeira e outros métodos de treino para fortalecer mãos e pés são importantes no Karate. Para executarmos as técnicas do Karate precisamos destes métodos especiais, uma vez que recorremos a músculos que não são utilizados noutros desportos. Se praticares estes exercícios preparatórios e a ginástica ligeira antes das várias técnicas de Karate, dominarás as técnicas com maior facilidade e eficácia. Podes adaptar exercícios preparatórios de outras modalidades, mas aqui ficam alguns especificamente pensados para o Karate. — Suzuki, 1967."
+      },
+      {
+        "jp": "Jūnan Undō",
+        "en": "Exercícios de Relaxamento e Alongamento",
+        "desc": "Estes exercícios são muito importantes porque o principiante tem de alongar as pernas e tornar os músculos macios e flexíveis — quando pontapear alto, será mais fácil e não perderá o equilíbrio. Devem ser feitos no início de cada sessão de treino. — Suzuki, 1967."
+      },
+      {
+        "jp": "Tobiwaza Renshu",
+        "en": "Exercícios de Saltos Rápidos",
+        "desc": "Traça duas linhas paralelas afastadas cerca de um metro e vinte centímetros. Mantendo os pés fora das linhas, salta de um lado para o outro, primeiro avançando e depois recuando. É importante esticar os joelhos a cada salto e saltar tão alto e tão longe para o lado quanto possível. Não pares entre saltos — salta com a maior rapidez e o ritmo possíveis. — Suzuki, 1967."
+      },
+      {
+        "jp": "Koshi Tanren",
+        "en": "Fortalecimento das Ancas (cruzamento em Kiba-dachi)",
+        "desc": "Coloca-te em pé, com os pés ligeiramente mais afastados do que a largura dos ombros e as pontas viradas ligeiramente para dentro, flecte os joelhos e mantém as ancas baixas — isto é Kibadachi. Mantém as costas direitas. Cruza os pés à frente, mantendo a postura de Kibadachi. Avança várias posições para a esquerda, depois para a direita, e assim sucessivamente. É importante manter a postura correta de Kibadachi durante todo o exercício. Em seguida, a partir de Kibadachi, levanta rapidamente a perna esquerda para dentro e toca o joelho com a planta do pé. Repete com o pé direito ao joelho esquerdo. — Suzuki, 1967."
+      },
+      {
+        "jp": "Makiwara",
+        "en": "Treino com o Makiwara",
+        "desc": "O treino com o Makiwara é muito importante para uma técnica correta de soco, com particular ênfase no soco com o punho (seiken). O objectivo do treino de Makiwara é fortalecer as ancas e os pulsos. Socar só com o braço é muito mau. Notas de Suzuki, 1967: (1) As ancas devem estar rodadas para o lado, com o peso na perna de trás (fletida), e o corpo ligeiramente inclinado para trás. As ancas rodam então rapidamente para a frente e o pé de trás roda para apontar em frente, girando sobre a planta do pé. Estica a perna de trás e flecte a da frente. Transfere todo o peso para o pé da frente. (2) Mantém o calcanhar do pé de trás no chão. O cotovelo do braço que soca tem de estar para baixo. (3) Os ombros têm de estar sempre descontraídos. (4) Mantém os olhos no alvo a todo o momento. (5) Recolhe a outra mão com rapidez à anca."
+      }
+    ]
+  },
+  {
+    "id": "body-zones",
+    "name": "Zonas e Posicoes do Corpo",
+    "icon": "my_location",
+    "count": 3,
+    "images": ["body_zones","opening_positions"],
+    "techniques": [
+      {
+        "jp": "Jōdan",
+        "en": "Nivel superior",
+        "desc": "A area de alvo dos ombros para cima — a cabeca, a face e o pescoco. Ataques e defesas a este nivel sao prefixados com jōdan."
+      },
+      {
+        "jp": "Chūdan",
+        "en": "Nivel medio",
+        "desc": "A area de alvo dos ombros à cintura — o peito, o abdomen e as costelas. A area mais atacada na competicao e no treino de fundamentos."
+      },
+      {
+        "jp": "Gedan",
+        "en": "Nivel inferior",
+        "desc": "A area de alvo abaixo da cintura — a virilha, as coxas e as pernas. Ataques e defesas gedan visam ou protegem esta zona."
+      },
+      {
+        "jp": "Hidari gamae",
+        "en": "Postura de combate esquerda",
+        "desc": "A posicao de guarda padrao com o lado esquerdo à frente. O corpo esta angulado em hanmi com a mao esquerda à frente e a direita pronta atras."
+      },
+      {
+        "jp": "Hidari hanmi gamae",
+        "en": "Postura de combate de meio corpo esquerda",
+        "desc": "Rotacao mais profunda de meio corpo com o lado esquerdo à frente, apresentando um perfil de alvo mais estreito que a guarda padrao. Usada no posicionamento defensivo."
+      }
+    ]
+  },
+  {
+    "id": "movements",
+    "name": "Unsoku — Trabalho de Pes",
+    "icon": "directions_walk",
+    "count": 5,
+    "images": ["movements"],
+    "techniques": [
+      {
+        "jp": "Ayumi-ashi",
+        "en": "Passo natural",
+        "desc": "Andar em frente alternando os pes — o pe de tras passa o da frente. O padrao de movimento mais natural, usado para cobrir distancias maiores. A posicao muda entre passos."
+      },
+      {
+        "jp": "Tsugi-ashi",
+        "en": "Passo de seguimento",
+        "desc": "O pe de tras desliza ate ao da frente, e o pe da frente avanca. Mantem a mesma posicao ao longo do movimento. Usado em pequenos ajustes de distancia mantendo a guarda intacta."
+      },
+      {
+        "jp": "Yori-ashi",
+        "en": "Passo deslizante",
+        "desc": "Ambos os pes deslizam em simultaneo em qualquer direcao (à frente, atras ou de lado) sem alterar a sua posicao relativa. O trabalho de pes mais rapido para ajustes de curta distancia. Essencial no kumite de competicao."
+      },
+      {
+        "jp": "Ushiro mawari-ashi",
+        "en": "Passo de rotacao para tras",
+        "desc": "Viragem em pivot para encarar a direcao de tras. O corpo roda para tras (em geral 180°) enquanto os pes se reposicionam. Usado no kata quando o embusen exige mudanca de direcao."
+      },
+      {
+        "jp": "Hiki-ashi",
+        "en": "Passo de recuo / deslizar para tras",
+        "desc": "Deslizar para tras puxando o pe da frente em direcao ao de tras e depois ajustando. Usado para criar distancia de um adversario que avanca, mantendo a guarda e a prontidao."
+      }
+    ]
+  }
+]

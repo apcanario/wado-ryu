@@ -1,0 +1,62 @@
+{
+  "pinan-nidan": [
+    {"id":"vxTqKjJZk2A","label":"Charlie Fairhead"},
+    {"id":"rJD6zDdLbOY","label":"Suzuki Sensei"}
+  ],
+  "pinan-shodan": [
+    {"id":"yJaTRL7CuAY","label":"Charlie Fairhead"},
+    {"id":"NN2lxAT4Tp4","label":"Suzuki Sensei"}
+  ],
+  "pinan-sandan": [
+    {"id":"Xokvb141ArI","label":"Charlie Fairhead"},
+    {"id":"J7LjNQsWJVk","label":"Suzuki Sensei"}
+  ],
+  "pinan-yondan": [
+    {"id":"KlLTZ30c0jw","label":"Charlie Fairhead"},
+    {"id":"99iNccINDls","label":"Suzuki Sensei"}
+  ],
+  "pinan-godan": [
+    {"id":"llZgfPF-uqE","label":"Charlie Fairhead"},
+    {"id":"i7AVss06ix8","label":"Suzuki Sensei"}
+  ],
+  "kushanku": [
+    {"id":"Vm9pxU15JY0","label":"Charlie Fairhead"},
+    {"id":"ZShYMMnI35k","label":"Suzuki Sensei"}
+  ],
+  "naihanchi": [
+    {"id":"5vFDAFcNJq4","label":"Charlie Fairhead"},
+    {"id":"2ZFXh-RXo1Y","label":"Suzuki Sensei"}
+  ],
+  "seishan": [
+    {"id":"auXdJ4tRqFg","label":"Charlie Fairhead"},
+    {"id":"eyhv5QdLNxI","label":"Suzuki Sensei"}
+  ],
+  "chinto": [
+    {"id":"Q435vgXtmi8","label":"Charlie Fairhead"},
+    {"id":"KfdAQnWqHtk","label":"Suzuki Sensei"}
+  ],
+  "jihon": [
+    {"id":"9ObpTB3ybn4","label":"Fukazawa Sensei"},
+    {"id":"pugYKLtj3y4","label":"Suzuki Sensei"}
+  ],
+  "jitte": [
+    {"id":"tCrIEawc1p0","label":"Charlie Fairhead"},
+    {"id":"jrMtKUjcJGY","label":"Suzuki Sensei"}
+  ],
+  "bassai": [
+    {"id":"HDkJcs-wjkM","label":"Charlie Fairhead"},
+    {"id":"_UNoqptMDCg","label":"Suzuki Sensei"}
+  ],
+  "niseishi": [
+    {"id":"wlThepD0P7U","label":"Charlie Fairhead"},
+    {"id":"XJFOdNMqRO0","label":"Suzuki Sensei"}
+  ],
+  "rohai": [
+    {"id":"YbmUR12HvBQ","label":"Charlie Fairhead"},
+    {"id":"YlrTiH8UwYk","label":"Suzuki Sensei"}
+  ],
+  "wanshu": [
+    {"id":"LHAPSYIv08o","label":"Charlie Fairhead"},
+    {"id":"jEviGpSKaFo","label":"Suzuki Sensei"}
+  ]
+}

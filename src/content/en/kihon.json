@@ -1,0 +1,753 @@
+[
+  {
+    "id": "stances",
+    "name": "Shisei — Stances",
+    "icon": "footprint",
+    "count": 20,
+    "images": ["stances_grid","foot_positions_1","foot_positions_2"],
+    "techniques": [
+      {
+        "jp": "Heisoku-dachi",
+        "en": "Closed-foot stance",
+        "desc": "Feet together, toes touching. A formal attention stance used in bowing and at the start/end of kata."
+      },
+      {
+        "jp": "Musubi-dachi (Fudo-Tai)",
+        "en": "Knot stance / Immovable body",
+        "desc": "Heels together, toes angled outward at roughly 45°. The standard ready position for bowing (rei)."
+      },
+      {
+        "jp": "Hachiji-dachi (Shizentai / Yoi)",
+        "en": "Natural stance / Ready stance",
+        "desc": "Feet shoulder-width apart, toes slightly outward. The default natural posture and the starting position when called to attention (yoi)."
+      },
+      {
+        "jp": "Zenkutsu-dachi (Junzuki-dachi)",
+        "en": "Forward stance",
+        "desc": "Long stance with front knee bent over the toes, back leg straight. Weight distribution approximately 60/40 front. The fundamental attacking stance in Wado-Ryū, used for jun-tsuki (lunge punch) and many kata techniques."
+      },
+      {
+        "jp": "Kokutsu-dachi (Gyakuzuki-dachi)",
+        "en": "Back stance",
+        "desc": "Weight shifted to the rear leg (roughly 70/30 back), front foot forward on the ball of the foot, rear knee bent. Used for gyaku-tsuki (reverse punch) and defensive techniques where retreating or shifting weight backward."
+      },
+      {
+        "jp": "Neko-ashi-dachi",
+        "en": "Cat stance",
+        "desc": "Almost all weight on the bent rear leg, front foot rests lightly on the ball. Three variations exist: Ma-hanme (half-facing forward), Hanme (side-facing), and Shomen (square-facing). Allows instant front-leg kicks without weight transfer."
+      },
+      {
+        "jp": "Kiba-dachi",
+        "en": "Horse-riding stance",
+        "desc": "Wide lateral stance with both knees bent, feet parallel, weight centred. Wider than Naihanchi-dachi. Develops leg strength and stability. Used in kata and conditioning drills."
+      },
+      {
+        "jp": "Naihanchi-dachi",
+        "en": "Naihanchi stance",
+        "desc": "A medium-width lateral stance with feet parallel and knees pressed outward. More compact than kiba-dachi. The foundational stance of the Naihanchi kata."
+      },
+      {
+        "jp": "Seishan-dachi",
+        "en": "Seishān stance",
+        "desc": "An hourglass-shaped stance with feet turned slightly inward, knees driven together. Two forms: Yoko (lateral) and Tate (linear). Develops inner-thigh tension and is the primary stance of Seishān kata."
+      },
+      {
+        "jp": "Shiko-dachi",
+        "en": "Sumo stance",
+        "desc": "Wide, deep squat stance with feet turned outward at 45°. Similar to kiba-dachi but with externally rotated feet. Associated with classical Japanese wrestling posture."
+      },
+      {
+        "jp": "Soeashi-dachi",
+        "en": "Accompanying-foot stance",
+        "desc": "One foot placed alongside the other in an L-shaped configuration. Appears in Pinan Yodan and other kata during transitional movements."
+      },
+      {
+        "jp": "Kosa-dachi",
+        "en": "Cross-legged stance",
+        "desc": "One foot crosses behind the other. A transitional stance seen in Wanshū and other advanced kata. Requires strong balance and is typically held only briefly."
+      },
+      {
+        "jp": "Jigo-tai",
+        "en": "Defensive body posture",
+        "desc": "A low, wide, stable posture used in defensive situations. Seen in the opening of Kūshankū kata. Weight evenly distributed, centre of gravity lowered."
+      },
+      {
+        "jp": "Heiko-dachi",
+        "en": "Parallel stance",
+        "desc": "Feet parallel, shoulder-width apart. Two orientations: Yoko (lateral) and Tate (linear). A neutral ready position used in certain kata openings."
+      },
+      {
+        "jp": "Teiji-dachi",
+        "en": "T-stance",
+        "desc": "Feet form a T-shape with the rear foot perpendicular to the front. A transitional stance providing stability while allowing quick direction changes."
+      },
+      {
+        "jp": "Katashi-dachi",
+        "en": "Single-leg stance",
+        "desc": "Standing on one leg. Seen prominently in Chintō kata. Demands exceptional balance and core stability. The raised knee provides protection and readiness for kicking."
+      },
+      {
+        "jp": "Lenoji-dachi",
+        "en": "L-stance",
+        "desc": "Feet in an L-shape with right or left foot forward in a natural (shizentai) position. A transitional stance used in movement and turning."
+      },
+      {
+        "jp": "Hanmi-gamae",
+        "en": "Half-body fighting posture",
+        "desc": "The standard Wado-Ryū fighting stance — body turned roughly 45° to reduce the target area, lead hand forward, rear hand at the hip or guard. Weight balanced for quick movement in any direction."
+      },
+      {
+        "jp": "Mahanmi-gamae",
+        "en": "Full half-body posture",
+        "desc": "Body turned further to the side than hanmi, presenting the smallest possible target. Used in specific defensive applications and in competition kumite."
+      },
+      {
+        "jp": "Hidari gamae / Migi gamae",
+        "en": "Left guard / Right guard",
+        "desc": "The standard guard positions with left or right side forward. Hidari gamae (left forward) is the orthodox stance; migi gamae (right forward) is the southpaw equivalent."
+      }
+    ]
+  },
+  {
+    "id": "punches",
+    "name": "Tsuki — Punches",
+    "icon": "sports_martial_arts",
+    "count": 18,
+    "images": ["tsuki_waza"],
+    "techniques": [
+      {
+        "jp": "Jun-tsuki",
+        "en": "Lunge punch",
+        "desc": "The most basic of the stances and used very frequently. Carry the weight forward first and then when the next step forward is finished — punch. Posture: note particularly the position of the arms, the straight wrists, the fist formation, the rear fist held at the ready, and the position of the legs. As the punch is delivered the shoulder of the punching arm should be slightly forward compared to the other shoulder. Shoulders must be completely relaxed during punching — strong punching derives from the stomach and wrist. Weight evenly distributed over both legs, back straight. Rear leg straight but not tensed. Forward foot points straight ahead; rear foot at an outward angle of approximately 45°. Head erect, eyes focused ahead on an imaginary opponent. Moving forward (Zenshinshite Junzuki): the body is moved forward with the left arm extended in the punching position, taking a pace forward with the right foot, left knee slightly bent as the weight is carried forward. Once the right foot moves enough to adopt zenkutsu dachi position, the punch with the right fist is delivered. At the same time the left arm is withdrawn to the ready position at the hips. Wrist twist: the punching thumb stays uppermost while the fist travels forward — only a few inches from the target the wrist is turned quickly anti-clockwise so the thumb is downwards on contact. Note: the strength applied to the withdrawing arm should be greater than that applied to the punching arm — a strong withdrawal adds momentum to the forward punch. — Suzuki, 1967."
+      },
+      {
+        "jp": "Gyaku-tsuki",
+        "en": "Reverse punch",
+        "desc": "Reverse punch. From the Junzuki posture, withdraw the left fist to the ready position on the left hip and at the same time punch with the right fist. Simultaneously turn the forward foot slightly inwards and pull it slightly backwards and outwards, with the rear toes slightly inwards. The foot moves occur at the same instant as the extremity of the punch is reached — the hips twist into the direction of the punch, giving added momentum. The previously outstretched arm is retracted at the same speed as the forward punch. Weight evenly proportioned over the legs; body (particularly the shoulders) relaxed; knees tensed inwards slightly. Moving forward: when stepping forward, twist the leading foot outwards and twist the body outwards as well — the moving foot makes an inner circular path forward. The moment the toes of the forward foot touch, the punch starts: the left hip twists forward causing the right hip to twist to the rear, bringing the right heel inwards and the foot slightly back and outwards, timed to occur at the extremity of the punch. The power in the punch is obtained by the rapid hip movement — without this and the foot movement, the punching technique is not correct. — Suzuki, 1967."
+      },
+      {
+        "jp": "Tobikomi-tsuki",
+        "en": "Jumping-in punch",
+        "desc": "A lunging punch that closes distance rapidly with a sliding or leaping entry. Used as an attacking technique in kihon kumite and competition. Requires committed forward movement."
+      },
+      {
+        "jp": "Yama-tsuki",
+        "en": "Mountain punch / U-punch",
+        "desc": "A simultaneous double punch — one to jōdan (upper level) and one to chūdan (middle level). The hands form a mountain shape. Used in kata and close-range combat."
+      },
+      {
+        "jp": "Hasami-tsuki",
+        "en": "Scissor punch",
+        "desc": "Two simultaneous punches from opposite sides, converging on the target like scissors. A close-range technique targeting both sides of the opponent's body."
+      },
+      {
+        "jp": "Tetsui-tsuki",
+        "en": "Hammer-fist punch",
+        "desc": "A downward or sideways strike using the bottom of the closed fist (tetsui). Delivered in a punching motion rather than a swinging arc. Effective at close range."
+      },
+      {
+        "jp": "Mawashi-tsuki",
+        "en": "Roundhouse punch",
+        "desc": "A circular punch following a hook-like trajectory. Targets the side of the opponent's head or body. Less common in traditional Wado-Ryū but appears in certain applications."
+      },
+      {
+        "jp": "Kagi-tsuki",
+        "en": "Hook punch",
+        "desc": "A short, tight hook delivered at close range. The elbow stays bent at approximately 90° and the fist travels in a horizontal arc. Used in infighting situations."
+      },
+      {
+        "jp": "Teishō-tsuki",
+        "en": "Palm-heel thrust",
+        "desc": "A straight thrusting strike using the palm heel (teishō). The fingers are pulled back and the wrist extended to expose the heel of the palm. Useful when punching risks hand injury."
+      },
+      {
+        "jp": "Age-tsuki",
+        "en": "Rising punch",
+        "desc": "An upward punch targeting the chin or solar plexus from below. The fist travels in a rising arc. Effective against a taller opponent or when inside the opponent's guard."
+      },
+      {
+        "jp": "Ura-tsuki",
+        "en": "Close punch / Inverted punch",
+        "desc": "A short punch delivered palm-up at close range, typically to the body. The fist remains in the inverted position rather than rotating. A tight, close-quarters technique."
+      },
+      {
+        "jp": "Nagashi-tsuki",
+        "en": "Flowing/deflecting punch",
+        "desc": "A punch delivered simultaneously with a body shift that deflects the opponent's attack. Exemplifies the Wado-Ryū principle of simultaneous defence and counter-attack. Demonstrated across 6 steps in the WIKF technical reference."
+      },
+      {
+        "jp": "Kette jun-tsuki",
+        "en": "Snap kick + lunge punch",
+        "desc": "Snap kick + lunge punch combination. From zenkutsu dachi, kick forward with the rear foot, withdrawing it slightly after the kick is completed, move the body forward and deliver the forward punch (Junzuki). Key points from Suzuki, 1967: when kicking, the foot must be drawn up to the kicking position first; the whole body relaxed (especially the shoulders); instep stretched straight; toes bent back, kicking only with the ball of the foot; aim at the imaginary opponent's stomach; supporting knee slightly bent — do not stretch or lean backwards."
+      },
+      {
+        "jp": "Kette gyaku-tsuki",
+        "en": "Snap kick + reverse punch",
+        "desc": "Snap kick + reverse punch combination. The kick is started from zenkutsu dachi using the rear foot with the body twisted slightly outwards. Note the bent supporting leg. Beginners tend to kick outwards. After the delivery of the kick, the foot is dropped and the punch is completed as for Gyakuzuki. — Suzuki, 1967."
+      },
+      {
+        "jp": "Jun-tsuki no tsukkomi",
+        "en": "Forward leaning punch",
+        "desc": "Forward leaning punch. The body weight is shifted forward and supported on the front leg, which is bent. The rear leg should be straight; the lower part of the front leg vertical. The punching arm points straight at the face region of the opponent, fist about the same height as the eyes. The hips move into the line of the punch — but the hip movement should not be overdone. The upper body leans forward, not to the point of bad balance, but in a natural stance. Distance between the feet is about 8 inches greater than the basic Junzuki stance. Stepping forward: the step is taken ensuring that the feet end in the correct position with the body slightly forward; the punch is then delivered. The hips are slightly twisted into the punch to add power. The punching arm is held in position until the next step forward is started — then withdrawn at the same time as the body moves forward and the opposite punch is delivered. — Suzuki, 1967."
+      },
+      {
+        "jp": "Kette jun-tsuki no tsukkomi",
+        "en": "Snap kick + forward leaning punch",
+        "desc": "Kick + forward leaning punch combination. To kick with the rear foot from the basic Junzuki-no-Tsukkomi stance is difficult unless the body is twisted to be forward-facing and the kick delivered from this position. The kick is a snap kick; the foot is then dropped to the stance for the punching position. — Suzuki, 1967."
+      },
+      {
+        "jp": "Gyaku-tsuki no tsukkomi",
+        "en": "Forward leaning reverse punch",
+        "desc": "Forward leaning reverse punch. Movement starts from a wider stance than zenkutsu dachi, body leaned forward, almost like a twisted kokutsu dachi sideways, feet facing front, front foot turned inward. The heel of the forward foot should be in line with the toes of the rear foot. Distance between the feet is approximately twice the width of the shoulders. The rear leg should be straight with the toes pointing slightly inwards. The upper body leans slightly forward; the punch is directed at the lower part of the opponent's stomach. Knees are tensed inwards (as in Gyakuzuki). Stepping forward: the front foot is turned outwards as the body twists in the same direction; the rear foot points in the same direction as the front foot, then completes the forward movement, following the path of a deep 'V' at right angles to the forward technique, with the apex near the heel of the supporting foot. When the heel of the forward foot touches the floor the hips are twisted into the punch, aiding the blow. The punch should always be directed to the front and not waver during the move forward. — Suzuki, 1967."
+      },
+      {
+        "jp": "Kette gyaku-tsuki no tsukkomi",
+        "en": "Snap kick + forward leaning reverse punch",
+        "desc": "Kick + forward leaning reverse punch combination. The hips should be twisted outwards to snap-kick to the front with the rear foot. Beginners tend to kick sideways — use the hips to produce a correct forward-facing snap kick. The body leans slightly forward to deliver the kick and should never be upright. After kicking, the foot is withdrawn slightly and a step sideways is taken, then the punch is delivered. — Suzuki, 1967."
+      }
+    ]
+  },
+  {
+    "id": "strikes",
+    "name": "Uchi — Strikes",
+    "icon": "pan_tool",
+    "count": 9,
+    "images": ["uchi_waza"],
+    "techniques": [
+      {
+        "jp": "Uraken-uchi",
+        "en": "Back-fist strike",
+        "desc": "Strike with the back of the knuckles, sometimes clenched and also open-handed. A good technique because it can be delivered very fast. The body faces the front; the right arm moves across the body with the back of the hand facing outwards, then the hips are twisted to the left. At the same time the fist comes up to the opponent's face and delivers a punch with the back of the fist. The left arm is raised to a defensive position by the chest — but not touching it. — Suzuki, 1967."
+      },
+      {
+        "jp": "Tetsui-uchi",
+        "en": "Hammer-fist strike",
+        "desc": "A strike using the bottom edge of the closed fist in a swinging or hammering arc. More powerful than uraken due to the heavier impact surface and longer arc."
+      },
+      {
+        "jp": "Haitō-uchi",
+        "en": "Ridge-hand strike",
+        "desc": "A strike using the inner edge of the hand (opposite to the knife-hand). The thumb is tucked in. Targets the temple, neck, or ribs with the inside edge of the hand between the thumb and index finger."
+      },
+      {
+        "jp": "Shutō-uchi",
+        "en": "Knife-hand strike",
+        "desc": "A strike using the outer edge of the open hand. One of the most recognisable karate techniques. Can be delivered inward or outward, targeting the neck, collarbone, or temple."
+      },
+      {
+        "jp": "Mawashi empi-uchi",
+        "en": "Roundhouse elbow strike",
+        "desc": "A circular elbow strike travelling in a horizontal arc. Extremely powerful at close range. The elbow is one of the hardest striking surfaces on the body."
+      },
+      {
+        "jp": "Otoshi empi-uchi",
+        "en": "Downward elbow strike",
+        "desc": "A dropping elbow strike targeting the crown of a bent opponent's head or the back. Delivered by driving the elbow downward with the body's weight behind it."
+      },
+      {
+        "jp": "Tate empi-uchi",
+        "en": "Vertical elbow strike",
+        "desc": "An upward or vertical elbow strike, typically targeting the chin from below. The fist rises toward the own shoulder as the elbow drives upward."
+      },
+      {
+        "jp": "Ushiro empi-uchi",
+        "en": "Rear elbow strike",
+        "desc": "An elbow strike directed behind the body. Used when the opponent is directly behind or has grabbed from behind. The elbow drives straight backward into the solar plexus or ribs."
+      },
+      {
+        "jp": "Teishō-uchi",
+        "en": "Palm-heel strike",
+        "desc": "An open-hand strike using the heel of the palm. Similar to teishō-tsuki but delivered in a swinging arc rather than a straight line."
+      }
+    ]
+  },
+  {
+    "id": "kicks",
+    "name": "Geri — Kicks",
+    "icon": "sprint",
+    "count": 10,
+    "images": ["geri_waza","ashi_barai"],
+    "techniques": [
+      {
+        "jp": "Mae-geri",
+        "en": "Front kick",
+        "desc": "Front kick. Kicking notes from Suzuki, 1967: (1) When kicking, the foot must be drawn up to the kicking position first. (2) Relax the shoulders — the whole body should in fact be relaxed. If the body is tense, particularly the shoulders, then no power will be developed in the punch or kick. (3) The instep should be stretched straight. (4) The toes of the kicking foot must be bent back, kicking only with the ball of the foot. (5) Always aim the ball of the foot at the imaginary opponent's stomach. (6) Kick with the supporting knee slightly bent, and do not stretch or lean backwards. These six points are essential for correct balance and kicking power."
+      },
+      {
+        "jp": "Mawashi-geri",
+        "en": "Roundhouse kick",
+        "desc": "Roundhouse kick. From Suzuki, 1967: there are several ways to kick — kicking with the rear foot without moving forward, and also a roundhouse kick with the front foot. Roundhouse kicks to the face and groin are usually delivered with the instep, but for kicking to the stomach the ball of the foot is stronger. The instep can be used to attack the stomach also — speedier and straighter than the ball of the foot, and easier to deliver. Notes: (1) Face the front, then kick by twisting the hips and raising the knee. (2) Do not take the foot in too wide a circle. (3) Snap the kick. (4) After the kick, maintain good balance."
+      },
+      {
+        "jp": "Ushiro-geri",
+        "en": "Back kick",
+        "desc": "Back kick. Bend the foot inwards so that the strike can be made with the heel. Notes from Suzuki, 1967: (1) Lift the knee and pull the foot up to the body. (2) When kicking, keep the leg and body straight. (3) The face must be kept forward and not turned round to watch an opponent — turning makes the kick go sideways and weakens it. (4) After kicking, the body must be quickly straightened and twisted to the front, maintaining good balance."
+      },
+      {
+        "jp": "Yoko-geri",
+        "en": "Side kick",
+        "desc": "Foot-edge side kick (Sokuto). This kick is used to attack the knee, the middle of the body, and the face. First, facing front, lift the knee keeping the toes up; then twist the hips and kick at the same time. Notes from Suzuki, 1967: (1) Relax the body and snap the kick as quickly as possible. (2) Good timing is very important, as is correct distance — if both are bad the kick becomes a push with no power. (3) The foot must be twisted so that the front of the foot is pointing downwards with the toes back. Strike with the edge of the foot below the ankle; striking with the edge near the little toe gives no strength and risks damage. (4) After proficiency is reached, the kick can be delivered to the side and upwards at once — much quicker, effective in free fighting and contest."
+      },
+      {
+        "jp": "Sokuto fumikomi",
+        "en": "Stamping side kick",
+        "desc": "A driving stamp kick using the blade of the foot, directed downward at the opponent's knee or shin. A destructive technique aimed at the opponent's base."
+      },
+      {
+        "jp": "Hiza-geri",
+        "en": "Knee kick/strike",
+        "desc": "A close-range strike using the knee. Typically driven upward into the opponent's body when grappling distance has been closed. Extremely powerful due to the short range and heavy bone."
+      },
+      {
+        "jp": "Mae tobi-geri",
+        "en": "Jumping front kick",
+        "desc": "A front kick delivered while airborne. The practitioner jumps and executes mae-geri at the peak of the jump. Adds height and forward momentum to the kick."
+      },
+      {
+        "jp": "Kakato-geri",
+        "en": "Heel kick / Axe kick",
+        "desc": "A downward kick using the heel, delivered in a crescent-like arc from high to low. The leg rises high and the heel drops onto the opponent's shoulder, collarbone, or head."
+      },
+      {
+        "jp": "Ura mawashi-geri",
+        "en": "Reverse roundhouse / Hook kick",
+        "desc": "A circular kick travelling in the reverse direction to mawashi-geri, striking with the heel or sole of the foot. The leg hooks around the opponent's guard from the outside."
+      },
+      {
+        "jp": "Komura ashi-barai",
+        "en": "Calf sweep",
+        "desc": "A foot sweep using the sole of the foot to sweep the opponent's supporting leg. Timing is critical — the sweep must connect when the opponent's weight is committed to the targeted leg."
+      }
+    ]
+  },
+  {
+    "id": "blocks",
+    "name": "Uke — Blocks",
+    "icon": "shield",
+    "count": 22,
+    "images": ["uke_waza_1","uke_waza_2"],
+    "techniques": [
+      {
+        "jp": "Jōdan-uke",
+        "en": "Upper-level block",
+        "desc": "Head Block (Jodan Uke). Intended to block an attack to the head from behind. The basic stance from which the block is made is that of the Junzuki punching techniques, resulting in a complete turn-about to confront a would-be attacker with a defensive move. The turn must be accomplished quickly to be effective. For the turn, the rear foot is moved across, still holding the punching arm extended. Points to watch: (1) The blocking forearm is raised to its final position with an outward twist of the wrist and protects the forehead. The power comes from the twisting action. (2) The wrist should be straight and shoulders relaxed. (3) The stance is the same as Junzuki. — Suzuki, 1967."
+      },
+      {
+        "jp": "Gedan-barai",
+        "en": "Downward sweep",
+        "desc": "Rear Sweeping Block (Gedan Barai). Explanation with the right hand, starting from the Gyakuzuki position. The right foot (at the rear) is moved to the left — this movement is done with the foot only. The right hand is lightly placed in front of the left chest with the thumb uppermost. The left knee must remain bent and the hips kept low to maintain balance. The face is turned to the opponent behind, the hips are twisted, and the attacking front kick is blocked with the right hand, making full use of the twisting of the hips. Points to watch: (1) If the twisting of the hips is not sufficient, the block will not be effective. The stance is the same as Junzuki. (2) The blocking hand must not stop short or the attack may strike the leg. (3) Too much strength must not be used in blocking — it will break the balance. All blocks should be sufficient to protect the defender with the minimum effort: strength must be preserved for the counter-attack. — Suzuki, 1967."
+      },
+      {
+        "jp": "Hiji-uke",
+        "en": "Elbow block",
+        "desc": "A block using the elbow. Effective at close range where there isn't space for a full forearm block. The compact movement makes it fast and hard to read."
+      },
+      {
+        "jp": "Soto-uke",
+        "en": "Outside-inward block",
+        "desc": "A forearm block that sweeps from outside the body inward, deflecting a mid-level attack across the centreline. One of the three fundamental chūdan blocks."
+      },
+      {
+        "jp": "Uchi-uke",
+        "en": "Inside-outward block",
+        "desc": "A forearm block that sweeps from inside the body outward, pushing the attack away from the centreline. The mirror principle to soto-uke."
+      },
+      {
+        "jp": "Shutō-uke",
+        "en": "Knife-hand block",
+        "desc": "A block using the open knife-hand (shutō) to deflect attacks. More refined than the closed-fist blocks. Appears prominently in kata and leads naturally into grabbing or trapping."
+      },
+      {
+        "jp": "Jiji-uke",
+        "en": "Cross block",
+        "desc": "Both forearms cross in front of the body to form an X-shaped block. Used against powerful attacks when a single-arm block may be insufficient. Appears in several kata."
+      },
+      {
+        "jp": "Uke gedan-barai",
+        "en": "Receiving downward sweep",
+        "desc": "A variation of gedan-barai emphasising the receiving/deflecting aspect rather than a hard block. Follows the Wado principle of using minimum force."
+      },
+      {
+        "jp": "Mikazuki geri-uke",
+        "en": "Crescent kick block",
+        "desc": "Using a crescent-shaped kick motion to deflect an incoming attack — the foot sweeps in an arc to knock aside the opponent's technique. An advanced defensive application of kicking."
+      },
+      {
+        "jp": "Morote soto-uke",
+        "en": "Double-handed outside block",
+        "desc": "A reinforced outside block using both hands. The support hand backs the blocking forearm for extra strength against powerful attacks."
+      },
+      {
+        "jp": "Nagashi-uke",
+        "en": "Flowing/sweeping block",
+        "desc": "A soft, redirecting block that guides the attack past the body rather than stopping it. Embodies the Wado-Ryū principle of not opposing force with force. Used in kihon kumite."
+      },
+      {
+        "jp": "Shutō uke gedan",
+        "en": "Knife-hand low block",
+        "desc": "A downward knife-hand block targeting low-level attacks. The open hand sweeps downward to deflect kicks or low punches."
+      },
+      {
+        "jp": "Teishō awase-uke",
+        "en": "Combined palm-heel block",
+        "desc": "Both palm heels pressed together to form a combined blocking surface. Used in kata against strong frontal attacks."
+      },
+      {
+        "jp": "Teishō-uke",
+        "en": "Palm-heel block",
+        "desc": "A single palm-heel block. The heel of the open palm intercepts and redirects the attack. Less rigid than forearm blocks, allowing fluid transitions to counter-attack."
+      },
+      {
+        "jp": "Kake-uke",
+        "en": "Hooking block",
+        "desc": "A hooking action that catches and controls the opponent's attacking limb. Transitions naturally from block into lock or throw — characteristic of Wado-Ryū's jujutsu heritage."
+      },
+      {
+        "jp": "Mawashi uke (Tora-guchi)",
+        "en": "Circular block / Tiger mouth",
+        "desc": "A large circular block using both hands in a flowing, round motion. Also called tora-guchi (tiger mouth) due to the hand shape. A kata technique for blocking and simultaneously trapping."
+      },
+      {
+        "jp": "Teishō morote-uke",
+        "en": "Double palm-heel block",
+        "desc": "A reinforced palm-heel block using both hands. The secondary hand supports the primary blocking hand for additional power."
+      },
+      {
+        "jp": "Sukomen awase-uke",
+        "en": "Combined side-face block",
+        "desc": "A combined blocking technique protecting the side of the face. Uses both arms in coordination to cover the vulnerable temple and jaw area."
+      },
+      {
+        "jp": "Manji-uke",
+        "en": "Manji block",
+        "desc": "A simultaneous double block — one arm blocks jōdan (high) while the other blocks gedan (low). Named after the manji (swastika) symbol due to the arm positions. Appears in Pinan kata."
+      },
+      {
+        "jp": "Haishu-uke",
+        "en": "Back-hand block",
+        "desc": "A block using the back of the open hand. A softer deflection that allows quick transition to grabbing. The receiving surface is the dorsal side of the hand."
+      },
+      {
+        "jp": "Osae-uke",
+        "en": "Pressing block",
+        "desc": "A pressing/pushing block that pushes the attack downward or to the side. Rather than sweeping, the hand presses against the attacking limb to redirect it. Used in combination techniques."
+      },
+      {
+        "jp": "Soto harai-uke",
+        "en": "Outside sweeping block",
+        "desc": "An outside sweeping block that brushes the attack away from the body in a broad sweeping motion. Effective against wide or powerful attacks."
+      }
+    ]
+  },
+  {
+    "id": "surfaces",
+    "name": "Striking Surfaces",
+    "icon": "back_hand",
+    "count": 26,
+    "images": ["striking_surfaces_hand","striking_surfaces_foot"],
+    "techniques": [
+      {
+        "jp": "Seiken",
+        "en": "Fore-fist",
+        "desc": "The striking point is the shaded area, particularly the middle knuckle. The fingers must be tightly rolled excluding all the air. The thumb must be placed across the finger pressing on the middle one. The little finger must be kept tight at all times. Of all the hand techniques, the seiken is the most used. Makiwara training is very important in developing a strong seiken. — Suzuki, 1967."
+      },
+      {
+        "jp": "Uraken",
+        "en": "Back-fist",
+        "desc": "Strike with the back of the knuckles, sometimes with the hand clenched and also with the hand open. A good technique because it can be delivered very fast. — Suzuki, 1967."
+      },
+      {
+        "jp": "Tetsui",
+        "en": "Hammer-fist / Iron hammer",
+        "desc": "Make a fore fist, with the soft part between the little finger knuckle and the wrist bone as the striking area. — Suzuki, 1967."
+      },
+      {
+        "jp": "Ippon-ken",
+        "en": "Single-knuckle fist",
+        "desc": "The fist with the index finger knuckle protruding. Targets small, precise areas such as the space between the ribs or the philtrum. Used in kihon kumite counters."
+      },
+      {
+        "jp": "Nakadaka-ippon-ken",
+        "en": "Middle-finger knuckle fist",
+        "desc": "Make a fore fist, then push out the middle finger and place the thumb on the first joint of the middle finger and strike with the second joint. This punch is used to strike the solar plexus, lower ribs, and in the armpit. If the face is struck, the twisting of the punch can tear the flesh. — Suzuki, 1967."
+      },
+      {
+        "jp": "Hiraken",
+        "en": "Flat fist / Fore-knuckle fist",
+        "desc": "The same fist formation as seiken, but with the thumb on the side of the first finger, striking with the middle joint of the finger. This is also used for blocking an attack by kick or punch — the block is made with a quick wrist movement. — Suzuki, 1967."
+      },
+      {
+        "jp": "Shutō",
+        "en": "Knife-hand",
+        "desc": "The striking area is the same as the bottom fist, but the hand is open. Both tetsui and shuto are very good striking techniques, but care must be taken not to strike with the little finger knuckle or the wrist bone — or injury may occur. These techniques are very good for attacking the throat, the back of the neck, or collar bone. Sometimes these techniques are open to counter-attack by the fore fist, because they are usually delivered in a circular manner while the fore fist is a straight punch. — Suzuki, 1967."
+      },
+      {
+        "jp": "Haitō",
+        "en": "Ridge-hand",
+        "desc": "Bend the first finger and push the first joint in with the thumb. Attack can be made on the opponent's nose by striking upwards with the second joint of the bent first finger, and effective attack can also be made by using the area of the first finger and thumb to attack the neck, stomach, or the groin. — Suzuki, 1967."
+      },
+      {
+        "jp": "Teishō",
+        "en": "Palm heel",
+        "desc": "The fingers and thumb are pressed tightly in, and the striking area is the lower part of the palm of the hand. This is used to strike underneath the chin or the ribs, or the solar plexus with an upward movement. It is also used as a block against a punch or kick. — Suzuki, 1967."
+      },
+      {
+        "jp": "Empi (Hiji)",
+        "en": "Elbow",
+        "desc": "The elbow. A very strong attacking technique, especially suitable for smaller-framed practitioners to use against larger opponents. It can be used as a roundhouse strike, or upwards, sideways, and downwards strike. — Suzuki, 1967."
+      },
+      {
+        "jp": "Ippon nukite",
+        "en": "One-finger spear-hand",
+        "desc": "One finger spearhand — used to attack the pit of the neck and the stomach. The nukite family can be used with one, two, or four fingers. This technique is very dangerous and cannot be used in free fighting or contest. — Suzuki, 1967."
+      },
+      {
+        "jp": "Nihon nukite",
+        "en": "Two-finger spear-hand",
+        "desc": "Two finger spearhand — used to attack the eye. The nukite family can be used with one, two, or four fingers. This technique is very dangerous and cannot be used in free fighting or contest. — Suzuki, 1967."
+      },
+      {
+        "jp": "Yonhon nukite",
+        "en": "Four-finger spear-hand",
+        "desc": "Four finger spearhand — used to attack the eyes and stomach. The nukite family can be used with one, two, or four fingers. This technique is very dangerous and cannot be used in free fighting or contest. — Suzuki, 1967."
+      },
+      {
+        "jp": "Keito",
+        "en": "Chicken-head wrist",
+        "desc": "The bent wrist with the thumb knuckle and wrist bone forming the striking surface. Used in hooking blocks and strikes in kata."
+      },
+      {
+        "jp": "Washide",
+        "en": "Eagle-hand",
+        "desc": "The fingertips and thumb pinched together to form a point, like an eagle's beak. A precision striking surface for vulnerable points."
+      },
+      {
+        "jp": "Kumade",
+        "en": "Bear-hand",
+        "desc": "An open hand with fingers curled like a bear's paw, striking with the palm and curled fingertips. Targets the face and ears."
+      },
+      {
+        "jp": "Kakuto",
+        "en": "Crane-head wrist",
+        "desc": "Crane-head wrist — a block with the back of the wrist, which is bent. — Suzuki, 1967."
+      },
+      {
+        "jp": "Seryuto",
+        "en": "Ox-jaw hand",
+        "desc": "The bottom edge of the open hand near the wrist, using the knife-hand surface closest to the wrist joint. A powerful chopping surface."
+      },
+      {
+        "jp": "Haishu",
+        "en": "Back-hand",
+        "desc": "The dorsal surface of the open hand. Used in deflecting blocks (haishu-uke) and certain kata movements."
+      },
+      {
+        "jp": "Koshi",
+        "en": "Ball of the foot",
+        "desc": "Ball of the foot (Jōsokutei). The toes must be kept back, and the striking area is the ball of the foot. This is used in the front kick and roundhouse kick. — Suzuki, 1967."
+      },
+      {"jp":"Sokutō","en":"Blade of the foot","desc":"Foot edge (the blade of the foot). This is used with the side kick. — Suzuki, 1967."},
+      {
+        "jp": "Kakato",
+        "en": "Heel",
+        "desc": "Strike with the centre of the heel. This is used with the back kick and also the stamping kick. — Suzuki, 1967."
+      },
+      {
+        "jp": "Haisoku",
+        "en": "Instep",
+        "desc": "Instep (Ashikubi). The striking area is the top of the foot. One kind of roundhouse kick uses the ball of the foot and the other uses the instep to attack. — Suzuki, 1967."
+      },
+      {
+        "jp": "Teisoku",
+        "en": "Sole of the foot",
+        "desc": "The flat sole of the foot. Used in ashi-barai (sweeps) and fumikomi (stamping) techniques. The broad surface is effective for pushing and sweeping."
+      },
+      {"jp":"Hiza","en":"Knee","desc":"The knee. The striking area is the knee itself, used at close range. — Suzuki, 1967."},
+      {
+        "jp": "Hirabasami",
+        "en": "Clawhand",
+        "desc": "Clawhand. This technique is used to attack the neck. The finger and thumb are closed round the neck, gripping as hard as possible, while the first knuckle of the second finger is pushed forward. — Suzuki, 1967."
+      }
+    ]
+  },
+  {
+    "id": "kyusho",
+    "name": "Kyūsho — Vital Points",
+    "icon": "target",
+    "count": 25,
+    "intro": "Suzuki Sensei's 1967 catalogue of the human body's vulnerable targets and which natural weapon attacks each one. Targets are paired with the hand and foot techniques recommended in Chapter 3 of *Karate-Do*. The Striking Surfaces section is the companion to this one — surfaces tell you what to strike *with*, vital points tell you what to strike *at*.",
+    "techniques": [
+      {"jp":"Tento","en":"Centre of the Skull","desc":"Hand: bottom fist · elbow."},
+      {
+        "jp": "Kasumi",
+        "en": "Temples",
+        "desc": "Hand: fore fist · back fist · ridgehand · elbow · knifehand · middle-finger one-knuckle fist. Foot: instep (roundhouse kick)."
+      },
+      {
+        "jp": "",
+        "en": "Bridge of Nose",
+        "desc": "Hand: fore fist · back fist · knifehand · middle-finger one-knuckle fist · ridgehand · forehead."
+      },
+      {
+        "jp": "Jinchu",
+        "en": "Under the Nose (Philtrum)",
+        "desc": "Hand: fore fist · back fist · middle-finger one-knuckle fist · ridgehand · forehead. Foot: knee · foot edge."
+      },
+      {"jp":"","en":"Side of Chin","desc":"Hand: palm heel · fore fist · elbow. Foot: instep (roundhouse kick)."},
+      {
+        "jp": "",
+        "en": "Front of Chin",
+        "desc": "Hand: fore fist · palm heel. Foot: ball of foot (front kick) · knee · foot edge · heel (back kick)."
+      },
+      {"jp":"Hichu","en":"Adam's Apple","desc":"Hand: middle-finger one-knuckle fist · one-finger spearhand · knifehand · ridgehand."},
+      {"jp":"","en":"Side of Neck","desc":"Hand: knifehand · bottom fist · ridgehand. Foot: instep (roundhouse kick)."},
+      {"jp":"","en":"Pit of Neck (Hollow above the Sternum)","desc":"Hand: two-finger spearhand."},
+      {"jp":"","en":"Armpit","desc":"Hand: middle-finger one-knuckle fist · elbow."},
+      {
+        "jp": "",
+        "en": "Heart",
+        "desc": "Hand: fore fist · backhand · back fist · palm heel · elbow · ridgehand. Foot: ball of foot · foot edge · instep (roundhouse kick) · knee · heel (back kick)."
+      },
+      {
+        "jp": "Suigetsu",
+        "en": "Solar Plexus",
+        "desc": "Hand: fore fist · back fist · middle-finger one-knuckle fist · four-finger spearhand · ridgehand · palm heel · elbow. Foot: ball of foot (front and roundhouse) · knee · heel (back kick) · foot edge."
+      },
+      {
+        "jp": "",
+        "en": "Side Ribs",
+        "desc": "Hand: fore fist · middle-finger one-knuckle fist · elbow · palm heel. Foot: ball of foot (front kick) · foot edge."
+      },
+      {"jp":"","en":"Side of Arm","desc":"Hand: knifehand · bottom fist."},
+      {
+        "jp": "Kinteki",
+        "en": "Groin",
+        "desc": "Hand: ridgehand · back fist · fore fist · palm heel. Foot: ball of foot (front kick and roundhouse) · instep (roundhouse kick) · knee · heel (back kick)."
+      },
+      {"jp":"","en":"Under Knee Cap","desc":"Foot: foot edge · ball of foot (front kick)."},
+      {"jp":"","en":"Side of Calf","desc":"Foot: ball of foot · foot edge · heel (back kick)."},
+      {"jp":"","en":"Instep (of opponent's foot)","desc":"Foot: heel (back kick)."},
+      {
+        "jp": "",
+        "en": "Base of Skull",
+        "desc": "Hand: knifehand · bottom fist · middle-finger one-knuckle fist · elbow. Foot: instep (roundhouse kick)."
+      },
+      {
+        "jp": "",
+        "en": "Centre of Shoulder Blades",
+        "desc": "Hand: fore fist · middle-finger one-knuckle fist · bottom fist · elbow. Foot: ball of foot (front kick and roundhouse)."
+      },
+      {
+        "jp": "Jinzo",
+        "en": "Kidneys",
+        "desc": "Hand: middle-finger one-knuckle fist · bottom fist · palm heel · elbow · fore fist. Foot: ball of foot (front kick and roundhouse) · knee."
+      },
+      {"jp":"Bitei","en":"Coccyx","desc":"Foot: ball of foot · knee."},
+      {"jp":"","en":"Hollow of the Knee","desc":"Foot: ball of foot · foot edge."},
+      {"jp":"","en":"Calf","desc":"Foot: ball of foot."},
+      {"jp":"","en":"Achilles Tendon","desc":"Foot: foot edge · heel · ball of foot."}
+    ]
+  },
+  {
+    "id": "junbi-undo",
+    "name": "Junbi Undō — Preparation",
+    "icon": "fitness_center",
+    "count": 5,
+    "intro": "Suzuki Sensei's traditional preparation for karate training — stretching, agility jumping, hip-strengthening in kibadachi, and the makiwara post. Chapter 3 of *Karate-Do* (1967). These exercises bring into play muscles not used in other sports; do them before the techniques so the techniques come faster.",
+    "techniques": [
+      {
+        "jp": "Junbi Undō",
+        "en": "Preparation",
+        "desc": "Special preparatory exercises, light gymnastics, and other training methods to strengthen hands and feet are important in Karate. To perform the techniques of Karate we need these special training methods, since we bring into play muscles which are not used in other sports. If you practise these preparatory exercises and light gymnastics before you practise the various Karate techniques, you will master the techniques more readily and more effectively. You can adapt preparatory exercises from other sports, but here are some special ones for Karate. — Suzuki, 1967."
+      },
+      {
+        "jp": "Jūnan Undō",
+        "en": "Relaxing and Stretching Exercises",
+        "desc": "These exercises are very important because the beginner must stretch his leg and make the muscles soft and supple — when he kicks high it will then prove easy and he will not lose his balance. These exercises must be done at the beginning of each training session. — Suzuki, 1967."
+      },
+      {
+        "jp": "Tobiwaza Renshu",
+        "en": "Exercises for Fast Jumping",
+        "desc": "Draw two parallel lines about one metre twenty centimetres (3 ft. 11¼ in.) apart. Keeping the feet outside the lines, jump from side to side, first moving forwards then backwards. It is important to straighten the knees at each jump and to jump as high and far sideways as possible each time. Do not pause between each jump — jump as quickly and as rhythmically as possible. — Suzuki, 1967."
+      },
+      {
+        "jp": "Koshi Tanren",
+        "en": "Hip Strengthening (Kiba-dachi crossover)",
+        "desc": "Stand with the feet slightly wider apart than the shoulders and turn the toes inwards slightly, bend the knees and keep the hips low — this is Kibadachi. Keep the back straight. Cross the feet over in front, keeping the Kibadachi stance. Move to the left several places, then back to the right, then again to the left, etc. It is important to keep correct Kibadachi stance all the time. Then from Kibadachi quickly lift the left leg inward and touch the knee with the bottom of the foot. Repeat with the right foot to the left knee. — Suzuki, 1967."
+      },
+      {
+        "jp": "Makiwara",
+        "en": "Makiwara Training",
+        "desc": "Makiwara training is very important for correct punching technique, with particular emphasis on fore-fist punching. The object of Makiwara training is to strengthen the hips and the wrists. Just arm punching is very bad. Notes from Suzuki, 1967: (1) The hips must be twisted sideways with the body weight on the back leg which is bent, the body leaning backwards slightly. Now the hips are twisted quickly to the front and the back foot is turned to face the front, twisting on the ball of the foot. Straighten the back leg and bend the front leg. Transfer all the weight to the front foot. (2) Keep the heel of the back foot on the floor. The elbow of the punching arm must be kept down. (3) Shoulders must be relaxed all the time. (4) Keep the eyes on the target all the time. (5) Pull back the other hand quickly to the hip."
+      }
+    ]
+  },
+  {
+    "id": "body-zones",
+    "name": "Body Zones & Positions",
+    "icon": "my_location",
+    "count": 3,
+    "images": ["body_zones","opening_positions"],
+    "techniques": [
+      {
+        "jp": "Jōdan",
+        "en": "Upper level",
+        "desc": "The target area from the shoulders upward — the head, face, and neck. Attacks and blocks at this level are prefixed with jōdan."
+      },
+      {
+        "jp": "Chūdan",
+        "en": "Middle level",
+        "desc": "The target area from the shoulders to the waist — the chest, abdomen, and ribs. The most commonly attacked area in competition and basics training."
+      },
+      {
+        "jp": "Gedan",
+        "en": "Lower level",
+        "desc": "The target area below the waist — the groin, thighs, and legs. Gedan attacks and blocks target or protect this zone."
+      },
+      {
+        "jp": "Hidari gamae",
+        "en": "Left fighting posture",
+        "desc": "The standard left-side-forward guard position. The body is angled in hanmi with the left hand leading and the right hand ready at the rear."
+      },
+      {
+        "jp": "Hidari hanmi gamae",
+        "en": "Left half-body fighting posture",
+        "desc": "A deeper half-body rotation with the left side forward, presenting a narrower target profile than the standard guard. Used in defensive positioning."
+      }
+    ]
+  },
+  {
+    "id": "movements",
+    "name": "Unsoku — Footwork",
+    "icon": "directions_walk",
+    "count": 5,
+    "images": ["movements"],
+    "techniques": [
+      {
+        "jp": "Ayumi-ashi",
+        "en": "Natural step",
+        "desc": "Walking forward by alternating feet — the rear foot passes the front foot. The most natural movement pattern, used when covering larger distances. The stance changes between steps."
+      },
+      {
+        "jp": "Tsugi-ashi",
+        "en": "Following step",
+        "desc": "The rear foot slides up to the front foot, and the front foot advances. Maintains the same stance throughout. Used for smaller distance adjustments while keeping guard intact."
+      },
+      {
+        "jp": "Yori-ashi",
+        "en": "Sliding step",
+        "desc": "Both feet slide simultaneously in any direction (forward, backward, or laterally) without changing their relative position. The fastest footwork method for short-distance adjustments. Essential in competition kumite."
+      },
+      {
+        "jp": "Ushiro mawari-ashi",
+        "en": "Backward turning step",
+        "desc": "A pivoting turn to face the rear direction. The body rotates backward (usually 180°) while the feet reposition. Used in kata when the embusen requires a direction change."
+      },
+      {
+        "jp": "Hiki-ashi",
+        "en": "Pulling step / Sliding back",
+        "desc": "Sliding backward by pulling the front foot back toward the rear foot, then adjusting. Used to create distance from an advancing opponent while maintaining guard and readiness."
+      }
+    ]
+  }
+]

@@ -1,0 +1,270 @@
+[
+  {
+    "id": "tanto-dori",
+    "name": "Tanto Dori",
+    "desc": "Defesa contra ataques de faca — influenciada por movimentos corporais, projecoes e chaves articulares do jūjutsu.",
+    "icon": "swords",
+    "count": 10,
+    "items": [
+      {
+        "id": "tanto-1",
+        "name": "Tanto Dori Ipponme",
+        "num": 1,
+        "desc": "Defesa de forma basica contra uma facada com a mao esquerda — taisabaki anti-horario, controlo de pulso com mao aberta, uraken, mae geri e uma chave de braco com passo por baixo.",
+        "attacker": "De yoi a cerca de cinco metros, aproxima-te, pega na bainha da faca com a mao direita e ameaca pelo lado superior direito, depois apunhala com a mao esquerda em zenkutsu dachi. Rola com a projecao, amortece a queda, mantem uma posicao baixa e levanta-te para musubi dachi.",
+        "defender": "Passa o pe esquerdo na diagonal por tras e faz taisabaki anti-horario com uma defesa de mao esquerda aberta sobre o pulso do atacante. Vira a mao, agarra-a e uraken jodan com a direita; toma o cotovelo e mae geri com o pe de tras. Conduz o braco para cima, passa por baixo dele, roda o corpo para a esquerda numa passagem de 180 graus e puxa o braco para tras e para baixo numa chave, terminando numa posicao avancada direita sobre o joelho esquerdo."
+      },
+      {
+        "id": "tanto-2",
+        "name": "Tanto Dori Nihonme",
+        "num": 2,
+        "desc": "Defesa contra uma estocada direta de faca — taisabaki horario, agarre de pulso com mao aberta, golpe com o dorso da mao e chave de braco com passo por baixo.",
+        "attacker": "Da frente-esquerda com a faca na mao direita, estoca a direito para a frente em zenkutsu dachi. Rola com a projecao, amortece a queda e adota uma posicao baixa de luta.",
+        "defender": "Passa o pe esquerdo para a esquerda e faz taisabaki horario, agarrando o pulso com a mao esquerda aberta (polegar para cima); avanca a mao direita e golpeia o estomago com o dorso da mao esquerda. Pousa a mao esquerda sob o cotovelo, da um passo deslizante à frente e empurra o braco para cima em direcao à face; passa o pe esquerdo por baixo do braco, roda no sentido horario numa passagem de 180 graus e puxa a mao para baixo e para tras, terminando numa posicao baixa para musubi dachi."
+      },
+      {
+        "id": "tanto-3",
+        "name": "Tanto Dori Sanbonme",
+        "num": 3,
+        "desc": "Defesa de grande taisabaki — uchi uke esquerdo, uraken e empi à garganta, depois uma chave de cotovelo de pe.",
+        "attacker": "Da frente-esquerda com a faca na mao direita, estoca a direito para a frente em zenkutsu dachi.",
+        "defender": "Passa o pe direito na diagonal para tras-esquerda e vira-te para fora à direita (grande taisabaki) com um uchi uke esquerdo. Agarra a mao com a direita, desliza para shiko dachi e uraken jodan com a esquerda; desliza mais e empi esquerdo sob o queixo (ataque à garganta). Estende o braco esquerdo sob o queixo, recolhe o pe de tras para te levantares, bloqueia o braco contra o peito, pousa a mao esquerda sob o cotovelo e trava-o para cima enquanto empurras o braco para baixo com a direita, depois afasta o atacante. Passo deslizante para tras para hanmi gamae, musubi dachi."
+      },
+      {
+        "id": "tanto-4",
+        "name": "Tanto Dori Yonhonme",
+        "num": 4,
+        "desc": "Defesa com hikimi e defesa de mao aberta direita e uraken, mostrada em duas variantes — uma chave de braco de pe e uma imobilizacao no chao.",
+        "attacker": "Da frente-esquerda com a faca na mao direita, estoca a direito para a frente em zenkutsu dachi. Cai para o lado e amortece a queda; na variante 2, rola no sentido horario para a barriga.",
+        "defender": "Desliza na diagonal para tras-esquerda com uma defesa de mao direita aberta (palma para fora, dedos à frente e para baixo) mais hikimi. Agarra o cotovelo com a mao esquerda, da um passo deslizante e uraken jodan com a direita; segura o pulso e a mao com ambas as maos, ergue o braco, passa e faz taisabaki para a esquerda numa chave descendente. Variante 1: roda de volta com uma joelhada direita, deixa cair a perna esquerda sobre o peito com o pe direito sob as costas e aplica uma chave de braco com as maos e a perna. Variante 2: mantem o braco preso à frente do peito, passa pela cabeca, roda no sentido horario e rola o atacante para a barriga, depois imobiliza a mao no joelho direito e pressiona o cotovelo para baixo enquanto bloqueias o ombro com o joelho esquerdo. Termina em musubi dachi."
+      },
+      {
+        "id": "tanto-5",
+        "name": "Tanto Dori Gohonme",
+        "num": 5,
+        "desc": "Evasao nagashi contra uma estocada gyaku — agarre de pulso, controlo do pescoco, rasteira e gyakutsuki.",
+        "attacker": "Da frente-esquerda com a faca na mao direita, espera e, quando o defensor entra ao alcance, estoca em gyaku. Da um salto mortal para a frente, amortece a queda e adota uma posicao baixa.",
+        "defender": "Esquiva para o lado esquerdo, pe esquerdo à frente (taisabaki horario, movimento nagashi), agarrando o pulso com a mao esquerda (polegar para cima) e o pescoco com a direita. Desliza para dentro e varre em simultaneo o pe de tras com o pe direito, ergue o braco atras das costas e puxa o pescoco para baixo, depois gyakutsuki esquerdo. Passo deslizante invertido para musubi dachi."
+      },
+      {
+        "id": "tanto-6",
+        "name": "Tanto Dori Ropponme",
+        "num": 6,
+        "desc": "Defesa contra um golpe circular de faca — cai sobre um joelho, mawashi geri à coxa, tsuki, depois um derrube com controlo do pescoco e rasteira.",
+        "attacker": "Da frente-esquerda com a faca na mao direita, entra e traz a faca à frente num movimento circular lateral. Amortece a queda de costas, passa para a esquerda e adota uma posicao baixa.",
+        "defender": "Cai sobre o joelho esquerdo, amortece a queda nas pontas dos dedos e mawashi geri ao interior da coxa da frente com o pe direito. Desliza à frente, bloqueia com a mao esquerda no joelho e tsuki chudan com a direita; pousa o pe esquerdo à frente num pequeno shiko dachi e golpeia o estomago e as costas com as maos espalmadas. Levanta-te, controla a cabeca por tras do pescoco e do queixo, agarra a mao direita por cima atras das tuas costas com a esquerda, varre o pe da frente e empurra o atacante por cima da cabeca e do queixo; passa o pe esquerdo na diagonal para tras-direita e passo deslizante de volta para musubi dachi."
+      },
+      {
+        "id": "tanto-7",
+        "name": "Tanto Dori Nanahonme",
+        "num": 7,
+        "desc": "Defesa contra um golpe circular e movimento de retorno — uchi uke, gyakutsuki com nakadaka ippon-ken, imobilizacao da cabeca e derrube com rasteira e pressao na garganta.",
+        "attacker": "Da frente-esquerda, faca na mao direita com a lamina para baixo, entra com um movimento circular para a esquerda imediatamente seguido de um retorno. Amortece a queda e passa para uma posicao baixa.",
+        "defender": "Passo deslizante na diagonal para tras-esquerda, recolhe o pe da frente e roda a anca para fora. Avanca com o pe esquerdo e bloqueia o cotovelo com um uchi uke do antebraco esquerdo (mao aberta); gyakutsuki chudan direito com nakadaka ippon-ken. Desliza para dentro, imobiliza a cabeca com a mao esquerda no ombro e a mao direita no queixo, pousa o pe direito à frente e o esquerdo atras numa posicao longa; agarra a manga direita com a mao direita, estende o braco esquerdo sobre a garganta, da um passo deslizante para a direita e varre a perna da frente enquanto pressionas a garganta para tras e levantas o braco para cima e para a esquerda. Segura o braco e bloqueia o corpo com o joelho direito, tsuki jodan esquerdo, depois passo deslizante invertido para musubi dachi."
+      },
+      {
+        "id": "tanto-8",
+        "name": "Tanto Dori Hachihonme",
+        "num": 8,
+        "desc": "Defesa contra uma facada descendente — jodan uke esquerdo sob o cotovelo, gyakutsuki e uma chave de braco com passagem.",
+        "attacker": "Da frente-esquerda, faca na mao direita com a lamina para baixo, entra e ataca de cima para baixo. Vira-se para fora para hanmi gamae e levanta-se para musubi dachi.",
+        "defender": "Entra com um jodan uke esquerdo sob o cotovelo enquanto te viras para fora à direita (pe direito na diagonal por tras-esquerda); mantem a defesa jodan e gyakutsuki chudan direito com punho de no. Agarra a mao com a esquerda e vira-a para a direita, passa à frente do atacante, passa a mao direita por baixo do braco e aplica uma chave de braco — empurra o antebraco para baixo enquanto ergues o braco com o cotovelo (sem largar a chave da mao esquerda), depois pousa a mao direita sob o braco contra a frente do cotovelo e afasta o atacante. Passo deslizante para tras para musubi dachi."
+      },
+      {
+        "id": "tanto-9",
+        "name": "Tanto Dori Kyuhonme",
+        "num": 9,
+        "desc": "Evasao de cabeca e tronco contra uma facada descendente — uraken, imobilizacao da cabeca, hiza geri e uma rasteira.",
+        "attacker": "Da frente-esquerda, faca na mao direita com a lamina para baixo, entra e ataca de cima para baixo. Cai para tras, amortece a queda e passa para uma posicao baixa.",
+        "defender": "Num so movimento fluido, pequeno passo deslizante na diagonal para tras-esquerda com uma evasao de cabeca e tronco (para baixo, para a esquerda, depois endireita-te). Desliza para dentro, agarra o braco com a mao esquerda (polegar para cima) e afasta-o, uraken jodan direito. Imobiliza a cabeca com a mao direita, posiciona-te atras com o pe direito numa posicao longa e segura o atacante; agarra a cabeca com a esquerda, hiza geri às costas com o joelho esquerdo, depois passa e derruba o atacante com o pe direito. Bloqueia com o joelho e o braco esquerdos, tsuki jodan direito, passo deslizante invertido para musubi dachi."
+      },
+      {
+        "id": "tanto-10",
+        "name": "Tanto Dori Jupponme",
+        "num": 10,
+        "desc": "Grande taisabaki horario contra uma facada descendente — captura do pulso, gyakutsuki jodan, mawashi geri, rasteira à perna e desarme com imobilizacao no joelho.",
+        "attacker": "Da frente-esquerda, faca na mao direita com a lamina para baixo, entra e ataca de cima para baixo. Cai para tras, amortece a queda e adota uma posicao baixa de luta.",
+        "defender": "Grande taisabaki horario (pe direito na diagonal para tras-esquerda, mantendo o pe esquerdo assente), rodando com o ataque e capturando o pulso com a mao esquerda; gyakutsuki jodan direito com o braco esquerdo esticado. Agarra a mao tambem com a mao direita e torce-a no sentido anti-horario enquanto fazes um mawashi geri direito; pousa a perna direita atras da perna da frente e varre. Recolhe ambos os pes (tsugi ashi), pousa o pe direito sob o ombro mantendo o braco erguido, imobiliza o braco contra o joelho direito (pressiona o cotovelo e puxa para tras) e desarma com a mao direita. Passo deslizante para tras para musubi dachi."
+      }
+    ]
+  },
+  {
+    "id": "idori",
+    "name": "Idori",
+    "desc": "Tecnicas de defesa sentado — respondendo a partir de seiza (posicao formal de joelhos).",
+    "icon": "accessibility_new",
+    "count": 5,
+    "items": [
+      {
+        "id": "idori-1",
+        "name": "Idori Ipponme",
+        "num": 1,
+        "desc": "Defesa sentado a partir de seiza contra um agarre com as duas maos — controlo de pulso, uma viragem por cima e shuto à tempora.",
+        "attacker": "De seiza apos a saudacao, desliza para a frente duas vezes, passa o pe direito à frente e agarra as maos do defensor. Amortece a queda mantendo a perna direita por cima, depois uma passagem com a mao direita (ajoelhado no joelho direito, pe esquerdo para fora).",
+        "defender": "Espera, leva a mao esquerda sobre o pulso do atacante e agarra; passa o pe direito à frente com a mao direita aberta em direcao ao pescoco, baixa o joelho direito e passa o pe esquerdo na diagonal para tras-esquerda. Vira o atacante por cima para a esquerda (mao direita na cabeca, esquerda no pulso), shuto à tempora esquerda com a mao direita, joelho esquerdo no chao e perna direita para fora, depois levanta-te para musubi dachi."
+      },
+      {
+        "id": "idori-2",
+        "name": "Idori Nihonme",
+        "num": 2,
+        "desc": "Defesa contra um agarre à gola com maos cruzadas — controlo do cotovelo, golpe com o dorso da mao, derrube com viragem da cabeca e do queixo, e uraken.",
+        "attacker": "De seiza, desliza para a frente duas vezes, passa o pe direito à frente e agarra a gola com as maos cruzadas (mao direita por cima). Amortece a queda e passa por cima ajoelhado no joelho esquerdo, depois levanta-te para musubi dachi.",
+        "defender": "Passa o pe esquerdo para tras-esquerda com a mao esquerda ao cotovelo direito do atacante; golpeia o estomago com o dorso da mao direita. Agarra a cabeca por cima e por tras com a mao direita e o queixo com a esquerda (palma à frente), muda de passo (joelho esquerdo no chao, pe direito para fora, recua à direita) e vira a cabeca para a direita para projetar o atacante para a esquerda. Uraken uchi com a mao esquerda, muda de passo no sentido anti-horario, levanta-te para musubi dachi."
+      },
+      {
+        "id": "idori-3",
+        "name": "Idori Sanbonme",
+        "num": 3,
+        "desc": "Defesa contra juntsuki jodan — teisho sob o queixo e um derrube para tras varrendo o pe.",
+        "attacker": "De seiza, desliza para a frente duas vezes, passa o pe direito à frente e juntsuki jodan. Amortece a queda com a mao direita (pe direito por cima), depois uma passagem à esquerda ajoelhado no joelho direito; levanta-te para musubi dachi.",
+        "defender": "Passa o pe direito na diagonal para a frente-direita com um teisho esquerdo sob o queixo do atacante. Traz o joelho direito à frente e depois baixa-o, cabeca para a esquerda sob o braco do atacante, passa o pe esquerdo na diagonal para a frente-esquerda; com a mao esquerda atras do pe do atacante e a mao direita sob o queixo, fa-lo cair para tras. Muda de passo (joelho esquerdo no chao, direito para fora), depois levanta-te para musubi dachi."
+      },
+      {
+        "id": "idori-4",
+        "name": "Idori Yonhonme",
+        "num": 4,
+        "desc": "Defesa contra juntsuki jodan — uchi uke, tsuki, mae geri, depois uma viragem de 180 graus para uma imobilizacao do braco de barriga para baixo, com o pe.",
+        "attacker": "De seiza, desliza para a frente duas vezes, passa o pe direito à frente e juntsuki jodan. Cai sobre a barriga, depois levanta-te a meio ajoelhado no joelho direito; levanta-te para musubi dachi.",
+        "defender": "Passa o pe esquerdo na diagonal para a frente-esquerda com um uchi uke de mao esquerda aberta mais tsuki chudan direito (recolhe a mao). Levanta-te e agarra o cotovelo com a mao esquerda e o pulso com a direita; mae geri chudan direito. Roda a anca 180 graus no sentido horario, puxa o atacante para baixo de barriga para baixo, bloqueia o ombro e o braco com o joelho esquerdo, segura a mao com a direita e imobiliza o braco para tras e para cima. Pousa o braco a 90 graus para a esquerda, coloca o pe direito sobre o pulso, depois passo deslizante para tras para musubi dachi."
+      },
+      {
+        "id": "idori-5",
+        "name": "Idori Gohonme",
+        "num": 5,
+        "desc": "Defesa a partir de um joelho contra um juntsuki jodan de pe — desvio, controlo de pulso e cotovelo, mae geri e uma chave de braco com passo por baixo.",
+        "attacker": "Mantem-te de pe, pe esquerdo para hanmi gamae, ataca com juntsuki jodan direito. Amortece a queda com a mao esquerda (joelho direito por cima), passagem à esquerda no joelho direito, depois levanta-te para musubi dachi.",
+        "defender": "Vira-te para fora à direita (sai sobre o joelho esquerdo, pe direito por tras-direita), desvia o soco com o dorso da mao direita e golpeia o estomago com o dorso da esquerda. Agarra o pulso com a mao direita, levanta-te e agarra o cotovelo com a esquerda; mae geri chudan direito. Passa o pe direito na diagonal para a frente-direita e ergue o braco, move o pe esquerdo à frente e por baixo do braco, roda no sentido horario e recua o pe direito (passagem de 180 graus), depois puxa a mao para baixo e para tras. Pousa o pe esquerdo na diagonal à esquerda e levanta-te para musubi dachi."
+      }
+    ]
+  },
+  {
+    "id": "tachi-dori",
+    "name": "Tachi Dori",
+    "desc": "Defesa contra ataques de espada — o atacante maneja um bokken (espada de madeira).",
+    "icon": "swords",
+    "count": 5,
+    "items": [
+      {
+        "id": "tachi-1",
+        "name": "Tachi Dori Ipponme",
+        "num": 1,
+        "desc": "Defesa de espada contra um corte descendente — teisho sob o queixo, tate tsuki e empi, depois contornar para fora da linha da espada.",
+        "attacker": "De musubi dachi, pe esquerdo para hanmi gamae, saca a espada com o pe direito à frente, posiciona a espada à frente (calcanhar esquerdo fora do chao) e corta de cima para baixo. Apos o empurrao do defensor, passa o pe direito na diagonal para tras-direita e corta na diagonal de cima para baixo da esquerda para a direita; volta a espada à bainha, musubi dachi.",
+        "defender": "Num so movimento entra fundo, pe direito à frente e depois pe esquerdo à frente-esquerda (cerca de kokutsu dachi direito), teisho direito sob o queixo (mao esquerda ao lado). Tate tsuki chudan direito, roda no sentido horario e empi chudan esquerdo (tate seishan dachi direito). Ambas as maos contra os bracos, afasta-os e contorna de imediato para a esquerda para que a espada nao te alcance; posicao de luta direita à frente com as maos em baixo, depois levanta-te para musubi dachi."
+      },
+      {
+        "id": "tachi-2",
+        "name": "Tachi Dori Nihonme",
+        "num": 2,
+        "desc": "Defesa de espada com evasao de cabeca e tronco (como no Tanto Dori 9) — uraken, imobilizacao da cabeca e derrube com rasteira e pressao na garganta.",
+        "attacker": "De musubi dachi, pe esquerdo para hanmi gamae, saca a espada com o pe direito à frente e corta de cima para baixo. Amortece a queda, transfere para a direita e adota uma posicao baixa sobre o joelho direito, depois levanta-te para musubi dachi.",
+        "defender": "Esquiva como no Tanto Dori 9: pequeno passo deslizante na diagonal para tras-esquerda com uma evasao de cabeca e tronco, depois desliza para dentro e agarra o braco com a mao esquerda (polegar para cima) e afasta-o. Uraken jodan direito; pousa a mao esquerda no ombro direito do atacante, empurra o queixo com a mao direita e imobiliza a cabeca, depois posiciona-te atras com o pe direito à frente numa posicao longa. Agarra a manga com a mao direita, estende o braco esquerdo contra a garganta, da um passo deslizante à direita e varre a perna direita da frente com o pe esquerdo enquanto pressionas a garganta para tras e ergues o braco. Segura o braco e bloqueia o corpo com o joelho direito, tsuki jodan esquerdo, passo deslizante para tras para musubi dachi."
+      },
+      {
+        "id": "tachi-3",
+        "name": "Tachi Dori Sanbonme",
+        "num": 3,
+        "desc": "Defesa de espada com nagashi tsuki — uraken e empi, depois salto em volta para fora da linha e aterragem em posicao de luta.",
+        "attacker": "De musubi dachi, saca a espada com o pe direito à frente, posiciona a espada à frente e corta de cima para baixo. Apos o empurrao do defensor, passa o pe direito na diagonal para tras-direita e corta da esquerda para a direita em direcao ao joelho; volta a espada à bainha, musubi dachi.",
+        "defender": "Entra com um nagashi tsuki direito (mao esquerda na anca), uraken jodan direito, depois entra com um empi chudan esquerdo ao peito. Baixa ambas as maos para bloquear os bracos do atacante, afasta-os e salta de imediato em volta para a esquerda para que a espada nao te alcance. Aterra numa posicao de luta direita à frente com as maos em baixo, depois traz o pe da frente para musubi dachi."
+      },
+      {
+        "id": "tachi-4",
+        "name": "Tachi Dori Yonhonme",
+        "num": 4,
+        "desc": "Defesa de espada contra um corte horizontal — defesa shuto sobre a espada, tsuki, uraken, empi, depois sair da linha.",
+        "attacker": "De musubi dachi, saca a espada com o pe direito à frente e levanta-a à frente (lamina virada na horizontal). Apos o empurrao do defensor, passa o pe direito na diagonal para tras-direita e corta na diagonal de cima para baixo da esquerda para a direita; volta a espada à bainha, musubi dachi.",
+        "defender": "Pequeno taisabaki anti-horario com uma defesa shuto direita sobre a espada (mao esquerda na anca); recolhe, bloqueia a espada com a mao esquerda (polegar por baixo) e tsuki jodan direito. Uraken jodan direito, desliza para dentro (cerca de shiko dachi) e empi chudan direito no sentido anti-horario. Com a mao direita contra o braco e a esquerda ainda a afastar o atacante da espada, vira-te para a esquerda para que a espada nao te alcance; posicao de luta direita à frente com as maos em baixo, traz o pe da frente para musubi dachi."
+      },
+      {
+        "id": "tachi-5",
+        "name": "Tachi Dori Gohonme",
+        "num": 5,
+        "desc": "Defesa de espada contra uma sequencia de varios cortes — evasao de anca, troca em salto, mawashi geri, ushiro empi, duas viragens de 180 graus para uma imobilizacao de braco ajoelhado e desarme.",
+        "attacker": "De musubi dachi, saca a espada com o pe direito à frente. Avanca à frente-esquerda com a espada erguida à direita (pequeno kokutsu dachi) e corta da direita para a esquerda na diagonal baixa; entra e corta da esquerda para a direita baixo à altura do joelho; recua o pe da frente, ergue a espada à direita e corta de cima para baixo. Transfere para a direita e adota uma posicao baixa sobre o joelho direito, volta a espada à bainha, levanta-te para musubi dachi.",
+        "defender": "Esquiva com um passo deslizante na diagonal para tras-esquerda, recolhe o pe da frente e roda a anca para fora à direita (afasta bem o ombro, como no Tanto Dori 7). Salta e troca de passos no ar para que a espada nao te alcance; pe esquerdo na diagonal para a frente-esquerda e mawashi geri chudan direito, pe direito no chao e roda para a esquerda para ushiro empi jodan. Agarra a mao da frente com a esquerda e passa 180 graus para a esquerda, agarrando tambem a base da espada com a mao direita; passa mais 180 graus, levando as maos para baixo numa chave (como no Tanto Dori 4). Depois, como no Tanto Dori 10, recolhe ambos os pes (tsugi ashi) e pousa o pe direito sob o ombro mantendo o braco erguido; imobiliza o braco contra o joelho direito (pressiona o cotovelo e puxa para tras) e desarma com a mao direita (pulso para cima, espada para tras — o Sensei Suzuki ensinava que isto e autodefesa, nao ofensa). Pequeno passo deslizante para tras-direita, traz o pe da frente para musubi dachi."
+      }
+    ]
+  },
+  {
+    "id": "nage-waza",
+    "name": "Nage-Waza",
+    "desc": "Nove tecnicas de projecao do Wado-Ryū.",
+    "icon": "sports_gymnastics",
+    "count": 9,
+    "items": [
+      {
+        "id": "nage-1",
+        "name": "Byōbu Daoshi",
+        "desc": "Derrubar um Biombo",
+        "num": 1,
+        "attacker": "Ataca com um soco alto (jodan-zuki) à face.",
+        "defender": "Desliza para tras e bloqueia com a mao da frente aberta, depois agarra o pulso atacante com a mao que defendeu enquanto bates e agarras o queixo e a garganta com a mao livre. Passa atras do adversario e fa-lo tropecar para tras por cima da tua perna (semelhante ao osoto-gari do judo)."
+      },
+      {
+        "id": "nage-2",
+        "name": "Koma Nage",
+        "desc": "Projecao do Piao",
+        "num": 2,
+        "attacker": "Entra com um soco medio (chudan-zuki).",
+        "defender": "Desliza para tras e bloqueia pelo exterior com uma defesa descendente (otoshi-uke). Agarra o pulso com a mao que defendeu e puxa-o com forca para a tua anca enquanto avancas com a perna ligeiramente atras do adversario, pousando a mao livre na articulacao do cotovelo como alavanca e girando-o em volta e para baixo num movimento fluido, usando a forca de entrada dele."
+      },
+      {
+        "id": "nage-3",
+        "name": "Kubi Wa",
+        "desc": "Anel de Pescoco",
+        "num": 3,
+        "attacker": "Avanca com um soco alto à face (jodan-zuki).",
+        "defender": "Desliza para o exterior e bloqueia alto com a mao da frente. Desliza à frente (yori-ashi) por fora do braco atacante e golpeia o queixo com a mao aberta (shotei-uchi). Quando o adversario recua, entra atras da perna da frente dele (fumi-komi), contorna o braco esticado bem apertado atras do pescoco e derruba-o, empurrando com a mao livre na zona lombar."
+      },
+      {
+        "id": "nage-4",
+        "name": "Katawa Guruma",
+        "desc": "Roda Aleijada",
+        "num": 4,
+        "attacker": "Ataca o plexo solar com um soco medio (chudan-zuki).",
+        "defender": "Desliza para tras pelo exterior e bloqueia, depois entra a direito, encaixando o braco atacante junto a ti enquanto deslizas o braco que defendeu para cima e agarras atras do pescoco. Estende a mao livre por entre as pernas (ou agarra a coxa), levanta alto e puxa o pescoco para baixo para o teu lado direito de tras para rodar o adversario por cima. O mesmo bunkai surge no Kūshankū, Bassai e Unsu."
+      },
+      {
+        "id": "nage-5",
+        "name": "Tsubame Gaeshi",
+        "desc": "Reversao da Andorinha",
+        "num": 5,
+        "attacker": "Ataca com um soco alto (jodan-zuki).",
+        "defender": "Recua com uma defesa em cruz ascendente (juji-uke ou hasami-uke) com as maos abertas, agarra de imediato o braco atacante por dentro e golpeia a mandibula com uraken. Move-te de forma circular em direcao ao adversario, girando em volta enquanto caís sobre um joelho, arrastando-o ao chao ao torcer o braco e puxar as maos para a tua anca."
+      },
+      {
+        "id": "nage-6",
+        "name": "Yari Dama",
+        "desc": "Atravessar com Lanca",
+        "num": 6,
+        "attacker": "Ataca com um soco à face.",
+        "defender": "Desliza para tras e bloqueia por dentro com a mao da frente aberta (shuto-uke), como no byōbu daoshi. Agarra o pulso atacante com a mao que defendeu, da um grande passo à frente para um shiko dachi profundo e crava a mao livre na virilha. Desliza mais fundo e termina puxando para baixo à tua esquerda enquanto levantas com forca por baixo. O principio assemelha-se ao katawa guruma."
+      },
+      {
+        "id": "nage-7",
+        "name": "Tani Otoshi",
+        "desc": "Queda do Vale",
+        "num": 7,
+        "attacker": "Avanca com um soco ao meio do corpo.",
+        "defender": "Avanca com a perna direita para tras e apara com a mao da frente, agarrando o braco atacante e puxando-o para o teu lado (hikite) enquanto desferes um contra-golpe. Quando o adversario recua, avanca e balanca o teu braco atacante por baixo do braco esticado dele, gira em volta e projeta-o por cima do ombro (mais perto do seoi-nage que do tani-otoshi do judo moderno)."
+      },
+      {
+        "id": "nage-8",
+        "name": "Ude Wa",
+        "desc": "Anel de Braco",
+        "num": 8,
+        "attacker": "Agarra ambas as lapelas com um agarre de duas maos.",
+        "defender": "Desvia ambos os bracos para cima e afunda de imediato com golpes duplos horizontais de punho-martelo ao meio do corpo (as costelas). Quando o adversario perde o folego, inclina-te e abraca as pernas com forca enquanto cravas o ombro contra o osso da anca, balancando as pernas para alem de ti e atirando-o ao chao. O parceiro precisa de bom ukemi para esta projecao."
+      },
+      {
+        "id": "nage-9",
+        "name": "Gyaku Tsuchi",
+        "desc": "Marreta Invertida",
+        "num": 9,
+        "attacker": "Ataca com um soco alto (jodan-zuki).",
+        "defender": "Recua e desvia com uma defesa ascendente (age-uke). Desliza à frente e contorna a parte superior das costas com a mao que defendeu enquanto a mao livre desliza à frente da barriga. Vira o adversario ao contrario e termina deixando-o cair (uma marreta invertida ao estilo piledriver)."
+      }
+    ]
+  }
+]

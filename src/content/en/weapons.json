@@ -1,0 +1,270 @@
+[
+  {
+    "id": "tanto-dori",
+    "name": "Tanto Dori",
+    "desc": "Defence against knife attacks — influenced by jūjutsu body movements, throwing, and joint-locking.",
+    "icon": "swords",
+    "count": 10,
+    "items": [
+      {
+        "id": "tanto-1",
+        "name": "Tanto Dori Ipponme",
+        "num": 1,
+        "desc": "Basic-form defence against a left-hand knife stab — counter-clockwise taisabaki, open-hand wrist control, uraken, mae geri and a step-over arm lock.",
+        "attacker": "From yoi about five metres away, walk in, take the knife sheath in the right hand and threaten from the upper right, then stab with the left hand in zenkutsu dachi. Roll with the throw, break the fall, keep a low stance, then stand up to musubi dachi.",
+        "defender": "Step the left foot diagonally behind and taisabaki counter-clockwise with a left open-hand block on the attacker's wrist. Turn the hand, grasp it and uraken jodan with the right; take the elbow and mae geri with the rear foot. Drive the arm upward, step under it, turn the body left in a 180-degree step-over and pull the arm back and down into a lock, finishing in a right forward stance on the left knee."
+      },
+      {
+        "id": "tanto-2",
+        "name": "Tanto Dori Nihonme",
+        "num": 2,
+        "desc": "Defence against a straight knife thrust — clockwise taisabaki, open-hand wrist grab, backhand strike and a step-under arm lock.",
+        "attacker": "From the front-left with the knife in the right hand, thrust straight forward in zenkutsu dachi. Roll with the throw, break the fall and take a low fighting stance.",
+        "defender": "Step the left foot to the left and taisabaki clockwise, grabbing the wrist with the open left hand (thumb up); overreach with the right hand and strike the stomach with the back of the left hand. Set the left hand under the elbow, slip-step forward and push the arm up toward the face; step the left foot under the arm, turn clockwise in a 180-degree step-over and pull the hand down and behind, finishing in a low stance to musubi dachi."
+      },
+      {
+        "id": "tanto-3",
+        "name": "Tanto Dori Sanbonme",
+        "num": 3,
+        "desc": "Big-taisabaki defence — left uchi uke, uraken and empi to the throat, then a standing elbow lock.",
+        "attacker": "From the front-left with the knife in the right hand, thrust straight forward in zenkutsu dachi.",
+        "defender": "Step the right foot diagonally back-left and turn out to the right (big taisabaki) with a left uchi uke. Grab the hand with the right, slide into shiko dachi and uraken jodan with the left; slide further and left empi under the chin (attack to the throat). Extend the left arm under the chin, draw the rear foot in to rise, block the arm against the chest, set the left hand under the elbow and lock it upward while pushing the arm down with the right, then push the attacker away. Backward slip-step to hanmi gamae, musubi dachi."
+      },
+      {
+        "id": "tanto-4",
+        "name": "Tanto Dori Yonhonme",
+        "num": 4,
+        "desc": "Hikimi defence with a right open-hand block and uraken, shown in two variations — a standing arm lock and a ground pin.",
+        "attacker": "From the front-left with the knife in the right hand, thrust straight forward in zenkutsu dachi. Fall to the side and break the fall; for variation 2, roll clockwise onto the belly.",
+        "defender": "Slide diagonally back-left with a right open-hand block (palm out, fingers forward and down) plus hikimi. Grab the elbow with the left hand, slip-step in and uraken jodan with the right; seize the wrist and hand with both hands, raise the arm, step past and taisabaki to the left into a downward lock. Variation 1: turn back with a right knee strike, drop the left leg over the chest with the right foot under the back and apply an arm lock with hands and leg. Variation 2: keep the arm locked in front of the chest, step past the head, turn clockwise and roll the attacker onto the stomach, then pin the hand to the right knee and press the elbow down while blocking the shoulder with the left knee. Finish to musubi dachi."
+      },
+      {
+        "id": "tanto-5",
+        "name": "Tanto Dori Gohonme",
+        "num": 5,
+        "desc": "Nagashi evasion against a gyaku thrust — wrist grab, neck control, foot sweep and gyakutsuki.",
+        "attacker": "From the front-left with the knife in the right hand, wait, then as the defender comes within reach, gyaku thrust. Perform a forward somersault, break the fall and take a low stance.",
+        "defender": "Dodge to the left side, left foot forward (clockwise taisabaki, nagashi movement), grabbing the wrist with the left hand (thumb up) and the neck with the right. Slide in and simultaneously sweep the rear foot with the right foot, raise the arm behind the back and pull the neck down, then left gyakutsuki. Reverse slip-step to musubi dachi."
+      },
+      {
+        "id": "tanto-6",
+        "name": "Tanto Dori Ropponme",
+        "num": 6,
+        "desc": "Defence against a circular knife slash — drop to one knee, mawashi geri to the thigh, tsuki, then a neck-and-sweep takedown.",
+        "attacker": "From the front-left with the knife in the right hand, step in and bring the knife forward in a sideways circular motion. Break the fall on the back, step over to the left and take a low stance.",
+        "defender": "Drop onto the left knee, break the fall on the fingertips and mawashi geri the inside of the front thigh with the right foot. Slide forward, block with the left hand on the knee and tsuki chudan with the right; set the left foot forward in a small shiko dachi and strike stomach and back with flat hands. Rise, control the head behind neck and chin, grasp the right hand from above behind your back with the left, sweep the front foot and push the attacker away over the head and chin; step the left foot diagonally back-right and slip-step back to musubi dachi."
+      },
+      {
+        "id": "tanto-7",
+        "name": "Tanto Dori Nanahonme",
+        "num": 7,
+        "desc": "Defence against a circular slash and back-swing — uchi uke, nakadaka ippon-ken gyakutsuki, head pin and a throat-sweep takedown.",
+        "attacker": "From the front-left, knife in the right hand blade down, step in with a circular motion to the left immediately followed by a back-swing. Break the fall and step over to a low stance.",
+        "defender": "Slip-step diagonally back-left, draw the front foot in and turn the hip away. Come forward with the left foot and block the elbow with a left forearm uchi uke (open hand); right gyakutsuki chudan with nakadaka ippon-ken. Slide in, pin the head with the left hand on the shoulder and the right hand on the chin, set the right foot forward and the left back in a long stance; grab the right sleeve with the right hand, extend the left arm across the throat, slip-step to the right and sweep the front leg while pressing back on the throat and swinging the arm up and to the left. Hold the arm and block the body with the right knee, left tsuki jodan, then reverse slip-step to musubi dachi."
+      },
+      {
+        "id": "tanto-8",
+        "name": "Tanto Dori Hachihonme",
+        "num": 8,
+        "desc": "Defence against a downward stab — left jodan uke under the elbow, gyakutsuki and a step-through arm lock.",
+        "attacker": "From the front-left, knife in the right hand blade down, step in and attack from top to bottom. Turn away to hanmi gamae and stand up to musubi dachi.",
+        "defender": "Step in with a left jodan uke under the elbow while turning out to the right (right foot diagonally behind-left); keep the jodan defence and right gyakutsuki chudan with knuckle fist. Grab the hand with the left and turn it right, step forward past the attacker, pass the right hand under the arm and apply an arm lock — push the forearm down while raising the upper arm with the elbow (do not release the left-hand lock), then set the right hand under the arm against the front of the elbow and push the attacker away. Backward slip-step to musubi dachi."
+      },
+      {
+        "id": "tanto-9",
+        "name": "Tanto Dori Kyuhonme",
+        "num": 9,
+        "desc": "Head and upper-body evasion against a downward stab — uraken, head pin, hiza geri and a foot sweep.",
+        "attacker": "From the front-left, knife in the right hand blade down, step in and attack from top to bottom. Fall backward, break the fall and step over to a low stance.",
+        "defender": "In one flowing movement, small slip-step diagonally back-left with a head and upper-body evasion (down, to the left, then straighten up). Slide in, grab the upper arm with the left hand (thumb up) and push it away, right uraken jodan. Pin the head with the right hand, stand behind with the right foot in a long stance and hold the attacker back; grab the head with the left, hiza geri to the back with the left knee, then step past and sweep the attacker down with the right foot. Block with the left knee and arm, right tsuki jodan, reverse slip-step to musubi dachi."
+      },
+      {
+        "id": "tanto-10",
+        "name": "Tanto Dori Jupponme",
+        "num": 10,
+        "desc": "Large clockwise taisabaki against a downward stab — wrist catch, gyakutsuki jodan, mawashi geri, leg sweep and a knee-pin disarm.",
+        "attacker": "From the front-left, knife in the right hand blade down, step in and attack from top to bottom. Fall backward, break the fall and take a low fighting stance.",
+        "defender": "Large clockwise taisabaki (right foot diagonally back-left, keeping the left foot planted), rotating with the attack and catching the wrist with the left hand; right gyakutsuki jodan with the left arm kept straight. Grab the hand with the right hand too and twist it counter-clockwise while performing a right mawashi geri; set the right leg behind the front leg and sweep. Draw both feet back (tsugi ashi), set the right foot under the shoulder keeping the arm up, pin the arm against the right knee (press the elbow and pull back) and disarm with the right hand. Backward slip-step to musubi dachi."
+      }
+    ]
+  },
+  {
+    "id": "idori",
+    "name": "Idori",
+    "desc": "Seated defence techniques — responding from seiza (formal kneeling position).",
+    "icon": "accessibility_new",
+    "count": 5,
+    "items": [
+      {
+        "id": "idori-1",
+        "name": "Idori Ipponme",
+        "num": 1,
+        "desc": "Seated defence from seiza against a two-handed grab — wrist control, a head-over-heels turn and shuto to the temple.",
+        "attacker": "From seiza after the greeting, slide in twice, step the right foot forward and grab the defender's hands. Break the fall keeping the right leg on top, then a right-hand step-over (kneeling on the right knee, left foot out).",
+        "defender": "Wait, take the left hand over the attacker's wrist and grab; step the right foot forward with an open right hand toward the neck, drop the right knee and step the left foot diagonally back-left. Turn the attacker head-over-heels to the left (right hand on the head, left on the wrist), shuto to the left temple with the right hand, left knee down and right leg out, then stand up to musubi dachi."
+      },
+      {
+        "id": "idori-2",
+        "name": "Idori Nihonme",
+        "num": 2,
+        "desc": "Defence against a crossed-hand collar grab — elbow control, backhand strike, a head-and-chin turn takedown and uraken.",
+        "attacker": "From seiza, slide in twice, step the right foot forward and grab the collar with crossed hands (right hand on top). Break the fall and step over kneeling on the left knee, then stand up to musubi dachi.",
+        "defender": "Step the left foot back-left with the left hand into the attacker's right elbow; strike the stomach with the back of the right hand. Grasp the head from above and behind with the right hand and the chin with the left (palm forward), change step (left knee down, right foot out, step back-right) and turn the head right to throw the attacker to the left. Uraken uchi with the left hand, change step counter-clockwise, stand up to musubi dachi."
+      },
+      {
+        "id": "idori-3",
+        "name": "Idori Sanbonme",
+        "num": 3,
+        "desc": "Defence against juntsuki jodan — teisho under the chin and a backward takedown by sweeping the foot.",
+        "attacker": "From seiza, slide in twice, step the right foot forward and juntsuki jodan. Break the fall with the right hand (right foot on top), then a left step-over kneeling on the right knee; stand up to musubi dachi.",
+        "defender": "Step the right foot diagonally forward-right with a left teisho under the attacker's chin. Bring the right knee forward then back down, head to the left under the attacker's arm, step the left foot diagonally forward-left; with the left hand behind the attacker's foot and the right hand under the chin, make them fall backward. Change step (left knee down, right out), then stand up to musubi dachi."
+      },
+      {
+        "id": "idori-4",
+        "name": "Idori Yonhonme",
+        "num": 4,
+        "desc": "Defence against juntsuki jodan — uchi uke, tsuki, mae geri, then a 180-degree turn into a prone arm pin underfoot.",
+        "attacker": "From seiza, slide in twice, step the right foot forward and juntsuki jodan. Fall on the stomach, then stand up halfway kneeling on the right knee; stand up to musubi dachi.",
+        "defender": "Step the left foot diagonally forward-left with a left open-hand uchi uke plus right tsuki chudan (withdraw the hand). Stand up and grasp the elbow with the left hand and the wrist with the right; right mae geri chudan. Rotate the hip 180 degrees clockwise, pull the attacker down flat on the stomach, block the shoulder and arm with the left knee, hold the hand with the right and pin the arm back and up. Set the arm at a 90-degree angle to the left, place the right foot on the wrist, then backward slip-step away to musubi dachi."
+      },
+      {
+        "id": "idori-5",
+        "name": "Idori Gohonme",
+        "num": 5,
+        "desc": "Defence from one knee against a standing juntsuki jodan — parry, wrist and elbow control, mae geri and a step-under arm lock.",
+        "attacker": "Stay standing, left foot to hanmi gamae, attack right juntsuki jodan. Break the fall with the left hand (right knee on top), left step-over on the right knee, then stand up to musubi dachi.",
+        "defender": "Turn out to the right (step out on the left knee, right foot behind-right), deflect the punch with the back of the right hand and strike the stomach with the back of the left. Grasp the wrist with the right hand, stand up and grasp the elbow with the left; right mae geri chudan. Step the right foot diagonally forward-right and raise the arm, move the left foot forward and under the arm, turn clockwise and step the right foot back (180-degree step-over), then pull the hand down and back. Place the left foot diagonally left and stand up to musubi dachi."
+      }
+    ]
+  },
+  {
+    "id": "tachi-dori",
+    "name": "Tachi Dori",
+    "desc": "Defence against sword attacks — the attacker wields a bokken (wooden sword).",
+    "icon": "swords",
+    "count": 5,
+    "items": [
+      {
+        "id": "tachi-1",
+        "name": "Tachi Dori Ipponme",
+        "num": 1,
+        "desc": "Sword defence against a downward cut — teisho under the chin, tate tsuki and empi, then circle out of the line of the sword.",
+        "attacker": "From musubi dachi, left foot to hanmi gamae, draw the sword with the right foot forward, position the sword forward (left heel off the floor) and cut from top to bottom. After the defender's push, step the right foot diagonally back-right and cut diagonally down from left to right; return the sword to the scabbard, musubi dachi.",
+        "defender": "In one movement step in deeply, right foot forward then left foot forward-left (about right kokutsu dachi), right teisho under the chin (left hand at the side). Right tate tsuki chudan, turn clockwise and left empi chudan (right tate seishan dachi). Both hands against the arms, push them away and immediately step around to the left so the sword cannot reach you; right front fighting stance with hands down, then stand up to musubi dachi."
+      },
+      {
+        "id": "tachi-2",
+        "name": "Tachi Dori Nihonme",
+        "num": 2,
+        "desc": "Sword defence with a head and upper-body evasion (as in Tanto Dori 9) — uraken, head pin and a throat-sweep takedown.",
+        "attacker": "From musubi dachi, left foot to hanmi gamae, draw the sword with the right foot forward and cut from top to bottom. Break the fall, transfer to the right and take a low stance on the right knee, then stand up to musubi dachi.",
+        "defender": "Evade like Tanto Dori 9: small slip-step diagonally back-left with a head and upper-body evasion, then slide in and grab the upper arm with the left hand (thumb up) and push it away. Right uraken jodan; set the left hand at the attacker's right shoulder, push the chin with the right hand and pin the head, then stand behind with the right foot forward in a long stance. Grab the sleeve with the right hand, extend the left arm against the throat, slip-step right and sweep the front right leg with the left foot while pressing back on the throat and raising the arm. Hold the arm and block the body with the right knee, left tsuki jodan, backward slip-step to musubi dachi."
+      },
+      {
+        "id": "tachi-3",
+        "name": "Tachi Dori Sanbonme",
+        "num": 3,
+        "desc": "Sword defence with nagashi tsuki — uraken and empi, then jump around out of the line and land in fighting stance.",
+        "attacker": "From musubi dachi, draw the sword with the right foot forward, position the sword forward and cut from top to bottom. After the defender's push, step the right foot diagonally back-right and cut from left to right toward the knee; return the sword to the scabbard, musubi dachi.",
+        "defender": "Push in with a right nagashi tsuki (left hand on the hip), right uraken jodan, then push in with a left empi chudan to the chest. Bring both hands down to block the attacker's arms, push them away and immediately jump up and around to the left so the sword cannot reach you. Land in a right front fighting stance with hands down, then bring the front foot in to musubi dachi."
+      },
+      {
+        "id": "tachi-4",
+        "name": "Tachi Dori Yonhonme",
+        "num": 4,
+        "desc": "Sword defence against a horizontal cut — shuto block on the sword, tsuki, uraken, empi, then disengage out of the line.",
+        "attacker": "From musubi dachi, draw the sword with the right foot forward and raise it forward (blade turned to horizontal). After the defender's push, step the right foot diagonally back-right and cut diagonally down from left to right; return the sword to the scabbard, musubi dachi.",
+        "defender": "Small counter-clockwise taisabaki with a right shuto defence on the sword (left hand on the hip); retract, block the sword with the left hand (thumb underneath) and right tsuki jodan. Right uraken jodan, slide in (about shiko dachi) and right empi chudan counter-clockwise. With the right hand against the arm and the left still pushing the attacker off the sword, turn left so the sword cannot reach you; right front fighting stance with hands down, bring the front foot in to musubi dachi."
+      },
+      {
+        "id": "tachi-5",
+        "name": "Tachi Dori Gohonme",
+        "num": 5,
+        "desc": "Sword defence against a multi-cut sequence — hip evasion, jump switch, mawashi geri, ushiro empi, two 180-degree turns into a kneeling arm pin and disarm.",
+        "attacker": "From musubi dachi, draw the sword with the right foot forward. Step forward-left with the sword up on the right (small kokutsu dachi) and cut right to left diagonally low; step in and cut left to right low at knee height; draw the front foot back, raise the sword on the right and cut from top to bottom. Transfer to the right and take a low stance on the right knee, return the sword to the scabbard, stand up to musubi dachi.",
+        "defender": "Avoid with a slip-step diagonally back-left, draw the front foot in and turn the hip away to the right (turn the shoulder well clear, as in Tanto Dori 7). Jump up and switch steps in the air so the sword cannot reach you; left foot diagonally forward-left and right mawashi geri chudan, right foot down and turn left into ushiro empi jodan. Grab the front hand with the left and step 180 degrees left, also gripping the base of the sword with the right hand; step a further 180 degrees, taking the hands down into a lock (as in Tanto Dori 4). Then, as in Tanto Dori 10, pull both feet back (tsugi ashi) and set the right foot under the shoulder keeping the arm up; pin the arm against the right knee (press the elbow and pull back) and disarm with the right hand (wrist up, sword back — Suzuki Sensei taught this is self-defence, not offence). Small slip-step back-right, bring the front foot forward to musubi dachi."
+      }
+    ]
+  },
+  {
+    "id": "nage-waza",
+    "name": "Nage-Waza",
+    "desc": "Nine throwing techniques of Wado-Ryū.",
+    "icon": "sports_gymnastics",
+    "count": 9,
+    "items": [
+      {
+        "id": "nage-1",
+        "name": "Byōbu Daoshi",
+        "desc": "Topple a Folding Screen",
+        "num": 1,
+        "attacker": "Attacks with a high punch (jodan-zuki) toward the face.",
+        "defender": "Slide back and block with the open front hand, then grab the attacking wrist with the blocking hand while slamming and grabbing the chin and throat with the free hand. Step behind the opponent and trip them backward over your leg (similar to judo's osoto-gari)."
+      },
+      {
+        "id": "nage-2",
+        "name": "Koma Nage",
+        "desc": "Spinning Top Throw",
+        "num": 2,
+        "attacker": "Steps in with a middle punch (chudan-zuki).",
+        "defender": "Slide back and block from the outside with a dropping block (otoshi-uke). Grab the wrist with the blocking hand and pull it strongly down to your hip while stepping forward with your leg slightly behind the opponent, placing the free hand on the elbow joint as leverage and spinning them around and down in one smooth motion, using their incoming force."
+      },
+      {
+        "id": "nage-3",
+        "name": "Kubi Wa",
+        "desc": "Neck Ring",
+        "num": 3,
+        "attacker": "Steps forward with a high punch toward the face (jodan-zuki).",
+        "defender": "Slide to the outside and block high with the front hand. Slide forward (yori-ashi) past the outside of the attacking arm and strike the chin with the open hand (shotei-uchi). As the opponent flinches, step in behind their front leg (fumi-komi), circle your outstretched arm tight behind the neck and bring them down, pushing with the free hand at the small of the back."
+      },
+      {
+        "id": "nage-4",
+        "name": "Katawa Guruma",
+        "desc": "Cripple Wheel",
+        "num": 4,
+        "attacker": "Attacks the solar plexus with a middle punch (chudan-zuki).",
+        "defender": "Slide back to the outside and block, then drive straight in, wedging the attacking arm between you as you slide the blocking arm up and grab behind the neck. Reach the free hand down between the legs (or grab the thigh), lift high and pull the neck down to your right rear to wheel the opponent over. The same bunkai appears in Kūshankū, Bassai and Unsu."
+      },
+      {
+        "id": "nage-5",
+        "name": "Tsubame Gaeshi",
+        "desc": "Swallow Reversal",
+        "num": 5,
+        "attacker": "Attacks with a high punch (jodan-zuki).",
+        "defender": "Step back with a rising cross block (juji-uke or hasami-uke) with open hands, immediately grab the attacking arm from the inside and strike the jaw with uraken. Move in a circular fashion toward the opponent, spinning around while dropping to one knee, dragging them to the ground by twisting the arm and pulling your hands to your hip."
+      },
+      {
+        "id": "nage-6",
+        "name": "Yari Dama",
+        "desc": "Spearing Through",
+        "num": 6,
+        "attacker": "Attacks with a punch to the face.",
+        "defender": "Slide back and block from the inside with the open front hand (shuto-uke), as in byōbu daoshi. Grab the attacking wrist with the blocking hand, take a big step forward into a deep shiko dachi and drive the free hand up into the groin. Slide forward deeper and finish by pulling down to your left while lifting strongly from below. The principle resembles katawa guruma."
+      },
+      {
+        "id": "nage-7",
+        "name": "Tani Otoshi",
+        "desc": "Valley Drop",
+        "num": 7,
+        "attacker": "Lunges forward with a punch to the midsection.",
+        "defender": "Step back with the right leg and parry with the front hand, grabbing the attacking arm and pulling it to your side (hikite) while delivering a counter strike. As the opponent flinches, step forward and swing your attacking arm under their outstretched arm, spin around and throw them over your shoulder (closer to seoi-nage than the modern judo tani-otoshi)."
+      },
+      {
+        "id": "nage-8",
+        "name": "Ude Wa",
+        "desc": "Arm Ring",
+        "num": 8,
+        "attacker": "Grabs both lapels with a double-handed grab.",
+        "defender": "Deflect both arms upward and immediately sink in with double horizontal hammerfist strikes to the midsection (the ribs). As the opponent gasps, lean down and hug the legs tightly while driving your shoulder against the hip bone, swinging the legs past you and dumping them to the ground. The partner needs good ukemi for this throw."
+      },
+      {
+        "id": "nage-9",
+        "name": "Gyaku Tsuchi",
+        "desc": "Reverse Sledgehammer",
+        "num": 9,
+        "attacker": "Attacks with a high punch (jodan-zuki).",
+        "defender": "Step back and deflect with a rising block (age-uke). Slide forward and reach around the upper back with the blocking hand as the free hand slides in front of the belly. Flip the opponent over and finish by dropping them down (a piledriver-style reverse sledgehammer)."
+      }
+    ]
+  }
+]

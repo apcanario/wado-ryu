@@ -1,5 +1,5 @@
 // Planted faults: each one is a change of the page that a person could make by accident, and the proof must find it.
-// files: { file: text => text }, not on the disk ('page': index.html, src/data.js and src/app.jsx as one text; '/name': a file of the built site; app.mjs). broken: parts of outside addresses that answer 404. Then where to look: looks, press, cases.
+// files: { file: text => text }, not on the disk ('page': index.html and each file of tests/source.mjs as one text; '/name': a file of the built site; app.mjs). broken: parts of outside addresses that answer 404. Then where to look: looks, press, cases.
 const page = (was, now) => ({ page: t => { const n = t.split(was).length - 1; if (n !== 1) throw new Error(`the plant fits ${n} places: ${was.slice(0, 80)}`); return t.replace(was, () => now); } });
 const worker = (was, now) => ({ 'tools/sw.js': t => { const n = t.split(was).length - 1; if (n !== 1) throw new Error(`the plant fits ${n} places: ${was}`); return t.replace(was, () => now); } });
 const each = (was, now) => ({ page: t => t.replaceAll(was, () => now) });
@@ -28,17 +28,17 @@ export const PLANTS = [
   // ---- pictures ----
   { name: 'one picture is another one', files: page('{...KATA_IMAGES[photoKey]}', '{...KATA_IMAGES[k.id==="chinto"?"bassai_photo":photoKey]}'), looks: [D + '#/kata/chinto'] },
   { name: 'one picture does not load: a file that is not there', files: page('{...KATA_IMAGES[photoKey]}', '{...KATA_IMAGES[photoKey]} {...(k.id==="bassai"&&{src:"images/none.jpg"})}'), looks: [D + '#/kata/bassai'] },
-  { name: 'one picture does not load: broken bytes', files: page('{...WKF_IMAGES[it.key]}', '{...WKF_IMAGES[it.key]} {...(i===2&&{src:"data:image/jpeg;base64,/9j/AAAA"})}'), looks: [E + '#/wkf-gestures'] },
+  { name: 'one picture does not load: broken bytes', files: page('{...WKF_IMAGES[it.picture]}', '{...WKF_IMAGES[it.picture]} {...(i===2&&{src:"data:image/jpeg;base64,/9j/AAAA"})}'), looks: [E + '#/wkf-gestures'] },
   { name: 'one byte of one picture', files: { '/assets/otsuka.jpg': t => t.slice(0, 5000) + (t[5000] === 'A' ? 'B' : 'A') + t.slice(5001) }, looks: [D + '#/history/otsuka', D + '#/history/suzuki', D + '#/history/karate-origins', D + '#/history/wikf', D + '#/history/joaquim'] },
-  { name: 'a picture no longer waits for its turn', files: page('{...WKF_IMAGES[it.key]}', '{...WKF_IMAGES[it.key]} loading={undefined}'), looks: [D + '#/wkf-gestures'] },
-  { name: 'one film is another one', files: page('"chinto":[{id:"Q435vgXtmi8"', '"chinto":[{id:"KfdAQnWqHtk"'), looks: [D + '#/kata/chinto'] },
+  { name: 'a picture no longer waits for its turn', files: page('{...WKF_IMAGES[it.picture]}', '{...WKF_IMAGES[it.picture]} loading={undefined}'), looks: [D + '#/wkf-gestures'] },
+  { name: 'one film is another one', files: { 'src/content/both/kata-videos.json': t => t.replace(/("chinto": \[\s*\{\s*"id": ?")Q435vgXtmi8/, '$1KfdAQnWqHtk') }, looks: [D + '#/kata/chinto'] },
   // ---- addresses ----
   { name: 'one address opens the wrong page', files: page('case "glossary": return {type:"glossary"};', 'case "glossary": return {type:"credits"};'), looks: [D + '#/glossary'] },
   { name: 'a name with a blank is not found', files: page('decodeURIComponent(String(s).replace(/\\+/g,"%20"))', 'decodeURIComponent(String(s))'), looks: [D + '#/exam/8th+Kyu'] },
   { name: 'an unknown address gives an empty page', files: page('default: return {type:"home"};\n', 'default: return {type:p0};\n'), looks: [D + '#/nope'] },
   { name: 'one tile leads to another page', files: page('onClick={()=>onNav({type:"warmupLibrary"})}', 'onClick={()=>onNav({type:"mobilityLibrary"})}'), press: ['pt #/strength-mobility'] },
   // ---- what is pressed ----
-  { name: 'one word in an open card', files: { page: t => { const i = t.indexOf('"readiness_criteria":{"en":"'); return t.slice(0, i + 28) + 'X' + t.slice(i + 28); } }, press: ['en #/strength-mobility/strength'] },
+  { name: 'one word in an open card', files: { 'src/content/both/strength-mobility.json': t => t.replace(/("readiness_criteria": \{\s*"en": ")/, '$1X') }, press: ['en #/strength-mobility/strength'] },
   { name: 'a clear layer lies over the page', files: page('<BackgroundFX/>\n', '<BackgroundFX/><div style={{position:"fixed",inset:"300px 0 0 0",zIndex:95}}/>\n'), press: ['pt #/weapons'] },
   { name: 'the filter lets one drill through', files: page("return (c==='all'||d.category===c)&&", "return (c==='all'||d.category===c||d===KUMITE_DRILLS.drills[7])&&"), cases: ['filters: sport-kumite/drills'] },
   { name: 'the number over the list is not the number of the list', files: page("{drills.length} {LANG==='pt'?(drills.length===1", "{KUMITE_DRILLS.drills.length} {LANG==='pt'?(drills.length===1"), cases: ['filters: sport-kumite/drills'] },
@@ -49,8 +49,8 @@ export const PLANTS = [
   { name: 'a list where the card expects one text empties the page', files: page('Array.isArray(body)?', 'false?'), cases: ['cards with a warning'] },
   { name: 'the drawer stays after a link', files: page('const go=(v)=>{onNav(v);onClose();};', 'const go=(v)=>{onNav(v);};'), cases: ['drawer'] },
   // ---- what the first fresh reader found (2026-12-23) ----
-  { name: 'the text of one drill under the sessions', files: { page: t => { const i = t.indexOf('desc:', t.indexOf('const SK_DRILLS_PT=')); return t.slice(0, i + 6) + 'X' + t.slice(i + 6); } }, cases: ['sessions'] },
-  { name: 'a picture far down is a file, and the network is cut', files: page('{...WKF_IMAGES[it.key]}', '{...WKF_IMAGES[it.key]} {...(it.key==="ippon"&&{src:"images/kata/none.jpg"})}'), cases: ['network cut'] },
+  { name: 'the text of one drill under the sessions', files: { 'src/content/pt/session-drills.json': t => t.replace('"desc": "', '"desc": "X') }, cases: ['sessions'] },
+  { name: 'a picture far down is a file, and the network is cut', files: page('{...WKF_IMAGES[it.picture]}', '{...WKF_IMAGES[it.picture]} {...(it.picture==="ippon"&&{src:"images/kata/none.jpg"})}'), cases: ['network cut'] },
   { name: 'a card opens and does not shut', files: page('onToggle={function(){setOpen(isOpen?null:key);}} header={<>\n              <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start",gap:"0.6rem"}}>\n                <div style={{flex:1,minWidth:0}}><div style={{fontWeight:700,fontSize:"var(--text-md)",letterSpacing:"-0.01em",color:"var(--text-primary)",lineHeight:1.3}}>{smL(e.name)}</div></div>\n                <span style={{fontSize:"var(--text-lg)",color:"var(--text-muted)",transform:isOpen?"rotate(180deg)":"none",transition:"transform .2s ease",flexShrink:0}}>⌄</span>\n              </div>\n              <div style={{display:"flex",flexWrap:"wrap",gap:"0.35rem",marginTop:"var(--sp-3)",alignItems:"center"}}>\n                {lm.l&&<LevelBadge label={smL(lm.l)} color={col}/>}\n                {e.sets_reps', 'onToggle={function(){setOpen(key);}} header={<>\n              <div>\n                <div style={{flex:1,minWidth:0}}><div>{smL(e.name)}</div></div>\n              </div>\n              <div>\n                {lm.l&&<LevelBadge label={smL(lm.l)} color={col}/>}\n                {e.sets_reps'), press: ['en #/strength-mobility/strength'] },
   { name: 'the word Back does nothing on one screen', files: { page: t => { const i = t.indexOf('<BackLink/>', t.indexOf('function GlossaryView(')); return t.slice(0, i) + '<button className="backlink">{"← "}{t(\'back\')}</button>' + t.slice(i + 11); } }, cases: ['back:'] },
   { name: 'light comes after the first paint', files: { page: t => { const x = "<script>try{var _t=localStorage.getItem('wrh-theme')", i = t.indexOf(x), e = t.indexOf('</script>', i) + 9; return t.slice(0, i) + t.slice(e).replace('</body>', () => t.slice(i, e) + '</body>'); } }, cases: ['mode: before'] },

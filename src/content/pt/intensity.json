@@ -1,0 +1,26 @@
+{
+  "light": {
+    "label": "Leve",
+    "range": "30–50%",
+    "color": "var(--accent-teal)",
+    "desc": "Alimentar, cooperar. Resposta previsível e controlada para o atleta ativo poder construir."
+  },
+  "controlled": {
+    "label": "Controlado",
+    "range": "50–70%",
+    "color": "var(--accent-orange)",
+    "desc": "Realista mas comedido. Pressão suficiente para ser honesto, sem perturbar a aprendizagem."
+  },
+  "match": {
+    "label": "Combate",
+    "range": "80–100%",
+    "color": "var(--accent-red)",
+    "desc": "Velocidade e intenção de competição. Compromisso total dentro das regras WKF."
+  },
+  "max": {
+    "label": "Máximo",
+    "range": "100%+",
+    "color": "var(--accent-purple)",
+    "desc": "Picos supramáximos. Curta duração, explosivos, além do rendimento normal de competição."
+  }
+}

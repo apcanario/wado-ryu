@@ -1,0 +1,603 @@
+# WADO-RYŪ KARATE-DŌ — PROGRAMA COMPLETO
+## Segundo Tatsuo Suzuki Hanshi (8.º Dan) — Linhagem WIKF
+
+**Linhagem:** Hironori Ōtsuka → Tatsuo Suzuki → Jon Wicks (Instrutor-Chefe Mundial)
+**Portugal:** Joaquim Gonçalves (7.º Dan) — Diretor Técnico, AWIKP (Associação Wado Internacional Karate-do Portugal)
+**Finalidade do Documento:** Referência técnica pessoal para um aluno de 1.º Kyu na linhagem Suzuki/WIKF, compilada a partir de fontes oficiais da WIKF, incluindo o Manual WIKF da Bélgica (2020), os Programas de Grau Dan da WIKF (2017–2019, 2020–2023, 2024–2026), recursos da WIKF Canadá e materiais complementares afiliados à WIKF.
+
+---
+
+## PARTE 1 — LINHAGEM E HISTÓRIA
+
+### Hironori Ōtsuka (1892–1982)
+
+- Nasceu a 1 de junho de 1892, em Shimodate City, Ibaragi, Japão
+- Estudou Shindō Yōshin-ryū Jūjutsu sob a orientação de Shinzaburō Nakayama Sensei (3.º Grão-Mestre) a partir de 1897
+- Recebeu o Menkyo Kaiden (a mais alta licença) em Shindō Yōshin-ryū em 1920
+- Estudou karate de Okinawa sob a orientação de Gichin Funakoshi a partir de 1922 e, mais tarde, também sob Kenwa Mabuni e Chōki Motobu
+- Registou oficialmente o "Wado-Ryū" em 1938
+- Recebeu o título de "Meijin" (10.º Dan) em 1972, atribuído pela International Martial Arts Federation
+- Faleceu a 29 de janeiro de 1982
+
+Antes de falecer, Ōtsuka pediu a Tatsuo Suzuki que ajudasse a preservar a essência do Wado-Ryū. Depois de o filho de Ōtsuka (Jirō) ter assumido a liderança, começaram a propagar-se internacionalmente inconsistências técnicas nos kata e nas técnicas. Suzuki tentou reunificar as organizações por diversas vezes, mas sem êxito.
+
+### Tatsuo Suzuki (1928–2011)
+
+- Nasceu a 27 de abril de 1928, em Yokohama, Japão
+- Começou a treinar Wado-Ryū em 1942 (aos 14 anos) sob a orientação de Kimura Sensei (um dos melhores alunos de Ōtsuka)
+- Instrução direta de Ōtsuka entre 1945 e 1956 na sede do Wado-Ryū
+- 3.º Dan aos 19 anos (1947)
+- 5.º Dan aos 24 anos (1951) — o mais alto grau do Wado-Ryū nessa altura
+- 8.º Dan e título de "Hanshi" (Mestre) em 1975
+- Também: 2.º Dan de Tenshin Koryū Bō-jutsu, 1.º Dan de Judo, estudo de Zen sob Genpo Yamamoto e Sōyen Nakagawa
+- Difundiu o Wado-Ryū pela Europa a partir de 1963 (com base em Londres desde 1965)
+- Fundou a WIKF (Wado Kokusai Karate-Dō Renmei) em 1989 para proteger os ensinamentos autênticos de Ōtsuka
+- Nomeou Jon Wicks como Instrutor-Chefe Mundial em 2009
+- Faleceu a 12 de julho de 2011
+
+### Joaquim Gonçalves — WIKF Portugal
+
+- Diretor Técnico da AWIKP (Associação Wado Internacional Karate-do Portugal)
+- Atualmente registado como 7.º Dan nos registos da WIKF
+- Indicado no site wikf.com como responsável por Portugal ("Tony Goncalves")
+- Iniciou o Wado-Ryū a 3 de novembro de 1989 no Clube de Karate Wado-Ryū de Braga
+- Instrução inicial sob o Sensei José Lezon (1.º Kyu), direção técnica nacional sob o Sensei Fernando Suíssas (2.º Dan) e direção internacional sob Tatsuo Suzuki (8.º Dan Hanshi)
+- Licenciatura em Ciências do Desporto e Educação Física pela Universidade de Coimbra (1998)
+- Selecionador da Equipa Nacional pela FNK-P (Federação Nacional de Karate — Portugal)
+- Treinou diretamente sob o Suzuki Sensei em estágios (documentado em fotografias com Suzuki e outros praticantes portugueses)
+- Mencionado no artigo da Wikipédia sobre o Wado-Ryū por ter contribuído para a difusão do estilo em Portugal
+- Reconhecido internacionalmente na WIKF — leciona em estágios da WIKF, incluindo os realizados na Suécia, ao lado de outros instrutores seniores da WIKF
+
+### A Organização WIKF
+
+A WIKF foi fundada para proteger os ensinamentos de Ōtsuka tal como transmitidos através de Suzuki. É distinta do Wado-Kai (sob Jirō Ōtsuka / Hironori Otsuka II, mais tarde Kazutaka Otsuka / Hironori Otsuka III) e do Wadō-ryū Karate-dō Renmei. A WIKF considera-se a única organização que preserva autenticamente a transmissão por Suzuki do Wado-Ryū de Ōtsuka.
+
+**Comité Técnico Mundial** — nomeado por Suzuki em 2008 para assegurar padrões alinhados e consistentes.
+**Atual Instrutor-Chefe Mundial** — Jon Wicks (nomeado por Suzuki em 2009).
+
+---
+
+## PARTE 2 — PRINCÍPIOS FUNDAMENTAIS
+
+### Dojo Kun (Regras do Dojo)
+
+1. **Reisetsu O Mamori** — Respeitar as regras
+2. **Shingi O Omanji** — O aluno deve manter-se leal ao seu Mestre
+3. **Jojitsu Ni Oberezu** — Professores e alunos não são iguais
+4. **Shinkenmi Ni Tesseyo** — Aplicar-se sempre com seriedade
+
+### Três Princípios Básicos do Wado-Ryū
+
+1. **Mudana no Chikara** — Sem força desnecessária
+2. **Mudana no Ugoki** — Sem movimento desnecessário
+3. **Mudana no Waza** — Sem técnica desnecessária
+
+### Táticas de Timing (Kakete e Machite)
+
+1. **Go no Sen** — Bloquear o ataque e contra-atacar de imediato
+2. **Sen no Sen** — Contra-atacar em simultâneo com o ataque
+3. **Sen Sen no Sen** — Atacar imediatamente antes de ser atacado
+
+### Taisabaki (Gestão do Corpo)
+
+Métodos de evasão:
+
+- **Sokushin** — Passo lateral
+- **Kaishin** — Evasão rotativa (ex.: 1.º Kihon Kumite)
+- **Chinshin** — Baixar o corpo (ex.: 8.º Kihon Kumite)
+- **Soremi** — Recuo do tronco para trás (ex.: 4.º Kihon Kumite)
+- **Hikimi** — Evasão da zona média e inferior do corpo (ex.: 5.º Kihon Kumite)
+
+### San Mi-Ittai (Unidade dos Três Corpos)
+
+Os Kihon Kumite são considerados os melhores exemplos de san mi-ittai:
+
+1. **Ten-i** — Deslocar a posição, afastando-se do ataque
+2. **Ten-tai** — Torcer/realinhar o corpo para alterar a sua relação com o ataque, reduzindo a área de alvo exposta
+3. **Ten-gi** — Executar a técnica enquanto se permite que o ataque passe
+
+### Princípios para Contrariar o Ataque
+
+1. **Noru** — "Cavalgar." Antecipar e sufocar um ataque antes de ser totalmente executado. Intercetar no início ou a meio. Manter-se próximo e pressionar. Contra-ataque simultâneo ou imediato.
+2. **Nagasu** — "Deixar fluir." Redirecionar em vez de bloquear. Aparar e mover-se com o ataque. Deixar o ataque passar pelo corpo. Manter-se dentro do ma-ai para um contra-ataque imediato.
+3. **Inasu** — "Evadir/desviar." Evitar ou contornar um ataque. Frequentemente baixando o corpo para passar por baixo, por dentro ou à volta da técnica do atacante.
+4. **Irimi** — Mover-se para entrar, para vir por dentro da técnica do adversário e criar uma abertura.
+
+### Shu Ha Ri
+
+- **Shu** — O principiante deve copiar corretamente todas as técnicas do instrutor
+- **Ha** — Após anos de treino e atingindo um grau Dan elevado, o karateka pode desenvolver novas técnicas, desde que sejam melhorias (exceto nas técnicas básicas)
+- **Ri** — A forma mais elevada: após um período ainda mais longo, o karateka consegue executar todas as formas de karate automaticamente, sem pensamento consciente
+
+### Kata no Rokugensoku (Seis Princípios do Kata)
+
+Estes princípios orientam a correta execução do kata na tradição Suzuki/WIKF.
+
+### Kumite no Gogensoku (Cinco Princípios do Kumite)
+
+Estes princípios orientam o correto envolvimento no kumite na tradição Suzuki/WIKF.
+
+---
+
+## PARTE 3 — KIHON (FUNDAMENTOS)
+
+### Zonas do Corpo
+
+- **Jodan** — Nível superior (cabeça/rosto)
+- **Chudan** — Nível médio (tronco)
+- **Gedan** — Nível inferior (abaixo da cintura)
+
+### Shisei (Posições)
+
+As posições essenciais do Wado-Ryū tal como ensinadas na WIKF:
+
+- Shizentai (posição natural)
+- Junzuki-dachi / Zenkutsu-dachi
+- Gyakuzuki-dachi / Kokutsu-dachi
+- Neko-ashi-dachi (posição do gato)
+- Kiba-dachi (posição do cavalo)
+- Seishan-dachi / Tate-seishan-dachi
+- Hanmi-gamae (guarda de meio-perfil)
+- Mahanmi (perfil completo de lado)
+- Shiko-dachi
+- Yoi-dachi
+
+### Ashi-sabaki (Trabalho de Pés)
+
+- **Ayumi-ashi** — Passo normal
+- **Tsugi-ashi** — Passo deslizante (o pé de trás alcança o pé da frente que avança)
+- **Yori-ashi** — Deslizar ambos os pés em simultâneo sem alterar a largura da posição
+- **Ushiro-mawari-ashi** — Virar para trás
+- **Hiki-ashi** — Deslizar para trás
+
+### Tsuki-waza (Técnicas de Soco)
+
+Jun-tsuki, Gyaku-tsuki, Tobikomi-tsuki, Yama-tsuki, Hasami-tsuki, Tetsui-tsuki, Mawashi-tsuki, Kagi-tsuki, Teishō-tsuki, Age-tsuki, Ura-tsuki, Nagashi-tsuki
+
+### Uchi-waza (Técnicas de Golpe)
+
+Uraken-uchi, Tetsui-uchi, Haitō-uchi, Shutō-uchi, Teishō-uchi, Empi-uchi (várias), Haito-uchi
+
+### Geri-waza (Técnicas de Pontapé)
+
+Mae-geri, Yoko-geri (sokutō), Mawashi-geri, Ushiro-geri, Hiza-geri, Ashi-barai (varrimentos de pé)
+
+### Uke-waza (Técnicas de Defesa/Desvio)
+
+Jōdan-uke, Soto-uke, Uchi-uke, Gedan-barai, Nagashi-uke, Sukui-uke, Shutō-uke, Osae-uke, Te-nagashi-uke
+
+### Superfícies de Impacto
+
+**Mão (Te):** Seiken, Ippon-ken, Nakadaka-ippon-ken, Uraken, Tetsui, Shutō, Haitō, Teishō, Nukite, Empi
+
+**Pé (Ashi):** Koshi (base dos dedos do pé), Sokutō (gume do pé), Kakato (calcanhar), Haisoku (peito do pé), Hiza (joelho)
+
+---
+
+## PARTE 4 — KIHON TSUKI E KERI (Fundamentos de Grau Dan — Todos os Graus)
+
+Estas oito técnicas são exigidas em TODOS os exames de grau Dan:
+
+1. **Kette Junzuki**
+2. **Kette Gyakuzuki**
+3. **Kette Junzuki no Tsukomi**
+4. **Kette Gyakuzuki no Tsukomi**
+5. **Nagashizuki**
+6. **Jōdan Mawashigeri**
+7. **Chūdan Ushirogeri**
+8. **Surikomi Jōdan Sokutō**
+
+---
+
+## PARTE 5 — RENRAKU WAZA (Técnicas de Combinação — Todos os Graus Dan)
+
+Posição inicial: **Hidari Hanmi Gamae** (guarda de meio-perfil esquerdo)
+
+### Ipponme
+
+Okuriashi-Uraken-Chudan–Jodan, Gyakuzuki-Chudan, Surikomi-Ashi-Barai-Ushirogeri, Uraken-Jodan, Gyakuzuki-Chudan, Migi-Mawashigeri-Gedan, Hidari-Mawashigeri-Chudan.
+
+### Nihonme
+
+Tobikomizuki-Jodan, Gyakuzuki-Chudan, Nagashizuki-Jodan, Mawate-Uraken-Jodan, Gyakuzuki-Chudan, Surikomi-Mawashigeri-Chudan, Uchiashi-Barai, Gyakuzuki-Chudan.
+
+### Sanbonme
+
+Zenshinshite Nagashizuki-Jodan, Gyakuzuki-Chudan, Surikomi-Maegeri-Chudan, (Maegeri uke) Gyakuzuki-Chudan, Hidari-Hizageri, Migi-Furiuchi-Empi.
+
+*Nota: Inverter, naturalmente, para a posição direita (Migi Hanmi Gamae).*
+
+---
+
+## PARTE 6 — SANBON KUMITE (Combate a Três Passos)
+
+O atacante executa três ataques consecutivos; o defensor bloqueia os três e contra-ataca após o terceiro. O Sanbon Kumite é exigido em todos os graus até ao 3.º Dan. (Os candidatos a 4.º e 5.º Dan não executam Sanbon Kumite.)
+
+### Chudan Uke (Defesas de Nível Médio)
+
+**Chudan Uchi Uke** — Defesa de dentro para fora contra três ataques chudan junzuki
+**Chudan Soto Uke** — Defesa de fora para dentro contra três ataques chudan junzuki
+
+### Jōdan Uke (Defesas de Nível Superior)
+
+**Jōdan Uke Ipponme**
+**Jōdan Uke Nihonme**
+**Jōdan Uke Sanbonme**
+**Jōdan Uke Yonhonme**
+
+### Maegeri Uke (Defesas de Pontapé Frontal)
+
+**Maegeri Uke Ipponme**
+**Maegeri Uke Nihonme**
+**Maegeri Uke Sanbonme**
+**Maegeri Uke Yonhonme**
+**Maegeri Uke Gohonme**
+**Maegeri Uke Ropponme**
+
+### Requisitos de Sanbon Kumite por Grau Dan
+
+| Grau | Jodan Uke | Maegeri Uke |
+|-------|-----------|-------------|
+| Shodan | 2 e 3 | 3 e 5 |
+| Nidan | 1 e 4 | 2 e 6 |
+| Sandan | 2 e 3 | 1 e 4 |
+
+---
+
+## PARTE 7 — OHYO KUMITE (Combate Aplicado) — 1 a 8
+
+O Ohyo Kumite é descrito como "combate aplicado" — sequências de combate semilivre pré-combinadas. O princípio é desenvolver o timing individual (como em combate livre), por oposição ao timing coordenado encontrado no Kihon Kumite. **O Ohyo Kumite é uma especialidade da organização WIKF de Tatsuo Suzuki Hanshi.**
+
+Tanto o atacante como o defensor utilizam **nijiri-ashi** (pé rastejante) antes de envolver — o atacante avança lentamente para encurtar a distância e o defensor recua lentamente para manter o ma-ai.
+
+### Ohyo Kumite Ipponme
+
+Demonstra a tática de varrimento de pé sobre o adversário, com uma posição de peso mais recuado. Durante o ataque inicial, o defensor é forçado a recuar, mas a técnica pretendida tem de ser de importância primordial.
+
+### Ohyo Kumite Nihonme
+
+### Ohyo Kumite Sanbonme
+
+### Ohyo Kumite Yonhonme
+
+### Ohyo Kumite Gohonme
+
+### Ohyo Kumite Ropponme
+
+### Ohyo Kumite Nanahonme
+
+### Ohyo Kumite Hachihonme
+
+### Requisitos de Ohyo Kumite por Grau Dan
+
+| Grau | Exigido |
+|-------|----------|
+| Shodan | 1 e 2 |
+| Nidan | 3 e 4 |
+| Sandan | 5 e 6 |
+| Yondan | 7 e 8 |
+| Godan | Quaisquer dois |
+
+---
+
+## PARTE 8 — KIHON KUMITE (Combate Fundamental) — 1 a 10
+
+Os Kihon Kumite são sequências de combate pré-combinadas que refletem os conceitos fundamentais do Wado-Ryū. São considerados os melhores exemplos de **san mi-ittai** (unidade dos três corpos: ten-i, ten-tai, ten-gi). Tanto o atacante como o defensor utilizam **nijiri-ashi** antes de envolver.
+
+### Kihon Kumite Ipponme
+
+**Ataque (D):** Tobikomizuki-jodan, Gyakuzuki-chudan.
+**Defesa (D):** Nagashi-soto-uke-jodan em migi-tate-seishan-dachi; o pé esquerdo desliza para a frente e para fora, torcendo para migi-tate-seishan-dachi enquanto se roda o corpo para evitar o soco, com nagashi-chudan-barai-uke direito (com noru) e nakadaka-ippon-ken-chudan esquerdo.
+
+*Ilustra: Kaishin (evasão rotativa)*
+
+### Kihon Kumite Nihonme
+
+### Kihon Kumite Sanbonme
+
+*Ilustra: Uraken ao peito e Ippon-ken ao joelho em simultâneo*
+
+### Kihon Kumite Yonhonme
+
+*Ilustra: Soremi (recuo do tronco para trás)*
+
+### Kihon Kumite Gohonme
+
+*Ilustra: Hikimi (evasão da zona média e inferior do corpo)*
+
+### Kihon Kumite Ropponme
+
+### Kihon Kumite Nanahonme
+
+### Kihon Kumite Hachihonme
+
+*Ilustra: Chinshin (baixar o corpo)*
+
+### Kihon Kumite Kyūhonme
+
+### Kihon Kumite Jipponme
+
+### Requisitos de Kihon Kumite por Grau Dan
+
+| Grau | Exigido |
+|-------|----------|
+| Shodan | 1, 2, 3 |
+| Nidan | 4, 5, 6 |
+| Sandan | 7, 8, 9, 10 |
+| Yondan | Todos (1–10) |
+| Godan | Todos (1–10) |
+
+---
+
+## PARTE 9 — TANTO DORI (Defesa contra Faca) — 1 a 10
+
+Defesa contra ataques de faca, influenciada por movimentos corporais do jūjutsu, projeções e técnicas de luxação articular. O atacante segura um tantō (faca) e ataca com golpes predeterminados.
+
+### Tanto Dori Ipponme
+### Tanto Dori Nihonme
+### Tanto Dori Sanbonme
+### Tanto Dori Yonhonme
+### Tanto Dori Gohonme
+### Tanto Dori Ropponme
+### Tanto Dori Nanahonme
+### Tanto Dori Hachihonme
+### Tanto Dori Kyūhonme
+### Tanto Dori Jipponme
+
+### Requisitos de Tanto Dori por Grau Dan
+
+| Grau | Exigido |
+|-------|----------|
+| Nidan | 1 e 2 |
+| Sandan | 3 e 4 |
+| Yondan | 5 e 6 |
+| Godan | Quaisquer dois |
+
+---
+
+## PARTE 10 — IDORI (Defesa Sentado) — 1 a 5
+
+Técnicas de autodefesa na posição sentada, influenciadas por projeções e técnicas de luxação articular do jūjutsu. Ambos os praticantes começam em seiza (posição formal de joelhos).
+
+### Idori Ipponme
+### Idori Nihonme
+### Idori Sanbonme
+### Idori Yonhonme
+### Idori Gohonme
+
+### Requisitos de Idori por Grau Dan
+
+| Grau | Exigido |
+|-------|----------|
+| Sandan | 1 e 2 |
+| Yondan | 3 e 4 |
+| Godan | Quaisquer dois |
+
+---
+
+## PARTE 11 — TACHI DORI (Defesa contra Espada) — 1 a 5
+
+Defesa contra ataques de espada. O atacante empunha um bokken (espada de madeira) ou equivalente.
+
+### Tachi Dori Ipponme
+### Tachi Dori Nihonme
+### Tachi Dori Sanbonme
+### Tachi Dori Yonhonme
+### Tachi Dori Gohonme
+
+### Requisitos de Tachi Dori por Grau Dan
+
+| Grau | Exigido |
+|-------|----------|
+| Yondan | 1 e 2 |
+| Godan | Quaisquer dois |
+
+---
+
+## PARTE 12 — KATA
+
+### Lista Completa de Kata da WIKF
+
+**Série Pinan (Kata Básicos):**
+1. Pinan Nidan
+2. Pinan Shodan
+3. Pinan Sandan
+4. Pinan Yondan
+5. Pinan Godan
+
+**Kata Avançados:**
+6. Kūshankū
+7. Naihanchi
+8. Seishān
+9. Chintō
+10. Jion
+11. Jitte
+12. Bassai
+13. Niseishi
+14. Rōhai
+15. Wanshū
+
+### Requisitos de Kata por Grau Dan
+
+**Programa 2017–2019:**
+
+| Grau | Kata Exigidos |
+|-------|---------------|
+| Shodan | Naihanchi, Seishān |
+| Nidan | Seishān, Niseishi + Pinan escolhido no dia |
+| Sandan | Seishān, Bassai + Pinan escolhido no dia |
+| Yondan | Jion + um kata avançado + Pinan escolhido no dia |
+| Godan | Quaisquer dois + Pinan escolhido no dia |
+
+**Programa 2020–2023:**
+
+| Grau | Kata Exigidos |
+|-------|---------------|
+| Shodan | Kūshankū e Chintō |
+| Nidan | Chintō e Rōhai + Pinan escolhido no dia |
+| Sandan | Chintō e Wanshū + Pinan escolhido no dia |
+| Yondan | Jion + um kata avançado + Pinan escolhido no dia |
+| Godan | Quaisquer dois + Pinan escolhido no dia |
+
+*Nota: O programa é rotativo. O examinador pode escolher qual o kata Pinan que o candidato deve executar no dia do exame. Isto testa o conhecimento abrangente dos fundamentos.*
+
+### Notas sobre o Kata (segundo o Suzuki Sensei)
+
+A filosofia do Suzuki Sensei sobre o kata, parafraseada das suas próprias palavras a partir da documentação da WIKF:
+
+- O kata deve ter um adversário vivo na nossa mente. Suzuki imaginava um adversário que tivesse feito mal à sua família — isto dá vida ao kata e um genuíno espírito de combate.
+- Por detrás de um inimigo há sempre mais três ou quatro. É preciso atacá-los a todos com essa mentalidade.
+- O kata do Wado é compacto, mas com movimentos curtos. Se não for executado de forma compacta, perde-se.
+- Ensinar apenas a técnica é insuficiente. O aluno deve imaginar que o adversário está presente.
+- Velocidade constante em todos os movimentos significaria a morte — o adversário venceria. O tempo e o timing, lento e depois rápido, executados com espírito, dão vida ao kata.
+- O kata não está separado do kumite. Quem separa o kata do combate não compreende o karate.
+- O kata de competição tornou-se mais um espetáculo do que um combate. Isto está completamente errado.
+
+---
+
+## PARTE 13 — ESTRUTURA DO EXAME DE GRAU DAN
+
+### Requisitos de Tempo no Grau
+
+| Grau | Tempo Mínimo |
+|-------|-------------|
+| Shodan | 9 meses como 1.º Kyu |
+| Nidan | 18 meses como Shodan |
+| Sandan | 3 anos como Nidan |
+| Yondan | 4 anos como Sandan |
+| Godan | 5 anos como Yondan |
+| Rokudan–Hachidan | Atribuído ao critério do Sensei Wicks (mínimos de 6, 7 e 8 anos, respetivamente) |
+
+### Componentes Completos do Exame (Todos os Graus)
+
+1. **Kihon Tsuki e Keri** — As 8 técnicas básicas (ver Parte 4)
+2. **Renraku Waza** — Técnicas de combinação (ver Parte 5)
+3. **Sanbon Kumite** — Combate a três passos (até ao 3.º Dan)
+4. **Ohyo Kumite** — Combate aplicado (específico do grau)
+5. **Kihon Kumite** — Combate fundamental (específico do grau)
+6. **Tanto Dori** — Defesa contra faca (a partir do Nidan)
+7. **Idori** — Defesa sentado (a partir do Sandan)
+8. **Tachi Dori** — Defesa contra espada (a partir do Yondan)
+9. **Kata** — Conforme a rotação atual do programa
+10. **Jiyū Kumite** — Combate livre (todos os graus)
+11. **Prova Escrita** — Conhecimento teórico (todos os graus)
+
+### Regras de Grau Dan para Juniores
+
+- Os juniores podem candidatar-se apenas ao 1.º e 2.º Dan
+- Os juniores que se candidatam ao 1.º Dan podem escolher apenas UM Ohyo Kumite, UM Kihon Kumite e UM Kata do programa
+- Os juniores que se candidatam ao 2.º Dan podem escolher apenas UM Ohyo Kumite, UM Kihon Kumite, UM Kata e UM Tanto Dori
+- Os juniores que se candidatam ao 2.º Dan sénior ou ao 3.º Dan sénior devem primeiro completar o exame sénior completo de 1.º ou 2.º Dan
+
+---
+
+## PARTE 14 — PROGRESSÃO DE GRAUS KYU
+
+| Grau | Cinto |
+|-------|------|
+| 8.º Kyu | Amarelo |
+| 7.º Kyu | Laranja |
+| 6.º Kyu | Verde |
+| 5.º Kyu | Azul |
+| 4.º Kyu | Vermelho |
+| 3.º Kyu | Castanho I |
+| 2.º Kyu | Castanho II |
+| 1.º Kyu | Castanho III |
+
+*(Os graus de junior incluem também níveis de candidato/risca no 8.º, 7.º e 6.º Kyu para menores de 12 anos)*
+
+---
+
+## PARTE 15 — NAGE-WAZA (TÉCNICAS DE PROJEÇÃO)
+
+Estas nove técnicas de projeção fazem parte do currículo do Wado-Ryū:
+
+1. **Byōbu Daoshi** — "Derrubar um Biombo"
+2. **Koma Nage** — "Projeção do Pião"
+3. **Kubi Wa** — "Anel do Pescoço"
+4. **Katawa Guruma** — "Roda Coxa"
+5. **Tsubame Gaeshi** — "Reversão da Andorinha"
+6. **Yari Dama** — "Atravessar com a Lança"
+7. **Tani Otoshi** — "Queda no Vale"
+8. **Ude Wa** — "Anel do Braço"
+9. **Gyaku Tsuchi** — "Marreta Invertida"
+
+---
+
+## PARTE 16 — PRINCÍPIOS DO BUDO JAPONÊS
+
+Estes conceitos filosóficos fazem parte do conhecimento teórico da WIKF:
+
+- **Junanshin** — Uma mente flexível/maleável
+- **Zanshin** — Um estado total de alerta/consciência
+- **Kiai** — Harmonia do espírito (Ki = espírito, Ai = harmonia)
+- **Kime** — Controlo, decisão
+- **Metsuke** — Olhar, ver (consciência visual)
+- **Ma-ai** — Distância (distância de combate)
+- **Muga Mushin** — Uma mente vazia
+- **Ri-ai** — Coerência, interligação
+- **Sei to Do** — Ação e não-ação
+- **Yoyū** — Margem (ter reserva)
+- **Shisei** — Postura/atitude
+- **Kanken** — Intuição e perceção
+- **Fudōshin** — Mente/espírito inabalável
+- **Shu Ha Ri** — Proteger/ceder, refletir, partir
+- **Misogi** — Purificação
+
+### Máximas Samurai Históricas
+
+- **Futanren** — Treino insuficiente
+- **Mikuzure** — Medo porque o inimigo parece feroz e forte
+- **Kikioji** — Medo antes do combate devido à reputação do inimigo
+
+---
+
+## PARTE 17 — NOTAS PRÁTICAS PARA UM ALUNO DE 1.º KYU
+
+### A Tua Posição na Linhagem Suzuki
+
+```
+Hironori Ōtsuka (Fundador, 10.º Dan Meijin)
+    ↓
+Tatsuo Suzuki (8.º Dan Hanshi, Fundador da WIKF)
+    ↓
+Jon Wicks (Atual Instrutor-Chefe Mundial)
+    ↓
+Joaquim Gonçalves (7.º Dan, Diretor Técnico da WIKF Portugal)
+    ↓
+Tu (1.º Kyu, a treinar desde 1998)
+```
+
+Esta linhagem é a Suzuki-ha (ramo Suzuki) do Wado-Ryū, preservada através da WIKF. É distinta de:
+- **Wado-Kai** — a organização sob o filho de Ōtsuka (Jirō/Hironori Otsuka II, agora Kazutaka/Hironori Otsuka III)
+- **Wadō-ryū Karate-dō Renmei** — a organização de Jirō após a separação do Wado-Kai
+
+### Se Tiveres de Continuar Sem o Joaquim Gonçalves
+
+A WIKF funciona como uma federação mundial com padrões técnicos consistentes. Contactos e percursos principais:
+
+- **Sede da WIKF (wikf.com)** — Jon Wicks, Instrutor-Chefe Mundial (Inglaterra)
+- **Comité Técnico Mundial da WIKF** — estabelecido por Suzuki em 2008 para a padronização
+- **Países WIKF próximos:** Espanha (Wim Massee), França (Xavier Seuvrey), Bélgica (Mathieu Beysen), Países Baixos (Robin Ooms)
+- **Recursos da WIKF:** O Programa oficial de Grau Dan da WIKF é publicado e atualizado periodicamente em wikf.com. O manual da WIKF Bélgica (164 páginas, em neerlandês) é o manual técnico mais abrangente disponível publicamente para o programa da WIKF.
+
+Podes manter a tua linhagem treinando sob qualquer instrutor afiliado à WIKF. O teu historial de graus e o passaporte WIKF devem manter-se válidos dentro da organização WIKF, independentemente da tua relação com qualquer instrutor em particular, desde que permaneças na família WIKF.
+
+### Recursos Principais
+
+- **Site Oficial da WIKF:** wikf.com
+- **PDF do Programa de Grau Dan da WIKF (2024–2026):** wikf.com/downloads/Dan_Grading_Syllabus_2024.pdf
+- **Manual da WIKF Bélgica (neerlandês, 164 páginas):** wikf.be/wp-content/uploads/2024/11/WIKFhandboek.pdf
+- **Recursos do Programa da WIKF Canadá:** wikf.ca/links/resources/
+- **AWIKP (Portugal):** wadoryu-portugal.com
+- **WIKF Suécia (lista Gonçalves como instrutor de estágios):** wikf.se
+
+### Palavras do Suzuki Sensei para Recordar
+
+"Como o Karate é uma arte de combate, o objetivo é vencer o adversário, mas a meta última é alcançar um sentido íntimo de paz interior."
+
+"O Wado é a economia de movimento — ancas, ombros, mãos — para obter a maior potência a partir do centro."
+
+---
+
+*Documento compilado em abril de 2026 a partir de fontes oficiais da WIKF. É apenas um documento de referência — não substitui a instrução de um instrutor WIKF qualificado. Os detalhes técnicos de cada técnica (movimentos passo a passo) são deliberadamente omitidos sempre que não puderam ser verificados face a publicações oficiais da WIKF; estes devem ser aprendidos e corrigidos através da transmissão direta de um Sensei qualificado na linhagem WIKF.*

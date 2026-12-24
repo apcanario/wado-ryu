@@ -1,0 +1,139 @@
+[
+  {
+    "id": "art5",
+    "title": "Article 5 — Duration of Bout",
+    "sub": "How long a bout lasts and how the clock runs",
+    "sections": [
+      {
+        "heading": "Bout length",
+        "text": "Senior and U21: 3 minutes. Cadet and Junior: 2 minutes. U14: 1 minute 30 seconds. The same times apply to individual and team bouts."
+      },
+      {
+        "heading": "The clock",
+        "text": "Timing starts on the Referee's command HAJIME and stops on YAME. An audible buzzer (ATO SHIBARAKU) sounds 15 seconds before the end as a warning that little time remains."
+      },
+      {
+        "heading": "Rest between bouts",
+        "text": "An athlete is normally given a rest equal to the bout duration between consecutive bouts. When changing belt colour (AKA/AO) the rest period is 5 minutes."
+      }
+    ]
+  },
+  {
+    "id": "art7",
+    "title": "Article 7 — Starting, Suspending & Ending",
+    "sub": "The commands that run a bout, and how it finishes",
+    "sections": [
+      {
+        "heading": "Starting & stopping",
+        "text": "SHOBU HAJIME begins the bout and the Referee steps back. YAME suspends or ends it — the Referee makes a downward chopping motion and the athletes return to MOTO NO ICHI, their original positions."
+      },
+      {
+        "heading": "How a bout ends",
+        "text": "A bout ends on an 8-point lead, when time runs out (highest score wins), by disqualification, or by KIKEN. If the scores are level at time-up the result goes to HANTEI: the panel votes and the Referee breaks any tie."
+      },
+      {
+        "heading": "Why the Referee calls YAME",
+        "text": "The 14 reasons: an athlete leaves the area; equipment must be adjusted; a contravention occurs; injury or illness; one athlete seizes the other without an immediate technique; an athlete falls or is thrown with no follow-up; a clinch with no immediate effective technique; chest-to-chest with no advantage; wrestling or grappling; two or more Judges signal a score; a foul is about to be, or has been, committed; the KANSA (rules supervisor) intervenes; a Coach requests a video review; or any other reason the Referee deems necessary."
+      }
+    ]
+  },
+  {
+    "id": "art8",
+    "title": "Article 8 — Scoring",
+    "sub": "What scores, the six criteria, and contact limits",
+    "sections": [
+      {
+        "heading": "Score values",
+        "text": "YUKO (1 point): any tsuki (punch) or uchi (strike). WAZA-ARI (2 points): a chudan (mid-level) kick. IPPON (3 points): a jodan (head) kick, or any scoring technique on a thrown or downed opponent — except after HIZA GAMAE (the kneeling guard)."
+      },
+      {
+        "heading": "Six scoring criteria",
+        "text": "A technique must show all six: good form, sporting attitude, vigorous application, zanshin (awareness), correct timing, and correct distance."
+      },
+      {
+        "heading": "Contact rules",
+        "text": "JODAN attacks are skin-touch only — controlled to roughly 5 cm for kicks and 2 cm for hand techniques (seniors), or 10 cm and 5 cm for cadets and juniors. Controlled CHUDAN impact is permitted."
+      },
+      {
+        "heading": "When a score is invalid",
+        "text": "A technique does not score if delivered after YAME or WAKARETE, outside the competition area, immediately followed by a foul, while turning the back, or after the scorer's own rule violation."
+      }
+    ]
+  },
+  {
+    "id": "art9",
+    "title": "Article 9 — Prohibited Behaviour",
+    "sub": "The two categories of fouls",
+    "sections": [
+      {
+        "heading": "Category 1 — contact & danger",
+        "text": "Excessive contact; attacks to the arms, legs, groin, joints or instep; open-hand attacks to the face; and dangerous or forbidden throws."
+      },
+      {
+        "heading": "Category 2 — conduct",
+        "text": "Feigning or exaggerating injury; JOGAI (repeatedly exiting the area); MUBOBI (self-endangerment); avoiding combat to deny the opponent a chance to score; passivity; clinching, wrestling or pushing without an immediate technique; grabbing with two hands (except to catch a kicking leg); grabbing with one hand without an immediate technique; uncontrolled attacks; attacks with the head, knee or elbow; kicking a downed opponent; and talking to, goading or showing discourtesy toward the opponent."
+      }
+    ]
+  },
+  {
+    "id": "art10",
+    "title": "Article 10 — Warnings & Penalties",
+    "sub": "From informal calls to disqualification",
+    "sections": [
+      {
+        "heading": "Informal warnings",
+        "text": "TSUZUKETE — keep fighting / show more activity. WAKARETE — break from a clinch or chest-to-chest position."
+      },
+      {
+        "heading": "Official penalties (escalating)",
+        "text": "CHUI — a warning, up to three may be given. HANSOKU CHUI — warning of disqualification. HANSOKU — disqualification from the bout. SHIKKAKU — disqualification from the entire tournament."
+      },
+      {
+        "heading": "Throwing rules",
+        "text": "A throw must take the opponent's pivot point below hip height, the thrower must keep hold throughout, and over-the-shoulder and sacrifice throws are forbidden."
+      },
+      {
+        "heading": "Grabbing & special rules",
+        "text": "One hand may grab only to set up an immediate throw or technique; two hands are allowed only to catch a kicking leg. MUBOBI penalises an athlete who endangers themselves. Passivity is not called in the first or last 15 seconds. Avoiding combat in the last 15 seconds earns at least HANSOKU CHUI and loss of SENSHU."
+      }
+    ]
+  },
+  {
+    "id": "art11",
+    "title": "Article 11 — Injuries",
+    "sub": "Medical time, the 10-second rule, and winning by injury",
+    "sections": [
+      {
+        "heading": "Doctor & treatment",
+        "text": "The Referee calls the doctor immediately. An injured athlete is allowed up to 3 minutes of treatment time, and the doctor authorises whether the bout may continue."
+      },
+      {
+        "heading": "The 10-second rule",
+        "text": "If an athlete is flat on the floor and does not regain their feet within 10 seconds, they are withdrawn from all kumite for the rest of the tournament. The timekeeper counts and a bell sounds at 10 seconds."
+      },
+      {
+        "heading": "Winning by injury",
+        "text": "An athlete who wins because the opponent is disqualified for an injury they caused may continue only with the doctor's permission, and is withdrawn after a second such win."
+      }
+    ]
+  },
+  {
+    "id": "art12",
+    "title": "Article 12 — Criteria for Decision",
+    "sub": "How winners are decided and ties broken",
+    "sections": [
+      {
+        "heading": "How a winner is decided",
+        "text": "By an 8-point lead; by most points at time-up; by SENSHU (the first unopposed score) when points are equal; or by HANTEI vote when there is no SENSHU."
+      },
+      {
+        "heading": "Breaking a tie",
+        "text": "Most IPPON, then most WAZA-ARI, then HANTEI. SENSHU is forfeited if its holder avoids combat in the last 15 seconds."
+      },
+      {
+        "heading": "Round-robin & teams",
+        "text": "Round-robin: 3 points for a win, 1 for a scoring draw, 0 for a non-scoring draw, resolved by a 9-step tiebreaker cascade. A team match is decided by most bout wins, then most total points, then an extra deciding bout."
+      }
+    ]
+  }
+]

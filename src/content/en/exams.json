@@ -1,0 +1,523 @@
+[
+  {
+    "grade": "8th Kyu",
+    "belt": "Yellow",
+    "color": "var(--accent-gold)",
+    "from": "White (9th Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Junzuki","d":"Stepping lunge punch — same-side hand and foot drive forward together"},
+          {"t":"Gyakuzuki","d":"Reverse punch — rear hand punches from a stationary front-foot stance"},
+          {"t":"Maegeri","d":"Front snap kick — ball of the foot strikes forward with a snapping retraction"},
+          {"t":"Surikomi Maegeri","d":"Sliding front kick — a slide-step entry closes distance before the front kick"},
+          {"t":"Sokuto Fumikomi","d":"Stamping side kick — blade of the foot drives downward into the target"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {"t":"Maegeri — Tobikomizuki","d":"Front kick, then a rushing lunge punch driving in behind the kick"},
+          {"t":"Surikomi Maegeri — Tobikomizuki","d":"Sliding front kick, then a rushing lunge punch"},
+          {"t":"Maegeri — Gyakuzuki","d":"Front kick followed by a reverse punch on landing"},
+          {"t":"Surikomi Maegeri — Gyakuzuki","d":"Sliding front kick followed by a reverse punch"}
+        ]
+      },
+      {
+        "title": "Ukes",
+        "items": [
+          {"t":"Chudan Soto Uke Gyakuzuki","d":"Mid-level outside-inward block, then reverse punch counter"},
+          {"t":"Chudan Uchi Uke Gyakuzuki","d":"Mid-level inside-outward block, then reverse punch counter"}
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "7th Kyu",
+    "belt": "Orange",
+    "color": "var(--accent-orange)",
+    "from": "Yellow (8th Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Junzuki No Tsukomi","d":"Driving lunge punch — a committed, penetrating version that pushes through the target"},
+          {"t":"Gyakuzuki No Tsukomi","d":"Driving reverse punch — a committed, penetrating reverse punch"},
+          {"t":"Mawashigeri","d":"Roundhouse kick — circular kick with the instep, hip rotation drives the arc"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {"t":"Maegeri — Mawashigeri — Gyakuzuki","d":"Front kick, roundhouse kick (same leg), then reverse punch on landing"},
+          {"t":"Surikomi Maegeri — Mawashigeri — Gyakuzuki","d":"Sliding front kick, roundhouse kick, then reverse punch"}
+        ]
+      },
+      {"title":"Sanbon Kumite","items":["Chudan Soto Uke","Chudan Uchi Uke","Chudan Maegeri Ipponme (1)","Chudan Maegeri Nihonme (2)"]},
+      {"title":"Kata","items":["Pinan Nidan"]}
+    ]
+  },
+  {
+    "grade": "6th Kyu",
+    "belt": "Green",
+    "color": "var(--accent-teal)",
+    "from": "Orange (7th Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Kette Junzuki","d":"Kicking lunge punch — front kick then step forward into a same-side lunge punch"},
+          {"t":"Kette Gyakuzuki","d":"Kicking reverse punch — front kick then step forward into a reverse punch"},
+          {"t":"Tobikomizuki","d":"Rushing punch — explosive forward-leaping lunge punch to close distance fast"},
+          {"t":"Surikomi Mawashigeri Chudan","d":"Sliding roundhouse kick to mid-level — slide-step entry into a body roundhouse"},
+          {"t":"Surikomi Sokuto Chudan","d":"Sliding side kick to mid-level — slide-step entry, blade of the foot to the body"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {"t":"Maegeri — Sokuto Fumikomi — Gyakuzuki Chudan","d":"Front kick, stamping side kick, then mid-level reverse punch"},
+          {"t":"Surikomi Maegeri — Sokuto Chudan — Gyakuzuki Chudan","d":"Sliding front kick, mid-level side kick, then reverse punch"}
+        ]
+      },
+      {
+        "title": "Sanbon Kumite",
+        "items": ["Jodan Uke Ipponme (1)","Jodan Uke Nihonme (2)","Chudan Maegeri Gohonme (5)","Chudan Maegeri Ropponme (6)"]
+      },
+      {"title":"Ohyo Kumite","items":["Ipponme (1)"]},
+      {"title":"Kata","items":["Pinan Shodan","Pinan Sandan"]},
+      {"title":"Kumite","items":["Ji Yu Kumite"]}
+    ]
+  },
+  {
+    "grade": "5th Kyu",
+    "belt": "Blue",
+    "color": "var(--accent-blue)",
+    "from": "Green (6th Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Kette Junzuki","d":"Kicking lunge punch — front kick then same-side stepping punch"},
+          {"t":"Kette Gyakuzuki","d":"Kicking reverse punch — front kick then stepping reverse punch"},
+          {"t":"Kette Junzuki No Tsukomi","d":"Kicking driving lunge punch — front kick then committed, penetrating lunge punch"},
+          {"t":"Kette Gyakuzuki No Tsukomi","d":"Kicking driving reverse punch — front kick then committed reverse punch"},
+          {"t":"Nagashizuki","d":"Flowing punch — simultaneous deflection with the lead hand and countering punch, unique to Wado-Ryū"},
+          {"t":"Ushirogeri Gedan","d":"Back kick, low level — turning to drive the heel backward into a low target"},
+          {"t":"Sokuto Chudan","d":"Side kick, mid-level — blade of the foot thrusts laterally to the body"},
+          {"t":"Nidangeri Jodan","d":"Double kick, head level — two kicks delivered without the foot returning to the floor"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {
+            "t": "Mawashigeri Chudan — Ushirogeri Gedan — Gyakuzuki Chudan",
+            "d": "Mid-level roundhouse, low back kick (continuing the rotation), then reverse punch"
+          },
+          {
+            "t": "Surikomi Sokuto Fumikomi — Ushirogeri Gedan — Uraken Jodan",
+            "d": "Sliding stamping side kick, low back kick, then head-level backfist strike"
+          }
+        ]
+      },
+      {
+        "title": "Sanbon Kumite",
+        "items": ["Jodan Uke Sanbonme (3)","Jodan Uke Yonhonme (4)","Chudan Maegeri Sanbonme (3)","Chudan Maegeri Yonhonme (4)"]
+      },
+      {"title":"Ohyo Kumite","items":["Nihonme (2)"]},
+      {"title":"Kata","items":["Pinan Sandan","Pinan Yodan"]},
+      {"title":"Kumite","items":["Ji Yu Kumite"]}
+    ]
+  },
+  {
+    "grade": "4th Kyu",
+    "belt": "Red",
+    "color": "var(--accent-red)",
+    "from": "Blue (5th Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Kette Junzuki","d":"Kicking lunge punch"},
+          {"t":"Kette Gyakuzuki","d":"Kicking reverse punch"},
+          {"t":"Kette Junzuki No Tsukomi","d":"Kicking driving lunge punch"},
+          {"t":"Kette Gyakuzuki No Tsukomi","d":"Kicking driving reverse punch"},
+          {"t":"Nagashizuki","d":"Flowing punch — simultaneous deflection and counter, unique to Wado-Ryū"},
+          {"t":"Mawashigeri Chudan","d":"Roundhouse kick, mid-level — circular kick to the body with the instep"},
+          {"t":"Ushirogeri Chudan","d":"Back kick, mid-level — turning heel strike to the body"},
+          {"t":"Sokuto Chudan","d":"Side kick, mid-level — blade of the foot to the body"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {
+            "t": "Maegeri Chudan — Nagashizuki Jodan — Gyakuzuki Chudan",
+            "d": "Mid-level front kick, head-level flowing punch, then mid-level reverse punch"
+          },
+          {
+            "t": "Surikomi Maegeri Chudan — Nagashizuki Jodan — Mawashigeri Chudan",
+            "d": "Sliding front kick to body, head-level flowing punch, then mid-level roundhouse kick"
+          },
+          {
+            "t": "Maegeri Chudan — Sokuto Fumikomi — Ushirogeri Gedan — Gyakuzuki Chudan",
+            "d": "Front kick, stamping side kick, low back kick, then reverse punch — a four-technique chain"
+          }
+        ]
+      },
+      {
+        "title": "Sanbon Kumite",
+        "items": [
+          "Jodan Uke Ipponme (1)",
+          "Jodan Uke Sanbonme (3)",
+          "Chudan Maegeri Yonhonme (4)",
+          "Chudan Maegeri Gohonme (5)",
+          "Chudan Soto Uke",
+          "Chudan Uchi Uke"
+        ]
+      },
+      {"title":"Ohyo Kumite","items":["Sanbonme (3)"]},
+      {"title":"Kata","items":["Pinan Yodan","Pinan Godan"]},
+      {"title":"Kumite","items":["Ji Yu Kumite"]}
+    ]
+  },
+  {
+    "grade": "3rd Kyu",
+    "belt": "Brown I",
+    "color": "var(--accent-brown)",
+    "from": "Red (4th Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Kette Junzuki","d":"Kicking lunge punch"},
+          {"t":"Kette Gyakuzuki","d":"Kicking reverse punch"},
+          {"t":"Kette Junzuki No Tsukomi","d":"Kicking driving lunge punch"},
+          {"t":"Kette Gyakuzuki No Tsukomi","d":"Kicking driving reverse punch"},
+          {"t":"Tobikomizuki","d":"Rushing punch — explosive forward-leaping lunge punch"},
+          {"t":"Nagashizuki","d":"Flowing punch — simultaneous deflection and counter"},
+          {"t":"Mawashigeri Jodan","d":"Roundhouse kick, head level — circular kick to the head with the instep"},
+          {"t":"Ushirogeri Chudan","d":"Back kick, mid-level — turning heel strike to the body"},
+          {"t":"Sokuto Chudan","d":"Side kick, mid-level — blade of the foot to the body"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {
+            "t": "Surikomi Maegeri Chudan — Mawashigeri Chudan — Ushirogeri Chudan — Gyakuzuki Chudan",
+            "d": "Sliding front kick, roundhouse kick, back kick (all body level), then reverse punch"
+          },
+          {
+            "t": "Maegeri Chudan — Nagashizuki Jodan — Gyakuzuki Chudan — Mawashigeri Chudan",
+            "d": "Front kick, head-level flowing punch, reverse punch, then roundhouse kick — mixed hand and leg chain"
+          },
+          {
+            "t": "Surikomi Maegeri Chudan — Sokuto Fumikomi — Ushirogeri Chudan — Uraken Jodan",
+            "d": "Sliding front kick, stamping side kick, back kick, then head-level backfist — four-technique kick chain ending with a strike"
+          }
+        ]
+      },
+      {
+        "title": "Sanbon Kumite",
+        "items": [
+          "Jodan Uke Nihonme (2)",
+          "Jodan Uke Yonhonme (4)",
+          "Chudan Maegeri Ipponme (1)",
+          "Chudan Maegeri Sanbonme (3)",
+          "Chudan Maegeri Gohonme (5)"
+        ]
+      },
+      {"title":"Ohyo Kumite","items":["Ipponme (1)","Nihonme (2)","Yonhonme (4)"]},
+      {"title":"Kihon Kumite","items":["Ipponme (1)","Nihonme (2)"]},
+      {"title":"Kata","items":["Kūshankū"]},
+      {"title":"Kumite","items":["Ji Yu Kumite"]}
+    ]
+  },
+  {
+    "grade": "2nd Kyu",
+    "belt": "Brown II",
+    "color": "var(--accent-brown)",
+    "from": "Brown I (3rd Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Kette Junzuki","d":"Kicking lunge punch"},
+          {"t":"Kette Gyakuzuki","d":"Kicking reverse punch"},
+          {"t":"Kette Junzuki No Tsukomi","d":"Kicking driving lunge punch"},
+          {"t":"Kette Gyakuzuki No Tsukomi","d":"Kicking driving reverse punch"},
+          {"t":"Nagashizuki","d":"Flowing punch — simultaneous deflection and counter"},
+          {"t":"Surikomi Mawashigeri Jodan","d":"Sliding roundhouse kick, head level — slide entry into a head kick"},
+          {"t":"Surikomi Sokuto Jodan","d":"Sliding side kick, head level — slide entry, blade of foot to the head"},
+          {"t":"Ushirogeri Chudan","d":"Back kick, mid-level — turning heel strike to the body"},
+          {"t":"Nidan Geri Jodan","d":"Double kick, head level — two kicks without the foot touching down"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {
+            "t": "Surikomi Maegeri Chudan — Nagashizuki Jodan — Mawashigeri Jodan — Maegeri Chudan — Sokuto Chudan — Ushirogeri Chudan — Gyakuzuki Chudan",
+            "d": "Seven-technique chain: sliding front kick, flowing punch, head roundhouse, front kick, side kick, back kick, reverse punch"
+          },
+          {
+            "t": "Zenshinshite Jodan — Renzuki Chudan — Surikomi Maegeri Chudan — Mawashigeri Chudan — Gyakuzuki Chudan",
+            "d": "Advance with head-level punch, double mid-level punch, sliding front kick, roundhouse, then reverse punch"
+          }
+        ]
+      },
+      {
+        "title": "Sanbon Kumite",
+        "items": [
+          "Jodan Uke Ipponme (1)",
+          "Jodan Uke Yonhonme (4)",
+          "Chudan Maegeri Nihonme (2)",
+          "Chudan Maegeri Yonhonme (4)",
+          "Chudan Maegeri Ropponme (6)",
+          "Chudan Soto Uke",
+          "Chudan Uchi Uke"
+        ]
+      },
+      {"title":"Ohyo Kumite","items":["Sanbonme (3)","Yonhonme (4)","Gohonme (5)"]},
+      {"title":"Kihon Kumite","items":["Sanbonme (3)","Yonhonme (4)"]},
+      {"title":"Kata","items":["Kūshankū","Naihanchi"]},
+      {"title":"Kumite","items":["Ji Yu Kumite"]}
+    ]
+  },
+  {
+    "grade": "1st Kyu",
+    "belt": "Brown III",
+    "color": "var(--accent-brown)",
+    "from": "Brown II (2nd Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Kette Junzuki","d":"Kicking lunge punch"},
+          {"t":"Kette Gyakuzuki","d":"Kicking reverse punch"},
+          {"t":"Kette Junzuki No Tsukomi","d":"Kicking driving lunge punch"},
+          {"t":"Kette Gyakuzuki No Tsukomi","d":"Kicking driving reverse punch"},
+          {"t":"Nagashizuki","d":"Flowing punch — simultaneous deflection and counter"},
+          {"t":"Surikomi Mawashigeri Jodan","d":"Sliding roundhouse kick, head level"},
+          {"t":"Mawashigeri Jodan","d":"Roundhouse kick, head level — full hip rotation driving the instep to the head"},
+          {"t":"Ushirogeri Chudan","d":"Back kick, mid-level — turning heel strike to the body"},
+          {"t":"Surikomi Sokuto Jodan","d":"Sliding side kick, head level — blade of foot driven to head height"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {
+            "t": "Zenshinshite Jodan — Renzuki Chudan — Maegeri Chudan — Mawashigeri Chudan — Ushirogeri Chudan — Gyakuzuki Chudan",
+            "d": "Advance with head punch, double body punch, front kick, roundhouse, back kick, then reverse punch — six-technique chain"
+          },
+          {
+            "t": "Surikomi Jodan — Renzuki Chudan — Surikomi Maegeri Chudan — Mawashigeri Chudan — Ushirogeri Chudan — Uraken Jodan",
+            "d": "Sliding head punch, double body punch, sliding front kick, roundhouse, back kick, then head backfist"
+          },
+          {
+            "t": "Zenshinshite Jodan — Renzuki Chudan — Maegeri Chudan — Nagashizuki Jodan — Gyakuzuki Chudan — Mawashigeri Chudan",
+            "d": "Advance with head punch, double body punch, front kick, flowing punch, reverse punch, then roundhouse — mixed weapons chain"
+          }
+        ]
+      },
+      {
+        "title": "Sanbon Kumite",
+        "items": [
+          "Jodan Uke Ipponme (1)",
+          "Jodan Uke Nihonme (2)",
+          "Jodan Uke Sanbonme (3)",
+          "Maegeri Chudan Ipponme (1)",
+          "Maegeri Chudan Yonhonme (4)",
+          "Maegeri Chudan Gohonme (5)",
+          "Chudan Soto Uke",
+          "Chudan Uchi Uke"
+        ]
+      },
+      {"title":"Ohyo Kumite","items":["Gohonme (5)","Ropponme (6)","Nanahonme (7)"]},
+      {"title":"Kihon Kumite","items":["Ropponme (6)","Nanahonme (7)"]},
+      {"title":"Kata","items":["Seishān","Chintō"]},
+      {"title":"Kumite","items":["Ji Yu Kumite"]}
+    ]
+  },
+  {
+    "grade": "Shodan",
+    "belt": "1st Dan",
+    "color": "var(--text-primary)",
+    "from": "Brown III (1st Kyu)",
+    "min": "9 months as 1st Kyu",
+    "sections": [
+      {"title":"Kihon Tsuki & Keri","items":["All 8 dan-grade basics"]},
+      {
+        "title": "Renraku Waza",
+        "note": "All sequences must be performed in both hidari hanmi gamae and migi hanmi gamae.",
+        "items": [
+          {
+            "t": "Ipponme",
+            "d": "Okuriashi → Uraken Chudan-Jodan → Gyakuzuki Chudan → Surikomi Ashi-Barai → Ushirogeri → Uraken Jodan → Gyakuzuki Chudan → Mawashigeri Gedan → Mawashigeri Chudan"
+          },
+          {
+            "t": "Nihonme",
+            "d": "Tobikomizuki Jodan → Gyakuzuki Chudan → Nagashizuki Jodan → Mawate Uraken Jodan → Gyakuzuki Chudan → Surikomi Mawashigeri Chudan → Uchiashi-Barai → Gyakuzuki Chudan"
+          },
+          {
+            "t": "Sanbonme",
+            "d": "Zenshinshite Nagashizuki Jodan → Gyakuzuki Chudan → Surikomi Maegeri Chudan → (Maegeri Uke) Gyakuzuki Chudan → Hizageri → Furiuchi Empi"
+          }
+        ]
+      },
+      {"title":"Sanbon Kumite","items":["Jodan Uke 2 & 3","Maegeri Uke 3 & 5"]},
+      {"title":"Ohyo Kumite","items":["Nihonme (2)","Sanbonme (3)"]},
+      {"title":"Kihon Kumite","items":["Ipponme (1)","Yonhonme (4)"]},
+      {"title":"Kata","items":["Naihanchi","Seishān"]},
+      {"title":"Jiyū Kumite","items":["Free sparring"]},
+      {"title":"Written Test","items":["Theoretical knowledge"]}
+    ]
+  },
+  {
+    "grade": "Nidan",
+    "belt": "2nd Dan",
+    "color": "var(--text-primary)",
+    "from": "Shodan",
+    "min": "18 months as Shodan",
+    "sections": [
+      {"title":"Kihon Tsuki & Keri","items":["All 8 dan-grade basics"]},
+      {
+        "title": "Renraku Waza",
+        "note": "All sequences must be performed in both hidari hanmi gamae and migi hanmi gamae.",
+        "items": [
+          {
+            "t": "Ipponme",
+            "d": "Okuriashi → Uraken Chudan-Jodan → Gyakuzuki Chudan → Surikomi Ashi-Barai → Ushirogeri → Uraken Jodan → Gyakuzuki Chudan → Mawashigeri Gedan → Mawashigeri Chudan"
+          },
+          {
+            "t": "Nihonme",
+            "d": "Tobikomizuki Jodan → Gyakuzuki Chudan → Nagashizuki Jodan → Mawate Uraken Jodan → Gyakuzuki Chudan → Surikomi Mawashigeri Chudan → Uchiashi-Barai → Gyakuzuki Chudan"
+          },
+          {
+            "t": "Sanbonme",
+            "d": "Zenshinshite Nagashizuki Jodan → Gyakuzuki Chudan → Surikomi Maegeri Chudan → (Maegeri Uke) Gyakuzuki Chudan → Hizageri → Furiuchi Empi"
+          }
+        ]
+      },
+      {"title":"Sanbon Kumite","items":["Jodan Uke 2 & 3","Maegeri Uke 3 & 5"]},
+      {"title":"Ohyo Kumite","items":["Ipponme (1)","Nanahonme (7)"]},
+      {"title":"Kihon Kumite","items":["Ropponme (6)","Hachihonme (8)"]},
+      {"title":"Tanto Dori","items":["Ipponme (1)","Sanbonme (3)"]},
+      {"title":"Kata","items":["Seishān","Jitte","+ Pinan chosen on day"]},
+      {"title":"Jiyū Kumite","items":["Free sparring"]},
+      {"title":"Written Test","items":["Theoretical knowledge"]}
+    ]
+  },
+  {
+    "grade": "Sandan",
+    "belt": "3rd Dan",
+    "color": "var(--text-primary)",
+    "from": "Nidan",
+    "min": "3 years as Nidan",
+    "sections": [
+      {"title":"Kihon Tsuki & Keri","items":["All 8 dan-grade basics"]},
+      {
+        "title": "Renraku Waza",
+        "note": "All sequences must be performed in both hidari hanmi gamae and migi hanmi gamae.",
+        "items": [
+          {
+            "t": "Ipponme",
+            "d": "Okuriashi → Uraken Chudan-Jodan → Gyakuzuki Chudan → Surikomi Ashi-Barai → Ushirogeri → Uraken Jodan → Gyakuzuki Chudan → Mawashigeri Gedan → Mawashigeri Chudan"
+          },
+          {
+            "t": "Nihonme",
+            "d": "Tobikomizuki Jodan → Gyakuzuki Chudan → Nagashizuki Jodan → Mawate Uraken Jodan → Gyakuzuki Chudan → Surikomi Mawashigeri Chudan → Uchiashi-Barai → Gyakuzuki Chudan"
+          },
+          {
+            "t": "Sanbonme",
+            "d": "Zenshinshite Nagashizuki Jodan → Gyakuzuki Chudan → Surikomi Maegeri Chudan → (Maegeri Uke) Gyakuzuki Chudan → Hizageri → Furiuchi Empi"
+          }
+        ]
+      },
+      {"title":"Sanbon Kumite","items":["Jodan Uke 2 & 3","Maegeri Uke 3 & 5"]},
+      {"title":"Ohyo Kumite","items":["Yonhonme (4)","Hachihonme (8)"]},
+      {"title":"Kihon Kumite","items":["Nanahonme (7)","Kyūhonme (9)"]},
+      {"title":"Tanto Dori","items":["Yonhonme (4)","Ropponme (6)"]},
+      {"title":"Idori","items":["Ipponme (1)"]},
+      {"title":"Kata","items":["Seishān","Niseishi","+ Pinan chosen on day"]},
+      {"title":"Jiyū Kumite","items":["Free sparring"]},
+      {"title":"Written Test","items":["Theoretical knowledge"]}
+    ]
+  },
+  {
+    "grade": "Yondan",
+    "belt": "4th Dan",
+    "color": "var(--text-primary)",
+    "from": "Sandan",
+    "min": "4 years as Sandan",
+    "sections": [
+      {"title":"Kihon Tsuki & Keri","items":["All 8 dan-grade basics"]},
+      {
+        "title": "Renraku Waza",
+        "note": "All sequences must be performed in both hidari hanmi gamae and migi hanmi gamae.",
+        "items": [
+          {
+            "t": "Ipponme",
+            "d": "Okuriashi → Uraken Chudan-Jodan → Gyakuzuki Chudan → Surikomi Ashi-Barai → Ushirogeri → Uraken Jodan → Gyakuzuki Chudan → Mawashigeri Gedan → Mawashigeri Chudan"
+          },
+          {
+            "t": "Nihonme",
+            "d": "Tobikomizuki Jodan → Gyakuzuki Chudan → Nagashizuki Jodan → Mawate Uraken Jodan → Gyakuzuki Chudan → Surikomi Mawashigeri Chudan → Uchiashi-Barai → Gyakuzuki Chudan"
+          },
+          {
+            "t": "Sanbonme",
+            "d": "Zenshinshite Nagashizuki Jodan → Gyakuzuki Chudan → Surikomi Maegeri Chudan → (Maegeri Uke) Gyakuzuki Chudan → Hizageri → Furiuchi Empi"
+          }
+        ]
+      },
+      {"title":"Ohyo Kumite","items":["Any two"]},
+      {"title":"Kihon Kumite","items":["Any two"]},
+      {"title":"Tanto Dori","items":["Nanahonme (7)","Jipponme (10)"]},
+      {"title":"Idori","items":["Gohonme (5)"]},
+      {"title":"Tachi Dori","items":["Ipponme (1)","Gohonme (5)"]},
+      {"title":"Kata","items":["Jion","+ one advanced kata","+ Pinan chosen on day"]},
+      {"title":"Jiyū Kumite","items":["Free sparring"]},
+      {"title":"Written Test","items":["Theoretical knowledge"]}
+    ]
+  },
+  {
+    "grade": "Godan",
+    "belt": "5th Dan",
+    "color": "var(--text-primary)",
+    "from": "Yondan",
+    "min": "5 years as Yondan",
+    "sections": [
+      {"title":"Kihon Tsuki & Keri","items":["All 8 dan-grade basics"]},
+      {
+        "title": "Renraku Waza",
+        "note": "All sequences must be performed in both hidari hanmi gamae and migi hanmi gamae.",
+        "items": [
+          {
+            "t": "Ipponme",
+            "d": "Okuriashi → Uraken Chudan-Jodan → Gyakuzuki Chudan → Surikomi Ashi-Barai → Ushirogeri → Uraken Jodan → Gyakuzuki Chudan → Mawashigeri Gedan → Mawashigeri Chudan"
+          },
+          {
+            "t": "Nihonme",
+            "d": "Tobikomizuki Jodan → Gyakuzuki Chudan → Nagashizuki Jodan → Mawate Uraken Jodan → Gyakuzuki Chudan → Surikomi Mawashigeri Chudan → Uchiashi-Barai → Gyakuzuki Chudan"
+          },
+          {
+            "t": "Sanbonme",
+            "d": "Zenshinshite Nagashizuki Jodan → Gyakuzuki Chudan → Surikomi Maegeri Chudan → (Maegeri Uke) Gyakuzuki Chudan → Hizageri → Furiuchi Empi"
+          }
+        ]
+      },
+      {"title":"Ohyo Kumite","items":["Any two"]},
+      {"title":"Kihon Kumite","items":["Any two"]},
+      {"title":"Tanto Dori","items":["Any two"]},
+      {"title":"Idori","items":["Any two"]},
+      {"title":"Tachi Dori","items":["Any two"]},
+      {"title":"Kata","items":["Any two","+ Pinan chosen on day"]},
+      {"title":"Jiyū Kumite","items":["Free sparring"]},
+      {"title":"Written Test","items":["Theoretical knowledge"]}
+    ]
+  }
+]

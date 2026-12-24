@@ -1,0 +1,139 @@
+[
+  {
+    "id": "art5",
+    "title": "Artigo 5 — Duração do Combate",
+    "sub": "Quanto dura um combate e como corre o cronómetro",
+    "sections": [
+      {
+        "heading": "Duração do combate",
+        "text": "Seniores e Sub-21: 3 minutos. Cadetes e Juniores: 2 minutos. Sub-14: 1 minuto e 30 segundos. Os mesmos tempos aplicam-se a combates individuais e por equipas."
+      },
+      {
+        "heading": "O cronómetro",
+        "text": "A contagem inicia-se com a ordem HAJIME do Árbitro e para com YAME. Um sinal sonoro (ATO SHIBARAKU) soa 15 segundos antes do fim, como aviso de que resta pouco tempo."
+      },
+      {
+        "heading": "Descanso entre combates",
+        "text": "Um atleta tem normalmente direito a um descanso igual à duração do combate entre combates consecutivos. Ao mudar de cor de cinto (AKA/AO), o período de descanso é de 5 minutos."
+      }
+    ]
+  },
+  {
+    "id": "art7",
+    "title": "Artigo 7 — Início, Suspensão e Fim",
+    "sub": "As ordens que conduzem o combate e como este termina",
+    "sections": [
+      {
+        "heading": "Iniciar e parar",
+        "text": "SHOBU HAJIME dá início ao combate e o Árbitro recua. YAME suspende-o ou termina-o — o Árbitro faz um movimento descendente de corte e os atletas regressam a MOTO NO ICHI, as suas posições de origem."
+      },
+      {
+        "heading": "Como termina um combate",
+        "text": "Um combate termina com uma vantagem de 8 pontos, quando o tempo se esgota (vence quem tiver mais pontos), por desqualificação ou por KIKEN. Se a pontuação estiver empatada ao terminar o tempo, o resultado passa para HANTEI: o painel vota e o Árbitro desempata."
+      },
+      {
+        "heading": "Porque é que o Árbitro chama YAME",
+        "text": "As 14 razões: um atleta sai da área; é preciso ajustar equipamento; ocorre uma infração; lesão ou doença; um atleta agarra o outro sem uma técnica imediata; um atleta cai ou é projetado sem continuidade; um clinch sem técnica eficaz imediata; peito-com-peito sem vantagem; luta agarrada ou no solo; dois ou mais Juízes assinalam uma pontuação; está prestes a ser, ou foi, cometida uma falta; o KANSA (supervisor de regras) intervém; um Treinador pede revisão de vídeo; ou qualquer outra razão que o Árbitro considere necessária."
+      }
+    ]
+  },
+  {
+    "id": "art8",
+    "title": "Artigo 8 — Pontuação",
+    "sub": "O que pontua, os seis critérios e os limites de contacto",
+    "sections": [
+      {
+        "heading": "Valores de pontuação",
+        "text": "YUKO (1 ponto): qualquer tsuki (soco) ou uchi (golpe). WAZA-ARI (2 pontos): um pontapé chudan (nível médio). IPPON (3 pontos): um pontapé jodan (à cabeça), ou qualquer técnica pontuável sobre um adversário projetado ou caído — exceto após HIZA GAMAE (a guarda de joelhos)."
+      },
+      {
+        "heading": "Seis critérios de pontuação",
+        "text": "Uma técnica deve evidenciar os seis: boa forma, atitude desportiva, aplicação vigorosa, zanshin (consciência), timing correto e distância correta."
+      },
+      {
+        "heading": "Regras de contacto",
+        "text": "Os ataques JODAN são apenas de toque na pele — controlados a cerca de 5 cm nos pontapés e 2 cm nas técnicas de mão (seniores), ou 10 cm e 5 cm para cadetes e juniores. É permitido impacto CHUDAN controlado."
+      },
+      {
+        "heading": "Quando uma pontuação é inválida",
+        "text": "Uma técnica não pontua se for executada após YAME ou WAKARETE, fora da área de competição, imediatamente seguida de uma falta, enquanto se volta as costas, ou após uma violação de regra do próprio executante."
+      }
+    ]
+  },
+  {
+    "id": "art9",
+    "title": "Artigo 9 — Comportamento Proibido",
+    "sub": "As duas categorias de faltas",
+    "sections": [
+      {
+        "heading": "Categoria 1 — contacto e perigo",
+        "text": "Contacto excessivo; ataques aos braços, pernas, virilha, articulações ou peito do pé; ataques de mão aberta ao rosto; e projeções perigosas ou proibidas."
+      },
+      {
+        "heading": "Categoria 2 — conduta",
+        "text": "Simular ou exagerar uma lesão; JOGAI (sair repetidamente da área); MUBOBI (autoexposição ao perigo); evitar o combate para negar ao adversário a oportunidade de pontuar; passividade; clinch, luta agarrada ou empurrões sem técnica imediata; agarrar com as duas mãos (exceto para apanhar uma perna que pontapeia); agarrar com uma mão sem técnica imediata; ataques descontrolados; ataques com a cabeça, joelho ou cotovelo; pontapear um adversário caído; e falar com o adversário, provocá-lo ou demonstrar descortesia."
+      }
+    ]
+  },
+  {
+    "id": "art10",
+    "title": "Artigo 10 — Avisos e Penalizações",
+    "sub": "Desde chamadas informais até à desqualificação",
+    "sections": [
+      {
+        "heading": "Avisos informais",
+        "text": "TSUZUKETE — continuar a combater / mostrar mais atividade. WAKARETE — separar de um clinch ou de uma posição peito-com-peito."
+      },
+      {
+        "heading": "Penalizações oficiais (crescentes)",
+        "text": "CHUI — um aviso; podem ser dados até três. HANSOKU CHUI — aviso de desqualificação. HANSOKU — desqualificação do combate. SHIKKAKU — desqualificação de todo o torneio."
+      },
+      {
+        "heading": "Regras das projeções",
+        "text": "Uma projeção deve levar o ponto de pivô do adversário abaixo da altura da anca, o executante deve manter a pega durante toda a ação, e as projeções por cima do ombro e de sacrifício são proibidas."
+      },
+      {
+        "heading": "Agarrar e regras especiais",
+        "text": "Uma mão só pode agarrar para preparar uma projeção ou técnica imediata; as duas mãos só são permitidas para apanhar uma perna que pontapeia. O MUBOBI penaliza o atleta que se expõe ao perigo. A passividade não é assinalada nos primeiros nem nos últimos 15 segundos. Evitar o combate nos últimos 15 segundos resulta em, pelo menos, HANSOKU CHUI e perda de SENSHU."
+      }
+    ]
+  },
+  {
+    "id": "art11",
+    "title": "Artigo 11 — Lesões",
+    "sub": "Tempo médico, a regra dos 10 segundos e vencer por lesão",
+    "sections": [
+      {
+        "heading": "Médico e tratamento",
+        "text": "O Árbitro chama o médico de imediato. Um atleta lesionado dispõe de até 3 minutos de tempo de tratamento, e o médico autoriza se o combate pode prosseguir."
+      },
+      {
+        "heading": "A regra dos 10 segundos",
+        "text": "Se um atleta estiver caído no chão e não se conseguir levantar em 10 segundos, é retirado de todo o kumite pelo resto do torneio. O cronometrista conta e soa uma campainha aos 10 segundos."
+      },
+      {
+        "heading": "Vencer por lesão",
+        "text": "Um atleta que vence porque o adversário é desqualificado por uma lesão que ele causou só pode continuar com a autorização do médico, e é retirado após uma segunda vitória deste tipo."
+      }
+    ]
+  },
+  {
+    "id": "art12",
+    "title": "Artigo 12 — Critérios de Decisão",
+    "sub": "Como se decidem os vencedores e se desfazem os empates",
+    "sections": [
+      {
+        "heading": "Como se decide um vencedor",
+        "text": "Por uma vantagem de 8 pontos; por mais pontos ao terminar o tempo; por SENSHU (a primeira pontuação não respondida) quando os pontos estão iguais; ou por votação HANTEI quando não há SENSHU."
+      },
+      {
+        "heading": "Desfazer um empate",
+        "text": "Mais IPPON, depois mais WAZA-ARI, depois HANTEI. O SENSHU perde-se se o seu detentor evitar o combate nos últimos 15 segundos."
+      },
+      {
+        "heading": "Todos-contra-todos e equipas",
+        "text": "Todos-contra-todos: 3 pontos por vitória, 1 por empate com pontuação, 0 por empate sem pontuação, resolvido por uma cascata de desempate de 9 passos. Um encontro por equipas é decidido por mais combates vencidos, depois mais pontos totais, e depois por um combate de desempate adicional."
+      }
+    ]
+  }
+]

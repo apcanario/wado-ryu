@@ -15,8 +15,8 @@ const root = fileURLToPath(new URL("..", import.meta.url));
 // a module that is not there, and a name that its module does not give out (with and without a suggestion).
 const UNDEFINED_NAME = new Set([2304, 2552, 2503, 18004, 2307, 2305, 2724]);
 
-/** An import of a text file, which only the build knows: `x.md?raw`. The file must be there. */
-const text = (d, from) => { const file = /^['"](.+\.md)\?raw['"]$/.exec(d.file.text.slice(d.start, d.start + d.length))?.[1]; return d.code === 2307 && !!file && existsSync(new URL(file, pathToFileURL(from))); };
+/** An import of a text file, which only the build knows: `x.txt?raw`. The file must be there. */
+const text = (d, from) => { const file = /^['"](.+\.txt)\?raw['"]$/.exec(d.file.text.slice(d.start, d.start + d.length))?.[1]; return d.code === 2307 && !!file && existsSync(new URL(file, pathToFileURL(from))); };
 
 /** What is wrong with the names of some scripts. files: { "src/app.jsx": text }. */
 export function names(files) {

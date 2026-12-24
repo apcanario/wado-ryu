@@ -1,0 +1,51 @@
+[
+  {
+    "id": "karate-origins",
+    "name": "Origins of Karate",
+    "dates": "Pankration → China → Okinawa",
+    "desc": "How karate evolved from ancient Greek wrestling, through India and China, and into Okinawa. Suzuki, 1967.",
+    "icon": "public"
+  },
+  {
+    "id": "karate-schools-japan",
+    "name": "Karate in Japan",
+    "dates": "Schools · Sumo · Jujitsu",
+    "desc": "The four schools, the chronology of karate reaching the Japanese mainland, and the related arts of Sumo and Jujitsu. Suzuki, 1967.",
+    "icon": "hub"
+  },
+  {
+    "id": "otsuka",
+    "name": "Hironori Ōtsuka",
+    "dates": "1892–1982",
+    "desc": "Founder of Wado-Ryū. Merged Shindō Yōshin-ryū Jūjutsu with Okinawan karate.",
+    "icon": "account_balance"
+  },
+  {
+    "id": "suzuki",
+    "name": "Tatsuo Suzuki",
+    "dates": "1928–2011",
+    "desc": "8th Dan Hanshi. Spread Wado-Ryū across Europe. Founded WIKF in 1989.",
+    "icon": "public"
+  },
+  {
+    "id": "wikf",
+    "name": "WIKF Organization",
+    "dates": "Est. 1989",
+    "desc": "Wado Kokusai Karate-Dō Renmei — preserving Ōtsuka's authentic teachings through Suzuki.",
+    "icon": "domain"
+  },
+  {
+    "id": "joaquim",
+    "name": "Joaquim Gonçalves",
+    "dates": "7th Dan · AWIKP Technical Director",
+    "desc": "Direct student of Suzuki. AWIKP Technical Director. Began Wado-Ryū in Braga, 1989.",
+    "icon": "person"
+  },
+  {
+    "id": "awikp",
+    "name": "AWIKP",
+    "dates": "Est. 1996 · Braga, Portugal",
+    "desc": "Associação Wado Internacional Karate-do Portugal. Founded under Joaquim Gonçalves.",
+    "icon": "flag"
+  }
+]

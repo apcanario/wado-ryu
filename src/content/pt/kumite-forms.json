@@ -1,0 +1,252 @@
+{
+  "sanbon": {
+    "name": "Sanbon Kumite",
+    "desc": "Combate de tres passos — o atacante desfere tres ataques consecutivos; o defensor defende os tres e contra-ataca.",
+    "items": [
+      {
+        "id": "chudan-uchi-uke",
+        "name": "Chudan Uchi Uke",
+        "desc": "Defesa de fora para dentro contra tres ataques chudan junzuki",
+        "attacker": "De yoi, recua para hidari kamae e desfere tres chudan junzuki (socos avancados).",
+        "defender": "Zenkutsu dachi, uchi uke (defesa de dentro para fora) tres vezes; na terceira defesa entra com empi chudan direito (cotovelada), terminando em shiko dachi."
+      },
+      {
+        "id": "chudan-soto-uke",
+        "name": "Chudan Soto Uke",
+        "desc": "Defesa de dentro para fora contra tres ataques chudan junzuki",
+        "attacker": "De yoi, recua para hidari kamae e desfere tres chudan junzuki.",
+        "defender": "Zenkutsu dachi, soto uke (defesa de fora para dentro) tres vezes; na terceira, agarra o pulso direito do atacante e puxa, desliza o pe de tras para a frente e maegeri com o pe da frente, depois afasta o braco e gyakuzuki chudan esquerdo."
+      },
+      {
+        "id": "maegeri-uke-1",
+        "name": "Maegeri Uke Ipponme",
+        "desc": "Defesa de pontape frontal, forma 1",
+        "attacker": "Recua para hidari hanme kamae e desfere tres maegeri chudan (pontapes frontais).",
+        "defender": "Hanme kamae, aparando com uchi uke duas vezes; na terceira, roda no sentido horario e uchi harai uke (varre o pontape com a mao esquerda aberta), depois volta a entrar com gyakuzuki chudan direito."
+      },
+      {
+        "id": "maegeri-uke-2",
+        "name": "Maegeri Uke Nihonme",
+        "desc": "Defesa de pontape frontal, forma 2",
+        "attacker": "Recua para hidari hanme kamae e desfere tres maegeri chudan.",
+        "defender": "Hanme kamae, uchi uke duas vezes; na terceira, recua primeiro, depois roda no sentido horario uchi harai uke (mao esquerda aberta) e volta a entrar com gyakuzuki chudan direito."
+      },
+      {
+        "id": "maegeri-uke-3",
+        "name": "Maegeri Uke Sanbonme",
+        "desc": "Defesa de pontape frontal, forma 3",
+        "attacker": "De hidari hanme kamae, desfere dois maegeri chudan e depois um surikomi maegeri (pontape frontal deslizante).",
+        "defender": "Hanme kamae, uchi uke duas vezes; na terceira, recua e roda para a esquerda uchi harai uke (mao direita aberta), depois volta a entrar com gyakuzuki chudan esquerdo."
+      },
+      {
+        "id": "maegeri-uke-4",
+        "name": "Maegeri Uke Yonhonme",
+        "desc": "Defesa de pontape frontal, forma 4",
+        "attacker": "De hidari hanme kamae, desfere dois maegeri chudan e depois um maegeri chudan com passo.",
+        "defender": "Hanme kamae, uchi uke duas vezes; na terceira, entra em sincronismo deai, defendendo o maegeri com o braco esquerdo enquanto desfere em simultaneo gyakuzuki chudan direito."
+      },
+      {
+        "id": "maegeri-uke-5",
+        "name": "Maegeri Uke Gohonme",
+        "desc": "Defesa de pontape frontal, forma 5",
+        "attacker": "Recua para migi hanme kamae e desfere tres maegeri chudan.",
+        "defender": "Hanme kamae, uchi uke duas vezes; na terceira, desliza na diagonal para tras-esquerda, roda a anca para a esquerda e apara o pontape com a palma direita aberta (dedos para baixo) enquanto recolhe o punho esquerdo para o lado, depois roda a anca de volta com gyakuzuki chudan esquerdo."
+      },
+      {
+        "id": "maegeri-uke-6",
+        "name": "Maegeri Uke Ropponme",
+        "desc": "Defesa de pontape frontal, forma 6",
+        "attacker": "De hidari hanme kamae, desfere dois maegeri chudan e depois um surikomi maegeri chudan.",
+        "defender": "Hanme kamae, uchi uke duas vezes; na terceira, desliza na diagonal para tras-direita, roda a anca no sentido horario e apara o pontape com a palma esquerda aberta (dedos para baixo) enquanto recolhe o punho direito para o lado, depois roda a anca de volta com gyakuzuki chudan direito."
+      },
+      {
+        "id": "jodan-uke-1",
+        "name": "Jōdan Uke Ipponme",
+        "desc": "Defesa de nivel alto, forma 1",
+        "attacker": "Recua para hidari kamae e desfere tres junzuki jodan.",
+        "defender": "Zenkutsu dachi, jodan uke duas vezes; na terceira, recua a direito e depois roda para a esquerda com uma defesa da mao de tras, punho direito ura-tsuki sob o queixo num pequeno shiko dachi com o tronco inclinado para tras, depois empi chudan esquerdo às costelas."
+      },
+      {
+        "id": "jodan-uke-2",
+        "name": "Jōdan Uke Nihonme",
+        "desc": "Defesa de nivel alto, forma 2",
+        "attacker": "Recua para hidari kamae e desfere tres junzuki jodan.",
+        "defender": "Zenkutsu dachi, jodan uke duas vezes; na terceira, recua na diagonal para tras-direita para kokutsu dachi com uma defesa diagonal ascendente do braco esquerdo (punho em direcao ao queixo, mao direita a proteger o plexo solar), agarra o braco esquerdo do atacante, segura por tras do pescoco com a mao direita e hiza geri direito (joelhada) à barriga."
+      },
+      {
+        "id": "jodan-uke-3",
+        "name": "Jōdan Uke Sanbonme",
+        "desc": "Defesa de nivel alto, forma 3",
+        "attacker": "Recua para hidari kamae e desfere tres junzuki jodan.",
+        "defender": "Zenkutsu dachi, jodan uke duas vezes; na terceira, nagashi-tsuki esquerdo (soco fluido) desviando levemente o antebraco do atacante, seguido de mawashi geri direito (pontape circular)."
+      },
+      {
+        "id": "jodan-uke-4",
+        "name": "Jōdan Uke Yonhonme",
+        "desc": "Defesa de nivel alto, forma 4",
+        "attacker": "Recua para hidari kamae e desfere tres junzuki jodan.",
+        "defender": "Zenkutsu dachi, jodan uke duas vezes; na terceira, roda totalmente com uma defesa jodan rotativa de braco fletido esquerdo (cotovelo para cima), volta a rodar para shiko dachi com uraken chudan esquerdo, depois entra com um passo deslizante para a frente e haito chudan direito (zenkutsu dachi, punho esquerdo na anca)."
+      }
+    ]
+  },
+  "ohyo": {
+    "name": "Ohyo Kumite",
+    "desc": "Combate aplicado — sequencias de luta semilivre pre-combinadas que desenvolvem o sincronismo individual. Uma especialidade da WIKF do Sensei Suzuki.",
+    "items": [
+      {
+        "id": "ohyo-1",
+        "name": "Ohyo Kumite Ipponme",
+        "num": 1,
+        "desc": "Contra-ataque com rasteira a partir de uma posicao com peso recuado.",
+        "attacker": "De musubi dachi para hamne kamae esquerda à frente: juntsuki jodan, depois gyakutsuki chudan esquerdo no lugar, recolhendo de imediato o punho para hamne kamae. Puxa ligeiramente o pe da frente (direito) na direcao do defensor e varre a perna da frente do defensor com o pe esquerdo (mudando de cobertura). Passo deslizante para tras, hamne kamae; traz o pe da frente, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae direita atras: recua e uchi uke jodan direito (mao aberta). Quando vem a rasteira, vira-se para fora para hamne kamae, musubi dachi."
+      },
+      {
+        "id": "ohyo-2",
+        "name": "Ohyo Kumite Nihonme",
+        "num": 2,
+        "desc": "Rasteira em gancho que quebra o equilibrio frontal do defensor.",
+        "attacker": "De musubi dachi para hamne kamae direita à frente: passo deslizante para a frente, gyakutsuki jodan esquerdo. Coloca o pe direito atras do pe da frente, engancha o defensor e varre-o para a frente (rodando a anca para a esquerda), depois volta a entrar com gyakutsuki chudan esquerdo. Passo deslizante para tras, hamne kamae, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae direita atras: puxa o pe da frente, uchi uke jodan esquerdo (mao aberta), perdendo o equilibrio frontal. Vira-se para fora, hamne kamae, musubi dachi."
+      },
+      {
+        "id": "ohyo-3",
+        "name": "Ohyo Kumite Sanbonme",
+        "num": 3,
+        "desc": "Projecao circular com os dois bracos a partir de shiko dachi.",
+        "attacker": "De musubi dachi para hamne kamae esquerda à frente: juntsuki jodan direito, gyakutsuki chudan esquerdo. Move o pe direito para o lado direito, curvando o corpo na diagonal para a frente-esquerda; entra com a mao esquerda atras do joelho do defensor e a mao direita à frente do peito, em shiko dachi rodando a anca no sentido horario com um movimento circular de ambos os bracos para que o defensor caia. Uraken jodan direito. Passo deslizante para tras, hamne kamae; traz o pe da frente, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae esquerda atras: recua, depois um curto passo deslizante para tras com a cabeca inclinada para tras e amortece a queda. Passa para uma posicao baixa de luta, traz o pe da frente e levanta-se. Musubi dachi."
+      },
+      {
+        "id": "ohyo-4",
+        "name": "Ohyo Kumite Yonhonme",
+        "num": 4,
+        "desc": "Agarre ao ombro com joelhada e cotovelada descendente.",
+        "attacker": "De musubi dachi para hamne kamae direita à frente: passo surikomi, uraken jodan direito, rodando para shiko dachi e agarrando o ombro direito do defensor com a mao esquerda. Gyakutsuki chudan direito; agarra por tras do ombro com a mao direita, puxa para baixo em hiza geri direito, coloca o pe direito à frente (puxando o defensor para baixo) e termina com otoshi empi direito ao pescoco. Passo deslizante para tras, hamne kamae, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae esquerda atras: curto passo deslizante na diagonal para tras-esquerda, rodando para a esquerda para fora da linha de ataque; defende o uraken com o braco direito fletido atras da cabeca (braco esquerdo ao plexo solar). Vira-se para fora, hamne kamae, musubi dachi."
+      },
+      {
+        "id": "ohyo-5",
+        "name": "Ohyo Kumite Gohonme",
+        "num": 5,
+        "desc": "O defensor varre e puxa o atacante apos uma defesa de pontape.",
+        "attacker": "De musubi dachi para hamne kamae esquerda à frente: avanca, gyakutsuki esquerdo, depois surikomi maegeri. E apanhado e amortece a queda, cruzando para a esquerda numa posicao baixa de luta; traz o pe da frente e levanta-se. Musubi dachi.",
+        "defender": "De musubi dachi: recua com uchi uke direito; recua rodando uchi harai uke direito (como no maegeri uke 2), volta a entrar com haito chudan direito. Levanta-se com uraken jodan direito, mao esquerda no ombro direito; apanha o pontape, golpeia a perna da frente do atacante atras do joelho com o dorso da mao direita e puxa o atacante por cima, terminando com shuto jodan direito. Passo deslizante para tras, hamne kamae; traz o pe da frente, musubi dachi."
+      },
+      {
+        "id": "ohyo-6",
+        "name": "Ohyo Kumite Ropponme",
+        "num": 6,
+        "desc": "Preparacao de rasteira à perna seguida de mawashi geri chudan.",
+        "attacker": "De musubi dachi para hamne kamae esquerda à frente: surikomi maegeri, gyakutsuki jodan direito. Passo deslizante, varrendo o defensor para o lado com o pe esquerdo contra a perna da frente, depois coloca o pe esquerdo para o lado e desfere mawashi geri chudan direito. Passo deslizante para tras, hamne kamae, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae direita atras: recua, uchi uke direito (mao aberta). Vira-se para fora, hamne kamae, musubi dachi."
+      },
+      {
+        "id": "ohyo-7",
+        "name": "Ohyo Kumite Nanahonme",
+        "num": 7,
+        "desc": "Agarre ao ombro com pontape frontal atras do joelho para derrubar.",
+        "attacker": "De musubi dachi para hamne kamae esquerda à frente: 2x tobikomitsuki jodan; evita o contra-ataque maegeri (como no maegeri 1) e gyakutsuki chudan direito. Agarra o ombro do defensor com a mao direita, coloca o pe esquerdo à frente, da um pontape frontal atras do joelho do defensor com o pe direito para o derrubar, terminando com gyakutsuki jodan esquerdo. Passo deslizante para tras, hamne kamae; traz o pe da frente, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae direita atras: 2x passo deslizante para tras com uchi uke jodan direito (mao aberta), depois maegeri direito à frente. E derrubado e amortece a queda, passando para uma posicao baixa de luta; traz o pe da frente e levanta-se. Musubi dachi."
+      },
+      {
+        "id": "ohyo-8",
+        "name": "Ohyo Kumite Hachihonme",
+        "num": 8,
+        "desc": "Dupla ashi barai seguida de ushiro geri chudan.",
+        "attacker": "De musubi dachi para hamne kamae direita à frente: surikomi ashi barai com o pe direito, ashi barai com o pe esquerdo e de imediato ushiro geri chudan direito. Volta a entrar, defende com o dorso do punho direito (uraken) e gyakutsuki chudan esquerdo. Passo deslizante para tras, hamne kamae, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae direita atras: recua, recua de novo. Passo deslizante para tras, hamne kamae, musubi dachi."
+      }
+    ]
+  },
+  "kihon": {
+    "name": "Kihon Kumite",
+    "desc": "Sequencias de combate fundamentais — os melhores exemplos de san mi-ittai (unidade dos tres corpos: ten-i, ten-tai, ten-gi).",
+    "items": [
+      {
+        "id": "kihon-1",
+        "name": "Kihon Kumite Ipponme",
+        "num": 1,
+        "desc": "Tobikomizuki jodan direito e gyakutsuki notsukomi esquerdo, recebidos com uma evasao rotativa (kaishin) e um contra-ataque ura tsuki esquerdo.",
+        "attacker": "De musubi dachi para hamne kamae direita à frente: tobikomizuki direito (jodan), depois gyakutsuki notsukomi esquerdo. Passo deslizante para tras, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae esquerda atras: pequeno passo deslizante na diagonal para tras-esquerda, braco direito dobrado ao longo da cabeca para protecao num pequeno kiba dachi, braco esquerdo a proteger o plexo solar. Roda o pe esquerdo para a esquerda com um giro de anca (taisabaki) para a direita, apara o gyakutsuki com o braco direito fletido e contra-ataca com ura tsuki chudan esquerdo. Roda ligeiramente de volta, passo deslizante invertido, musubi dachi.",
+        "taisabaki": "Kaishin"
+      },
+      {
+        "id": "kihon-2",
+        "name": "Kihon Kumite Nihonme",
+        "num": 2,
+        "desc": "Sokuto chudan direito recebido com soto harai uke para um haito em shiko dachi e controlo com teisho.",
+        "attacker": "De musubi dachi para hamne kamae direita à frente: passo deslizante com o pe esquerdo para sokuto chudan direito. Passo deslizante para tras, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae esquerda atras: pequeno passo deslizante na diagonal para tras-esquerda, braco direito dobrado ao longo da cabeca, pequeno kiba dachi, braco esquerdo a proteger o plexo solar. Passa o pe esquerdo na diagonal para tras-esquerda, roda a anca no sentido anti-horario e traz o pe direito para kake dachi com soto harai uke direito (braco esquerdo a proteger o plexo solar). Recua o pe direito e desliza para shiko dachi, transferindo o peso para a direita: haito direito à costela flutuante, teisho esquerdo ao rim, cabeca encostada ao ombro do atacante. Roda ligeiramente de volta, passo deslizante invertido, musubi dachi."
+      },
+      {
+        "id": "kihon-3",
+        "name": "Kihon Kumite Sanbonme",
+        "num": 3,
+        "desc": "Tobikomizuki jodan direito seguido de maegeri esquerdo, recebido caindo para defender o joelho com ura tsuki e tsuki em simultaneo.",
+        "attacker": "De musubi dachi para hamne kamae direita à frente: tobikomizuki jodan direito, depois puxa ligeiramente o pe direito da frente e inicia maegeri com o esquerdo. Passo deslizante para tras, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae esquerda atras: pequeno passo deslizante na diagonal para tras-esquerda, braco direito dobrado ao longo da cabeca, pequeno kiba dachi, braco esquerdo a proteger o plexo solar. Cai para dentro (posicao notsukomi), defende o joelho com o braco direito enquanto desfere um ura tsuki direito ao estomago e um tsuki esquerdo ao joelho. Passo deslizante para tras, musubi dachi."
+      },
+      {
+        "id": "kihon-4",
+        "name": "Kihon Kumite Yonhonme",
+        "num": 4,
+        "desc": "Tobikomizuki e gyakutsuki jodan evitados com soremi (tronco para tras) para um nakadaka ippon ken à axila.",
+        "attacker": "De musubi dachi para hamne kamae esquerda à frente: tobikomizuki jodan esquerdo, depois gyakutsuki jodan direito. Passo deslizante para tras, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae esquerda atras: pequeno passo deslizante na diagonal para tras-esquerda, braco direito dobrado ao longo da cabeca, pequeno kiba dachi, braco esquerdo a proteger o plexo solar. Roda a anca no sentido horario, traz o pe da frente e inclina o tronco para tras (soremi); uchi uke jodan esquerdo varre o braco do atacante para o lado com a mao aberta rodando para a direita enquanto o punho direito recolhe para o lado. Cai para dentro com um punho do no do dedo medio (nakadaka ippon ken) tsuki à axila do braco do atacante, shuto esquerdo à frente contra o braco do atacante, num pequeno tate seishan fechado. Passo deslizante para tras, musubi dachi.",
+        "taisabaki": "Soremi"
+      },
+      {
+        "id": "kihon-5",
+        "name": "Kihon Kumite Gohonme",
+        "num": 5,
+        "desc": "Tobikomizuki e gyakutsuki jodan controlados com hikimi para uma chave de pulso de pe e derrube com chave de braco.",
+        "attacker": "De musubi dachi para hamne kamae esquerda à frente: tobikomizuki jodan esquerdo, gyakutsuki jodan direito; amortece a queda e passa para uma posicao baixa de luta. Traz o pe da frente e levanta-se, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae esquerda atras: pequeno passo deslizante na diagonal para tras-esquerda, braco direito dobrado ao longo da cabeca, pequeno kiba dachi, braco esquerdo a proteger o plexo solar. Coloca o pe esquerdo na diagonal para tras-direita com uma defesa descendente chudan do braco direito, peso na perna de tras. Pousa a mao esquerda contra o pulso direito do atacante (palma para baixo) e entra à direita com haito jodan e empi chudan em shiko dachi. Junta a mao direita ao pulso, roda e trava-o torcendo o pulso para baixo e para tras, levantando o braco com o cotovelo direito enquanto recolhe a perna direita. Passa o pe esquerdo à direita, ativa a anca e roda para a esquerda, puxando o braco do atacante para baixo contra o teu lado para que ele caia. Mantem o braco alinhado com o corpo dele e coloca o joelho direito sobre o cotovelo; shuto jodan direito, depois mao direita no cotovelo. Levanta-te com o corpo alinhado com o atacante, mantendo o controlo firme. Passo deslizante para tras para hamne kamae, traz o pe da frente e levanta-te, musubi dachi.",
+        "taisabaki": "Hikimi"
+      },
+      {
+        "id": "kihon-6",
+        "name": "Kihon Kumite Ropponme",
+        "num": 6,
+        "desc": "Sokuto chudan e gyakutsuki jodan recebidos com soto harai uke e kote uke para um ura tsuki sob a axila.",
+        "attacker": "De musubi dachi para hamne kamae esquerda à frente: tobikomizuki jodan esquerdo, passa em deslize para sokuto chudan esquerdo, depois gyakutsuki jodan direito. Passa para uma posicao baixa de luta, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae esquerda atras: pequeno passo deslizante na diagonal para tras-esquerda, braco direito dobrado ao longo da cabeca, pequeno kiba dachi, braco esquerdo a proteger o plexo solar. Soto harai uke; volta a entrar com kote uke jodan direito (mao aberta) enquanto desfere um ura tsuki esquerdo sob a axila do atacante. Roda ligeiramente de volta, passo deslizante invertido, musubi dachi."
+      },
+      {
+        "id": "kihon-7",
+        "name": "Kihon Kumite Nanahonme",
+        "num": 7,
+        "desc": "Tobikomizuki jodan seguido de mawashi geri chudan direito, recebido com taisabaki anti-horario, shuto ao peito e chudan barai contra o pontape.",
+        "attacker": "De musubi dachi para hamne kamae esquerda à frente: tobikomizuki jodan esquerdo, depois mawashi geri chudan direito. Passo deslizante para tras, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae esquerda atras: pequeno passo deslizante na diagonal para tras-esquerda, braco direito dobrado ao longo da cabeca, pequeno kiba dachi, braco esquerdo a proteger o plexo solar. Coloca o pe esquerdo ligeiramente na diagonal para tras-direita num taisabaki anti-horario, desferindo em simultaneo um shuto chudan direito contra o peito do atacante e um chudan barai do antebraco esquerdo (apontado para baixo) contra o mawashi geri. Passo deslizante para tras, musubi dachi."
+      },
+      {
+        "id": "kihon-8",
+        "name": "Kihon Kumite Hachihonme",
+        "num": 8,
+        "desc": "Tobikomizuki chudan e gyakutsuki jodan recebidos baixando o corpo (chinshin), uchi uke e empi para um controlo da perna em shiko dachi.",
+        "attacker": "De musubi dachi para hamne kamae direita à frente: tobikomizuki chudan direito, depois gyakutsuki jodan esquerdo. Passo deslizante para tras, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae esquerda atras: pequeno passo deslizante na diagonal para tras-direita (pes a igual distancia), roda a anca ligeiramente para a esquerda e uchi uke chudan direito com o antebraco direito. Move o pe esquerdo na diagonal para tras-esquerda, anca na direcao do atacante (pe direito assente, perna estendida), defesa jodan ascendente do braco direito. Traz o pe esquerdo de volta ao direito num taisabaki anti-horario. Golpe à rotula da perna do atacante, depois entra com empi chudan direito (punho direito na palma esquerda). Roda para shiko dachi, bloqueando a perna direita do atacante para fora com o joelho direito; com ambas as maos a rodar para a direita, shuto chudan contra a mao e o peito do atacante, cabeca baixa contra o peito. Passo deslizante para tras, musubi dachi.",
+        "taisabaki": "Chinshin"
+      },
+      {
+        "id": "kihon-9",
+        "name": "Kihon Kumite Kyūhonme",
+        "num": 9,
+        "desc": "Tobikomizuki chudan e gyakutsuki jodan recebidos com uchi uke e kote uke para um ura tsuki sob o queixo.",
+        "attacker": "De musubi dachi para hamne kamae direita à frente: tobikomizuki chudan direito, depois gyakutsuki jodan esquerdo atraves da cobertura e do lado do atacante. Passo deslizante para tras, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae esquerda atras: pequeno passo deslizante na diagonal para tras-direita (pes a igual distancia), roda a anca ligeiramente para a esquerda e uchi uke chudan direito com o antebraco direito. Volta a entrar com um kote uke direito de mao aberta e um ura tsuki esquerdo sob o queixo do atacante. Roda ligeiramente de volta, passo deslizante invertido, musubi dachi."
+      },
+      {
+        "id": "kihon-10",
+        "name": "Kihon Kumite Jipponme",
+        "num": 10,
+        "desc": "Tobikomizuki chudan e gyakutsuki jodan respondidos com shuto uchi uke e kote uke para uma projecao de anca.",
+        "attacker": "De musubi dachi para hamne kamae direita à frente: tobikomizuki chudan direito, depois gyakutsuki jodan esquerdo; amortece a queda e passa para uma posicao baixa de luta. Traz o pe da frente e levanta-se, musubi dachi.",
+        "defender": "De musubi dachi para hamne kamae esquerda atras: corpo ligeiramente para a direita e na diagonal para tras com um shuto uchi uke jodan direito. Kote uke direito de mao aberta a alcancar por tras da cabeca (cabeca e tronco mantidos ligeiramente à frente-esquerda). Entra e bloqueia o braco direito do atacante contra o peito com a mao esquerda, depois agarra o kimono no ombro esquerdo com a mao direita. Move o pe direito para a direita, puxa o atacante com a mao direita, roda a anca e golpeia a virilha com o dorso da mao esquerda. Agarra o kimono no joelho com a mao esquerda, coloca o pe esquerdo à frente à direita do atacante, roda 180 graus e baixa a anca por baixo dele. Levanta ligeiramente, baixa e projeta para a frente (puxa com a mao direita, levanta a perna direita, dobra-te bem para a frente). Volta de imediato o pe direito à posicao de luta e passa o pe direito para a direita, musubi dachi."
+      }
+    ]
+  }
+}

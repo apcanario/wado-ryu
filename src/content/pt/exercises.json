@@ -1,0 +1,288 @@
+{
+  "Sport Kumite": [
+    {
+      "name": "Velocidade de Movimento — Sem Carga / Colete com Peso / Elástico (resistido e assistido)",
+      "desc": "A série central de velocidade de trabalho de pés: velocidade de deslocamento executada sem carga, com colete com peso e com resistência elástica tanto a opor-se como a assistir o movimento — o contraste desenvolve um deslocamento rápido e controlado.",
+      "chapter": "Kumite de Competição",
+      "group": "Trabalho de Pés"
+    },
+    {
+      "name": "Escada — Kamae Dentro-e-Fora, Lateral (e com Troca de Guarda)",
+      "desc": "Trabalho de pés na escada de agilidade a partir da guarda de combate: passos laterais de dentro-e-fora, com uma versão a trocar de guarda.",
+      "chapter": "Kumite de Competição",
+      "group": "Trabalho de Pés"
+    },
+    {
+      "name": "Cones — Entrada Simples em Passo (e 2 Tempos + Gyaku)",
+      "desc": "Exercício de trabalho de pés com cones para o passo básico de entrada do kumite. Os cones marcam as posições de partida e de alvo. O atleta pratica o passo de entrada em deslize para a frente usado para fechar distância antes de atacar. Versão 1: entrada de um passo. Versão 2: uma entrada em dois tempos (passo-ajuste-passo) finalizada com gyaku-tsuki (soco invertido). Desenvolve o fecho controlado de distância que precede toda a técnica pontuável WKF — o passo de entrada tem de percorrer terreno sem telegrafar a intenção.",
+      "chapter": "Kumite de Competição",
+      "group": "Trabalho de Pés"
+    },
+    {
+      "name": "Velocidade de Oi-zuki — Sem Carga",
+      "desc": "Repetições de velocidade do soco em avanço (oi-zuki) executadas sem carga externa. A partir da kamae de combate, o atleta impulsiona-se para a frente com um soco em avanço comprometido à velocidade máxima, recompõe-se e repete. Trabalho de velocidade puro — sem bandas elásticas, sem colete com peso. Estabelece a velocidade de movimento de referência face à qual se comparam as variações com carga (resistida com elástico, assistida com elástico, com peso). O trabalho de velocidade tem de incluir sempre séries sem carga para evitar que o sistema nervoso \"esqueça\" o que é a velocidade máxima.",
+      "chapter": "Kumite de Competição",
+      "group": "Braços"
+    },
+    {
+      "name": "Velocidade de Gyaku — Elástico (resistido e assistido) e com Peso",
+      "desc": "Velocidade de soco invertido com elástico a opor-se ao soco, elástico a assisti-lo e com peso acrescentado — um método de contraste para a velocidade de mãos.",
+      "chapter": "Kumite de Competição",
+      "group": "Braços"
+    },
+    {
+      "name": "Explosão de Gyaku",
+      "desc": "Repetições explosivas de soco invertido (gyaku-tsuki) a partir da guarda de combate ao máximo esforço absoluto. Cada repetição é um único gyaku-tsuki dado a tudo — rotação completa da anca, extensão completa, aceleração máxima. Séries curtas (3 a 5 repetições) com recuperação total entre séries para manter a qualidade neural. Treina a taxa de produção de força específica do soco invertido de competição — a capacidade de passar da kamae parada ao gyaku à velocidade máxima no menor tempo possível.",
+      "chapter": "Kumite de Competição",
+      "group": "Braços"
+    },
+    {
+      "name": "Salto Lateral com Gyaku (v1 e v2)",
+      "desc": "Um salto lateral imediatamente combinado com gyaku-tsuki (soco invertido) na receção. O atleta salta para o lado (mudando de ângulo), aterra em kamae e dispara o soco invertido numa só ação fluida. Treina a capacidade de ligar o deslocamento do trabalho de pés à ação de golpe — em competição, os atletas raramente socam a partir de uma base parada. A mudança de ângulo lateral torna o gyaku mais difícil de ler e defender. Duas versões: v1 a partir de posição aberta, v2 a partir de posição fechada/em espelho.",
+      "chapter": "Kumite de Competição",
+      "group": "Braços"
+    },
+    {
+      "name": "Reação ao Plastrão — Combinações de Soco/Pontapé",
+      "desc": "Reagir aos estímulos do escudo corporal do treinador com combinações: soco, soco+soco, soco+pontapé, pontapé+pontapé.",
+      "chapter": "Kumite de Competição",
+      "group": "Braços"
+    },
+    {
+      "name": "Kumite — Circuito de Braço/Tsuki",
+      "desc": "Um circuito de estações de soco para o treino de kumite. As estações podem incluir: kizami-tsuki a luvas de foco, gyaku-tsuki a escudo corporal, combinações de duplo soco, socos de velocidade contra bandas elásticas e soco de reação aos estímulos do treinador. Tipicamente 30 a 45 segundos por estação com 15 segundos de transição. Desenvolve tanto a técnica de soco como a resistência específica para manter a velocidade de mãos ao longo de um combate de competição completo.",
+      "chapter": "Kumite de Competição",
+      "group": "Braços"
+    },
+    {
+      "name": "Velocidade de Pernas — Sem Carga / Elástico / com Peso",
+      "desc": "Velocidade da perna que pontapeia treinada sem carga, com elástico e com peso acrescentado (duas versões sem carga).",
+      "chapter": "Kumite de Competição",
+      "group": "Pernas"
+    },
+    {
+      "name": "Técnica de Geri — Competência e Controlo",
+      "desc": "Exercício de pontapé em duas partes: a primeira desenvolve a competência de pontapé (trajetória correta, armar, extensão, recolha), a segunda desenvolve a precisão controlada (colocar o pontapé com exatidão num alvo pequeno sem força excessiva). Responde à exigência WKF de que os pontapés têm de aterrar com contacto controlado — distância sun-dome de 5 cm para as técnicas de pé. Um pontapé poderoso mas descontrolado não marca; um pontapé preciso e controlado à distância correta marca.",
+      "chapter": "Kumite de Competição",
+      "group": "Pernas"
+    },
+    {
+      "name": "Trabalho Técnico de Mawashi Geri e Reforço com Cadeira",
+      "desc": "Exercício de técnica e força do pontapé circular (mawashi geri) usando uma cadeira como apoio de equilíbrio. O atleta segura as costas de uma cadeira com uma mão e executa repetições lentas e controladas de mawashi geri com a perna livre — focando-se na rotação da anca, no armar do joelho, na extensão e na recolha. A cadeira remove a variável do equilíbrio, permitindo um foco técnico puro. Também usado como exercício de fortalecimento: pontapés a ritmo lento desenvolvem a resistência dos abdutores e rotadores da anca necessária para uma qualidade de pontapé sustentada.",
+      "chapter": "Kumite de Competição",
+      "group": "Pernas"
+    },
+    {
+      "name": "Mawashi e Ura Mawashi (a pares)",
+      "desc": "Treino a pares de mawashi geri (pontapé circular) e ura mawashi geri (pontapé circular invertido / pontapé de gancho). Os atletas alternam entre os dois tipos de pontapé a alvos segurados pelo parceiro. Desenvolve a capacidade de transitar entre um pontapé de rotação para a frente (mawashi) e um pontapé de rotação invertida (ura mawashi) — ações de anca opostas que partilham o mesmo armar inicial. Em competição, encadear estes dois cria uma sequência de pontapés imprevisível e extremamente difícil de defender.",
+      "chapter": "Kumite de Competição",
+      "group": "Pernas"
+    },
+    {
+      "name": "Circuito de Pernas Geri",
+      "desc": "Um circuito de estações de pontapé concebido para a técnica e a condição física das pernas. As estações incluem tipicamente: mae geri (pontapé frontal) a um alvo, mawashi geri (circular) a um alvo, yoko geri (pontapé lateral) a um escudo, ura mawashi geri (pontapé de gancho) a uma luva de foco e pontapés de velocidade contra resistência elástica. Rondas cronometradas (30 a 45 segundos por estação) com transições breves. Desenvolve a resistência de pontapé e a consistência técnica em todo o vocabulário de pontapés.",
+      "chapter": "Kumite de Competição",
+      "group": "Fundamentos e Defesa"
+    },
+    {
+      "name": "Reação ao Plastrão — Ataques de Perna e Braço",
+      "desc": "O treinador segura plastrões (escudos corporais) e apresenta-os como estímulos para ataques mistos — o atleta tem de reagir com a técnica apropriada conforme a forma como o escudo é apresentado. Um escudo alto e à frente sinaliza um soco; segurado lateralmente sinaliza um pontapé; à altura do tronco sinaliza uma combinação ao tronco. Treina a velocidade de decisão de selecionar a arma certa (braço ou perna) para o alvo, não apenas a velocidade de reação de executar uma técnica. Simula diretamente as exigências de ler-e-responder da competição WKF.",
+      "chapter": "Kumite de Competição",
+      "group": "Fundamentos e Defesa"
+    },
+    {
+      "name": "Kizami + Gyaku na Escada",
+      "desc": "Combinação de jab (kizami-tsuki) e soco invertido (gyaku-tsuki) treinada em movimento através de uma escada de agilidade. O atleta percorre a escada usando o trabalho de pés do kumite e dispara a combinação kizami → gyaku em cada quadrado da escada. Liga a técnica de mãos ao trabalho de pés num padrão estruturado e repetível. A escada condiciona o comprimento e o ritmo do passo, evitando o erro comum de passos demasiado longos ou demasiado curtos na transição de movimento para soco.",
+      "chapter": "Kumite de Competição",
+      "group": "Fundamentos e Defesa"
+    },
+    {
+      "name": "Defesa de Zona — Estática",
+      "desc": "Treinar a cobertura defensiva das zonas pontuáveis WKF a partir de uma base parada. O treinador anuncia ou sinaliza uma zona-alvo (jodan / chudan / gedan), e o atleta executa a técnica defensiva correspondente: jodan age-uke (defesa ascendente) ou cobertura de mão, chudan soto-uke ou rotação do tronco, gedan barai (varrimento descendente). Estática = sem trabalho de pés, isolando as reações defensivas dos membros superiores. Constrói as posições de guarda corretas antes de acrescentar complexidade de movimento.",
+      "chapter": "Kumite de Competição",
+      "group": "Fundamentos e Defesa"
+    },
+    {
+      "name": "Defesa de Zona + Movimento — Oito",
+      "desc": "Defesa de zona combinada com trabalho de pés a traçar um padrão em oito (símbolo do infinito) no tatami. O atleta move-se no oito enquanto responde aos estímulos de zona com a técnica defensiva apropriada. Acrescenta o desafio de defender em movimento — replicando diretamente a realidade da competição WKF, onde as ações defensivas têm de acontecer durante o trabalho de pés, não a partir de uma posição parada. O padrão em oito treina o movimento multidirecional e evita o pensamento apenas linear.",
+      "chapter": "Kumite de Competição",
+      "group": "Fundamentos e Defesa"
+    },
+    {
+      "name": "Reação ao Ataque NKS",
+      "desc": "Um exercício de reação em que o atleta tem de responder a um padrão de ataque definido do NKS (Núcleo Karate Sangalhos). O ataque é pré-definido — o defensor sabe o que vem mas não quando. Treina a velocidade de reação para responder a uma ameaça conhecida, removendo a variável de decisão e isolando a velocidade motora reativa pura. Assim que o tempo de reação ao padrão conhecido for suficientemente rápido, o exercício progride para a seleção aleatória de ataques.",
+      "chapter": "Kumite de Competição",
+      "group": "Fundamentos e Defesa"
+    },
+    {
+      "name": "Regras do Karaté — O Que É o Kumite (Comité Olímpico)",
+      "desc": "Um vídeo de referência educativo produzido pelo Comité Olímpico que explica as regras e o formato do kumite de competição: as zonas pontuáveis (cabeça, tronco, costas), os valores de pontos (YUKO 1 pt para socos/golpes, WAZA-ARI 2 pts para pontapés ao tronco, IPPON 3 pts para pontapés à cabeça ou técnicas a adversários no solo), a duração do combate e a regra de vantagem do senshu (primeira pontuação). Visualização essencial para qualquer atleta em transição do treino de clube para a competição.",
+      "chapter": "Kumite de Competição",
+      "group": "Regras"
+    },
+    {
+      "name": "Regras do Karaté — Sistema de Pontuação do Kumite (WKF)",
+      "desc": "Um vídeo de referência da Federação Mundial de Karaté (WKF) que explica em detalhe o sistema de pontuação do kumite: o que constitui uma pontuação válida, a distância de contacto controlado exigida (sun-dome), o papel dos juízes e os critérios para atribuir ou rejeitar pontos. Cobre as regras WKF de 2026, incluindo a distância de contacto de 2 cm para as mãos / 5 cm para os pés nos seniores e as distâncias de 5 cm / 10 cm para cadetes e juniores.",
+      "chapter": "Kumite de Competição",
+      "group": "Regras"
+    }
+  ],
+  "Wado-Ryū Drills": [
+    {
+      "name": "Kette Junzuki — Contraste Elástico (Sem Carga / Resistido / Assistido)",
+      "desc": "A primeira técnica básica de grau dan treinada com o método de contraste elástico. Três séries: (1) sem carga — kette junzuki à velocidade máxima a partir da kamae, focando na coordenação do soco em passo. (2) Resistido com elástico — banda à volta da cintura ancorada atrás, obrigando o atleta a impulsionar com mais força no passo. (3) Assistido com elástico — banda ancorada à frente, acelerando o passo para além da velocidade normal. O contraste entre as séries resistida e assistida desenvolve socos em passo mais rápidos e potentes. 6 repetições por série, recuperação total entre elas.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Kihon Tsuki e Keri"
+    },
+    {
+      "name": "Kette Gyakuzuki — Contraste Elástico (Sem Carga / Resistido / Assistido)",
+      "desc": "O segundo básico de grau dan: soco invertido em passo treinado com o método de contraste elástico. A resistência da banda carrega a rotação da anca que potencia o gyaku-tsuki — o atleta tem de rodar com mais força contra a banda. A série assistida deixa depois a anca rodar mais depressa do que o normal, reprogramando o sistema nervoso para uma rotação de maior velocidade. Responde diretamente ao impulso de anca do gyaku-tsuki que o Wado-Ryū enfatiza como central na geração de potência.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Kihon Tsuki e Keri"
+    },
+    {
+      "name": "Velocidade de Nagashizuki — Sem Carga / Colete com Peso / Elástico",
+      "desc": "O quinto básico de grau dan: o soco fluido/de desvio único do Wado-Ryū. Treinado em três condições: sem carga (velocidade pura), colete com peso (força-velocidade sob carga) e resistência elástica (sobrecarregando o impulso para a frente). O nagashi-zuki exige um desvio e um contra-ataque em simultâneo — o método de contraste desenvolve o compromisso explosivo para a frente que a técnica exige, mantendo a precisão da mão que desvia.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Kihon Tsuki e Keri"
+    },
+    {
+      "name": "Surikomi Jodan Sokuto — Exercício Técnico com Apoio de Cadeira",
+      "desc": "O oitavo básico de grau dan: pontapé lateral deslizante ao nível da cabeça. Usando uma cadeira como apoio de equilíbrio (metodologia comprovada de preparação física), o atleta pratica a entrada deslizante surikomi e a extensão alta de sokuto em repetições lentas e controladas. A cadeira remove a variável do equilíbrio para que o atleta se possa focar em: (1) o timing do deslize, (2) a rotação da anca que impulsiona o gume do pé para cima, (3) a extensão completa à altura jodan. Progride para sem apoio assim que a forma estiver limpa.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Kihon Tsuki e Keri"
+    },
+    {
+      "name": "Jodan Mawashigeri — Exercício de Armar com Arco",
+      "desc": "O sexto básico de grau dan: pontapé circular jodan. Usando um arco pousado no chão como referência posicional para o pé de apoio, o atleta treina o armar lateral do joelho e a rotação da anca que potenciam o mawashi-geri à altura da cabeça. O arco condiciona a posição do pé de pivô — garantindo que o atleta não deriva para a frente durante o pontapé. Progride do só-armar (elevação do joelho até à posição lateral) até à extensão completa à altura jodan.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Kihon Tsuki e Keri"
+    },
+    {
+      "name": "Chudan Ushirogeri — Progressão com Wall Drive",
+      "desc": "O sétimo básico de grau dan: pontapé para trás ao nível médio. Exercício progressivo usando uma parede: (1) de frente para a parede, mãos na parede, arma o joelho e estende o ushiro-geri para trás com controlo — a parede fornece estabilidade. (2) de lado para a parede, uma mão na parede, executa o pontapé para trás com viragem completa. (3) sem apoio, ushiro-geri à velocidade máxima a um escudo corporal segurado por um parceiro. A progressão com a parede isola a extensão da anca e a trajetória de impacto do calcanhar antes de acrescentar a viragem.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Kihon Tsuki e Keri"
+    },
+    {
+      "name": "Taisabaki — Circuito de Evasão com Cones (Sokushin, Kaishin, Chinshin, Soremi, Hikimi)",
+      "desc": "Um circuito que treina os cinco métodos de taisabaki (evasão corporal) do Wado-Ryū usando cones como atacantes. Estação 1 (Sokushin): passar de lado por um cone enquanto o parceiro balança uma esparguete de piscina. Estação 2 (Kaishin): evasão rotacional à volta de um cone. Estação 3 (Chinshin): baixar o corpo por baixo de uma esparguete horizontal segurada à altura do peito. Estação 4 (Soremi): inclinar a parte superior do corpo para trás por baixo de uma esparguete à altura do rosto. Estação 5 (Hikimi): evadir a parte média/inferior do corpo para trás. 30 segundos por estação, 3 rondas. Desenvolve os cinco padrões de evasão como competências motoras distintas.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Taisabaki e Princípios"
+    },
+    {
+      "name": "Noru / Nagasu / Inasu — Exercício de Timing a Pares",
+      "desc": "Treinar os três princípios centrais de contra-ataque do Wado-Ryū contra um parceiro real. O parceiro ataca com junzuki a velocidade moderada. O defensor pratica: (1) NORU — montar o ataque, intercetar cedo, manter-se perto e contra-atacar de imediato. (2) NAGASU — deixar o ataque fluir, desviar e redirecionar, contra-atacar de lado. (3) INASU — evadir por completo, baixar ou contornar, contra-atacar de um novo ângulo. O treinador anuncia qual o princípio antes de cada troca. Desenvolve o vocabulário tático que distingue o Wado-Ryū de outros estilos.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Taisabaki e Princípios"
+    },
+    {
+      "name": "Ayumi-ashi / Tsugi-ashi / Yori-ashi — Trabalho de Pés na Escada",
+      "desc": "Os três padrões fundamentais de trabalho de pés do Wado-Ryū treinados numa escada de agilidade. Ayumi-ashi (passo normal) pelos quadrados da escada. Tsugi-ashi (passo deslizante — o pé de trás alcança o da frente) ao longo da escada. Yori-ashi (deslize simultâneo — ambos os pés movem-se juntos) lateralmente ao lado da escada. Cada padrão é treinado primeiro a ritmo de caminhada, depois a ritmo de combate e depois com uma técnica (junzuki, gyakuzuki) em cada saída da escada. A escada condiciona o comprimento do passo e impõe o ritmo correto do trabalho de pés.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Taisabaki e Princípios"
+    },
+    {
+      "name": "Preparação para Sanbon Kumite — Exercício de Reação com Alvos",
+      "desc": "Preparar o combate de três passos usando reações a alvos. O treinador segura dois alvos representando os alvos jodan e chudan. O treinador ataca três vezes a velocidade moderada (simulando o atacante do sanbon); o atleta executa a sequência de defesa apropriada (por exemplo, chudan soto-uke, chudan soto-uke, chudan soto-uke) e depois dispara um contra-ataque ao alvo. Progride de ataques pré-anunciados (o atleta conhece o ataque) para aleatórios (jodan ou chudan em cada passo). Desenvolve as reações defensivas necessárias para o Sanbon Kumite com timing real, em vez de repetição mecânica.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Preparação para Formas de Kumite"
+    },
+    {
+      "name": "Kihon Kumite Ipponme — Rotação Kaishin Isolada",
+      "desc": "Isolar a kaishin (evasão rotacional) que define o primeiro Kihon Kumite. Sem parceiro, o atleta pratica a rotação: a partir de shizentai, o pé esquerdo desliza para a frente e para fora enquanto o corpo roda para sair da linha do soco. Um cone colocado no chão marca a linha de ataque — o atleta tem de rodar o suficiente para que o cone (representando o soco) passe ao lado do corpo. Assim que a rotação for automática, acrescenta o nagashi-soto-uke e o contra-ataque nakadaka-ippon-ken. Depois acrescenta um parceiro real a atacar com tobikomizuki-jodan.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Preparação para Formas de Kumite"
+    },
+    {
+      "name": "Entrada de Kihon Kumite — Exercício de Nijiri-ashi com Cones",
+      "desc": "Treinar a aproximação nijiri-ashi (pé que rasteja) usada no início de cada Ohyo Kumite e Kihon Kumite. Os cones são colocados à distância de partida (cerca de 2 metros). O atacante pratica avançar furtivamente com pequenos deslizes carregados, mantendo a kamae durante todo o tempo. O defensor pratica recuar furtivamente, mantendo o ma-ai. O treinador dá o sinal de 'vai' aleatoriamente — o atacante lança a técnica inicial ao sinal. Desenvolve a tensão, o timing e a gestão da distância que tornam a abertura do kihon kumite realista em vez de mecânica.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Preparação para Formas de Kumite"
+    },
+    {
+      "name": "Ohyo Kumite Ipponme — Isolamento do Ashi-barai com Arco",
+      "desc": "Isolar o varrimento de pé que define o primeiro Ohyo Kumite. Usando um arco pousado no chão para marcar a posição do pé do parceiro: o atleta atacante pratica o timing do varrimento ashi-barai — o pé tem de contactar o pé de apoio do parceiro no momento exato em que este está a meio do passo e o seu peso está comprometido. O arco condiciona a zona-alvo. Progride do trabalho a pares em câmara lenta (o parceiro dá o passo deliberadamente) para a aplicação à velocidade de combate. O varrimento é a técnica de assinatura do Ohyo Kumite Ipponme e tem de ser treinado como uma competência distinta.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Preparação para Formas de Kumite"
+    },
+    {
+      "name": "Renraku Waza Ipponme — Exercício de Combinação Segmentada",
+      "desc": "Decompor a primeira Renraku Waza (técnica de combinação) em segmentos treináveis. Segmento 1: Okuriashi-uraken-chudan-jodan + gyakuzuki-chudan (as duas técnicas de abertura). Segmento 2: Surikomi-ashi-barai-ushirogeri (varrimento para pontapé de trás). Segmento 3: Uraken-jodan + gyakuzuki-chudan (segundo par uraken-gyaku). Segmento 4: Migi-mawashigeri-gedan + hidari-mawashigeri-chudan (duplo pontapé circular final). Treina cada segmento 10 vezes, depois encadeia os segmentos 1+2, depois 2+3, depois 3+4, depois a combinação completa. Evita o erro comum de aprender mal a sequência inteira em vez de aprender bem cada segmento.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Renraku Waza"
+    },
+    {
+      "name": "Renraku Waza — Camadas de Velocidade (Caminhada / Meia / Completa)",
+      "desc": "As três combinações de Renraku Waza treinadas a três velocidades progressivas. Velocidade de caminhada: cada técnica entregue lentamente com ênfase na forma, na trajetória e nas transições de posição — essencialmente um kata em movimento. Meia velocidade: técnicas entregues a 50% do ritmo, acrescentando ligação corporal e ativação da anca. Velocidade completa: ritmo de combate, ênfase nas transições explosivas e no kime em cada técnica. As camadas de velocidade evitam o erro comum de apressar para a velocidade completa antes de o padrão estar limpo. A velocidade de caminhada revela falhas técnicas que a velocidade completa esconde.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Renraku Waza"
+    },
+    {
+      "name": "Pinan Kata — Exercício Pliométrico de Mudança de Direção",
+      "desc": "Um exercício de condição física baseado nas mudanças de direção da série de katas Pinan. O atleta executa mudanças de direção explosivas (viragens de 180° e 90° com saltos) acompanhando o embusen (padrão de chão) de cada kata Pinan, mas sem as técnicas — apenas o padrão de trabalho de pés à velocidade explosiva máxima. Desenvolve a potência rotacional, o equilíbrio e a noção espacial necessários para executar os katas Pinan com velocidade e precisão. Cada Pinan tem um padrão de chão distinto — treina os cinco para uma agilidade direcional abrangente.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Condição Física para Kata"
+    },
+    {
+      "name": "Circuito de Resistência de Posições de Kata",
+      "desc": "Um circuito de manutenções isométricas cronometradas em todas as posições usadas no repertório de katas da WIKF. Estação 1: Junzuki-dachi (30 s por lado). Estação 2: Gyakuzuki-dachi/Kokutsu-dachi (30 s por lado). Estação 3: Neko-ashi-dachi (30 s por lado). Estação 4: Kiba-dachi (30 s). Estação 5: Seishan-dachi (30 s por lado). Estação 6: Shiko-dachi (30 s). 3 rondas com 15 segundos de transição entre estações. Desenvolve a resistência das pernas e a força posicional para manter as posições de kata sob a fadiga de uma graduação ou de uma execução em competição.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Condição Física para Kata"
+    },
+    {
+      "name": "Entrada de Nage-Waza — Exercício de Kuzushi a Pares",
+      "desc": "Treinar as entradas de kuzushi (quebra de equilíbrio) das nove técnicas de projeção do Wado-Ryū. O parceiro fica em posição natural. O projetor pratica a entrada — fechar distância, criar a pega ou o contacto corporal de desequilíbrio e perturbar o centro de gravidade do parceiro — SEM completar a projeção. Foca-se nos primeiros 70% da projeção, que é onde ocorrem a maioria das falhas. A projeção em si é relativamente simples assim que o kuzushi é conseguido. Treina as entradas para: Byobu Daoshi (queda do biombo), Koma Nage (pião), Kubi Wa (anel ao pescoço), progredindo pelas nove.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Preparação para Nage-Waza"
+    },
+    {
+      "name": "Tsubame Gaeshi — Progressão com Colchão de Quedas",
+      "desc": "Treino progressivo do Tsubame Gaeshi (projeção Reversão da Andorinha). Fase 1: o parceiro ataca, o projetor pratica a entrada e a posição da anca sobre um colchão de quedas sem completar a projeção. Fase 2: execução a baixa velocidade para o colchão com cooperação do parceiro. Fase 3: execução à velocidade máxima com ataque comprometido e resposta dinâmica. O colchão de quedas remove o medo de cair que impede a prática comprometida das técnicas de projeção. O Tsubame Gaeshi exige uma reversão rápida e comprometida — uma prática hesitante produz uma técnica hesitante.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Preparação para Nage-Waza"
+    },
+    {
+      "name": "Tanto Dori — Exercício de Reação com Faca de Espuma",
+      "desc": "Treino de reação para a defesa contra faca usando uma faca de treino em espuma. O parceiro ataca com golpes de faca aleatórios (de cima, em estocada, corte lateral) a velocidade crescente. O defensor tem de identificar o ângulo de ataque e executar a evasão/desvio inicial — SEM completar a técnica de desarmamento. A faca de espuma permite velocidade realista sem risco de lesão. Desenvolve as competências de ler-e-reagir que tornam o tanto dori funcional em vez de coreográfico. Progride de ataques anunciados para totalmente aleatórios.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Defesa contra Armas"
+    },
+    {
+      "name": "Tanto Dori — Isolamento da Chave de Pulso (Exercício de Cooperação)",
+      "desc": "Isolar as finalizações de chave articular e desarmamento comuns às 10 sequências de tanto dori. O parceiro segura uma faca de espuma numa pega estática. O defensor pratica o controlo do pulso, a aplicação da alavanca e o desarmamento a partir de uma posição de partida lenta e controlada. Ênfase na colocação correta das mãos, no ângulo da alavanca e no posicionamento corporal que torna a chave eficaz. Cada tanto dori termina com uma técnica de controlo — estas têm de ser treinadas separadamente da fase de evasão/entrada para desenvolver competência real.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Defesa contra Armas"
+    },
+    {
+      "name": "Idori — Exercício de Arranque Explosivo de Seiza para a Ação",
+      "desc": "Desenvolver a transição explosiva de seiza (posição formal de joelhos) para a ação defensiva exigida nas técnicas de Idori. A partir de seiza, ao sinal do treinador, o atleta tem de erguer-se para uma posição defensiva o mais depressa possível. Cronometrado com um cronómetro — mede a melhoria ao longo das sessões. A posição de partida sentada é singularmente desafiante porque a prontidão atlética normal (joelhos fletidos, pernas carregadas) está ausente. O exercício desenvolve a potência dos flexores da anca e o controlo do tronco para gerar movimento defensivo a partir de uma base ajoelhada.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Defesa contra Armas"
+    },
+    {
+      "name": "San Mi-Ittai — Exercício de Contra-Ataque em Três Fases",
+      "desc": "Treinar a unidade dos três corpos (ten-i, ten-tai, ten-gi) que define o kihon kumite do Wado-Ryū. Fase 1 (ten-i — mudança de posição): o parceiro ataca, o defensor muda apenas de posição — sem virar o corpo, sem técnica. Fase 2 (ten-tai — realinhamento do corpo): o mesmo ataque, o defensor muda E roda/realinha o corpo para reduzir a área-alvo. Fase 3 (ten-gi — execução da técnica): o mesmo ataque, o defensor muda, realinha E executa o contra-ataque enquanto o ataque passa. Isolar cada fase evita o erro comum de saltar diretamente para a técnica sem uma evasão adequada.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Taisabaki e Princípios"
+    },
+    {
+      "name": "Go no Sen / Sen no Sen / Sen Sen no Sen — Escada de Timing",
+      "desc": "Um exercício progressivo de timing para as três táticas de timing do Wado-Ryū. Usando o mesmo ataque (junzuki-chudan) de um parceiro: Ronda 1 (Go no Sen): o defensor defende o ataque DEPOIS de este chegar e depois contra-ataca. Ronda 2 (Sen no Sen): o defensor interceta EM SIMULTÂNEO — a técnica e o contra-ataque acontecem ao mesmo tempo. Ronda 3 (Sen Sen no Sen): o defensor ataca ANTES de a técnica do adversário se completar. Cada ronda representa um nível mais elevado de sofisticação de timing. O exercício torna os conceitos abstratos de timing concretos e mensuráveis.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Taisabaki e Princípios"
+    },
+    {
+      "name": "Estabilidade de Kiba-dachi — Exercício de Empurrar a Pares (Posições Wado-Ryū)",
+      "desc": "Estabilidade de posição com resistência de parceiro especificamente para o repertório de posições do Wado-Ryū. O atleta assume cada posição (junzuki-dachi, gyakuzuki-dachi, neko-ashi-dachi, kiba-dachi, seishan-dachi) enquanto o parceiro aplica forças de empurrar das quatro direções. O atleta tem de manter a posição sem deslocar os pés. Desenvolve a qualidade enraizada que torna as posições do Wado-Ryū funcionais sob a pressão do combate — as posições têm de absorver e redirecionar a força, não apenas parecer corretas.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Kihon Tsuki e Keri"
+    },
+    {
+      "name": "Potência de Empi-uchi — Lançamento Rotacional com Bola Medicinal",
+      "desc": "Desenvolver a potência rotacional para o empi-uchi (golpe de cotovelo) — uma técnica presente em múltiplas combinações e katas do Wado-Ryū. De pé, perpendicularmente a uma parede, o atleta roda de forma explosiva e lança uma bola medicinal contra a parede, apanha-a e repete. O padrão de rotação imita o golpe de cotovelo conduzido pela anca. Variações: paralelo à parede (empi horizontal), de frente para a parede (age-empi / cotovelo ascendente). A bola medicinal fornece resistência que sobrecarrega a rotação, desenvolvendo a potência que torna os golpes de empi decisivos.",
+      "chapter": "Exercícios Wado-Ryū",
+      "group": "Kihon Tsuki e Keri"
+    }
+  ]
+}
