@@ -3,6 +3,7 @@ import { KUMITE_DRILLS } from '../content/index.js';
 import { ink } from '../parts/grade.js';
 import { mono } from '../parts/fonts.js';
 import { MI } from '../parts/icon.jsx';
+import { FoldSign } from '../parts/fold.jsx';
 import { PillRow } from '../parts/choice.jsx';
 import { LANG } from '../language.js';
 import { PageShell } from '../parts/page.jsx';
@@ -81,10 +82,10 @@ export function KumiteDrillsLibrary({onMenu,onHome}){
       return <ExpandableCard key={d.id} accentColor={col} isExpanded={isOpen} onToggle={function(){setOpen(isOpen?null:d.id);}} header={<>
           <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start",gap:"0.6rem"}}>
             <div style={{flex:1,minWidth:0}}>
-              <div style={{fontWeight:700,fontSize:"var(--text-md)",letterSpacing:"-0.01em",color:"var(--text-primary)",lineHeight:1.3}}>{L(d.name)}</div>
+              <div id={"fold-"+d.id} style={{fontWeight:700,fontSize:"var(--text-md)",letterSpacing:"-0.01em",color:"var(--text-primary)",lineHeight:1.3}}>{L(d.name)}</div>
               {d.japanese_term&&<div style={{fontFamily:mono,fontSize:"var(--text-sm)",color:col,marginTop:"var(--sp-1)"}}>{d.japanese_term}</div>}
             </div>
-            <span style={{fontSize:"var(--text-lg)",color:"var(--text-muted)",transform:isOpen?"rotate(180deg)":"none",transition:"transform .2s ease",flexShrink:0}}>⌄</span>
+            <FoldSign open={isOpen} title={"fold-"+d.id} style={{flexShrink:0}}/>
           </div>
           {dtags.length>0&&<div style={{display:"flex",flexWrap:"wrap",gap:"var(--sp-2)",marginTop:"0.45rem"}}>
             {dtags.map(function(t,i){return <button key={i} aria-pressed={tag===t} onClick={function(e){e.stopPropagation();setTag(tag===t?null:t);}} style={{fontSize:"var(--text-xs)",fontFamily:"'DM Sans',sans-serif",padding:"4px 10px",minHeight:28,borderRadius:4,border:"none",background:tag===t?col:"rgba(255,255,255,0.03)",color:tag===t?"var(--bg)":"var(--text-muted)",cursor:"pointer",fontWeight:tag===t?700:500}}>{t}</button>;})}

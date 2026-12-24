@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { STRENGTH_MOBILITY } from '../content/index.js';
 import { mono } from '../parts/fonts.js';
 import { MI } from '../parts/icon.jsx';
+import { FoldSign } from '../parts/fold.jsx';
 import { PillRow } from '../parts/choice.jsx';
 import { LANG } from '../language.js';
 import { PageShell } from '../parts/page.jsx';
@@ -53,7 +54,7 @@ export function MobilityLibrary({onMenu,onHome}){
     {hotspots.length>0&&<div className="content-card" style={{marginBottom:"var(--sp-5)"}}>
       <div onClick={function(){setHsOpen(!hsOpen);}} style={{cursor:"pointer",display:"flex",justifyContent:"space-between",alignItems:"center",padding:"var(--sp-4) 0.9rem"}}>
         <div style={{fontFamily:mono,fontSize:"var(--text-sm)",fontWeight:700,color:"var(--accent-gold)"}}>{MI({name:"warning",size:20})} {LANG==='pt'?"Zonas de Risco de Lesão":"Injury Hotspots"}</div>
-        <span style={{fontSize:"var(--text-lg)",color:"var(--text-muted)",transform:hsOpen?"rotate(180deg)":"none",transition:"transform .2s ease"}}>⌄</span>
+        <FoldSign open={hsOpen} label={LANG==='pt'?"Zonas de Risco de Lesão":"Injury Hotspots"}/>
       </div>
       {hsOpen&&<div style={{padding:"0 0.9rem 0.85rem"}}>
         {hotspots.map(function(h,i){return <div key={i} className="line-in" style={{paddingTop:"0.7rem",marginTop:"0.7rem",borderTop:"1px solid #1e1e24"}}>
@@ -81,8 +82,8 @@ export function MobilityLibrary({onMenu,onHome}){
           var cues=(e.cues||[]).map(function(c){return smL(c);});
           return <ExpandableCard key={key} accentColor={col} isExpanded={isOpen} onToggle={function(){setOpen(isOpen?null:key);}} header={<>
               <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start",gap:"0.6rem"}}>
-                <div style={{flex:1,minWidth:0}}><div style={{fontWeight:700,fontSize:"var(--text-md)",letterSpacing:"-0.01em",color:"var(--text-primary)",lineHeight:1.3}}>{smL(e.name)}</div></div>
-                <span style={{fontSize:"var(--text-lg)",color:"var(--text-muted)",transform:isOpen?"rotate(180deg)":"none",transition:"transform .2s ease",flexShrink:0}}>⌄</span>
+                <div style={{flex:1,minWidth:0}}><div id={"fold-"+key} style={{fontWeight:700,fontSize:"var(--text-md)",letterSpacing:"-0.01em",color:"var(--text-primary)",lineHeight:1.3}}>{smL(e.name)}</div></div>
+                <FoldSign open={isOpen} title={"fold-"+key} style={{flexShrink:0}}/>
               </div>
               <div style={{display:"flex",flexWrap:"wrap",gap:"0.35rem",marginTop:"var(--sp-3)",alignItems:"center"}}>
                 {lm.l&&<LevelBadge label={smL(lm.l)} color={col}/>}
