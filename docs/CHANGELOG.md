@@ -4,7 +4,7 @@ Every session and every change to this repo, newest first: date, what was done, 
 
 ## 24 Dec 2026 · The page is built, and opens with no network (step 2 of the refactor, row W2)
 
-Asked by the conductor session of Pedro's restructure run. The build step in `deploy.yml` waits for Pedro's yes. Models: not named here, by a rule of this run; one fresh reader tried to break the update path.
+Asked by the conductor session of Pedro's restructure run. Pedro said yes to the build step in `deploy.yml` on 24 December 2026. Models: not named here, by a rule of this run; one fresh reader tried to break the update path.
 
 - Done: Vite 8.4.5 builds `index.html`, `src/app.jsx` and `src/data.js` to `dist/`. No line of the content or of the screens changed; they got imports and exports. The CSS stays in the page, in its order. React 18.2.0 and marked 12.0.1 come from npm; Babel is gone from the page.
 - Done: the faces are files of the site, with the style sheets of Google as they were. The icon face holds 43 icons (77 kB, 5.4 MB before). No request leaves the site but the films.
@@ -16,7 +16,7 @@ Asked by the conductor session of Pedro's restructure run. The build step in `de
 - Found by the fresh reader, and repaired, each with a case: an empty page when the new page came and its script did not; a page that never answers held the visit; a face that never ends held the worker and the way back; a version that was taken back could come again; a full phone kept half a version; the answers 403 and 429 came in place of the page; a store that fails emptied the page; a page or a script that broke off or stood still in the middle gave an empty page.
 - Found by the gate in the first run of this pull request, and repaired: a download that stood still in the worker held the same script for the page, also when the network was good again; and the page tried again one time only, not one time for each visit.
 - Found: the new cases of the proof were unsteady while 8 of them ran at one time, and one run of the gate hung. They run after the others now, three at a time, and a case with no end in five minutes is red with its name. Eight rounds after that: equal. The step that hung is not proved.
-- Open: the secret scan of `gate` takes two names of referee gestures in `src/app.jsx` for keys, because their line is in a new file. The exception for `.gitleaks.toml` is in the pull request and waits for Pedro.
+- The secret scan of `gate` takes two names of referee gestures in `src/app.jsx` for keys, because their line is in a new file. One line in `.gitleaksignore` names that finding, on Pedro's yes. `.agent/gate.toml` knows `src/` and the build file; two lines of `.agent/profile.toml` say what is true now.
 - Not repaired: another site on the same host can delete the stores; the next visit with a network fills them again.
 - Record: 960 looks, 2,070 presses and 24 of the 27 old cases have the same lines. Three cases of the network have new lines, by plan; the pull request has each one.
 - Decided: the version stays v75, because no text of the site changes. No copy goes to `archive/html-versions/`; rule 4 of `AGENTS.md` says now that git holds the versions. The worker waits 4 seconds for the page when it has a stored one.

@@ -5,7 +5,7 @@
 docs = ["**/*.md", "docs/**", "portfolio/**", "backlog/**", "marketing/**", ".agent/**", ".agents/**", ".claude/**", "scripts/guard/**", ".copier-answers.yml", ".gitignore", "archive/**", "data/**", "images/**", "sources/**"]
 # design/ is here, not in docs: a change of design/tokens.json must run the checks.
 # archive/, data/, images/, sources/ are in docs: no test reads them.
-force = ["package.json", "package-lock.json", ".github/**", "design/**", "*.toml", "*.html", "tests/**", "*.css", "tools/**"]
+force = ["package.json", "package-lock.json", ".github/**", "design/**", "*.toml", "*.html", "tests/**", "*.css", "tools/**", "src/**", "vite.config.mjs"]
 source = []
 shared = []
 
