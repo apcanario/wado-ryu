@@ -3,12 +3,12 @@ import React, { useState, useMemo, useRef, useEffect, useCallback } from 'react'
 import ReactDOM from 'react-dom';
 import { marked } from 'marked';
 import {
-  EX, EX_PT, SYL, SYL_PT, EXAMS, EXAMS_PT, KIHON_SECTIONS, KIHON_SECTIONS_PT, KUMITE_FORMS, KUMITE_FORMS_PT, WEAPONS_DATA, WEAPONS_DATA_PT,
-  HISTORY_PAGES, HISTORY_PAGES_PT, HISTORY_C, HISTORY_C_PT, PRINCIPLES_PAGES, PRINCIPLES_PAGES_PT, PRINCIPLES_C, PRINCIPLES_C_PT, CREDITS_C,
-  CREDITS_C_PT, CREDITS_INTRO, CREDITS_INTRO_PT, CREDITS_LINEAGE, CREDITS_LINEAGE_PT, ACK_INTRO, ACK_INTRO_PT, GLOSSARY, GLOSSARY_PT, WKF_RULES,
-  WKF_RULES_PT, WKF_TERMINOLOGY, WKF_TERMINOLOGY_PT, WKF_CATEGORIES, WKF_CATEGORIES_PT, KATA, WKF_GESTURES, KUMITE_VIDEOS,
+  EX, EX_PT, SYL, SYL_PT, EXAMS, EXAMS_PT, KIHON_SECTIONS, KUMITE_FORMS, KUMITE_FORMS_PT, WEAPONS_DATA, WEAPONS_DATA_PT, HISTORY_PAGES,
+  HISTORY_PAGES_PT, HISTORY_C, HISTORY_C_PT, PRINCIPLES_PAGES, PRINCIPLES_PAGES_PT, PRINCIPLES_C, PRINCIPLES_C_PT, CREDITS_C, CREDITS_C_PT,
+  CREDITS_INTRO, CREDITS_INTRO_PT, CREDITS_LINEAGE, CREDITS_LINEAGE_PT, ACK_INTRO, ACK_INTRO_PT, GLOSSARY, GLOSSARY_PT, WKF_RULES, WKF_RULES_PT,
+  WKF_TERMINOLOGY, WKF_TERMINOLOGY_PT, WKF_CATEGORIES, WKF_CATEGORIES_PT, KATA, WKF_GESTURES, KUMITE_VIDEOS,
 } from './content/index.js';
-import { KIHON_IMAGES, KUMITE_IMAGES, HISTORY_IMAGES, CORNERSTONES_IMAGE, WEAPONS_IMAGES, WKF_IMAGES } from './pictures.js';
+import { KUMITE_IMAGES, HISTORY_IMAGES, CORNERSTONES_IMAGE, WEAPONS_IMAGES, WKF_IMAGES } from './pictures.js';
 import { mono, monoLight } from './parts/fonts.js';
 import { glabel, LANG, tL, t } from './language.js';
 import { useSwipeBack, NavDrawer, TopBar, PageShell, NavTile, SecLabel, BackLink, BackgroundFX } from './parts/page.jsx';
@@ -25,42 +25,13 @@ import { SportKumiteSessionsView } from './screens/SportKumiteSessionsView.jsx';
 import { KataListView } from './screens/KataListView.jsx';
 import { KataDetailView } from './screens/KataDetailView.jsx';
 import { KihonView } from './screens/KihonView.jsx';
+import { KihonSectionView } from './screens/KihonSectionView.jsx';
 import { CM } from './parts/categories.js';
 import { viewToHash, hashToView } from './routes.js';
 
 function LineageConnector({color}){
   var c=color||"var(--accent-orange)";
   return <div style={{height:32,width:1,borderLeft:"1px solid "+c,opacity:0.55,margin:"0 auto"}}/>;
-}
-function KihonSectionView({id,onMenu,onHome}){
-  const section=(LANG==='pt'?KIHON_SECTIONS_PT:KIHON_SECTIONS).find(s=>s.id===id);
-  const [expanded,setExpanded]=useState(null);
-  if(!section) return <PageShell title="Not Found" onMenu={onMenu} onHome={onHome}><p style={{color:"var(--text-muted)"}}>Section not found.</p></PageShell>;
-  return <PageShell title={section.name} subtitle={section.count+(LANG==='pt'?" técnicas":" techniques")} onMenu={onMenu} onHome={onHome}>
-    {section.images&&section.images.map((imgKey,i)=>KIHON_IMAGES[imgKey]?<div key={imgKey} style={{marginTop:i===0?"var(--sp-3)":"0.8rem",background:"var(--bg-code)",border:"var(--surface-border)",borderRadius:14,overflow:"hidden"}}>
-      <img {...KIHON_IMAGES[imgKey]} className="kihonimg" alt={section.name+" reference "+i} style={{width:"100%",display:"block"}} />
-    </div>:null)}
-    {section.intro&&<div className="content-card" style={{padding:"var(--sp-5)",marginTop:"var(--sp-5)"}}><p style={{color:"var(--text-secondary)",fontSize:"var(--text-md)",lineHeight:1.7}}>{section.intro}</p></div>}
-    <div style={{marginTop:"var(--sp-5)"}}>
-      <div style={{display:"flex",alignItems:"center",gap:"var(--sp-3)",marginBottom:"0.6rem"}}><span style={{fontFamily:mono,fontSize:"var(--text-sm)",color:"var(--accent-red)",fontWeight:700}}>{LANG==='pt'?'REFER\u00caNCIA DE T\u00c9CNICAS':'TECHNIQUE REFERENCE'}</span><div style={{flex:1,height:1,background:"var(--border)"}}></div></div>
-      {section.techniques.map((t,i)=>{
-        const isOpen=expanded===i;
-        return <div key={i} style={{background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px solid "+(isOpen?"var(--border-active)":"var(--border)"),borderRadius:14,marginBottom:"0.35rem",overflow:"hidden"}}>
-          <button onClick={()=>setExpanded(isOpen?null:i)} style={{width:"100%",padding:"var(--sp-5)",cursor:"pointer",textAlign:"left",display:"flex",alignItems:"center",gap:"0.6rem",background:"transparent",border:"none"}}>
-            <div style={{width:24,height:24,borderRadius:14,background:"var(--accent-red)15",display:"flex",alignItems:"center",justifyContent:"center",fontFamily:mono,fontSize:"var(--text-xs)",fontWeight:700,color:"var(--accent-red)",flexShrink:0}}>{i+1}</div>
-            <div style={{flex:1,minWidth:0}}>
-              <div style={{fontWeight:700,fontSize:"var(--text-base)",color:"var(--text-primary)"}}>{t.jp}</div>
-              <div style={{fontSize:"var(--text-sm)",color:"var(--text-muted)",marginTop:"0.05rem"}}>{t.en}</div>
-            </div>
-            <span style={{color:"var(--text-dim)",fontSize:"var(--text-base)",flexShrink:0,transform:isOpen?"rotate(90deg)":"none",transition:"transform 0.15s"}}>{"›"}</span>
-          </button>
-          {isOpen&&<div style={{padding:"0 0.9rem 0.8rem",borderTop:"var(--surface-border)"}}>
-            <p style={{color:"var(--text-secondary)",fontSize:"var(--text-base)",lineHeight:1.7,marginTop:"0.6rem"}}>{t.desc}</p>
-          </div>}
-        </div>
-      })}
-    </div>
-  </PageShell>
 }
 function KumiteFormsView({onNav,onMenu,onHome}){
   const KF=(LANG==='pt')?KUMITE_FORMS_PT:KUMITE_FORMS;const groups=[KF.sanbon,KF.ohyo,KF.kihon];
