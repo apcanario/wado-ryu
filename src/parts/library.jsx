@@ -33,6 +33,6 @@ export function ClearAllBtn({onClick,color}){
 export function ExpandableCard({accentColor,isExpanded,onToggle,header,children}){
   return <div style={{background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",borderRadius:14,border:"1px solid rgba(255,255,255,0.04)",boxShadow:"0 2px 12px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.02)",padding:"0.85rem 0.9rem"}}>
     <div onClick={onToggle} style={{cursor:"pointer"}}>{header}</div>
-    {isExpanded&&<div style={{marginTop:"var(--sp-4)",paddingTop:"var(--sp-4)",borderTop:"1px solid transparent",borderImage:"linear-gradient(90deg, transparent, #2a2a32, transparent) 1"}}>{children}</div>}
+    {isExpanded&&<div className="line-open" style={{marginTop:"var(--sp-4)",paddingTop:"var(--sp-4)",borderTop:"1px solid transparent",borderImage:"linear-gradient(90deg, transparent, #2a2a32, transparent) 1"}}>{children}</div>}
   </div>;
 }

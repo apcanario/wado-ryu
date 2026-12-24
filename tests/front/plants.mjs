@@ -123,6 +123,8 @@ export const PLANTS = [
   { name: 'the drawer to try does not hear that the browser shut it', files: page("el.addEventListener('close',hear);el.showModal", 'el.showModal'), cases: ['drawer: the one'] },
   { name: 'the drawer to try is darker', files: page('.sheet::backdrop{background:none}', ''), cases: ['drawer: the one'] },
   { name: 'the drawer to try comes to all', files: page('/[?&]try=drawer(&|$)/.test(window.location.search)&&', ''), press: ['pt #/'] },
+  { name: 'the field that a person is in shows no ring', files: page('input:focus-visible{outline:2px solid var(--accent-ink);', 'input:focus-visible{outline:none;'), cases: ['keys: the way'] },
+  { name: 'the line that fades in an open card is nearly black in light mode', files: page('[data-theme="light"] .line-open {', '[data-theme="light"] .line-none {'), cases: ['lines: none'] },
   { name: 'the names of the icons are heard', files: page("'aria-hidden': true,", ''), cases: ['names: what'] },
   { name: 'the sign over the glossary has lost its name', files: page('aria-label={LANG===\'pt\'?"Pesquisar no glossário":"Search the glossary"}', ''), cases: ['names: what'] },
   { name: 'the sign of a card is out of the way of the keys', files: page('className="foldsign"', 'className="foldsign" tabIndex={-1} disabled'), looks: [D + '#/sport-kumite/drills'], cases: ['cards: a key'] },

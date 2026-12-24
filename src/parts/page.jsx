@@ -62,7 +62,7 @@ export function NavDrawer({open,onClose,onNav}){
         </div>
       </div>
       <div style={{padding:"0.8rem 0.6rem"}}>
-        <input value={q} onChange={e=>setQ(e.target.value)} onKeyDown={e=>{if(e.key==="Enter"&&q.trim().length>=2)go({type:"search",query:q.trim()})}} placeholder={t('searchExercises')} style={{width:"100%",background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px solid var(--border-active)",borderRadius:14,padding:"0.6rem 0.8rem",color:"var(--text-primary)",fontSize:"var(--text-md)",fontFamily:"'DM Sans',sans-serif",outline:"none",marginBottom:"0.6rem"}}/>
+        <input value={q} onChange={e=>setQ(e.target.value)} onKeyDown={e=>{if(e.key==="Enter"&&q.trim().length>=2)go({type:"search",query:q.trim()})}} placeholder={t('searchExercises')} style={{width:"100%",background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px solid var(--border-active)",borderRadius:14,padding:"0.6rem 0.8rem",color:"var(--text-primary)",fontSize:"var(--text-md)",fontFamily:"'DM Sans',sans-serif",marginBottom:"0.6rem"}}/>
         <div style={navSec("var(--accent-red)")}>{LANG==='pt'?'Navegar':'Navigate'}</div>
         <button onClick={()=>go({type:"home"})} style={navBtn()}>{MI({name:"home",size:22})}<span>{LANG==='pt'?'Início':'Home'}</span></button>
         <button onClick={()=>go({type:"sportKumite"})} style={navBtn()}>{MI({name:"sports_mma",size:22})}<span>{tL("Sport Kumite")}</span></button>
@@ -119,7 +119,7 @@ export function NavTile({icon,name,desc,color,onClick,big,className,gradClass,ba
   </button>;
 }
 export function SecLabel({children}){
-  return <div className="home-seclabel" style={{fontFamily:mono,fontSize:"var(--text-xs)",color:monoLight,fontWeight:700,letterSpacing:"0.08em",textTransform:"uppercase",alignItems:"center",gap:"var(--sp-3)",margin:"2.5rem 0 var(--sp-5)"}}><span>{children}</span><span style={{flex:1,height:1,background:"linear-gradient(90deg, #2a2a32, transparent)"}}/></div>;
+  return <div className="home-seclabel" style={{fontFamily:mono,fontSize:"var(--text-xs)",color:monoLight,fontWeight:700,letterSpacing:"0.08em",textTransform:"uppercase",alignItems:"center",gap:"var(--sp-3)",margin:"2.5rem 0 var(--sp-5)"}}><span>{children}</span><span className="line-fade" style={{flex:1,height:1,background:"linear-gradient(90deg, #2a2a32, transparent)"}}/></div>;
 }
 export function BackLink(){return <button className="backlink" onClick={()=>{if(window.history.length>1){window.history.back();}}}>{"← "}{t('back')}</button>;}
 export function BackgroundFX(){
