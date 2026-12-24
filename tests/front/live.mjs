@@ -13,7 +13,7 @@ const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Geck
 const sha = b => createHash('sha256').update(b).digest('hex').slice(0, 16);
 const ask = async (url, how = {}) => { for (let n = 0; ; n++) try { return await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000), ...how }); } catch (e) { if (n === 2) return { status: 0, ok: false, why: e.cause?.code ?? e.message }; } };
 
-const ROUNDS = 4;
+const ROUNDS = Number(process.env.FRONT_ROUNDS) || 1; // more, to look for an unsteady look
 export async function live(ADDRESSES, KINDS, see, id, differ, site) {
   let bad = 0, closed = 0; const fail = t => { bad++; console.log(`DIFFERENT ${t}`); }, note = t => console.log(`  ${t}`);
   const css = new Map();

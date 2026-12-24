@@ -11,6 +11,7 @@ Asked by the conductor session of Pedro's restructure run; Pedro approved the re
 - Done: the page before the repair is `archive/html-versions/karate-handbook-v74.html`; footer v75.
 - Done: the proof has the case `cards with a warning` and closes 12 blind places that a fresh reader proved (the 30 drills under the sessions, a second press, the word Back on each screen, light mode with a card open, two more widths, each address on a desk, and others); 14 more planted faults.
 - Proof: a copy with the repair and the old footer, against the record of v74: only these five cards differ, in two languages. Then the record was made again from the commit of v75: 960 looks, 320 of 320 texts equal but for the footer, the same 167 pictures.
+- Done: the part `live` compares the real hosts with the stand-ins on the same machine and names each value that differs. One run had said "another look" for 4 of 32 addresses and not what; four rounds after the change: 128 of 128 equal. The cause of that one run is not proved (tried: late faces, a motion that still runs, the choice of a fallback face).
 - Corrected: README and AGENTS said 468 exercises (47 and the libraries), about 250 terms (202), `esm.sh` (cdnjs), 64 versions, "fully offline", no rounded corners, and `data/` as the source of the texts.
 - Not changed: `portfolio/case.toml` still says version 74, and `case.md` 74 versions: pull request 10 holds the case and waits for Pedro.
 
