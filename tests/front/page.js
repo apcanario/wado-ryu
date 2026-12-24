@@ -8,11 +8,11 @@
 
   // ---- waiting: React has drawn one time (an error can empty the page after that: then it is empty, and that is what a person sees), each face that the page asked for is there, nothing moves ----
   const ends = a => { const e = a.effect?.getComputedTiming().endTime; return e !== Infinity && e != null; };
-  function calm() { // a motion that ends is at its end; one that never ends stands at its first moment
-    for (const a of document.getAnimations()) { if (ends(a)) { try { a.finish(); } catch { a.cancel(); } } else { a.pause(); a.currentTime = 0; } } }
+  function calm() { // a motion that ends is at its end; one that never ends stands at its first moment. Gives how many still ran
+    let ran = 0; for (const a of document.getAnimations()) { if (ends(a)) { if (a.playState === 'finished') continue; ran++; try { a.finish(); } catch { a.cancel(); } } else { a.pause(); a.currentTime = 0; } } return ran; }
   async function settle() {
-    for (let quiet = 0, n = 0; quiet < 2; n++) { if (n > 400) throw new Error(`the page does not come to rest: ${last}, faces ${document.fonts.status}, at ${scrollY}`); busy = 0; await frame(); calm(); await null;
-      const still = !busy && document.fonts.status === 'loaded' && (drawn ||= !!document.querySelector('#root')?.firstElementChild); quiet = still ? quiet + 1 : 0; } }
+    for (let quiet = 0, n = 0; quiet < 2; n++) { if (n > 400) throw new Error(`the page does not come to rest: ${last}, faces ${document.fonts.status}, at ${scrollY}`); busy = 0; await frame(); const ran = calm(); await null; // the end of one motion can start the next: a colour that is handed down
+      const still = !busy && !ran && document.fonts.status === 'loaded' && (drawn ||= !!document.querySelector('#root')?.firstElementChild); quiet = still ? quiet + 1 : 0; } }
   /** Down the page as a person goes, one screen at a time: each picture that waits for its turn loads, each card that waits comes. Then the start again. */
   async function walk() {
     const step = Math.max(200, innerHeight * .8), was = scrollY;
@@ -52,7 +52,10 @@
         const q = getComputedStyle(el, p); if (/before|after/.test(p) && q.content === 'none') continue; rows.push([key + p, p, '', q.content, '', style(q)]); }
     }
     const faces = [...document.fonts].filter(f => f.status === 'error').map(f => f.family); if (faces.length) broken.push(`face ${faces}`);
-    rows.push(['page', 'page', `title ${document.title}`, '', `${D.scrollWidth} ${D.scrollHeight} at ${scrollX} ${scrollY}`, '']);
+    for (const p of ['::-webkit-scrollbar', '::-webkit-scrollbar-thumb']) rows.push([`body${p}`, p, '', '', '', style(getComputedStyle(document.body, p))]);
+    // The ground of chosen text is what the page sets. Its other values come from the text, and this browser keeps an old one of them after a change of mode.
+    rows.push(['body::selection', '::selection', getComputedStyle(document.body, '::selection').backgroundColor, '', '', '']);
+    rows.push(['page', 'page', `title ${document.title} ${[...document.querySelectorAll('meta')].map(m => `${m.name || 'charset'}=${m.content || m.getAttribute('charset')}`).join(' ')}`, '', `${D.scrollWidth} ${D.scrollHeight} at ${scrollX} ${scrollY}`, '']);
     return { look: hash(rows.map(r => r.join('\t')).join('\n')), text: text.join('\n'), pictures, broken, ...(full && { props, rows }) };
   }
 
@@ -66,6 +69,6 @@
   const words2 = () => document.querySelector('#root').innerText, empty = () => !document.querySelector('#root').firstElementChild;
 
   // ---- motion: the words of each transition and animation that runs now ----
-  const moves = () => [...new Set(document.getAnimations().map(a => { const e = a.effect, x = e.getTiming(); return `${e.target.id ? '#' + e.target.id : e.target.localName}${e.target.className && typeof e.target.className === 'string' ? '.' + e.target.className.trim().split(/\s+/)[0] : ''}${e.pseudoElement ?? ''} ${a.transitionProperty ?? a.animationName ?? 'other'} ${x.duration}ms${x.delay ? ` after ${x.delay}ms` : ''}${x.iterations === Infinity ? ' for ever' : ''} ${x.easing}`; }))].sort();
+  const moves = () => [...new Set(document.getAnimations().map(a => { const e = a.effect, x = e.getTiming(); return `${e.target.id ? '#' + e.target.id : e.target.localName}${e.target.className && typeof e.target.className === 'string' ? '.' + e.target.className.trim().split(/\s+/)[0] : ''}${e.pseudoElement ?? ''} ${a.transitionProperty ?? a.animationName ?? 'other'} ${x.duration}ms${x.delay ? ` after ${x.delay}ms` : ''}${x.iterations === Infinity ? ' for ever' : ''} ${x.easing}${/^-ua-/.test(a.animationName) ? '' : `: ${e.getKeyframes().map(({ offset, computedOffset, easing, composite, ...k }) => `${computedOffset} ${Object.entries(k).sort().map(([p, v]) => `${p} ${v}`).join(', ')}`).join(' > ').slice(0, 300)}`}`; }))].sort();
   window.__t = { frame, settle, walk, look, controls, find, meets, name, label, moves, calm, hash, empty, words: words2 };
 })();

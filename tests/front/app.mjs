@@ -55,8 +55,8 @@ function outside(q, broken) { // what the stand-in says to one request
 // One raster thread and no partial tiles: without these a picture of the same page differs by some edge pixels.
 // One set of fallback letters (from the lock file) on each machine: a sign that no face of the page has takes its width from there.
 const ARGS = ['--disable-partial-raster', '--num-raster-threads=1', '--disable-gpu', '--disable-lcd-text', '--disable-skia-runtime-opts', '--font-render-hinting=none', '--force-color-profile=srgb'];
-/** A browser. live: with the real hosts; else each host but this machine is the stand-in. broken: parts of outside addresses that answer 404. */
-export async function browser({ live = false, broken = [], many = 8 } = {}) {
+/** A browser. live: with the real hosts; else each host but this machine is the stand-in. broken: parts of outside addresses that answer 404. slow: { part: milliseconds } that an answer waits. */
+export async function browser({ live = false, broken = [], slow = {}, many = 8 } = {}) {
   const dir = mkdtempSync(join(tmpdir(), 'front-')), env = { ...process.env, CHROMIUM_HEADLESS_SHELL: 'playwright' }; let server, args = ARGS; // the shell that Playwright downloads: a cloud session can have another build beside it
   writeFileSync(join(dir, 'fonts.conf'), `<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig><dir>${pack('dejavu-fonts-ttf', 'ttf')}</dir><cachedir>${join(dir, 'cache')}</cachedir></fontconfig>`);
   env.FONTCONFIG_FILE = join(dir, 'fonts.conf');
@@ -64,7 +64,7 @@ export async function browser({ live = false, broken = [], many = 8 } = {}) {
     const key = join(dir, 'key.pem'), cert = join(dir, 'cert.pem'); // made for this run, never kept in the repo
     execFileSync('openssl', ['req', '-x509', '-newkey', 'ec', '-pkeyopt', 'ec_paramgen_curve:prime256v1', '-nodes', '-days', '2', '-subj', '/CN=outside', '-keyout', key, '-out', cert], { stdio: 'ignore' });
     const x = new X509Certificate(readFileSync(cert)), pin = createHash('sha256').update(x.publicKey.export({ type: 'spki', format: 'der' })).digest('base64');
-    server = secure({ key: readFileSync(key), cert: readFileSync(cert) }, (q, r) => { const [code, type, cache, body] = outside(q, broken); r.writeHead(code, { 'content-type': type, 'cache-control': cache, 'access-control-allow-origin': '*' }); r.end(body); });
+    server = secure({ key: readFileSync(key), cert: readFileSync(cert) }, async (q, r) => { const [code, type, cache, body] = outside(q, broken), late = Object.entries(slow).find(([k]) => (q.headers.host + q.url).includes(k)); if (late) await new Promise(d => setTimeout(d, late[1])); r.writeHead(code, { 'content-type': type, 'cache-control': cache, 'access-control-allow-origin': '*' }); r.end(body); });
     await new Promise(done => server.listen(0, '127.0.0.1', done));
     for (const k of Object.keys(env)) if (/_proxy$/i.test(k)) delete env[k];
     args = [...ARGS, '--no-proxy-server', `--host-resolver-rules=MAP * 127.0.0.1:${server.address().port}, EXCLUDE 127.0.0.1`, `--ignore-certificate-errors-spki-list=${pin}`];
@@ -79,7 +79,7 @@ export async function browser({ live = false, broken = [], many = 8 } = {}) {
 }
 
 const phone = (width, height) => ({ viewport: { width, height }, isMobile: true, hasTouch: true });
-export const SCREENS = { p390: phone(390, 844), t768: phone(768, 1024), d1440: { viewport: { width: 1440, height: 900 } } };
+export const SCREENS = { p390: phone(390, 844), w580: phone(580, 900), t768: phone(768, 1024), w1000: { viewport: { width: 1000, height: 800 } }, d1440: { viewport: { width: 1440, height: 900 } } };
 
 /** One person with one browser: a screen, a language, a mode. A new page has an empty storage but for `saved`. */
 export async function open(b, url, { screen = 'p390', saved = {}, low = false, flat = false, blocked = false, held = true, lasting = false } = {}) {
