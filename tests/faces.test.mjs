@@ -5,6 +5,7 @@ import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import ts from "typescript";
+import { source } from "./source.mjs";
 
 const read = (file, how = "utf8") => readFileSync(new URL(`../${file}`, import.meta.url), how);
 const list = read("src/fonts/icons.txt").split("\n").filter(Boolean);
@@ -14,7 +15,7 @@ const strings = (node) => ts.isStringLiteral(node) ? [node.text] : ts.isConditio
 export function icons(files) {
   const found = new Set(), unknown = [];
   for (const [name, text] of Object.entries(files)) {
-    const file = ts.createSourceFile(name, text.replace(/(;base64,)[A-Za-z0-9+/=]+/g, "$1"), ts.ScriptTarget.ESNext, true, name.endsWith("x") ? ts.ScriptKind.JSX : ts.ScriptKind.JS);
+    const file = ts.createSourceFile(name, name.endsWith(".json") ? `(${text})` : text, ts.ScriptTarget.ESNext, true, name.endsWith("x") ? ts.ScriptKind.JSX : ts.ScriptKind.JS);
     const take = (node, from) => { for (const s of strings(node)) if (s) found.add(s); else if (!from.test(node.getText())) unknown.push(`${name} line ${file.getLineAndCharacterOfPosition(node.pos).line + 1}: ${node.getText()}`); };
     (function visit(node) {
       if (ts.isCallExpression(node) && node.expression.getText() === "MI") {
@@ -30,7 +31,7 @@ export function icons(files) {
   return { found: [...found].sort(), unknown };
 }
 
-const files = { "src/app.jsx": read("src/app.jsx"), "src/data.js": read("src/data.js") };
+const files = source(undefined, /\.(jsx?|json)$/);
 
 test("each icon that the page names is in the icon face, and no other", () => {
   const { found, unknown } = icons(files);
@@ -39,8 +40,9 @@ test("each icon that the page names is in the icon face, and no other", () => {
 });
 
 test("a new icon in the screens or in the data is found", () => {
-  for (const [file, was, now] of [["src/app.jsx", 'name:"tune"', 'name:"zoom_in"'], ["src/app.jsx", '["Wado-Ryū Drills","exercise"', '["Wado-Ryū Drills","zoom_in"'], ["src/data.js", 'icon:"hub"', 'icon:"zoom_in"'], ["src/app.jsx", 'name:"tune"', "name:what"]]) {
-    assert.ok(files[file].includes(was), was);
+  for (const [was, now] of [['name:"tune"', 'name:"zoom_in"'], ['["Wado-Ryū Drills","exercise"', '["Wado-Ryū Drills","zoom_in"'], [/"?icon"?: ?"hub"/, '"icon":"zoom_in"'], ['name:"tune"', "name:what"]]) {
+    const file = Object.keys(files).find((f) => (was instanceof RegExp ? was.test(files[f]) : files[f].includes(was)));
+    assert.ok(file, String(was));
     const { found, unknown } = icons({ ...files, [file]: files[file].replace(was, now) });
     assert.ok(found.includes("zoom_in") || unknown.length === 1, `${now} is not found`);
   }

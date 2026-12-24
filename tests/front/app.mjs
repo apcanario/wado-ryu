@@ -11,6 +11,7 @@ import { availableParallelism, tmpdir } from 'node:os';
 import { dirname, extname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright-core';
+import { source } from '../source.mjs';
 
 export const HERE = dirname(fileURLToPath(import.meta.url)), ROOT = resolve(HERE, '../..');
 const need = createRequire(import.meta.url), PAGE = readFileSync(join(HERE, 'page.js'), 'utf8');
@@ -19,9 +20,9 @@ const PATH = '/wado-ryu/', AT = /^(\/old)?\/wado-ryu\//; // the site is not at t
 
 // ---- the site ----
 // from: this repo or a commit of it (the site is built from its index.html and src/), a commit from before the build (site/, or the top), or a folder that is the upload itself.
-// plant: { file: text => text }, a change that is not on the disk. 'page': index.html, src/data.js and src/app.jsx as one text. '/name': a file of the built site,
+// plant: { file: text => text }, a change that is not on the disk. 'page': index.html and each script and content file of src/ as one text. '/name': a file of the built site,
 // without the letters that the build puts in its name; null: it is not there.
-const PARTS = ['index.html', 'src/data.js', 'src/app.jsx'], plain = f => f.replace(/-[\w-]{8}(\.\w+)$/, '$1');
+const parts = dir => ['index.html', ...Object.keys(source(dir))], plain = f => f.replace(/-[\w-]{8}(\.\w+)$/, '$1');
 const git = (...a) => execFileSync('git', a, { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 28 });
 const change = (what, text, how) => { const next = how(text); if (next === text) throw new Error(`the plant in ${what} changes nothing`); return next; };
 /** The site as a list: { file: bytes }. */
@@ -32,7 +33,7 @@ export function site(from = ROOT, plant = {}) {
     if (in_('vite.config.mjs')) {
       const WANT = ['index.html', 'src', 'tools', 'vite.config.mjs', 'package.json'];
       if (commit) execFileSync('tar', ['-x', '-C', dir], { input: git('archive', commit, ...WANT) }); else for (const f of WANT) cpSync(join(from, f), join(dir, f), { recursive: true });
-      for (const [f, how] of Object.entries(plant)) { if (f[0] === '/') continue; const list = f === 'page' ? PARTS : [f], now = change(f, list.map(x => readFileSync(join(dir, x), 'utf8')).join('\0'), how).split('\0'); list.forEach((x, i) => writeFileSync(join(dir, x), now[i])); }
+      for (const [f, how] of Object.entries(plant)) { if (f[0] === '/') continue; const list = f === 'page' ? parts(dir) : [f], now = change(f, list.map(x => readFileSync(join(dir, x), 'utf8')).join('\0'), how).split('\0'); list.forEach((x, i) => writeFileSync(join(dir, x), now[i])); }
       symlinkSync(join(ROOT, 'node_modules'), join(dir, 'node_modules'));
       execFileSync(process.execPath, [join(ROOT, 'node_modules/vite/bin/vite.js'), 'build', '--logLevel', 'error'], { cwd: dir, stdio: ['ignore', 'pipe', 'pipe'] }); take(join(dir, 'dist'));
     } else if (commit) { const top = in_('site/index.html') ? 'site/' : ''; for (const f of ['index.html', 'tokens.css']) out.set(f, git('show', `${commit}:${top}${f}`)); }
