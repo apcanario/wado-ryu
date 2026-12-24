@@ -15,6 +15,9 @@ html,body{overscroll-behavior-x:none}html{font-size:112.5%}
   background: linear-gradient(160deg, rgba(196,18,48,0.12) 0%, var(--surface-bg) 40%, #f5f3ee 100%) !important;
   border-color: rgba(0,0,0,0.10) !important;
 }
+/* A field has the ground of a card in light mode too, and keeps its own edge. Without this it is black with black words. */
+[data-theme="light"] input[style*="linear-gradient(160deg"] { background: linear-gradient(160deg, rgba(196,18,48,0.12) 0%, var(--surface-bg) 40%, #f5f3ee 100%) !important; }
+[data-theme="light"] input::placeholder { color: var(--text-muted); opacity: 1; }
 [data-theme="light"] h1[style*="linear-gradient(135deg"] {
   background: linear-gradient(135deg, var(--text-primary), #3a3a3a) !important;
   -webkit-background-clip: text !important;
