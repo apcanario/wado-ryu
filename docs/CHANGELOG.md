@@ -10,8 +10,8 @@ Asked by the conductor session of Pedro's restructure run. Pedro said yes to bot
 - Done, light mode: three thin lines are no longer nearly black. The edge of the filter button and the edge of the small words for muscles have `--border-active`; the line in an open card of the warm-up and in the box of the injuries has `--border`.
 - Dark mode keeps its lines: their colours there are not those of the two names, so the change is for light mode alone.
 - Done: a new case, `lines: none is nearly black in light mode`, red on the page before. Three planted faults.
-- Found, not changed: two lines that fade out keep `#2a2a32` too, the one in an open card of the libraries and the one beside a heading of the start page. A fade is no edge, and Pedro was not asked about them.
-- The record of the proof is made again, for these colours alone.
+- Found, not changed: two lines that fade out keep `#2a2a32` too, the one in an open card of the libraries and the one beside a heading of the start page. Pedro said yes to them later the same evening; they come with slice 6 of row W5.
+- The record of the proof is made again, for these colours alone: 24 of 960 looks.
 
 ## 24 Dec 2026 · The plan for the shared parts, and the first one: the filters (row W5, slice 1)
 

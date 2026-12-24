@@ -312,13 +312,11 @@ edge, down: #/kata/chinto
 edge, a little down: #/kata
 on the start page: #/
 ## contrast: dark, p390
-many texts, hard to read: 1
-#/search/: 4.05:1 "Pesquisar…" rgb(117, 117, 117) on 19,18,20
+many texts, hard to read: none
 ## contrast: light, p390
 many texts, hard to read: none
 ## contrast: dark, d1440
-many texts, hard to read: 1
-#/search/: 4.13:1 "Pesquisar…" rgb(117, 117, 117) on 18,15,18
+many texts, hard to read: none
 ## contrast: light, d1440
 many texts, hard to read: none
 ## contrast: dark, the moving clouds of the start page
@@ -328,13 +326,13 @@ d1440: 1 text, the clouds move, hard to read: none
 p390: 1 text, the clouds move, hard to read: none
 d1440: 1 text, the clouds move, hard to read: none
 ## contrast: the fields, dark
-the drawer: "Pesquisar exercícios…" waits there, hard to read, 4.0:1
+the drawer: "Pesquisar exercícios…" waits there, can be read
 the drawer: "mae geri", can be read
-the search: "Pesquisar…" waits there, hard to read, 4.1:1
+the search: "Pesquisar…" waits there, can be read
 the search: "mae geri", can be read
-the glossary: "Search Japanese or English..." waits there, hard to read, 4.0:1
+the glossary: "Search Japanese or English..." waits there, can be read
 the glossary: "mae geri", can be read
-a category: "Filter..." waits there, hard to read, 4.1:1
+a category: "Filter..." waits there, can be read
 a category: "mae geri", can be read
 ## contrast: the fields, light
 the drawer: "Pesquisar exercícios…" waits there, can be read
@@ -363,6 +361,8 @@ the glossary: "Search Japanese or English..." waits there, can be read
 the glossary: "mae geri", can be read
 a category: "Filter..." waits there, can be read
 a category: "mae geri", can be read
+## lines: none is nearly black in light mode
+many lines, nearly black: none
 ## drawer: open, shut, its links
 open, 319.796875 wide at 0, field ""
 its links: home Início, sports_mma Kumite Desportivo, fitness_center Força e Mobilidade, description Programa WIKF Completo, school Programa de Exames

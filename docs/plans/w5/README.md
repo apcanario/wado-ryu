@@ -54,7 +54,7 @@ The library has a part for some of these, and it would add nothing: in an app th
 **Why `data-many` for the pills.** In the three libraries a tap on the pill that is on lets go of it. A radio cannot do that. Pressed buttons are what the page has, so what a screen reader says is true. The glossary and the category have no such second tap; they get the same kind, so all pills are heard alike. The two rows with no words over them (glossary, category) get no name before D.
 
 ## 6. The list for Pedro
-Nothing of this is done before his yes. **Pedro said yes to A, B, C, D, E and G on 24 December 2026.** F waits for him, with its picture.
+Nothing of this is done before his yes. **Pedro said yes to all of it, A to G, on 24 December 2026.** He tries the drawer on his phone before it comes to all.
 - **A.** What one reaches with the Tab key has the ring that each button has, in the colour of the page (red, teal or gold): round the sign ⌄ of a card, and round a whole exam row. A finger never sees it. Picture: `2026-12-24-ring-point-a.png`; it shows one ring in the wrong colour, the one of the card in dark mode (blue, and the page has teal). `2026-12-24-ring-point-a-true-colours.png` is right.
 - **B.** The drawer has the name "Menu" for a screen reader, the word that its button has.
 - **C.** On Android the back button closes an open drawer and stays on the page.
