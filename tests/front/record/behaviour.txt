@@ -234,67 +234,67 @@ old: #/wkf-rules
 unknown: no word Back
 ## sessions: the 30 drills under them
 pt: 30 more controls
-001 Kizami-tsuki — Entrada Deslizante Ofensivo 8–10 min ▼: 848 letters more, a7d81ed710021aae 0d8b26e6eae1600f, again: as before
-002 Gyaku-tsuki — Linha de Potência Ofensivo 10 min ▼: 735 letters more, 914fa32111bd905e 62e8e3c49d939db5, again: as before
-003 Kizami → Gyaku — Soco Duplo Ofensivo 8 min ▼: 804 letters more, da23522d18191496 fc7fe8cb5fe74519, again: as before
-004 Gyaku-tsuki → Mawashi-geri Chudan Ofensivo 10 min ▼: 802 letters more, 67b791aaa82a9b7f 018cdea61e5d9461, again: as before
-005 Kizami → Mawashi-geri Jodan da Perna da Frente Ofensivo 10 min ▼: 844 letters more, 14b4bf8262560790 6cfaf76444f648eb, again: as before
-006 Finta Mae-geri → Mawashi-geri Jodan Ofensivo 10 min ▼: 821 letters more, c578403f2dffce23 6dc311c25308e625, again: as before
-007 Gyaku-tsuki em Avanço Longo Ofensivo 10 min ▼: 827 letters more, f9b82f058f15a6c3 771915c3186a796f, again: as before
-008 Troca de Passo Mae-geri → Kizami-tsuki Ofensivo 8 min ▼: 743 letters more, 1461dc2cc8e302a4 1c2316e287d607eb, again: as before
-009 Deslize Gyaku → Saída Mawashi-geri Jodan Ofensivo 8 min ▼: 769 letters more, ff82448c7eb398d7 6b8af934fc06e1b4, again: as before
-010 Mawashi-geri de Recuo com Empurrão Transição 8 min ▼: 752 letters more, 20fd1d30bcb53c31 ae7b60c46064caf9, again: as before
-011 Contra-ataque Nagashi-uke → Gyaku-tsuki Contra-ataque 12 min ▼: 911 letters more, 776999f89180eb3f 13539b393613c053, again: as before
-012 Interceção Tai-sabaki vs Mawashi Jodan Contra-ataque 10 min ▼: 860 letters more, 608d52ad4b6b5d8b 6ac6cf467a5cd3e2, again: as before
-013 Contra-ataque Mawashi-geri com Recuo Contra-ataque 10 min ▼: 889 letters more, e09137c85c794c84 ae69d45113b19f28, again: as before
-014 Bloqueio em Triângulo → Gyaku-tsuki Angulado Contra-ataque 10 min : 842 letters more, b590ea881cb1263c 5ebf42ec9b64a11a, again: as before
-015 Contra-ataque Uraken-uchi com Esquiva Contra-ataque 10 min ▼: 891 letters more, 14c7c8112467d499 e729fc3d7854f104, again: as before
-016 Fluxo Contra-Contra (Kaeshi) Contra-ataque 12 min ▼: 751 letters more, 3835aec39b99d0cc b15fa6e3397f5c90, again: as before
-017 Reação de Gyaku-tsuki à Luva Reativo 16 min ▼: 777 letters more, c010a4f25316a97a 52d761e2c5fa4b1a, again: as before
-018 Exercício de Decisão Multi-Luva Reativo 10 min ▼: 772 letters more, 4f8ffeea0bfae9aa ffb5e5b8f0a189af, again: as before
-019 Exercício de Reação à Queda da Bola Reativo 8 min ▼: 711 letters more, efa2a70a56636003 24827c987107e762, again: as before
-020 Exercício de Footwork em Espelho Defensivo 9 min ▼: 839 letters more, b5a0a21e88a9c636 1d5af2d680f2b6c1, again: as before
-021 Técnica Chamada — Fogo Rápido Reativo 10 min ▼: 703 letters more, 783567fc1826fb5f 1e981cc73571a0ca, again: as before
-022 Precisão em Luva de Foco em Movimento Ofensivo 12 min ▼: 833 letters more, fd401815c72654d2 eeb47780c35c01c8, again: as before
-023 Kabe Kumite (Combate à Parede) Defensivo 12 min ▼: 765 letters more, 0b02cc99cb7dc706 f1d27ccc85535a90, again: as before
-024 Exercício em U (Pressão de Corte de Ângulo) Posicional 8 min ▼: 783 letters more, 8ee95e97c7f273e8 5ee9273ebf011543, again: as before
-025 Exercício de Footwork em Pulsação Posicional 8 min ▼: 668 letters more, 58c2c3104a743180 6c88bf1b3fdf901d, again: as before
-026 Exercício do Cinto em Círculo Posicional 12 min ▼: 628 letters more, 534d1573000a6218 ab6ca0a1432c2a05, again: as before
-027 Happo Kumite (8 Direções) Reativo 15 min ▼: 760 letters more, 4e83a81e78a23cf7 44ee8b2e8e2723c0, again: as before
-028 Exercício de Fuga do Canto Posicional 12 min ▼: 675 letters more, e33b2356a03b42de 8b01bc8d5d400c75, again: as before
-029 Exercício em Linha de Jiyu Kumite Transição 15 min ▼: 696 letters more, 44a4d21aa74a8df4 691e88bf6f9c4372, again: as before
-030 Aquecimento Dinâmico com Banda Elástica Aquecimento 12 min ▼: 695 letters more, 4811aad31c7e9406 40be812bafab8916, again: as before
+001 Kizami-tsuki — Entrada Deslizante Ofensivo 8–10 min ▼: 848 letters more, a7d81ed710021aae 3d4275f0f525e1a7, again: as before
+002 Gyaku-tsuki — Linha de Potência Ofensivo 10 min ▼: 735 letters more, 914fa32111bd905e e1fe9bdace9d51a1, again: as before
+003 Kizami → Gyaku — Soco Duplo Ofensivo 8 min ▼: 804 letters more, da23522d18191496 dc5881ed3012cacd, again: as before
+004 Gyaku-tsuki → Mawashi-geri Chudan Ofensivo 10 min ▼: 802 letters more, 67b791aaa82a9b7f 16a5b8ee8e3a4369, again: as before
+005 Kizami → Mawashi-geri Jodan da Perna da Frente Ofensivo 10 min ▼: 844 letters more, 14b4bf8262560790 46e6982a03f7d8bc, again: as before
+006 Finta Mae-geri → Mawashi-geri Jodan Ofensivo 10 min ▼: 821 letters more, c578403f2dffce23 94a38df322324665, again: as before
+007 Gyaku-tsuki em Avanço Longo Ofensivo 10 min ▼: 827 letters more, f9b82f058f15a6c3 09a2f89599eb5531, again: as before
+008 Troca de Passo Mae-geri → Kizami-tsuki Ofensivo 8 min ▼: 743 letters more, 1461dc2cc8e302a4 64a0e329d34c48f0, again: as before
+009 Deslize Gyaku → Saída Mawashi-geri Jodan Ofensivo 8 min ▼: 769 letters more, ff82448c7eb398d7 2a4984932f3914b6, again: as before
+010 Mawashi-geri de Recuo com Empurrão Transição 8 min ▼: 752 letters more, 20fd1d30bcb53c31 aab9976e38f9002f, again: as before
+011 Contra-ataque Nagashi-uke → Gyaku-tsuki Contra-ataque 12 min ▼: 911 letters more, 776999f89180eb3f 46b9f895d6f364e3, again: as before
+012 Interceção Tai-sabaki vs Mawashi Jodan Contra-ataque 10 min ▼: 860 letters more, 608d52ad4b6b5d8b a034254aa497f28d, again: as before
+013 Contra-ataque Mawashi-geri com Recuo Contra-ataque 10 min ▼: 889 letters more, e09137c85c794c84 dc0d2cf502bdfb7b, again: as before
+014 Bloqueio em Triângulo → Gyaku-tsuki Angulado Contra-ataque 10 min : 842 letters more, b590ea881cb1263c f999527498d76280, again: as before
+015 Contra-ataque Uraken-uchi com Esquiva Contra-ataque 10 min ▼: 891 letters more, 14c7c8112467d499 2a3881030cc4b255, again: as before
+016 Fluxo Contra-Contra (Kaeshi) Contra-ataque 12 min ▼: 751 letters more, 3835aec39b99d0cc e318450b89b98d54, again: as before
+017 Reação de Gyaku-tsuki à Luva Reativo 16 min ▼: 777 letters more, c010a4f25316a97a 2d1cac6aeab288d9, again: as before
+018 Exercício de Decisão Multi-Luva Reativo 10 min ▼: 772 letters more, 4f8ffeea0bfae9aa 6058ecc41ab7f453, again: as before
+019 Exercício de Reação à Queda da Bola Reativo 8 min ▼: 711 letters more, efa2a70a56636003 88d182ca580f4064, again: as before
+020 Exercício de Footwork em Espelho Defensivo 9 min ▼: 839 letters more, b5a0a21e88a9c636 a9aa619d36a75230, again: as before
+021 Técnica Chamada — Fogo Rápido Reativo 10 min ▼: 703 letters more, 783567fc1826fb5f 287ecd05a3902eeb, again: as before
+022 Precisão em Luva de Foco em Movimento Ofensivo 12 min ▼: 833 letters more, fd401815c72654d2 bf79ba69984b1c4e, again: as before
+023 Kabe Kumite (Combate à Parede) Defensivo 12 min ▼: 765 letters more, 0b02cc99cb7dc706 3aa43ad8198e8551, again: as before
+024 Exercício em U (Pressão de Corte de Ângulo) Posicional 8 min ▼: 783 letters more, 8ee95e97c7f273e8 fe0d3293084e57da, again: as before
+025 Exercício de Footwork em Pulsação Posicional 8 min ▼: 668 letters more, 58c2c3104a743180 247dbed2f96e89a9, again: as before
+026 Exercício do Cinto em Círculo Posicional 12 min ▼: 628 letters more, 534d1573000a6218 de8dc66725e6f46c, again: as before
+027 Happo Kumite (8 Direções) Reativo 15 min ▼: 760 letters more, 4e83a81e78a23cf7 394eeff0c290cc48, again: as before
+028 Exercício de Fuga do Canto Posicional 12 min ▼: 675 letters more, e33b2356a03b42de 0d74f7218f716659, again: as before
+029 Exercício em Linha de Jiyu Kumite Transição 15 min ▼: 696 letters more, 44a4d21aa74a8df4 374e6516998a36c9, again: as before
+030 Aquecimento Dinâmico com Banda Elástica Aquecimento 12 min ▼: 695 letters more, 4811aad31c7e9406 3ae2c59f43ea5103, again: as before
 en: 30 more controls
-001 Kizami-tsuki Slide Entry Offensive 8–10 min ▼: 774 letters more, a2fe2cd9a26f762f 010b4383d49b94e7, again: as before
-002 Gyaku-tsuki Power Line Offensive 10 min ▼: 631 letters more, 30095c26ca14dabc 15bd7c4599006342, again: as before
-003 Kizami → Gyaku Double-Punch Offensive 8 min ▼: 707 letters more, 5d8f1cd2078cc04e b0e5fb49458edb1c, again: as before
-004 Gyaku-tsuki → Chudan Mawashi-geri Offensive 10 min ▼: 678 letters more, 9b5cf1960a31eacc a1fb5bd7880bcb9a, again: as before
-005 Kizami → Front-leg Jodan Mawashi-geri Offensive 10 min ▼: 684 letters more, 0a37167446aee09c 7e48173f63b22f7b, again: as before
-006 Feint Mae-geri → Jodan Mawashi-geri Offensive 10 min ▼: 728 letters more, c67daeda08807007 db495d558c1bfe64, again: as before
-007 Long Gyaku-tsuki Lunge Offensive 10 min ▼: 701 letters more, 6253b5a7b9a34d94 73dba09140c3b56d, again: as before
-008 Switch-step Mae-geri → Kizami-tsuki Offensive 8 min ▼: 632 letters more, ca78d6facbe8248f 36a9db25502dbab2, again: as before
-009 Slide Gyaku → Mawashi-geri Jodan Exit Offensive 8 min ▼: 664 letters more, 6de65eff4ed15542 30a16ae444123f0e, again: as before
-010 Push-off Retreat Mawashi-geri Transition 8 min ▼: 659 letters more, 15febf76836ab208 18d5dfc1a5ac3004, again: as before
-011 Nagashi-uke → Gyaku-tsuki Counter Counter 12 min ▼: 812 letters more, 634ed9f0de2e201b e44fbc1b20b4c78b, again: as before
-012 Tai-sabaki Interception vs Jodan Mawashi Counter 10 min ▼: 726 letters more, fd4ab2f26ad5bdc8 6f0d9214b38d8620, again: as before
-013 Step-back Counter Mawashi-geri Counter 10 min ▼: 795 letters more, b646068836996203 d6634bf1adbabd7f, again: as before
-014 Triangle Block → Angled Gyaku-tsuki Counter 10 min ▼: 719 letters more, 540cce4ecf288e71 6dee71cd323b8c6a, again: as before
-015 Uraken-uchi Slip Counter Counter 10 min ▼: 763 letters more, c3f36ba8289892b7 1fc44f7092909198, again: as before
-016 Counter-Counter Flow (Kaeshi) Counter 12 min ▼: 666 letters more, 51622471148eb320 897920017b5079ad, again: as before
-017 Gyaku-tsuki Pad Reaction Reactive 16 min ▼: 668 letters more, ea5c396c8f23c24f 319131ac16a3abb6, again: as before
-018 Multi-Pad Decision Drill Reactive 10 min ▼: 701 letters more, b7fc32b2f43380ec 5487287dab36767c, again: as before
-019 Ball-Drop Reaction Drill Reactive 8 min ▼: 635 letters more, cb567f7b12916259 06fb2a858cd1b4fd, again: as before
-020 Mirror Footwork Drill Defensive 9 min ▼: 747 letters more, 1b6de531368f7b4b 0fbbd6a079a7dcf9, again: as before
-021 Called-Technique Rapid Fire Reactive 10 min ▼: 606 letters more, 0910bc0c2e0a89f9 2c064b8582b40181, again: as before
-022 Moving Focus-Mitt Accuracy Offensive 12 min ▼: 713 letters more, 675811e3047ac6b2 8b1ea0495839068e, again: as before
-023 Kabe Kumite (Wall Sparring) Defensive 12 min ▼: 663 letters more, 09100417aa8414e7 6ce190d1d13cf977, again: as before
-024 U-Drill (Angle-Cutting Pressure) Positional 8 min ▼: 717 letters more, cbffd0a58186d884 7993b38ad183715f, again: as before
-025 Pulse Footwork Drill Positional 8 min ▼: 618 letters more, fdafb5fbffc9fa4c 3fae336498fa4b3a, again: as before
-026 Circle Belt Drill Positional 12 min ▼: 542 letters more, fefc537a37051224 6c53cf0953826a40, again: as before
-027 Happo Kumite (8-Direction) Reactive 15 min ▼: 699 letters more, a8e2944599a1e2be ef6d002722e28855, again: as before
-028 Corner Escape Drill Positional 12 min ▼: 605 letters more, c42921d68a622049 f3b6f1cc6d992f85, again: as before
-029 Jiyu Kumite Line Drill Transition 15 min ▼: 628 letters more, f4071fca0c2d205c 42df0f9a6ef1c349, again: as before
-030 Resistance-Band Dynamic Warm-Up Warm-up 12 min ▼: 602 letters more, 5b5695c824fc5316 68b48e6b28a27f4d, again: as before
+001 Kizami-tsuki Slide Entry Offensive 8–10 min ▼: 774 letters more, a2fe2cd9a26f762f c61149c1fcad9de1, again: as before
+002 Gyaku-tsuki Power Line Offensive 10 min ▼: 631 letters more, 30095c26ca14dabc 779590f7a54463e3, again: as before
+003 Kizami → Gyaku Double-Punch Offensive 8 min ▼: 707 letters more, 5d8f1cd2078cc04e 25ecac7ef3f969b5, again: as before
+004 Gyaku-tsuki → Chudan Mawashi-geri Offensive 10 min ▼: 678 letters more, 9b5cf1960a31eacc 8fabcbf4e4f86977, again: as before
+005 Kizami → Front-leg Jodan Mawashi-geri Offensive 10 min ▼: 684 letters more, 0a37167446aee09c 7b879efc0016d7d0, again: as before
+006 Feint Mae-geri → Jodan Mawashi-geri Offensive 10 min ▼: 728 letters more, c67daeda08807007 0451ed2e9b6dfd4c, again: as before
+007 Long Gyaku-tsuki Lunge Offensive 10 min ▼: 701 letters more, 6253b5a7b9a34d94 b94e3818849b4e2a, again: as before
+008 Switch-step Mae-geri → Kizami-tsuki Offensive 8 min ▼: 632 letters more, ca78d6facbe8248f 2df35e4f87ac9246, again: as before
+009 Slide Gyaku → Mawashi-geri Jodan Exit Offensive 8 min ▼: 664 letters more, 6de65eff4ed15542 9143d2efffdca42a, again: as before
+010 Push-off Retreat Mawashi-geri Transition 8 min ▼: 659 letters more, 15febf76836ab208 1244c7327aa7a35c, again: as before
+011 Nagashi-uke → Gyaku-tsuki Counter Counter 12 min ▼: 812 letters more, 634ed9f0de2e201b dbf670c60106102b, again: as before
+012 Tai-sabaki Interception vs Jodan Mawashi Counter 10 min ▼: 726 letters more, fd4ab2f26ad5bdc8 93c09437b371d130, again: as before
+013 Step-back Counter Mawashi-geri Counter 10 min ▼: 795 letters more, b646068836996203 b1e24e5ea183d6cb, again: as before
+014 Triangle Block → Angled Gyaku-tsuki Counter 10 min ▼: 719 letters more, 540cce4ecf288e71 21c0c201424edd63, again: as before
+015 Uraken-uchi Slip Counter Counter 10 min ▼: 763 letters more, c3f36ba8289892b7 ae9004b1fa43539b, again: as before
+016 Counter-Counter Flow (Kaeshi) Counter 12 min ▼: 666 letters more, 51622471148eb320 2c6fa04b7ece190d, again: as before
+017 Gyaku-tsuki Pad Reaction Reactive 16 min ▼: 668 letters more, ea5c396c8f23c24f 4e0832b2e1a29dde, again: as before
+018 Multi-Pad Decision Drill Reactive 10 min ▼: 701 letters more, b7fc32b2f43380ec e3b9ee1111993ec6, again: as before
+019 Ball-Drop Reaction Drill Reactive 8 min ▼: 635 letters more, cb567f7b12916259 3eccaf96ed80e962, again: as before
+020 Mirror Footwork Drill Defensive 9 min ▼: 747 letters more, 1b6de531368f7b4b a86a0bccf46c9cc7, again: as before
+021 Called-Technique Rapid Fire Reactive 10 min ▼: 606 letters more, 0910bc0c2e0a89f9 ecd264cd8bdd2974, again: as before
+022 Moving Focus-Mitt Accuracy Offensive 12 min ▼: 713 letters more, 675811e3047ac6b2 0aa467fedc707b55, again: as before
+023 Kabe Kumite (Wall Sparring) Defensive 12 min ▼: 663 letters more, 09100417aa8414e7 578a84544c12e41c, again: as before
+024 U-Drill (Angle-Cutting Pressure) Positional 8 min ▼: 717 letters more, cbffd0a58186d884 19975efea2a83511, again: as before
+025 Pulse Footwork Drill Positional 8 min ▼: 618 letters more, fdafb5fbffc9fa4c 3d0a1fae0fd14ea3, again: as before
+026 Circle Belt Drill Positional 12 min ▼: 542 letters more, fefc537a37051224 3d5d863c02ba9578, again: as before
+027 Happo Kumite (8-Direction) Reactive 15 min ▼: 699 letters more, a8e2944599a1e2be e2da562ec8a1da33, again: as before
+028 Corner Escape Drill Positional 12 min ▼: 605 letters more, c42921d68a622049 ce879895f3adde3e, again: as before
+029 Jiyu Kumite Line Drill Transition 15 min ▼: 628 letters more, f4071fca0c2d205c 4886f1ac742a9dd8, again: as before
+030 Resistance-Band Dynamic Warm-Up Warm-up 12 min ▼: 602 letters more, 5b5695c824fc5316 45935792234717f3, again: as before
 ## one kind, two addresses: what stays open
 as it comes: Shisei — Posicoes, 1066 letters
 the third card open: Shisei — Posicoes, 1205 letters
@@ -976,7 +976,7 @@ Double Kick: 1, the page fcc7c70b238f8fa6, 33bcbd54ebf4b91f
 a tap on the second: 88 cards, 1 open
 then the fourth: 88 cards, 1 open
 the fourth again: 88 cards, 0 open
-tag Kizami-Zuki: 3 cards, 0 open, looks like b12634137789583d
+tag Kizami-Zuki: 3 cards, 0 open, looks like c5f6818b002235c4
 the tag in Portuguese: 3 cards, 0 open
 the tag away: 88 cards, 0 open
 ## cards with a warning: each one opens and says it

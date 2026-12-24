@@ -52,7 +52,9 @@
         const q = getComputedStyle(el, p); if (/before|after/.test(p) && q.content === 'none') continue; rows.push([key + p, p, '', q.content, '', style(q)]); }
     }
     const faces = [...document.fonts].filter(f => f.status === 'error').map(f => f.family); if (faces.length) broken.push(`face ${faces}`);
-    for (const p of ['::selection', '::-webkit-scrollbar', '::-webkit-scrollbar-thumb']) rows.push([`body${p}`, p, '', '', '', style(getComputedStyle(document.body, p))]);
+    for (const p of ['::-webkit-scrollbar', '::-webkit-scrollbar-thumb']) rows.push([`body${p}`, p, '', '', '', style(getComputedStyle(document.body, p))]);
+    // The ground of chosen text is what the page sets. Its other values come from the text, and this browser keeps an old one of them after a change of mode.
+    rows.push(['body::selection', '::selection', getComputedStyle(document.body, '::selection').backgroundColor, '', '', '']);
     rows.push(['page', 'page', `title ${document.title} ${[...document.querySelectorAll('meta')].map(m => `${m.name || 'charset'}=${m.content || m.getAttribute('charset')}`).join(' ')}`, '', `${D.scrollWidth} ${D.scrollHeight} at ${scrollX} ${scrollY}`, '']);
     return { look: hash(rows.map(r => r.join('\t')).join('\n')), text: text.join('\n'), pictures, broken, ...(full && { props, rows }) };
   }
