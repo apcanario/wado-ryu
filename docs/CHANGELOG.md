@@ -2,6 +2,17 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 24 Dec 2026 · The approved texts of the case study (row WADO-CASE)
+
+Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
+
+- Done: `portfolio/case.toml` and `portfolio/case.md` are the files of `docs/plans/pf9b/wado-ryu/` in `apcanario/portfolio` (row PF9b), byte for byte, with five corrections that Pedro approved on 24 December 2026: `[role].stack`, `[outcome].next`, the call "One page, and nothing to run.", the check "Rules that cannot be broken", and one word of `case.md` ("is" to "was").
+- Done: `portfolio/proposed/facts-allow.txt`, the lines that the fact gate needs when this folder gets its ledger. `portfolio/facts-allow.txt` is Pedro's own list and is not written.
+- Done: item 07 of the board and `docs/NEXT.md` no longer send the reader to old words of the case.
+- Checked: the portfolio's `tools/check.py` on a copy of the folder: 0 errors, 2 warnings (`[outcome].learned` has 51 words for a limit of 50; there is no ledger). With the ledger of the branch `restructure/PF2` and the proposed lines: 0 errors. The portfolio site builds with the folder. The live site opens again after a reload with no network (Chromium).
+- Found, not changed, because the texts are Pedro's: the check "Contrast" says WCAG AA in dark and light; `design/tokens-report.md` has 4 of 86 colour checks under 4.5:1, and version 72 was about the light theme only. The check "A phone, in my hand" says that every phase was tested on a phone; no document shows each test, and the search and category pages were blank from version 51 to version 73.
+- Rejected: the ledger of pull request 10 in this change. It was made before the build existed and before these texts.
+
 ## 24 Dec 2026 · The page is built, and opens with no network (step 2 of the refactor, row W2)
 
 Asked by the conductor session of Pedro's restructure run. Pedro said yes to the build step in `deploy.yml` on 24 December 2026. Models: not named here, by a rule of this run; one fresh reader tried to break the update path.
