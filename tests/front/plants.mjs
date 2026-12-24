@@ -112,6 +112,11 @@ export const PLANTS = [
   { name: 'the stores of old versions stay for ever', files: { 'tools/sw.js': t => t.replace('else await caches.delete(name);', '') }, cases: ['offline: a second version'] },
   { name: 'the worker keeps no face', files: worker("file !== './' && !picture(file));", "file !== './' && needed(file));"), cases: ['offline: what is asked'] },
   { name: 'a page for each address: an offline link opens nothing', files: { 'tools/sw.js': t => t.replace("e.request.url.split(/[?#]/)[0]", "e.request.url") }, cases: ['network cut'] },
+  // ---- the library (2026-12-24) ----
+  { name: 'the library does not start', files: page('try{mount(document);}catch(e){}', ''), cases: ['library: the keys', 'library: it does not start'] },
+  { name: 'the closed panel is not out of the way of the keys', files: first('inert={fOpen?undefined:""}', 'inert={!fOpen}'), cases: ['library: the keys'] },
+  { name: 'a pill says the other thing', files: page('"aria-pressed":!!active', '"aria-pressed":!active'), looks: [D + '#/glossary'], cases: ['library: the keys'] },
+  { name: 'a row has lost the words over it', files: first('<FilterLabel id="filter-1">', '<FilterLabel>'), cases: ['library: the keys'] },
   // ---- contrast (2026-12-24) ----
   { name: 'the words under the belts are hard to read in light', files: page('[data-theme="light"] .beltbar-lbl{color:var(--text-secondary)}', ''), looks: [L + '#/exams'] },
   { name: 'the level of a drill has the raw colour of its data', files: page('color:ink(lev.color),', 'color:lev.color,'), looks: [L + '#/sport-kumite/drills'] },

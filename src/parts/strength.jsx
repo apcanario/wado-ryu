@@ -2,11 +2,12 @@
 import React from 'react';
 import { mono } from './fonts.js';
 import { LANG } from '../language.js';
+import { pillState } from './choice.jsx';
 
 export var SM_LEVELS={foundation:{c:"var(--accent-teal)",l:{en:"Foundation",pt:"Fundação"}},performance:{c:"var(--accent-orange)",l:{en:"Performance",pt:"Desempenho"}},competition:{c:"var(--belt-red-ink)",l:{en:"Competition",pt:"Competição"}}};
 export function smL(s){return (s&&typeof s==='object'&&!Array.isArray(s))?(s[LANG]!==undefined?s[LANG]:s.en):s;}
 function smPillStyle(active,color){return {height:44,padding:"0 14px",fontSize:"var(--text-sm)",borderRadius:18,border:"1px solid "+(active?color:"var(--text-floor)"),background:active?color:"var(--border)",color:active?"var(--bg)":"var(--text-secondary)",fontWeight:active?700:500,whiteSpace:"nowrap",cursor:"pointer",fontFamily:mono,flexShrink:0,display:"inline-flex",alignItems:"center",gap:6,lineHeight:1};}
-export function smPill(key,label,count,active,color,onClick){return <button key={key} onClick={onClick} style={smPillStyle(active,color)}><span>{label}</span>{count!=null&&<span style={{fontSize:"var(--text-sm)",opacity:0.85}}>{count}</span>}</button>;}
+export function smPill(key,label,count,active,color,onClick){return <button key={key} {...pillState(active)} onClick={onClick} style={smPillStyle(active,color)}><span>{label}</span>{count!=null&&<span style={{fontSize:"var(--text-sm)",opacity:0.85}}>{count}</span>}</button>;}
 export var SM_ROW={display:"flex",gap:"0.4rem",overflowX:"auto",paddingBottom:"0.45rem",WebkitOverflowScrolling:"touch"};
 export function smSec(title,col,body){return <div style={{marginBottom:"0.7rem"}}><div style={{fontFamily:mono,fontSize:"var(--text-xs)",fontWeight:700,letterSpacing:"0.04em",color:col,marginBottom:"var(--sp-2)"}}>{title}</div>{body}</div>;}
 export function smPara(t){return <p style={{fontSize:"var(--text-base)",color:"var(--text-secondary)",lineHeight:1.6,margin:0}}>{t}</p>;}

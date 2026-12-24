@@ -616,6 +616,36 @@ open: 254 high, beside it: tune Filters ⌄ LEVEL All 30 Foundation 10 Performan
 one pill, shut: 0 high, beside it: tune Filters 1 ⌄ LEVEL All 30 Foundation 10 Performance 10 C; after it Foundation ✕
 the pill taken away: 30 cards
 clear all: 30 cards
+## library: the keys of a row of pills
+#/sport-kumite/drills: tune Filters ⌄ (shut), Tab: Kizami-Zuki
+#/sport-kumite/drills: Enter: tune Filters ⌄ (open), Tab: All 88 (on)
+#/sport-kumite/drills: group "CATEGORY", 6 pills, on: All 88; group "LEVEL", 4 pills, on: All 88; group "FORMAT", 3 pills, on: All 88
+#/sport-kumite/drills: ArrowRight: Attack (Sen) 21 (off), ArrowDown: Defence (Uke) 15 (off), End: Positional & Strategic (Ma-ai) 18 (off), ArrowRight: All 88 (on), ArrowLeft: Positional & Strategic (Ma-ai) 18 (off), Home: All 88 (on), ArrowRight: Attack (Sen) 21 (off), Enter: Attack (Sen) 21 (on)
+#/sport-kumite/drills: the page stays; group "CATEGORY", 6 pills, on: Attack (Sen) 21; group "LEVEL", 4 pills, on: All 21; group "FORMAT", 3 pills, on: All 21
+#/sport-kumite/drills: Space: Attack (Sen) 21 (off); group "CATEGORY", 6 pills, on: All 88; group "LEVEL", 4 pills, on: All 88; group "FORMAT", 3 pills, on: All 88
+#/strength-mobility/strength: tune Filters ⌄ (shut), Tab: the page
+#/strength-mobility/strength: Enter: tune Filters ⌄ (open), Tab: All 39 (on)
+#/strength-mobility/strength: group "LEVEL", 4 pills, on: All 39; group "PATTERN", 14 pills, on: All
+#/strength-mobility/strength: ArrowRight: Foundation 13 (off), ArrowDown: Performance 13 (off), End: Competition 13 (off), ArrowRight: All 39 (on), ArrowLeft: Competition 13 (off), Home: All 39 (on), ArrowRight: Foundation 13 (off), Enter: Foundation 13 (on)
+#/strength-mobility/strength: the page stays; group "LEVEL", 4 pills, on: Foundation 13; group "PATTERN", 14 pills, on: All
+#/strength-mobility/strength: Space: Foundation 13 (off); group "LEVEL", 4 pills, on: All 39; group "PATTERN", 14 pills, on: All
+#/strength-mobility/mobility: tune Filters ⌄ (shut), Tab: the page
+#/strength-mobility/mobility: Enter: tune Filters ⌄ (open), Tab: All 30 (on)
+#/strength-mobility/mobility: group "LEVEL", 4 pills, on: All 30; group "ZONE", 11 pills, on: All
+#/strength-mobility/mobility: ArrowRight: Foundation 10 (off), ArrowDown: Performance 10 (off), End: Competition 10 (off), ArrowRight: All 30 (on), ArrowLeft: Competition 10 (off), Home: All 30 (on), ArrowRight: Foundation 10 (off), Enter: Foundation 10 (on)
+#/strength-mobility/mobility: the page stays; group "LEVEL", 4 pills, on: Foundation 10; group "ZONE", 11 pills, on: All
+#/strength-mobility/mobility: Space: Foundation 10 (off); group "LEVEL", 4 pills, on: All 30; group "ZONE", 11 pills, on: All
+#/glossary: no role "", 15 pills, on: All
+#/glossary: ArrowRight: Stances (Dachi) (off), ArrowDown: Punches and Thrusts (Tsuki) (off), End: Budo and General Concepts (off), ArrowRight: All (on), ArrowLeft: Budo and General Concepts (off), Home: All (on), ArrowRight: Stances (Dachi) (off), Enter: Stances (Dachi) (on)
+#/glossary: the page stays; no role "", 15 pills, on: Stances (Dachi)
+#/glossary: Space: Stances (Dachi) (on); no role "", 15 pills, on: Stances (Dachi)
+#/category/Wado-Ry%C5%AB+Drills: no role "", 8 pills, on: All
+#/category/Wado-Ry%C5%AB+Drills: ArrowRight: Kihon Tsuki & Keri (off), ArrowDown: Taisabaki & Principles (off), End: Weapons Defence (off), ArrowRight: All (on), ArrowLeft: Weapons Defence (off), Home: All (on), ArrowRight: Kihon Tsuki & Keri (off), Enter: Kihon Tsuki & Keri (on)
+#/category/Wado-Ry%C5%AB+Drills: the page stays; no role "", 8 pills, on: Kihon Tsuki & Keri
+#/category/Wado-Ry%C5%AB+Drills: Space: Kihon Tsuki & Keri (on); no role "", 8 pills, on: Kihon Tsuki & Keri
+## library: it does not start
+it starts: cards 88,21,88, an arrow moves the focus, 0 errors
+it does not start: cards 88,21,88, an arrow does nothing to the focus, 0 errors
 ## filters: each tag
 Kizami-Zuki: 3, the page 9968434864b7b496, 61e96707ccc963ec
 Entrada: 6, the page 142f0f1ba50f762f, 1bed771a6fafa318
@@ -1035,7 +1065,7 @@ Double Kick: 1, the page fcc7c70b238f8fa6, 33bcbd54ebf4b91f
 a tap on the second: 88 cards, 1 open
 then the fourth: 88 cards, 1 open
 the fourth again: 88 cards, 0 open
-tag Kizami-Zuki: 3 cards, 0 open, looks like 1eb04a77a542bcc0
+tag Kizami-Zuki: 3 cards, 0 open, looks like 76329cf4615c9e3e
 the tag in Portuguese: 3 cards, 0 open
 the tag away: 88 cards, 0 open
 ## cards with a warning: each one opens and says it
@@ -1077,7 +1107,7 @@ dark: when the body begins, the page says dark
 #/: Menu (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Toggle light or dark theme (solid 2px rgb(255, 77, 107)) > school Programa de Exames Requisitos de graduação Kyu e Dan — AWIKP /  (solid 2px rgb(255, 77, 107)) > account_balance História Ōtsuka · Suzuki · WIKF · AWIKP (solid 2px rgb(255, 77, 107)) > contrast Princípios Dojo Kun · San Mi-Ittai · Shu Ha Ri (solid 2px rgb(255, 77, 107)) > sports_martial_arts Kihon Posições, golpes, pontapés, defesas (solid 2px rgb(255, 77, 107)) > dry_cleaning Kata Os 15 kata do programa (solid 2px rgb(255, 77, 107)) > sports_martial_arts Formas de Kumite Sanbon · Ohyo 1–8 · Kihon Kumite  (solid 2px rgb(255, 77, 107))
 #/kata: Menu (solid 2px rgb(255, 77, 107)) > Home (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Toggle light or dark theme (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > 1 Pinan Nidan 平安二段 7.º Kyu (solid 2px rgb(255, 77, 107)) > 2 Pinan Shodan 平安初段 6.º Kyu (solid 2px rgb(255, 77, 107)) > 3 Pinan Sandan 平安三段 6.º Kyu (solid 2px rgb(255, 77, 107)) > 4 Pinan Yondan 平安四段 5.º Kyu (solid 2px rgb(255, 77, 107))
 #/kihon/stances: Menu (solid 2px rgb(255, 77, 107)) > Home (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Toggle light or dark theme (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > 1 Heisoku-dachi Posicao de pes juntos › (solid 2px rgb(255, 77, 107)) > 2 Musubi-dachi (Fudo-Tai) Posicao do no / corpo imovel › (solid 2px rgb(255, 77, 107)) > 3 Hachiji-dachi (Shizentai / Yoi) Posicao natural / de prontidao › (solid 2px rgb(255, 77, 107)) > 4 Zenkutsu-dachi (Junzuki-dachi) Posicao avancada › (solid 2px rgb(255, 77, 107))
-#/sport-kumite/drills: Menu (solid 2px rgb(255, 77, 107)) > Home (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Toggle light or dark theme (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > tune Filtros ⌄ (solid 2px rgb(255, 77, 107)) > Todos 88 (solid 2px rgb(255, 77, 107)) > Ataque (Sen) 21 (solid 2px rgb(255, 77, 107)) > Defesa (Uke) 15 (solid 2px rgb(255, 77, 107))
+#/sport-kumite/drills: Menu (solid 2px rgb(255, 77, 107)) > Home (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Toggle light or dark theme (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > tune Filtros ⌄ (solid 2px rgb(255, 77, 107)) > Kizami-Zuki (solid 2px rgb(255, 77, 107)) > Entrada (solid 2px rgb(255, 77, 107)) > Deslocamento (solid 2px rgb(255, 77, 107))
 #/exam/8th+Kyu: Menu (solid 2px rgb(255, 77, 107)) > Home (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Toggle light or dark theme (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > the page > Menu (solid 2px rgb(255, 77, 107)) > Home (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107))
 #/search/kick: the page > Menu (solid 2px rgb(63, 184, 168)) > Home (solid 2px rgb(63, 184, 168)) > Switch language / Mudar idioma (solid 2px rgb(63, 184, 168)) > Toggle light or dark theme (solid 2px rgb(63, 184, 168)) > ← Voltar (solid 2px rgb(63, 184, 168)) > Pesquisar… (none 3px rgb(240, 238, 235)) > the page > Menu (solid 2px rgb(63, 184, 168))
 Enter: #/exams "Programa de Exames" at 0, 15 in the history, focus on the page

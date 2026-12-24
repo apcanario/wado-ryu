@@ -1,0 +1,8 @@
+{
+  "a row of pills says that it is one": "^div \\+(data-controlled=|data-many=|data-part=choice|role=group|aria-labelledby=filter-[123])$",
+  "a pill says if it is on": "^button \\+(aria-pressed=(true|false)|data-el=item)$",
+  "the words over a row have an id": "^div \\+id=filter-[123]$",
+  "the filter button says if the panel is open": "^button \\+aria-expanded=(true|false)$",
+  "the closed panel is out of the way of the keys": "^div \\+inert=$",
+  "what the browser makes of inert": "^\\S+ interactivity: auto -> inert$"
+}

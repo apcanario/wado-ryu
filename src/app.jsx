@@ -33,6 +33,8 @@ import { WkfRulesView } from './screens/WkfRulesView.jsx';
 import { WkfRuleDetailView } from './screens/WkfRuleDetailView.jsx';
 import { WkfGesturesView } from './screens/WkfGesturesView.jsx';
 import { viewToHash, hashToView } from './routes.js';
+import './lib/choice.js';
+import { mount } from './lib/core.js';
 
 function App(){
   const [view,setView]=useState(()=>hashToView(window.location.hash));const [drawer,setDrawer]=useState(false);const [,setLangTick]=useState(0);
@@ -83,3 +85,5 @@ function App(){
   </>
 }
 ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+// The library (src/lib) adds keys to the parts that the page names with data-part. No tap goes through it, so without it the page is the one of before.
+try{mount(document);}catch(e){}
