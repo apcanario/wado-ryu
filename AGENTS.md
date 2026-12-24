@@ -11,8 +11,10 @@
 The process is defined in `apcanario/personal-assistant-vault`, `system/pipeline/`. This repo holds only what is special to it.
 
 ## Branch, check, board
-- Work on a branch and open a pull request: the checks `gate` and `guard` run there. A merge to `main` deploys the folder `site/` to GitHub Pages, and nothing else.
-- A new session runs `npm ci` first. `npm test` is the whole check; the Stop hook of the guard runs it.
+- Work on a branch and open a pull request: the checks `gate` and `guard` run there. A merge to `main` builds `dist/` from `index.html`, `src/` and `tools/sw.js`, and deploys that folder to GitHub Pages, and nothing else.
+- A new session runs `npm ci` first. `npm run dev` shows the page, `npm run build` writes `dist/`. `npm test` builds and checks; the Stop hook of the guard runs it.
+- A name of `src/data.js` that a screen uses must be in the import list of `src/app.jsx`. Without it the page is English in Portuguese, with no error; `npm test` finds it.
+- The worker is `tools/sw.js`. It lives on the phones: read `docs/plans/w2/way-back.md` before you change or take away anything at the address `sw.js`.
 - `npm run gate` runs it only when a changed file can break it (`.agent/gate.toml`). `sh scripts/guard/verify.sh` is what the check `gate` runs on a pull request.
 - `npm run front` is the proof that the page looks and acts the same (`tests/front/`, about 10 minutes here; the gate shares it out). `--only '#/kata' --part first` for one place, `plant` for the planted faults. Plan of the refactor: `docs/plans/2026-12-23-refactor.md`.
 - `backlog/` is the queue, one file per item; `docs/BACKLOG.md` is made from it, never edited. `python3 .agent/board.py next --agent` names the item. `board.py add`, `claim`, `done <id>`, then `board.py view`.
@@ -22,17 +24,17 @@ The process is defined in `apcanario/personal-assistant-vault`, `system/pipeline
 
 ## What This Is
 
-A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado Internacional Karate-do Portugal) dojos. Built as a single HTML file, plus `tokens.css` for its design values, both in `site/`. First in English, later translated to Portuguese.
+A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado Internacional Karate-do Portugal) dojos. One page: `index.html` and `src/`, built to `dist/` by Vite. First in English, later translated to Portuguese.
 
 ## The Rules That Cannot Be Broken
 
-1. **NEVER read the full HTML file into your context.** The file is 500KB+ with base64-encoded images. It will blow your context window. Every edit must be a Python script using targeted string search/replace.
+1. **NEVER read `src/data.js` (10 MB, base64 pictures) or `src/app.jsx` (1 MB, some lines of 100 kB) in full.** It will blow your context window. Every edit is a targeted search and replace, or a script that does it.
 
 2. **Clean up after yourself.** Every Python script, every temporary file, every rasterized page image, every intermediate crop — delete it at the end of the script. The working directory must contain ONLY the permanent files listed below. Nothing else survives. See `WAY_OF_WORKING.md` for the cleanup pattern.
 
 3. **When PDF content conflicts with existing HTML content, STOP.** Flag the conflict to Pedro. Do not reconcile.
 
-4. **Archive every shipped version.** Before overwriting `site/index.html` with a new version, copy the current file to `archive/html-versions/karate-handbook-v{current}.html`. The archive preserves every shipped version. Never delete from `archive/html-versions/`.
+4. **Keep every shipped version.** Since 24 December 2026 git holds them: the page is built from `index.html` and `src/`, so each commit of `main` gives its version again (`npm ci && npm run build`). No new copy goes into `archive/html-versions/`. Never delete from it.
 
 5. **Keep `portfolio/` true.** A change that alters anything stated in `portfolio/` (version, counts, status, screens) updates it in the same commit; a decision worth telling goes into `portfolio/notes.md`. Its shape is `docs/CONTRACT.md` in `apcanario/portfolio`.
 
@@ -43,9 +45,14 @@ A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado 
 ## Directory Structure
 
 ```
-site/                                       # The app: all that the deploy sends. A new file here is a public address (tests/deploy.test.mjs has the list)
-  index.html                                # THE deliverable (served by GitHub Pages)
+index.html                                  # The page: its head, all the CSS in its order, the bar on top and the cards that come
+src/
+  app.jsx                                   # The screens (React, one file until step 4 of the refactor)
+  data.js                                   # The content, and the pictures as base64 text until step 3
   tokens.css                                # Built from design/tokens.json by `npm run tokens`; never edit by hand
+  fonts/                                    # The faces, the two style sheets, icons.txt (the icons that the icon face holds)
+vite.config.mjs                             # The build: dist/ (not in git), all that the deploy sends (tests/deploy.test.mjs has the list)
+tools/sw.js, tools/way-back.js              # The worker for a visit with no network, and the one that takes it away
 CLAUDE.md                                   # This file
 design/                                     # tokens.json (the one source of CSS custom properties) and its report
 tools/tokens.mjs, tests/, package.json      # Token build and check, undefined-name check; `npm ci`, then `npm test`
@@ -57,7 +64,7 @@ scripts/guard/, .agent/, .github/           # The shared pipeline of apcanario/t
 marketing/, docs/decisions/, design/README.md, .copier-answers.yml, .gitleaks.toml   # From the toolkit template
 .gitignore
 
-data/                                       # JSON libraries as imported; index.html holds newer texts (only karate-warmup.json is equal)
+data/                                       # JSON libraries as imported; src/data.js holds newer texts (only karate-warmup.json is equal)
 docs/                                       # Plans, prompts, blueprints
   PLAN.md                                   # Build plan with phase status
   PROMPTS.md                                # Prompts for remaining phases
@@ -72,7 +79,7 @@ sources/                                    # Source materials — never modifie
   WKF_2026_Kumite_Competition_Rules.pdf     # WKF 2026 rules for Phase 7
   logo_peito_-_pa_ssaro.svg                 # AWIKP bird logo (black body + #FF1943 red)
 
-images/                                     # Extracted source images (55 of the 72 are in the HTML)
+images/                                     # Extracted source images (55 of the 72 are in the page)
   kata/                                     # Kata photos & diagrams
   kumite/                                   # Sanbon, Ohyo, Kihon Kumite photos
   weapons/                                  # Tanto Dori, Idori, Tachi Dori, Nage-Waza photos
@@ -97,15 +104,15 @@ archive/                                    # Historical / legacy files
 |------|---------|---------|
 | `sources/WIKFhandboek.PDF` | Rasterize with `pdftoppm` for image extraction | ✅ Yes — the ONLY image source |
 | `sources/WIKFhandboek__1_-english-translation.PDF` | Read for technique descriptions and text | ❌ No — plain text despite .PDF extension. NEVER rasterize |
-| `design/tokens.json` | Every CSS custom property. Edit here, then `npm run tokens` and commit `site/tokens.css` with it | N/A |
-| `site/index.html` | The output (served by Pages). Surgical Python edits only. Prior versions live in `archive/html-versions/` | N/A — base64 images in JS objects |
+| `design/tokens.json` | Every CSS custom property. Edit here, then `npm run tokens` and commit `src/tokens.css` with it | N/A |
+| `index.html`, `src/app.jsx`, `src/data.js` | The page. Surgical edits only. Prior versions: git, and `archive/html-versions/` up to v73 | N/A — base64 images in JS objects of `src/data.js` |
 | `sources/logo_peito_-_pa_ssaro.svg` | Inline SVG logo. Bird fill switches by theme; red circle #FF1943 constant | N/A |
 | `docs/karate-app-blueprint-v3.html` | Sport Kumite drills (30) and sessions (3) data source | N/A |
 | `sources/WKF_2026_Kumite_Competition_Rules.pdf` | WKF 2026 kumite rules — gesture illustrations pp.50-55 | ✅ Images |
 
 ## Content Authority
 
-- **Primary source**: The existing HTML content
+- **Primary source**: The existing content of the page (`src/data.js`, `src/app.jsx`)
 - **History source of truth**: AWIKP website (wadoryu-portugal.com). WIKF founded 1989 (not 1991).
 - **WKF Rules source**: `sources/WKF_2026_Kumite_Competition_Rules.pdf` (Version 2026.01)
 - **Image source**: `sources/WIKFhandboek.PDF` only
@@ -130,7 +137,7 @@ archive/                                    # Historical / legacy files
 
 - `poppler-utils` (provides `pdftoppm`)
 - Python 3 with `Pillow` (`pip install Pillow`)
-- `site/index.html` (always the latest version)
+- `npm ci`; `index.html` and `src/` (always the latest version)
 
 ## How Phases Work
 

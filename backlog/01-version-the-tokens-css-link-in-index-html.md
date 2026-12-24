@@ -2,7 +2,7 @@
 id: 01-version-the-tokens-css-link-in-index-html
 type: code
 size: S
-state: ready
+state: done
 blocked_by: []
 touches:
 needs_pedro:
@@ -10,6 +10,7 @@ place:
 model:
 done_when: index.html links tokens.css with ?v= and npm test passes, with the test still failing on a missing link
 claim:
+closed: 2026-12-24
 ---
 
 # Version the tokens.css link in index.html

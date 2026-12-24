@@ -1,6 +1,7 @@
 // Planted faults: each one is a change of the page that a person could make by accident, and the proof must find it.
 // files: { file: text => text }, not on the disk ('page': index.html, src/data.js and src/app.jsx as one text; '/name': a file of the built site; app.mjs). broken: parts of outside addresses that answer 404. Then where to look: looks, press, cases.
 const page = (was, now) => ({ page: t => { const n = t.split(was).length - 1; if (n !== 1) throw new Error(`the plant fits ${n} places: ${was.slice(0, 80)}`); return t.replace(was, () => now); } });
+const worker = (was, now) => ({ 'tools/sw.js': t => { const n = t.split(was).length - 1; if (n !== 1) throw new Error(`the plant fits ${n} places: ${was}`); return t.replace(was, () => now); } });
 const each = (was, now) => ({ page: t => t.replaceAll(was, () => now) });
 const first = (was, now) => ({ page: t => t.replace(was, () => now) });
 const D = 'p390 pt dark ', E = 'p390 en dark ', L = 'p390 pt light ';
@@ -37,7 +38,7 @@ export const PLANTS = [
   { name: 'an unknown address gives an empty page', files: page('default: return {type:"home"};\n', 'default: return {type:p0};\n'), looks: [D + '#/nope'] },
   { name: 'one tile leads to another page', files: page('onClick={()=>onNav({type:"warmupLibrary"})}', 'onClick={()=>onNav({type:"mobilityLibrary"})}'), press: ['pt #/strength-mobility'] },
   // ---- what is pressed ----
-  { name: 'one word in an open card', files: { page: t => { const i = t.indexOf('"readiness_criteria":{"en":"'); return t.slice(0, i + 27) + 'X' + t.slice(i + 27); } }, press: ['en #/strength-mobility/strength'] },
+  { name: 'one word in an open card', files: { page: t => { const i = t.indexOf('"readiness_criteria":{"en":"'); return t.slice(0, i + 28) + 'X' + t.slice(i + 28); } }, press: ['en #/strength-mobility/strength'] },
   { name: 'a clear layer lies over the page', files: page('<BackgroundFX/>\n', '<BackgroundFX/><div style={{position:"fixed",inset:"300px 0 0 0",zIndex:95}}/>\n'), press: ['pt #/weapons'] },
   { name: 'the filter lets one drill through', files: page("return (c==='all'||d.category===c)&&", "return (c==='all'||d.category===c||d===KUMITE_DRILLS.drills[7])&&"), cases: ['filters: sport-kumite/drills'] },
   { name: 'the number over the list is not the number of the list', files: page("{drills.length} {LANG==='pt'?(drills.length===1", "{KUMITE_DRILLS.drills.length} {LANG==='pt'?(drills.length===1"), cases: ['filters: sport-kumite/drills'] },
@@ -88,11 +89,20 @@ export const PLANTS = [
   { name: 'a name of the content is not imported: English in Portuguese', files: { 'src/app.jsx': t => t.replace(' EX_PT,', '') }, looks: [D + '#/category/Wado-Ry%C5%AB+Drills'] },
   { name: 'the pictures of the kata are not imported', files: { 'src/app.jsx': t => t.replace(' KATA_IMAGES,', '') }, looks: [D + '#/kata/chinto'] },
   { name: 'no worker comes', files: page("navigator.serviceWorker.register('sw.js')", "navigator.serviceWorker.register('worker.js')"), cases: ['offline: what is asked'] },
-  { name: 'a worker that never updates: the page comes from the store', files: { 'tools/sw.js': t => t.replace("try { answer = await fetch(request.url,", "answer = await kept(PAGE); try { answer ??= await fetch(request.url,") }, cases: ['offline: a second version'] },
+  { name: 'a worker that never updates: the page comes from the store', files: worker('if (own && Date.now() - failed < AGAIN) return own;', 'if (own) return own;'), cases: ['offline: a second version'] },
   { name: 'a worker that never updates: the new one waits', files: { 'tools/sw.js': t => t.replace('  await self.skipWaiting();\n', '') }, cases: ['offline: a second version'] },
   { name: 'the store has the wrong number: the second version has the store of the first', files: { 'tools/sw.js': t => t.replace("'__VERSION__'", "'one'") }, cases: ['offline: a second version'] },
-  { name: 'one file that fails stops the others', files: { 'tools/sw.js': t => t.replace('catch { lost.push(file); }', 'catch (e) { throw e; }') }, cases: ['offline: the first visit'] },
-  { name: 'a new worker takes over with a page and no script in its store', files: { 'tools/sw.js': t => t.replace('if (lost.some(needed)) throw', 'if (false) throw').replace("if (!lost.some(needed)) await take('./')", "await take('./')") }, cases: ['offline: the network goes away'] },
+  { name: 'one file that fails stops the others', files: worker('if (lost.some(needed)) {', 'if (lost.length) {'), cases: ['offline: the first visit'] },
+  { name: 'a new worker takes over with a page and no script in its store', files: { 'tools/sw.js': t => t.replace('if (lost.some(needed)) {', 'if (false) {').replace("if (!out.lost.some(needed)) await take('./')", "if (true) await take('./')") }, cases: ['offline: the network goes away'] },
+  { name: 'the worker waits for a page that never comes', files: worker('SOON = 4000', 'SOON = 2e9'), cases: ['offline: a bad network'] },
+  { name: 'an empty page when the script alone does not come', files: worker('own && Date.now() - failed < AGAIN', 'false'), cases: ['offline: a bad network'] },
+  { name: 'an empty page when the script breaks off', files: worker('if (answer.ok) return watched(answer);', 'if (answer.ok) return answer;'), cases: ['offline: a bad network'] },
+  { name: 'an empty page when the page breaks off', files: worker('if (own && answer && answer.ok)', 'if (false)'), cases: ['offline: a bad network'] },
+  { name: 'an answer 429 comes in place of the page', files: worker('answer.status < 400 ||', 'answer.status < 500 ||'), cases: ['offline: a bad network'] },
+  { name: 'a face that never ends holds the worker', files: worker('LONG = 20000', 'LONG = 2e9'), cases: ['offline: a face that never ends'] },
+  { name: 'a version that was taken back comes again', files: worker('return out.sort((a, b) => b[2] - a[2]);', 'return out.reverse();'), cases: ['offline: a version that was taken back'] },
+  { name: 'a full phone keeps half a version', files: worker('if (full) await caches.delete(STORE);', ''), cases: ['offline: a phone with a full store'] },
+  { name: 'the worker does not fill an empty store again', files: worker('    e.waitUntil(fill().then(() => stamp())); // a file that did not come at the first visit\n', ''), cases: ['offline: another site'] },
   { name: 'the store takes a page that is not of this version', files: { 'tools/sw.js': t => t.replace('integrity: FILES[file], ', '') }, cases: ['offline: the network goes away'] },
   { name: 'the stores of old versions stay for ever', files: { 'tools/sw.js': t => t.replace('else await caches.delete(name);', '') }, cases: ['offline: a second version'] },
   { name: 'the worker keeps no face', files: { 'tools/sw.js': t => t.replace("Object.keys(FILES).filter(file => file !== './')", "Object.keys(FILES).filter(needed).filter(file => file !== './')") }, cases: ['offline: what is asked'] },

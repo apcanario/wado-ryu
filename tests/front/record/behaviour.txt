@@ -1201,6 +1201,7 @@ full at the first visit: version 1, page file 1, no worker comes, errors none
   the network cut: version 1, page file 1
   room again: a worker
 no room for the second version: version 2, page file 2, errors none
+  the stores: 11 files with the page
   the network cut: version 1, page file 1
 ## offline: a browser with no worker
 has none: version 1, page file 1, errors none
@@ -1220,3 +1221,44 @@ the other tab: the old site
 a second visit: the old site, 0 workers, stores none
   the network cut, a reload: ERR_INTERNET_DISCONNECTED
 the new site again: version 2, page file 2, a worker
+## offline: a bad network, with a whole version in the store
+the new page comes, its script is cut, visit 1: version 1, page file 1, soon
+the new page comes, its script is cut, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the new page comes, its script is 404, visit 1: version 1, page file 1, soon
+the new page comes, its script is 404, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the new page comes, its script breaks off, visit 1: version 1, page file 1, soon
+the new page comes, its script breaks off, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the new page comes, its script stands still, visit 1: version 1, page file 1, after a wait
+the new page comes, its script stands still, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the page breaks off, visit 1: version 1, page file 1, soon
+the page breaks off, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the page stands still, visit 1: version 1, page file 1, soon
+the page stands still, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the page never comes, visit 1: version 1, page file 1, soon
+the page never comes, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the site says 429, visit 1: version 1, page file 1, soon
+the site says 429, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the site says 403, visit 1: version 1, page file 1, soon
+the site says 403, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the site says 503, visit 1: version 1, page file 1, soon
+the site says 503, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+## offline: a face that never ends
+the first visit: a worker, 10 files with the page
+  the network cut: version 1, page file 1
+the way back while it hangs: the worker is gone
+## offline: a version that was taken back
+the first, the second, the first again, a third with no script, a cut: version 1, page file 1
+  the stores: 11 files with the page + 9 files without the page
+## offline: another site takes all stores away
+the next visit: version 1, page file 1
+  the network cut: version 1, page file 1, 11 files with the page

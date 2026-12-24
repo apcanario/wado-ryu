@@ -1,57 +1,108 @@
 // The page with no network. The build fills in the list and its number (vite.config.mjs) and puts this file beside the page.
 //
-// The page comes from the network first, then from the store. The files with letters in their name come from the store first: a new text
+// The page comes from the network first, then from the store. The store also answers when the network does not within some seconds, and when the
+// script of a new page does not come. The files with letters in their name come from the store first: a new text
 // has a new name, so an old page can never meet a new file, or a new page an old one. A new version takes over only when its store can open
-// the page; until then the version before stays whole. The files of the version before stay until the next one, for a tab that is still open.
+// the page; until then the version before stays whole, and after that its files stay until the next one, for a tab that is still open.
 //
 // This file stays at its address for ever. A phone that has it asks for it again; an answer 404 leaves the old one at work. To take it away: docs/plans/w2/way-back.md.
 const FILES = __FILES__; // address: what its bytes must be. A page of a hotel network that comes in place of a file does not get into the store
 const OURS = 'wado-ryu-', STORE = OURS + '__VERSION__'; // the host has other sites, and all of them see one list of stores
-const full = file => new URL(file, self.registration.scope).href, PAGE = full('./');
+const full = file => new URL(file, self.registration.scope).href, PAGE = full('./'), SINCE = full('assets/since'); // since when a version is at work: a small text in its store
 const needed = file => file === './' || file.endsWith('.js'); // without these the page does not open
+const SOON = 4000, LONG = 20000, AGAIN = 5000; // milliseconds: for the page when a store has one, for a face or for the next part of a script, and for a new try after a script that failed
+let failed = -AGAIN; // when a script did not come
 
-/** The stores of other versions, the newest first that can open the page. */
+/** The stores of the other versions, the one that was last at work first: [name, can it open the page]. After a way back to an older version the order is not that of their making. */
 async function before() {
   const out = [];
-  for (const name of (await caches.keys()).reverse()) if (name.startsWith(OURS) && name !== STORE) out.push([name, !!await (await caches.open(name)).match(PAGE)]);
-  return out;
+  for (const name of await caches.keys()) if (name.startsWith(OURS) && name !== STORE) {
+    const store = await caches.open(name), since = await store.match(SINCE);
+    out.push([name, !!await store.match(PAGE), since ? Number(await since.text()) : 0]);
+  }
+  return out.sort((a, b) => b[2] - a[2]);
 }
-/** A file from the store of this version, or of the one before. */
+/** A file from the store of this version, or of the one before. A store that does not work is as an empty one. */
 async function kept(url) {
-  const own = await (await caches.open(STORE)).match(url);
-  if (own) return own;
-  for (const [name] of await before()) { const old = await (await caches.open(name)).match(url); if (old) return old; }
+  try {
+    if (await caches.has(STORE)) { const own = await (await caches.open(STORE)).match(url); if (own) return own; }
+    for (const [name] of await before()) { const old = await (await caches.open(name)).match(url); if (old) return old; }
+  } catch { /* nothing kept */ }
 }
-/** Takes what is not in the store yet, the page last. A file that fails does not stop the others. Gives the files that are still not there. */
+/** Takes what is not in the store yet: the script, then the page, then the faces. A file that fails, or never ends, does not stop the others. */
 async function fill() {
-  const store = await caches.open(STORE), lost = [];
+  const store = await caches.open(STORE), out = { lost: [], full: false };
   const take = async file => {
-    const url = full(file);
-    if (await store.match(url)) return;
-    const ask = cache => fetch(url, { integrity: FILES[file], cache, redirect: 'error' }).then(r => { if (!r.ok) throw new Error(`${r.status} ${file}`); return r; });
-    try { await store.put(url, file === './' ? await ask('reload') : await kept(url) ?? await ask('default').catch(() => ask('reload'))); }
-    catch { lost.push(file); }
+    const url = full(file), stop = new AbortController(), clock = file.endsWith('.js') ? 0 : setTimeout(() => stop.abort(), LONG);
+    const ask = cache => fetch(url, { integrity: FILES[file], cache, redirect: 'error', signal: stop.signal }).then(r => { if (!r.ok) throw new Error(`${r.status} ${file}`); return r; });
+    try {
+      if (await store.match(url)) return;
+      const old = file === './' ? undefined : await kept(url);
+      await store.put(url, old || await (file === './' ? ask('reload') : ask('default').catch(() => ask('reload'))));
+    } catch (e) { out.lost.push(file); if (e.name === 'QuotaExceededError') out.full = true; } finally { clearTimeout(clock); }
   };
-  await Promise.all(Object.keys(FILES).filter(file => file !== './').map(take));
-  if (!lost.some(needed)) await take('./'); // so a store that has the page can open it
-  return lost.concat(await store.match(PAGE) ? [] : './');
+  const list = Object.keys(FILES).filter(file => file !== './');
+  await Promise.all(list.filter(needed).map(take));
+  if (!out.lost.some(needed)) await take('./'); // so a store that has the page can open it
+  else out.lost.push('./');
+  if (!out.full) await Promise.all(list.filter(file => !needed(file)).map(take));
+  if (!await caches.has(STORE)) out.lost.push('./'); // another site of this host took all stores away
+  return out;
 }
 
 self.addEventListener('install', e => e.waitUntil((async () => {
-  let whole = false; // of the other versions one stays: the newest that can open the page
+  let whole = false; // of the other versions one stays: the last at work that can open the page
   for (const [name, opens] of await before()) if (opens && !whole) whole = true; else await caches.delete(name);
-  const lost = await fill();
-  if (lost.some(needed)) throw new Error(`not this time: ${lost}`); // what came stays in the store; the browser tries again at the next visit
+  const { lost, full } = await fill();
+  if (lost.some(needed)) { // what came stays in the store, and the browser tries again at the next visit; a full phone gets its room back
+    if (full) await caches.delete(STORE);
+    throw new Error(`not this time: ${lost}`);
+  }
   await self.skipWaiting();
 })()));
 
-self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
+self.addEventListener('activate', e => e.waitUntil((async () => {
+  await stamp(true);
+  await self.clients.claim();
+})()));
+/** Writes since when this version is at work. Only the worker that is at work calls it. */
+async function stamp(again) {
+  try { const store = await caches.open(STORE); if (again || await store.match(PAGE) && !await store.match(SINCE)) await store.put(SINCE, new Response(String(Date.now()))); } catch { /* a full phone */ }
+}
 
 async function page(request) {
-  let answer;
-  try { answer = await fetch(request.url, { cache: 'no-cache', redirect: 'manual' }); } catch { /* no network */ }
-  if (answer && answer.status < 500) return answer; // also a 404 and a way to another address: the site has the last word
-  return await kept(PAGE) ?? answer ?? Response.error();
+  const own = await kept(PAGE);
+  if (own && Date.now() - failed < AGAIN) return own; // the page asks again because its script did not come
+  const stop = new AbortController(), clock = own && setTimeout(() => stop.abort(), SOON); // a question that hangs is given up: it would hold the next visit too
+  let answer = await fetch(request.url, { cache: 'no-cache', redirect: 'manual', signal: stop.signal }).catch(() => undefined);
+  if (own && answer && answer.ok) answer = await answer.arrayBuffer().then(all => new Response(all, answer), () => undefined); // the whole page, not only its beginning
+  clearTimeout(clock);
+  if (answer && (answer.status < 400 || answer.status === 404 || answer.status === 410)) return answer; // a way to another address, and a site that is gone, are the word of the site
+  return own || answer || Response.error();
+}
+async function asset(request, url) {
+  const own = await kept(url);
+  if (own) return own;
+  if (!needed(url)) return fetch(request);
+  try { const answer = await fetch(request); if (answer.ok) return watched(answer); failed = Date.now(); return answer; }
+  catch (e) { failed = Date.now(); throw e; }
+}
+/** A script on its way to the page. One that breaks off, or stands still, ends with an error: then the page asks again and gets the stored version. */
+function watched(answer) {
+  let from;
+  try {
+    return new Response(new ReadableStream({
+      start() { from = answer.body.getReader(); },
+      async pull(to) {
+        let clock;
+        try {
+          const part = await Promise.race([from.read(), new Promise((_, no) => { clock = setTimeout(() => no(new Error('it stands still')), LONG); })]);
+          if (part.done) to.close(); else to.enqueue(part.value);
+        } catch (e) { failed = Date.now(); from.cancel().catch(() => {}); to.error(e); } finally { clearTimeout(clock); }
+      },
+      cancel(why) { return from.cancel(why); },
+    }), answer);
+  } catch { return answer; } // a browser that makes no such streams
 }
 
 self.addEventListener('fetch', e => {
@@ -60,6 +111,6 @@ self.addEventListener('fetch', e => {
   if (e.request.mode === 'navigate') {
     if (url !== PAGE && url !== PAGE + 'index.html') return;
     e.respondWith(page(e.request));
-    e.waitUntil(fill()); // a file that did not come at the first visit
-  } else if (url.startsWith(full('assets/'))) e.respondWith(kept(url).then(r => r ?? fetch(e.request)));
+    e.waitUntil(fill().then(() => stamp())); // a file that did not come at the first visit
+  } else if (url.startsWith(full('assets/'))) e.respondWith(asset(e.request, url));
 });

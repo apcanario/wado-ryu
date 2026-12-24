@@ -42,15 +42,15 @@ export function site(from = ROOT, plant = {}) {
     for (const x of list) if (how) out.set(x, Buffer.from(change(f, out.get(x).toString(), how))); else out.delete(x); }
   return out;
 }
-/** A server with one site at /wado-ryu/. `now`: the files; a case can put others in their place while a tab is open. `rule`: file => 'cut' (no answer), 'gone' (404), a text that comes in place of the file, or milliseconds to wait. */
+/** A server with one site at /wado-ryu/. `now`: the files; a case can put others in their place while a tab is open. `rule`: file => 'cut' (no answer), 'gone' (404), a text that comes in place of the file, { status }, { half: 'cut' or 'stop' } (half of the file, then an end or nothing more), 'never' (no answer and no end), or milliseconds to wait. */
 export async function serve(from = ROOT, plant = {}) { return host(site(from, plant)); }
 export async function host(files) {
   const s = { now: files, rule: () => undefined, log: [] };
   const server = createServer(async (q, r) => { const path = decodeURIComponent(new URL(q.url, 'http://x').pathname), file = AT.test(path) ? path.replace(AT, '') || 'index.html' : null, rule = s.rule(file), body = rule === 'gone' ? undefined : typeof rule === 'string' ? Buffer.from(rule) : s.now.get(file);
-    if (rule === 'cut') { r.destroy(); return; } if (typeof rule === 'number') await new Promise(d => setTimeout(d, rule));
+    if (rule === 'cut') { r.destroy(); return; } if (rule === 'never') return; if (rule?.status) { r.writeHead(rule.status); r.end(); return; } if (typeof rule === 'number') await new Promise(d => setTimeout(d, rule));
     if (!body) { r.writeHead(path === '/favicon.ico' ? 204 : 404); r.end(); return; }
-    const etag = `"${createHash('sha256').update(body).digest('hex').slice(0, 16)}"`, head = { 'content-type': typeof rule === 'string' ? 'text/html' : TYPES[extname(file)] ?? 'application/octet-stream', etag, 'cache-control': path.startsWith('/old') ? 'max-age=0' : 'max-age=600' }; // GitHub Pages says 600 seconds; under /old they are over
-    const same = q.headers['if-none-match'] === etag; s.log.push({ file, bytes: same ? 0 : body.length, status: same ? 304 : 200 }); r.writeHead(same ? 304 : 200, head); r.end(same ? undefined : body); });
+    const etag = `"${createHash('sha256').update(body).digest('hex').slice(0, 16)}"`, head = { 'content-type': typeof rule === 'string' ? 'text/html' : TYPES[extname(file)] ?? 'application/octet-stream', etag, 'content-length': body.length, 'cache-control': path.startsWith('/old') ? 'max-age=0' : 'max-age=600' }; // GitHub Pages says 600 seconds; under /old they are over
+    const same = q.headers['if-none-match'] === etag; s.log.push({ file, bytes: same ? 0 : body.length, status: same ? 304 : 200 }); if (same) delete head['content-length']; r.writeHead(same ? 304 : 200, head); if (rule?.half && !same) { r.write(body.subarray(0, body.length / 2), () => { if (rule.half === 'cut') setTimeout(() => r.destroy(), 100); }); return; } r.end(same ? undefined : body); });
   await new Promise(done => server.listen(0, '127.0.0.1', done));
   const port = server.address().port;
   return Object.assign(s, { url: `http://127.0.0.1:${port}${PATH}`, close: () => { server.closeAllConnections(); server.close(); },
