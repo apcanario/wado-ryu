@@ -118,6 +118,7 @@ self.addEventListener('install', e => e.waitUntil((async () => {
     throw new Error(`not this time: ${lost}`);
   }
   await self.skipWaiting();
+  for (const later of [1000, 3000, 8000, 15000]) setTimeout(() => self.skipWaiting(), later); // Chromium can leave this worker waiting although the one before is done, and then ends that one in the middle of the next visit: a page that never comes
 })()));
 
 self.addEventListener('activate', e => e.waitUntil((async () => {
@@ -182,6 +183,7 @@ function watched(answer) {
 
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
+  if (self.registration.waiting && navigator.onLine !== false) return; // a new version is about to take over, and Chromium can end this worker in the middle of an answer: then the browser asks the site itself
   const url = e.request.url.split(/[?#]/)[0];
   if (e.request.mode === 'navigate') {
     if (url !== PAGE && url !== PAGE + 'index.html') return;
