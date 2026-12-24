@@ -363,6 +363,11 @@ img[width]{height:auto}.wkfimg{filter:invert(1) contrast(1.15)}[data-theme="ligh
 /* A reload begins at the top, as it always did: the browser would put the old place back now that the page is there before the load ends. After the load, back and forward have their place again. */
 history.scrollRestoration='manual';addEventListener('load',function(){setTimeout(function(){history.scrollRestoration='auto';},0);});
 /* The worker keeps the files of the page for a visit with no network (tools/sw.js). When it begins its work, the page asks it for the pictures. A script that does not come: one new try, then the worker gives the version that it has. */
+/* A picture that did not come is asked for again: some seconds later, when the network is back, and when a person comes back to the page. The worker goes on with the others then too. */
+var wrhTries=0;function wrhAgain(){try{document.querySelectorAll('#root img').forEach(function(i){if(i.complete&&!i.naturalWidth)i.src=i.src;});navigator.serviceWorker.controller.postMessage('pictures');}catch(x){}}
+function wrhBack(){if(document.visibilityState==='visible'){wrhTries=0;wrhAgain();}}
+addEventListener('online',wrhBack);document.addEventListener('visibilitychange',wrhBack);
+addEventListener('error',function(e){if(e.target.localName==='img'&&wrhTries++<5)setTimeout(wrhAgain,5000);},true);
 addEventListener('error',function(e){try{if(e.target.type==='module'&&!sessionStorage.getItem('wrh-again')){sessionStorage.setItem('wrh-again','1');location.reload();}}catch(x){}},true);
 addEventListener('load',function(){try{setTimeout(function(){if(document.getElementById('root').firstChild)sessionStorage.removeItem('wrh-again');},500);navigator.serviceWorker.addEventListener('controllerchange',function(){var w=navigator.serviceWorker.controller;if(w)w.postMessage('pictures');});navigator.serviceWorker.register('sw.js').catch(function(){});}catch(x){}});
 </script>

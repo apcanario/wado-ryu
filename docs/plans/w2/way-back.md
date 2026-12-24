@@ -20,7 +20,7 @@ Then push, open a pull request, set the label `guard-change` (the revert changes
 Is there a later merge that touched the same files? Then revert that one first.
 
 Since step 3 the pictures are files in a store of their own, `wado-ryu-pictures`. `tools/way-back.js` takes it away too: its name begins with `wado-ryu-`.
-**To go back from step 3 to step 2 alone, a revert of the merge of step 3 is enough.** The worker of step 2 comes with it, deletes the store of the pictures and works as before (the case `offline: the pictures and the next versions`).
+**To go back from step 3 to step 2 alone, a revert of the merge of step 3 is enough.** The worker of step 2 comes with it, deletes the store of the pictures and works as before (the case `offline: the pictures and the next versions`). A tab that is open at that moment shows no new picture until it is loaded again: the site has the files no more.
 
 ## What a person sees
 1. The next visit with a network shows the old page at once: the worker asks the network first for the page.
