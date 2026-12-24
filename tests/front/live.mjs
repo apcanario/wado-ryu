@@ -13,7 +13,8 @@ const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Geck
 const sha = b => createHash('sha256').update(b).digest('hex').slice(0, 16);
 const ask = async (url, how = {}) => { for (let n = 0; ; n++) try { return await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000), ...how }); } catch (e) { if (n === 2) return { status: 0, ok: false, why: e.cause?.code ?? e.message }; } };
 
-export async function live(ADDRESSES, KINDS, see, id, site) {
+const ROUNDS = 4;
+export async function live(ADDRESSES, KINDS, see, id, differ, site) {
   let bad = 0, closed = 0; const fail = t => { bad++; console.log(`DIFFERENT ${t}`); }, note = t => console.log(`  ${t}`);
   const css = new Map();
   for (const [name, file] of [['family=DM+Sans:ital,wght@0,400;0,500;0,700;0,800&family=Space+Mono:wght@400;700&display=swap', 'text.css'], ['family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap', 'icons.css']]) {
@@ -24,12 +25,15 @@ export async function live(ADDRESSES, KINDS, see, id, site) {
     else if (icon) note(`the icon face: ${body.length} bytes; the stand-in holds the icons in use, ${readFileSync(file).length} bytes`);
     else if (sha(body) !== sha(readFileSync(file))) (at.startsWith('cdnjs') ? fail : note)(`${at}: not the bytes of the stand-in`); else note(`the same bytes: ${at} (${body.length}, ${r.headers.get('cache-control')})`); }
   if (closed) { console.log(`NOT PROVED: ${closed} outside files gave no answer here, so the page is not opened with the real hosts`); return bad ? 1 : 0; }
-  const b = await browser({ live: true }), s = await serve(), rec = JSON.parse(readFileSync(join(HERE, 'record/looks.json'), 'utf8'));
-  try { const jobs = KINDS.map(({ hash }) => ({ screen: 'p390', lang: 'pt', mode: 'dark', hash, fresh: true })), got = await see(b, s.url, jobs); let same = 0;
-    for (const j of jobs) { const g = got[id(j)], w = g.broken.filter(x => !/youtube|doubleclick|google\.com|Permissions policy|play\.google/i.test(x)); if (w.length) fail(`${id(j)} with the real hosts: ${w}`); if (rec.states[id(j)][0] === g.look) same++; else note(`${j.hash}: another look with the real hosts than in the record`); }
-    console.log(`${jobs.length} addresses opened with the real cdnjs, Google and YouTube: ${same} are as in the record`); if (same < jobs.length && css.get('text.css') && css.get('icons.css')) fail('the outside files are the same, and the look is not: the stand-ins are wrong');
+  // The same page, one time with the real hosts and one time with the stand-ins, on this machine: what differs then comes from the hosts.
+  const b = await browser({ live: true }), s = await serve(), own = await browser();
+  try { const jobs = KINDS.map(({ hash }) => ({ screen: 'p390', lang: 'pt', mode: 'dark', hash, fresh: true })), same = css.get('text.css') && css.get('icons.css');
+    for (let round = 0; round < ROUNDS; round++) { const [got, stand] = [await see(b, s.url, jobs, true), await see(own, s.url, jobs, true)]; let n = 0;
+      for (const j of jobs) { const g = got[id(j)], w = g.broken.filter(x => !/youtube|doubleclick|google\.com|Permissions policy|play\.google/i.test(x)); if (w.length) { fail(`${id(j)} with the real hosts: ${w}`); continue; }
+        const l = differ(stand[id(j)], g); if (!l.length) n++; else (same ? fail : note)(`${j.hash}: ${l.length} values are others with the real hosts (stand-in -> real)\n${l.slice(0, 12).map(x => `    ${x}`).join('\n')}`); }
+      console.log(`${jobs.length} addresses opened with the real cdnjs, Google and YouTube: ${n} look as with the stand-ins`); }
     if (site) await whole(b, ADDRESSES);
-  } finally { await b.close(); s.close(); }
+  } finally { await b.close(); await own.close(); s.close(); }
   return bad ? 1 : 0;
 
   async function whole(b) {
