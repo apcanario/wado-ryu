@@ -1,7 +1,7 @@
 // What the page does when a person uses it. Each case gives lines of plain text; the record holds them (record/behaviour.txt).
 // Real fingers, keys and a mouse here, and the film between two views is on; front.mjs presses each control in a faster way.
 import { readFileSync } from 'node:fs';
-import { browser, open as fresh, ROOT } from './app.mjs';
+import { browser, open as fresh, pool, ROOT } from './app.mjs';
 import { kept, OFFLINE, ready } from './offline.mjs';
 
 const words = async a => (await a.call('words')).replace(/\s*\n\s*/g, ' | ').replace(/^.*?(light_mode|dark_mode) \| /, '');
@@ -49,6 +49,18 @@ export const CASES = {
     return inside(open, {}, async a => { const out = []; const at = async (w, p, q) => { await a.go('#/kata'); await a.go('#/kata/chinto'); await drag(a, p, q); out.push(`${w}: ${await a.where()}`); };
       await a.load('#/'); await at('edge, 100 px', [10, 400], [110, 400]); await at('edge, 75 px', [29, 400], [104, 400]); await at('edge, 60 px', [10, 400], [70, 400]); await at('from 40 px', [40, 400], [200, 400]); await at('edge, down', [10, 300], [110, 480]); await at('edge, a little down', [10, 300], [110, 340]);
       await a.go('#/kata'); await a.go('#/'); await drag(a, [10, 400], [200, 400]); out.push(`on the start page: ${await a.where()}`); return out; }); },
+
+  // ---- contrast on the real pixels: the coloured glow of a tile or a card is a gradient, which the look cannot measure ----
+  ...Object.fromEntries(['p390', 'd1440'].flatMap(screen => ['dark', 'light'].map(mode => [`contrast: ${mode}, ${screen}`, async ({ open, KINDS }) => { const hard = []; let n = 0;
+    await pool(KINDS, 2, async ({ hash }) => { const a = await open({ screen, low: true, flat: true, saved: mode === 'light' ? { 'wrh-theme': 'light' } : {} }); try { await a.load(hash); for (const i of [0, 1]) { const c = a.page.locator('.lib-grid > div, #root [aria-expanded]').nth(i); if (await c.count()) { await c.evaluate(e => (e.matches('[aria-expanded]') ? e : e.firstElementChild).click()); await a.call('settle'); } }
+      await a.call('walk'); const height = Math.min(6000, await a.page.evaluate(() => document.documentElement.scrollHeight)), texts = await a.call('letters'), png = await a.page.screenshot({ fullPage: true, clip: { x: 0, y: 0, width: a.page.viewportSize().width, height } }), r = await a.call('behind', png.toString('base64'), texts); n += r.n; hard.push(...r.hard.map(l => `${hash}: ${l}`)); } finally { await a.close(); } });
+    return [`${n > 1000 ? 'many' : n} texts, hard to read: ${hard.length || 'none'}`, ...hard.sort().slice(0, 40)]; }]))),
+
+  ...Object.fromEntries(['dark', 'light'].map(mode => [`contrast: ${mode}, the moving clouds of the start page`, async ({ open }) => (await Promise.all(['p390', 'd1440'].map(screen => inside(open, { screen, low: true, flat: true, saved: { 'wrh-lang': 'en', ...mode === 'light' && { 'wrh-theme': 'light' } } }, async a => {
+    await a.load('#/'); const hero = await a.page.evaluate(() => { document.head.append(Object.assign(document.createElement('style'), { id: 'clouds' })); return document.querySelector('.hero').getBoundingClientRect().bottom + scrollY; }), texts = (await a.call('letters')).filter(t => t.boxes.every(b => b[1] + b[3] < hero)), hard = new Set(), grounds = new Set();
+    for (let i = 0; i < 28; i++) { const t = i * 11 + i % 7; await a.page.evaluate(([x, y]) => { document.getElementById('clouds').textContent = `.hero::before{animation:hero-blob1 22s ease-in-out ${-x}s infinite paused!important}.hero::after{animation:hero-blob2 28s ease-in-out ${-y}s infinite paused!important}`; }, [t % 22, t % 28]);
+      const png = (await a.page.screenshot({ fullPage: true, clip: { x: 0, y: 0, width: a.page.viewportSize().width, height: Math.ceil(hero) } })).toString('base64'); grounds.add(png); for (const l of (await a.call('behind', png, texts)).hard) hard.add(l.replace(/^\S+ | on .*/g, '')); }
+    return [`${screen}: ${texts.length} text, ${grounds.size > 9 ? 'the clouds move' : 'the clouds stand still'}, hard to read: ${[...hard].join('; ') || 'none'}`]; })))).flat()])),
 
   // ---- the drawer and the search ----
   async 'drawer: open, shut, its links'({ open }) {
