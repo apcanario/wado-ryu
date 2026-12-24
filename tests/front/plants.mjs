@@ -109,6 +109,9 @@ export const PLANTS = [
   { name: 'the stores of old versions stay for ever', files: { 'tools/sw.js': t => t.replace('else await caches.delete(name);', '') }, cases: ['offline: a second version'] },
   { name: 'the worker keeps no face', files: worker("file !== './' && !picture(file));", "file !== './' && needed(file));"), cases: ['offline: what is asked'] },
   { name: 'a page for each address: an offline link opens nothing', files: { 'tools/sw.js': t => t.replace("e.request.url.split(/[?#]/)[0]", "e.request.url") }, cases: ['network cut'] },
+  // ---- contrast (2026-12-24) ----
+  { name: 'the words under the belts are hard to read in light', files: page('[data-theme="light"] .beltbar-lbl{color:var(--text-secondary)}', ''), looks: [L + '#/exams'] },
+  { name: 'the level of a drill has the raw colour of its data', files: page('color:ink(lev.color),', 'color:lev.color,'), looks: [L + '#/sport-kumite/drills'] },
   // ---- the pictures are files (2026-12-24) ----
   { name: 'a picture is drawn as high as its file', files: page('img[width]{height:auto}', ''), looks: [D + '#/kata/chinto'] },
   { name: 'the pictures have no size in the markup', files: { 'src/pictures.js': t => t.replace("width: SIZES[name][key][0], height: SIZES[name][key][1], ", '') }, cases: ['pictures: the place'] },

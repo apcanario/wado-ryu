@@ -35,10 +35,26 @@
     const src = img.currentSrc || img.src;
     if (!bytes.has(src)) bytes.set(src, fetch(src).then(async r => { if (!r.ok) throw 0; const b = await r.arrayBuffer(); return [...new Uint8Array(await crypto.subtle.digest('SHA-256', b))].slice(0, 8).map(x => x.toString(16).padStart(2, '0')).join('') + ' ' + b.byteLength; }).catch(() => 'no bytes'));
     return `${await bytes.get(src)} ${img.naturalWidth}x${img.naturalHeight}`; }
+  // ---- contrast: WCAG AA, as the page is drawn ----
+  const rgba = c => { const m = c.match(/[\d.]+/g).map(Number); return /^color\(srgb/.test(c) ? [m[0] * 255, m[1] * 255, m[2] * 255, m[3] ?? 1] : [m[0], m[1], m[2], m[3] ?? 1]; }, over = (f, g) => [0, 1, 2].map(i => f[i] * f[3] + g[i] * (1 - f[3]));
+  const light = c => { const [r, g, b] = c.map(v => (v /= 255) <= .04045 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4); return .2126 * r + .7152 * g + .0722 * b; };
+  // Found on 2026-12-24 and not repaired (board item 12). A line goes away with its repair.
+  const KNOWN = [
+    /"dry_cleaning" rgb\(0, 0, 0\)/, // dark: the sign on one button of the syllabus is black, 1.08
+    /rgb\(78, 133, 167\) on 17,26,31$/, // dark: a chosen filter of the Wado-Ryū drills, blue on its own tint, 4.39
+    /"\d+" rgb\((240, 238, 235\) on 255,25,67|26, 26, 26\) on 196,18,48)$/, // the number on the filter button, 3.31 dark and 2.88 light
+    /rgb\(138, 138, 150\) on 247,245,240$/, // light: the grey of the warm-up on the page of the sessions, 3.13
+  ];
+  /** The texts that are hard to read: under 4.5:1 on the colour behind them, large ones and signs (icons, arrows) under 3:1. A gradient behind a text, or in its letters, is not measured. */
+  function dim(texts) {
+    const grounds = new Map(), ground = el => { if (!el) return [255, 255, 255]; if (!grounds.has(el)) { const c = rgba(getComputedStyle(el).backgroundColor); grounds.set(el, c[3] === 1 ? c.slice(0, 3) : over(c, ground(el.parentElement))); } return grounds.get(el); }, out = [];
+    for (const [el, s, own] of texts) { if (!el.getClientRects().length || /, 0\)$/.test(s.webkitTextFillColor)) continue; const g = ground(el), f = rgba(s.color), [x, y] = [light(over(f, g)), light(g)].sort((a, b) => b - a), r = (x + .05) / (y + .05), size = parseFloat(s.fontSize), sign = s.fontFamily.includes('Material Symbols') || !/[\p{L}\p{N}]/u.test(own);
+      if (r < (sign || size >= 24 || size >= 18.66 && s.fontWeight >= 700 ? 3 : 4.5) ) out.push(`hard to read, ${r.toFixed(2)}:1: "${own.slice(0, 40)}" ${s.color} on ${g.map(Math.round)}`); }
+    return [...new Set(out)].filter(l => !KNOWN.some(k => k.test(l))); }
   /** rows: one for each part. full: with each computed value, for the words of a difference; else the values are one hash. */
   async function look(full = false) {
     props ??= [...getComputedStyle(document.body)].filter(p => !p.startsWith('--')).sort();
-    const rows = [], text = [], pictures = [], broken = [], D = document.documentElement;
+    const rows = [], text = [], texts = [], pictures = [], broken = [], D = document.documentElement;
     const style = (s, img) => { let v = ''; for (const p of props) v += (img && p === 'aspect-ratio' ? s.getPropertyValue(p).replace(/^auto .*/, 'auto') : s.getPropertyValue(p)) + '\n'; if (full) return v; let h = styles.get(v); if (!h) styles.set(v, h = hash(v)); return h; };
     for (const el of [D, document.body, ...document.body.querySelectorAll('*:not(script)')]) {
       const s = getComputedStyle(el), r = el.getBoundingClientRect(), key = name(el);
@@ -48,12 +64,12 @@
       if (el.localName === 'iframe') more += ` src=${el.src}`;
       if ('value' in el && el.localName === 'input') more += ` value=${el.value}`;
       if (s.fontFamily.includes('Material Symbols') && Math.max(r.width, el.scrollWidth) > 1.5 * parseFloat(s.fontSize)) broken.push(`${key}: the icon ${own} is drawn as its name`);
-      if (own) text.push(own); for (const a of ['alt', 'title', 'placeholder', 'aria-label']) if (el.getAttribute(a)) text.push(`[${el.getAttribute(a)}]`);
+      if (own) { text.push(own); texts.push([el, s, own]); } for (const a of ['alt', 'title', 'placeholder', 'aria-label']) if (el.getAttribute(a)) text.push(`[${el.getAttribute(a)}]`);
       rows.push([key, el.localName, more, own, `${round(r.x)} ${round(r.y)} ${round(r.width)} ${round(r.height)}${el.scrollWidth > el.clientWidth + 1 && s.overflowX !== 'visible' ? ` wide ${el.scrollWidth} at ${el.scrollLeft}` : ''}`, style(s, el.localName === 'img')]);
       for (const p of PSEUDO) { if (p === '::marker' ? s.display !== 'list-item' : p === '::placeholder' ? el.localName !== 'input' : false) continue;
         const q = getComputedStyle(el, p); if (/before|after/.test(p) && q.content === 'none') continue; rows.push([key + p, p, '', q.content, '', style(q)]); }
     }
-    const faces = [...document.fonts].filter(f => f.status === 'error').map(f => f.family); if (faces.length) broken.push(`face ${faces}`);
+    broken.push(...dim(texts)); const faces = [...document.fonts].filter(f => f.status === 'error').map(f => f.family); if (faces.length) broken.push(`face ${faces}`);
     for (const p of ['::-webkit-scrollbar', '::-webkit-scrollbar-thumb']) rows.push([`body${p}`, p, '', '', '', style(getComputedStyle(document.body, p))]);
     // The ground of chosen text is what the page sets. Its other values come from the text, and this browser keeps an old one of them after a change of mode.
     rows.push(['body::selection', '::selection', getComputedStyle(document.body, '::selection').backgroundColor, '', '', '']);

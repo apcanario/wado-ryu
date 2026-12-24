@@ -5,7 +5,7 @@ import { LANG, tL } from '../language.js';
 import { PageShell } from '../parts/page.jsx';
 import { ExpandableCard } from '../parts/library.jsx';
 
-const SK_TC={OFF:"var(--accent-red)",DEF:"var(--belt-blue)",CTR:"var(--accent-orange)",REA:"var(--accent-purple)",TRN:"var(--accent-teal)",POS:"var(--accent-gold)",WU:"var(--neutral-gray)","—":"var(--neutral-gray)"};
+const SK_TC={OFF:"var(--accent-red)",DEF:"var(--accent-blue)",CTR:"var(--accent-orange)",REA:"var(--accent-purple)",TRN:"var(--accent-teal)",POS:"var(--accent-gold)",WU:"var(--neutral-gray)","—":"var(--neutral-gray)"};
 const SK_TL={OFF:"Offensive",DEF:"Defensive",CTR:"Counter",REA:"Reactive",TRN:"Transition",POS:"Positional",WU:"Warm-up","—":"Warm-up"};
 const SK_TL_PT={OFF:"Ofensivo",DEF:"Defensivo",CTR:"Contra-ataque",REA:"Reativo",TRN:"Transição",POS:"Posicional",WU:"Aquecimento","—":"Aquecimento"};
 function SKTag({children,color}){return <span style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-xs)",padding:"0.12rem 0.38rem",borderRadius:14,background:color+"22",color,display:"inline-block",margin:"0.08rem 0.12rem"}}>{children}</span>}
@@ -30,7 +30,7 @@ function SKDrillCard({d,open,toggle}){
     {open&&<div style={{marginTop:"0.7rem",paddingTop:"0.7rem",borderTop:"var(--surface-border)"}}>
       <p style={{fontSize:"var(--text-base)",lineHeight:1.6,marginBottom:"0.7rem",color:"var(--text-secondary)"}}>{d.desc}</p>
       <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(150px,1fr))",gap:"0.4rem",marginBottom:"0.6rem"}}>
-        {[[(LANG==='pt'?"Nível":"Level"),d.level,"var(--accent-red)"],[(LANG==='pt'?"Época":"Season"),d.season,"var(--accent-orange)"],[(LANG==='pt'?"Intensidade":"Intensity"),d.intensity,"var(--accent-teal)"],[(LANG==='pt'?"Foco":"Focus"),d.focus,"var(--accent-purple)"],[(LANG==='pt'?"Formato":"Format"),d.format,"var(--belt-blue)"],[(LANG==='pt'?"Bloco":"Slot"),d.slot,"var(--accent-gold)"]].map(([l,v,cl])=>
+        {[[(LANG==='pt'?"Nível":"Level"),d.level,"var(--accent-red)"],[(LANG==='pt'?"Época":"Season"),d.season,"var(--accent-orange)"],[(LANG==='pt'?"Intensidade":"Intensity"),d.intensity,"var(--accent-teal)"],[(LANG==='pt'?"Foco":"Focus"),d.focus,"var(--accent-purple)"],[(LANG==='pt'?"Formato":"Format"),d.format,"var(--accent-blue)"],[(LANG==='pt'?"Bloco":"Slot"),d.slot,"var(--accent-gold)"]].map(([l,v,cl])=>
           <div key={l}><span style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-xs)",color:monoLight,textTransform:"uppercase",letterSpacing:"0.05em"}}>{l}</span><br/>{Array.isArray(v)?v.map(x=><SKTag key={x} color={cl}>{x}</SKTag>):<SKTag color={cl}>{v}</SKTag>}</div>
         )}
       </div>

@@ -2,7 +2,7 @@
 id: 11-text-in-belt-and-drill-colours-is-under-wcag-aa
 type: code
 size: S
-state: inbox
+state: done
 blocked_by: []
 touches:
 needs_pedro:
@@ -10,6 +10,7 @@ place:
 model:
 done_when: a measure of the drawn page finds no text under 4.5:1 (3:1 for large text) in dark and in light, and npm test or the front proof holds it
 claim:
+closed: 2026-12-24
 ---
 
 # Text in belt and drill colours is under WCAG AA

@@ -39,6 +39,7 @@
   --belt-blue: #457b9d;
   --belt-brown: #a0522d;
   --neutral-gray: #8a8a96;
+  --belt-red-ink: #ff6b6b;
   --bg: #0a0d0e;
   --bg-card: #121618;
   --bg-card-hover: #181c20;
@@ -53,11 +54,11 @@
   --accent-aqua: #00d4e8;
   --accent-orange: #f4a261;
   --accent-teal: #2a9d8f;
-  --accent-blue: #4d83a5;
+  --accent-blue: #4e85a7;
   --accent-purple: #9b5ee5;
   --accent-gold: #e9c46a;
   --surface-bg: #131316;
-  --accent-brown: #b76944;
+  --accent-brown: #b96a45;
   --code-bg: #111114;
   --accent: #FF1943;
   --accent-ink: #ff4d6b;
@@ -96,14 +97,15 @@
   --accent-red: #c41230;
   --accent-aqua: #0b7580;
   --accent-orange: #9f5b1b;
-  --accent-teal: #1e7a6f;
+  --accent-teal: #1d776d;
   --accent-blue: #356280;
   --accent-purple: #7b42c0;
-  --accent-gold: #876d1f;
+  --accent-gold: #856b1f;
   --surface-bg: #fafaf8;
   --accent-brown: #7a4428;
   --accent: #c41230;
   --accent-ink: #c41230;
+  --belt-red-ink: #c41230;
 }
 html[data-accent="teal"] {
   --accent: #2a9d8f;

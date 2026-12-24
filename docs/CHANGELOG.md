@@ -2,6 +2,20 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 24 Dec 2026 · Belt and drill colours that can be read (board item 11)
+
+Asked by the conductor session of Pedro's restructure run. Pedro approved the colours from a picture, old beside new ("Handbook colors approved", 24 December 2026). Models: not named here, by a rule of this run.
+
+- Done: numbers, grades, levels and headings in a belt or drill colour take the readable colour of the same hue that the page has already. Light: red `#c41230`, orange `#9f5b1b`, green `#1d776d`, blue `#356280`, purple `#7b42c0`. Dark: blue `#4e85a7`, brown `#b96a45`. It was 1.9 to 4.2 to 1; it is 4.5 or more.
+- Done: the words beside the belts can be read in light mode (1.3 before).
+- The brown grade in light mode is darker too (`#7a4428`, it was readable before): the kata list of the picture shows it, the table of the picture does not name it.
+- Four colours of the page moved one small step for this, everywhere: green and gold in light, blue and brown in dark. The stripes of the belts did not change, but for the green and the gold one.
+- Done: the front proof measures the contrast of each text on each look and after each pressed control: 4.5:1, and 3:1 for large text, icons and arrows. A text under it is red.
+- Found, not changed, because Pedro approved exact colours: four states are still under the limit (board item 12; named one by one in `KNOWN` in `tests/front/page.js`). The number on the filter button (3.31 dark, 2.88 light); the grey of the warm-up on the page of the sessions, light (3.13); a chosen filter of the Wado-Ryū drills, dark (4.39); a black sign on one button of the syllabus, dark (1.08).
+- Found, not changed: in light mode the page draws the white belt black. Pedro has not decided.
+- Not measured: a gradient behind a text or in its letters, a hover, a real screen.
+- The record of the proof is made again: 272 of 960 looks changed, compared value by value, in these colours alone. No text, no size, no picture changed.
+
 ## 24 Dec 2026 · The content and the screens are files (step 4 of the refactor)
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
