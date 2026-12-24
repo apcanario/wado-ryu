@@ -107,7 +107,7 @@ export const PLANTS = [
   { name: 'the worker does not fill an empty store again', files: worker('    e.waitUntil(fill().then(() => stamp()).catch(() => {}).then(pictures)); // a file that did not come at the first visit\n', ''), cases: ['offline: another site'] },
   { name: 'the store takes a page that is not of this version', files: { 'tools/sw.js': t => t.replace('!== FILES[file]) throw', '=== 0) throw') }, cases: ['offline: the network goes away'] },
   { name: 'the stores of old versions stay for ever', files: { 'tools/sw.js': t => t.replace('else await caches.delete(name);', '') }, cases: ['offline: a second version'] },
-  { name: 'the worker keeps no face', files: { 'tools/sw.js': t => t.replace("Object.keys(FILES).filter(file => file !== './')", "Object.keys(FILES).filter(needed).filter(file => file !== './')") }, cases: ['offline: what is asked'] },
+  { name: 'the worker keeps no face', files: worker("file !== './' && !picture(file));", "file !== './' && needed(file));"), cases: ['offline: what is asked'] },
   { name: 'a page for each address: an offline link opens nothing', files: { 'tools/sw.js': t => t.replace("e.request.url.split(/[?#]/)[0]", "e.request.url") }, cases: ['network cut'] },
   // ---- the pictures are files (2026-12-24) ----
   { name: 'a picture is drawn as high as its file', files: page('img[width]{height:auto}', ''), looks: [D + '#/kata/chinto'] },
