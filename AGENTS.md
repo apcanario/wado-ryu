@@ -28,7 +28,7 @@ A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado 
 
 ## The Rules That Cannot Be Broken
 
-1. **NEVER read `src/data.js` (10 MB, base64 pictures) or `src/app.jsx` (1 MB, some lines of 100 kB) in full.** It will blow your context window. Every edit is a targeted search and replace, or a script that does it.
+1. **NEVER read `src/data.js` (0.9 MB, lines of up to 250 kB) or `src/app.jsx` (0.4 MB) in full.** It will blow your context window. Every edit is a targeted search and replace, or a script that does it.
 
 2. **Clean up after yourself.** Every Python script, every temporary file, every rasterized page image, every intermediate crop — delete it at the end of the script. The working directory must contain ONLY the permanent files listed below. Nothing else survives. See `WAY_OF_WORKING.md` for the cleanup pattern.
 
@@ -48,7 +48,8 @@ A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado 
 index.html                                  # The page: its head, all the CSS in its order, the bar on top and the cards that come
 src/
   app.jsx                                   # The screens (React, one file until step 4 of the refactor)
-  data.js                                   # The content, and the pictures as base64 text until step 3
+  data.js                                   # The content
+  pictures.js, pictures/<group>/<key>.jpg   # The 167 pictures, and the size of each one; a new picture needs both (tests/pictures.test.mjs)
   tokens.css                                # Built from design/tokens.json by `npm run tokens`; never edit by hand
   fonts/                                    # The faces, the two style sheets, icons.txt (the icons that the icon face holds)
 vite.config.mjs                             # The build: dist/ (not in git), all that the deploy sends (tests/deploy.test.mjs has the list)
@@ -94,7 +95,7 @@ archive/                                    # Historical / legacy files
   misc/                                     # Old diagrams, tracker, duplicate assets
 ```
 
-**Cleanup rule still applies:** After every prompt, no temporary files (scripts, rasterized pages, crops, `__pycache__/`) should remain in the root. Between a Phase A (image extraction) and Phase B (integration) prompt, named JPEGs may stay temporarily in the root — Phase B encodes them into the HTML and then deletes them.
+**Cleanup rule still applies:** After every prompt, no temporary files (scripts, rasterized pages, crops, `__pycache__/`) should remain in the root. Between a Phase A (image extraction) and Phase B (integration) prompt, named JPEGs may stay temporarily in the root — Phase B moves them to `src/pictures/`.
 
 ---
 
@@ -105,7 +106,8 @@ archive/                                    # Historical / legacy files
 | `sources/WIKFhandboek.PDF` | Rasterize with `pdftoppm` for image extraction | ✅ Yes — the ONLY image source |
 | `sources/WIKFhandboek__1_-english-translation.PDF` | Read for technique descriptions and text | ❌ No — plain text despite .PDF extension. NEVER rasterize |
 | `design/tokens.json` | Every CSS custom property. Edit here, then `npm run tokens` and commit `src/tokens.css` with it | N/A |
-| `index.html`, `src/app.jsx`, `src/data.js` | The page. Surgical edits only. Prior versions: git, and `archive/html-versions/` up to v73 | N/A — base64 images in JS objects of `src/data.js` |
+| `index.html`, `src/app.jsx`, `src/data.js` | The page. Surgical edits only. Prior versions: git, and `archive/html-versions/` up to v73 | N/A |
+| `src/pictures/`, `src/pictures.js` | Each picture of the page as a file, and its width and height | ✅ Yes, as the page shows them |
 | `sources/logo_peito_-_pa_ssaro.svg` | Inline SVG logo. Bird fill switches by theme; red circle #FF1943 constant | N/A |
 | `docs/karate-app-blueprint-v3.html` | Sport Kumite drills (30) and sessions (3) data source | N/A |
 | `sources/WKF_2026_Kumite_Competition_Rules.pdf` | WKF 2026 kumite rules — gesture illustrations pp.50-55 | ✅ Images |
@@ -142,7 +144,7 @@ archive/                                    # Historical / legacy files
 ## How Phases Work
 
 1. **Prompt A — Image Extraction**: Rasterize → crop → optimize → save named JPEGs → delete rasterized pages and script.
-2. **Prompt B — Integration**: Base64-encode JPEGs → patch HTML data → extract text from English PDF → bump version → delete JPEGs, old HTML, and script.
+2. **Prompt B — Integration**: put the JPEGs in `src/pictures/<group>/` and their sizes in `src/pictures.js` → patch the data → extract text from English PDF → bump version → delete the script.
 
 Text-only phases (4C, 5) use a single prompt.
 
@@ -154,7 +156,7 @@ Text-only phases (4C, 5) use a single prompt.
 - Rasterize: `pdftoppm` at 200 DPI
 - Crop with Python/Pillow
 - Optimize: max 750px wide, JPEG quality 72
-- Encode as `data:image/jpeg;base64,...` for embedding
+- Put the file in `src/pictures/<group>/<key>.jpg` and its width and height in `src/pictures.js`; no picture as text
 - Credit: WIKF Belgium Handbook
 - **Delete all intermediate images when done**
 
@@ -253,7 +255,7 @@ Text-only phases (4C, 5) use a single prompt.
 
 ### Key JS Data Structures
 - `EX` — 47 exercises in 2 categories (Sport Kumite, Wado-Ryū Drills); `KUMITE_DRILLS` 88, `STRENGTH_MOBILITY` 39 + 30, `WARMUP_DATA` 29 options
-- `KATA` / `KATA_IMAGES` — Kata list + base64 images
+- `KATA` / `KATA_IMAGES` — Kata list + its pictures (`src/pictures.js`, as all the `..._IMAGES`)
 - `KUMITE_FORMS` — `.sanbon`, `.ohyo`, `.kihon` sub-objects
 - `WEAPONS_DATA` — Tanto Dori, Idori, Tachi Dori, Nage-Waza arrays
 - `KIHON_SECTIONS` / `KIHON_IMAGES` — Kihon reference

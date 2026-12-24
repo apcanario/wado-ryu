@@ -26,11 +26,11 @@ export const PLANTS = [
   { name: 'the words of a picture for a screen reader', files: page('alt={k.name+" embusen diagram"}', 'alt=""'), looks: [D + '#/kata/pinan-godan'] },
   { name: 'the text of the page has another language in English', files: page("(LANG==='pt'&&typeof GLOSSARY_PT!=='undefined')?GLOSSARY_PT:GLOSSARY;", 'GLOSSARY_PT;'), looks: [E + '#/glossary'] },
   // ---- pictures ----
-  { name: 'one picture is another one', files: page('src={KATA_IMAGES[photoKey]}', 'src={KATA_IMAGES[k.id==="chinto"?"bassai_photo":photoKey]}'), looks: [D + '#/kata/chinto'] },
-  { name: 'one picture does not load: a file that is not there', files: page('src={KATA_IMAGES[photoKey]}', 'src={k.id==="bassai"?"images/none.jpg":KATA_IMAGES[photoKey]}'), looks: [D + '#/kata/bassai'] },
-  { name: 'one picture does not load: broken bytes', files: page('src={WKF_IMAGES[it.key]}', 'src={i===2?"data:image/jpeg;base64,/9j/AAAA":WKF_IMAGES[it.key]}'), looks: [E + '#/wkf-gestures'] },
-  { name: 'one byte of one picture', files: { page: t => { const i = t.indexOf(';base64,', t.indexOf('const HISTORY_IMAGES=')) + 5000; return t.slice(0, i) + (t[i] === 'A' ? 'B' : 'A') + t.slice(i + 1); } }, looks: [D + '#/history/otsuka', D + '#/history/suzuki', D + '#/history/karate-origins', D + '#/history/wikf', D + '#/history/joaquim'] },
-  { name: 'a picture no longer waits for its turn', files: page('<img className="wkfimg" src={WKF_IMAGES[it.key]} alt={it.label} loading="lazy"', '<img className="wkfimg" src={WKF_IMAGES[it.key]} alt={it.label}'), looks: [D + '#/wkf-gestures'] },
+  { name: 'one picture is another one', files: page('{...KATA_IMAGES[photoKey]}', '{...KATA_IMAGES[k.id==="chinto"?"bassai_photo":photoKey]}'), looks: [D + '#/kata/chinto'] },
+  { name: 'one picture does not load: a file that is not there', files: page('{...KATA_IMAGES[photoKey]}', '{...KATA_IMAGES[photoKey]} {...(k.id==="bassai"&&{src:"images/none.jpg"})}'), looks: [D + '#/kata/bassai'] },
+  { name: 'one picture does not load: broken bytes', files: page('{...WKF_IMAGES[it.key]}', '{...WKF_IMAGES[it.key]} {...(i===2&&{src:"data:image/jpeg;base64,/9j/AAAA"})}'), looks: [E + '#/wkf-gestures'] },
+  { name: 'one byte of one picture', files: { '/assets/otsuka.jpg': t => t.slice(0, 5000) + (t[5000] === 'A' ? 'B' : 'A') + t.slice(5001) }, looks: [D + '#/history/otsuka', D + '#/history/suzuki', D + '#/history/karate-origins', D + '#/history/wikf', D + '#/history/joaquim'] },
+  { name: 'a picture no longer waits for its turn', files: page('{...WKF_IMAGES[it.key]}', '{...WKF_IMAGES[it.key]} loading={undefined}'), looks: [D + '#/wkf-gestures'] },
   { name: 'one film is another one', files: page('"chinto":[{id:"Q435vgXtmi8"', '"chinto":[{id:"KfdAQnWqHtk"'), looks: [D + '#/kata/chinto'] },
   // ---- addresses ----
   { name: 'one address opens the wrong page', files: page('case "glossary": return {type:"glossary"};', 'case "glossary": return {type:"credits"};'), looks: [D + '#/glossary'] },
@@ -50,7 +50,7 @@ export const PLANTS = [
   { name: 'the drawer stays after a link', files: page('const go=(v)=>{onNav(v);onClose();};', 'const go=(v)=>{onNav(v);};'), cases: ['drawer'] },
   // ---- what the first fresh reader found (2026-12-23) ----
   { name: 'the text of one drill under the sessions', files: { page: t => { const i = t.indexOf('desc:', t.indexOf('const SK_DRILLS_PT=')); return t.slice(0, i + 6) + 'X' + t.slice(i + 6); } }, cases: ['sessions'] },
-  { name: 'a picture far down is a file, and the network is cut', files: page('src={WKF_IMAGES[it.key]}', 'src={it.key==="ippon"?"images/kata/none.jpg":WKF_IMAGES[it.key]}'), cases: ['network cut'] },
+  { name: 'a picture far down is a file, and the network is cut', files: page('{...WKF_IMAGES[it.key]}', '{...WKF_IMAGES[it.key]} {...(it.key==="ippon"&&{src:"images/kata/none.jpg"})}'), cases: ['network cut'] },
   { name: 'a card opens and does not shut', files: page('onToggle={function(){setOpen(isOpen?null:key);}} header={<>\n              <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start",gap:"0.6rem"}}>\n                <div style={{flex:1,minWidth:0}}><div style={{fontWeight:700,fontSize:"var(--text-md)",letterSpacing:"-0.01em",color:"var(--text-primary)",lineHeight:1.3}}>{smL(e.name)}</div></div>\n                <span style={{fontSize:"var(--text-lg)",color:"var(--text-muted)",transform:isOpen?"rotate(180deg)":"none",transition:"transform .2s ease",flexShrink:0}}>⌄</span>\n              </div>\n              <div style={{display:"flex",flexWrap:"wrap",gap:"0.35rem",marginTop:"var(--sp-3)",alignItems:"center"}}>\n                {lm.l&&<LevelBadge label={smL(lm.l)} color={col}/>}\n                {e.sets_reps', 'onToggle={function(){setOpen(key);}} header={<>\n              <div>\n                <div style={{flex:1,minWidth:0}}><div>{smL(e.name)}</div></div>\n              </div>\n              <div>\n                {lm.l&&<LevelBadge label={smL(lm.l)} color={col}/>}\n                {e.sets_reps'), press: ['en #/strength-mobility/strength'] },
   { name: 'the word Back does nothing on one screen', files: { page: t => { const i = t.indexOf('<BackLink/>', t.indexOf('function GlossaryView(')); return t.slice(0, i) + '<button className="backlink">{"← "}{t(\'back\')}</button>' + t.slice(i + 11); } }, cases: ['back:'] },
   { name: 'light comes after the first paint', files: { page: t => { const x = "<script>try{var _t=localStorage.getItem('wrh-theme')", i = t.indexOf(x), e = t.indexOf('</script>', i) + 9; return t.slice(0, i) + t.slice(e).replace('</body>', () => t.slice(i, e) + '</body>'); } }, cases: ['mode: before'] },
@@ -109,4 +109,17 @@ export const PLANTS = [
   { name: 'the stores of old versions stay for ever', files: { 'tools/sw.js': t => t.replace('else await caches.delete(name);', '') }, cases: ['offline: a second version'] },
   { name: 'the worker keeps no face', files: { 'tools/sw.js': t => t.replace("Object.keys(FILES).filter(file => file !== './')", "Object.keys(FILES).filter(needed).filter(file => file !== './')") }, cases: ['offline: what is asked'] },
   { name: 'a page for each address: an offline link opens nothing', files: { 'tools/sw.js': t => t.replace("e.request.url.split(/[?#]/)[0]", "e.request.url") }, cases: ['network cut'] },
+  // ---- the pictures are files (2026-12-24) ----
+  { name: 'a picture is drawn as high as its file', files: page('img[width]{height:auto}', ''), looks: [D + '#/kata/chinto'] },
+  { name: 'the pictures have no size in the markup', files: { 'src/pictures.js': t => t.replace("width: SIZES[name][key][0], height: SIZES[name][key][1], ", '') }, cases: ['pictures: the place'] },
+  { name: 'one picture has the size of another one', files: { 'src/pictures.js': t => t.replace('chinto_photo: [750, 1056]', 'chinto_photo: [750, 1156]') }, cases: ['pictures: the place'] },
+  { name: 'one file of a picture is not on the site', files: { '/assets/chinto_photo.jpg': null }, looks: [D + '#/kata/chinto'] },
+  { name: 'the first visit does not ask for the pictures', files: page("if(w)w.postMessage('pictures');", ''), cases: ['offline: what is asked'] },
+  { name: 'the worker is ready only when it has each picture', files: worker("file !== './' && !picture(file));", "file !== './');"), cases: ['offline: the pictures come after'] },
+  { name: 'one picture that fails stops the others', files: worker("if (e.name === 'QuotaExceededError' || e.status === 429 || /^other/.test(e.message)) stop = true;", 'stop = true;'), cases: ['offline: a picture that fails'] },
+  { name: 'the worker goes on asking a site that says 429', files: worker('e.status === 429 || ', ''), cases: ['offline: a picture that fails'] },
+  { name: 'a full phone asks for each picture at each visit', files: worker("if (e.name === 'QuotaExceededError' || e.status === 429 ||", 'if (e.status === 429 ||'), cases: ['offline: a phone with a full store'] },
+  { name: 'the pictures leave no room for a new version', files: worker('if (full && lost.some(needed) && await drop(() => true))', 'if (false)'), cases: ['offline: a phone with a full store'] },
+  { name: 'a new version waits for each picture of the old one', files: worker(' && !self.registration.waiting', ''), cases: ['offline: a new version while'] },
+  { name: 'the pictures of old versions stay for ever', files: worker("await drop(url => !FILES[url.slice(full('./').length)]);", ''), cases: ['offline: the pictures and the next'] },
 ];

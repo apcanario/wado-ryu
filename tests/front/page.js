@@ -24,8 +24,9 @@
   const hash = s => { let a = 0xdeadbeef, b = 0x41c6ce57; for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); }
     a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909); b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
     return (b >>> 0).toString(16).padStart(8, '0') + (a >>> 0).toString(16).padStart(8, '0'); };
-  // `style` and `class` are left out: what they do is in the computed values. `src` of a picture is its bytes, not its address.
-  const LEFT = /^(style|class|src|srcset|xmlns|data-rv)$/, styles = new Map(), bytes = new Map();
+  // `style` and `class` are left out: what they do is in the computed values. `src` of a picture is its bytes, not its address. The width and height that
+  // a picture has in the markup, and the form that the browser takes from them, are left out too: what they do is in the box, and in the case "pictures: the place".
+  const LEFT = /^(style|class|src|srcset|xmlns|data-rv)$/, SIZE = /^(width|height)$/, styles = new Map(), bytes = new Map();
   const name = el => (el === document.documentElement ? 'html' : el === document.body ? 'body' : el.id ? `#${el.id}` : `${name(el.parentElement)}/${[...el.parentElement.children].indexOf(el)}`);
   let props;
   const PSEUDO = ['::before', '::after', '::marker', '::placeholder'];
@@ -38,17 +39,17 @@
   async function look(full = false) {
     props ??= [...getComputedStyle(document.body)].filter(p => !p.startsWith('--')).sort();
     const rows = [], text = [], pictures = [], broken = [], D = document.documentElement;
-    const style = s => { let v = ''; for (const p of props) v += s.getPropertyValue(p) + '\n'; if (full) return v; let h = styles.get(v); if (!h) styles.set(v, h = hash(v)); return h; };
+    const style = (s, img) => { let v = ''; for (const p of props) v += (img && p === 'aspect-ratio' ? s.getPropertyValue(p).replace(/^auto .*/, 'auto') : s.getPropertyValue(p)) + '\n'; if (full) return v; let h = styles.get(v); if (!h) styles.set(v, h = hash(v)); return h; };
     for (const el of [D, document.body, ...document.body.querySelectorAll('*:not(script)')]) {
       const s = getComputedStyle(el), r = el.getBoundingClientRect(), key = name(el);
       const own = [...el.childNodes].filter(n => n.nodeType === 3 && el.localName !== 'style').map(n => n.data.trim()).filter(Boolean).join('|');
-      let more = [...el.attributes].filter(a => !LEFT.test(a.name)).map(a => `${a.name}=${a.value}`).sort().join(' ');
+      let more = [...el.attributes].filter(a => !LEFT.test(a.name) && !(el.localName === 'img' && SIZE.test(a.name))).map(a => `${a.name}=${a.value}`).sort().join(' ');
       if (el.localName === 'img') { const p = await picture(el); pictures.push(p); more += ` picture=${p}`; if (!el.complete || !el.naturalWidth || p.startsWith('no bytes')) broken.push(`${key} ${el.alt}`); }
       if (el.localName === 'iframe') more += ` src=${el.src}`;
       if ('value' in el && el.localName === 'input') more += ` value=${el.value}`;
       if (s.fontFamily.includes('Material Symbols') && Math.max(r.width, el.scrollWidth) > 1.5 * parseFloat(s.fontSize)) broken.push(`${key}: the icon ${own} is drawn as its name`);
       if (own) text.push(own); for (const a of ['alt', 'title', 'placeholder', 'aria-label']) if (el.getAttribute(a)) text.push(`[${el.getAttribute(a)}]`);
-      rows.push([key, el.localName, more, own, `${round(r.x)} ${round(r.y)} ${round(r.width)} ${round(r.height)}${el.scrollWidth > el.clientWidth + 1 && s.overflowX !== 'visible' ? ` wide ${el.scrollWidth} at ${el.scrollLeft}` : ''}`, style(s)]);
+      rows.push([key, el.localName, more, own, `${round(r.x)} ${round(r.y)} ${round(r.width)} ${round(r.height)}${el.scrollWidth > el.clientWidth + 1 && s.overflowX !== 'visible' ? ` wide ${el.scrollWidth} at ${el.scrollLeft}` : ''}`, style(s, el.localName === 'img')]);
       for (const p of PSEUDO) { if (p === '::marker' ? s.display !== 'list-item' : p === '::placeholder' ? el.localName !== 'input' : false) continue;
         const q = getComputedStyle(el, p); if (/before|after/.test(p) && q.content === 'none') continue; rows.push([key + p, p, '', q.content, '', style(q)]); }
     }

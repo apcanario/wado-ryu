@@ -1,11 +1,14 @@
 // The page with no network, and the change from one version to the next. The lines are in record/behaviour.txt as those of cases.mjs.
 // Each case has a server of its own: it can be cut, hold back a file, or get a second version while a tab is open.
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { HERE, host, pool, ROOT, site } from './app.mjs';
 
 const REC = JSON.parse(readFileSync(join(HERE, 'record/looks.json'), 'utf8')), wait = ms => new Promise(d => setTimeout(d, ms));
 const OLD = `git:${REC.app}`; // the page of v75: one file and tokens.css, no worker
+const STEP2 = 'git:20b8ae988d096648864d2a2b2c46c50224c51caf'; // the last commit of step 2: a worker, and the pictures as text in the script
+const shown = page => page.evaluate(async () => { const i = document.images[0]; if (!i) return 'IS NOT IN THE PAGE'; i.scrollIntoView(); for (let n = 0; n < 60 && !i.complete; n++) await new Promise(d => setTimeout(d, 50)); return i.naturalWidth ? 'is there' : 'is not there'; });
 const SECOND = 'AWIKP (EN+PT)', cuts = async (a, s) => { await a.context.setOffline(true); await s.cut(); }, returns = async (a, s) => { await s.back(); await a.context.setOffline(false); };
 
 /** Waits until the page has its worker and the worker has nothing more to do. A page that brings no worker is done at once. */
@@ -15,14 +18,18 @@ export async function ready(page, most = 30000) {
     for (const end = Date.now() + most; Date.now() < end; await new Promise(d => setTimeout(d, 50))) { const r = await navigator.serviceWorker.getRegistration(); if (r?.active?.state === 'activated' && !r.installing && !r.waiting) return 'a worker'; }
     return 'no worker comes'; }, most);
 }
+/** Waits until the worker has `n` pictures, or no more of them come for some seconds. Gives how many it has. */
+export async function kept(page, n = 167, still = 5000) {
+  return page.evaluate(async ([n, still]) => { let had = -1; for (let since = Date.now(); Date.now() - since < still; await new Promise(d => setTimeout(d, 50))) { const now = await caches.has('wado-ryu-pictures') ? (await (await caches.open('wado-ryu-pictures')).keys()).length : 0; if (now >= n) return `${now} pictures`; if (now !== had) { had = now; since = Date.now(); } } return `${had} pictures`; }, [n, still]);
+}
 /** The browser looks for a new sw.js (it does so by itself at each visit), and the page waits until that is done. */
 const renew = async page => { await page.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration(); await Promise.race([r?.update().catch(() => 0), new Promise(d => setTimeout(d, 20000))]); for (let i = 0; i < 400 && (r?.installing || r?.waiting); i++) await new Promise(d => setTimeout(d, 50)); }); await wait(100); };
-const stores = page => page.evaluate(async () => { const out = []; for (const n of await caches.keys()) { const k = (await (await caches.open(n)).keys()).map(r => new URL(r.url).pathname).filter(p => !p.endsWith('/since')); out.push(`${k.length} files ${k.some(p => p.endsWith('/')) ? 'with' : 'without'} the page`); } return out.join(' + ') || 'none'; });
+const stores = page => page.evaluate(async () => { const out = []; for (const n of await caches.keys()) if (n !== 'wado-ryu-pictures') { const k = (await (await caches.open(n)).keys()).map(r => new URL(r.url).pathname).filter(p => !p.endsWith('/since')); out.push(`${k.length} files ${k.some(p => p.endsWith('/')) ? 'with' : 'without'} the page`); } return out.join(' + ') || 'none'; });
 /** Which version a person sees, and which one its page file is. */
 const seen = page => page.evaluate(second => { const t = document.querySelector('#root')?.innerText ?? ''; return !document.querySelector('#root') ? 'no page of ours' : t.length < 100 ? 'an empty page' : `version ${t.includes(second) ? 1 : 2}, page file ${document.title === 'Wado Ryu Handbook' ? 1 : 2}`; }, SECOND);
 const visit = async (page, url) => { const r = await page.goto('about:blank').then(() => page.goto(url, { waitUntil: 'load' })).then(() => '', e => /ERR_\w+/.exec(e.message)?.[0] ?? 'no answer'); await wait(300); await page.waitForLoadState('load').catch(() => 0); if (r) return r; await page.waitForFunction(() => document.querySelector('#root')?.firstElementChild, null, { timeout: 3000 }).catch(() => 0); return seen(page); };
 const second = (from, plant, n = 2) => { const was = plant.page ?? (t => t); return site(from, { ...plant, page: t => was(t).replaceAll(SECOND, `AWIKP (${n})`).replace('<title>Wado Ryu Handbook', `<title>Version ${n}`) }); };
-const name = f => f.replace(/-[\w-]{8}(\.\w+)$/, '$1');
+const name = f => f.replace(/-[\w-]{8}(\.\w+)$/, '$1'), jpg = f => f?.endsWith('.jpg');
 async function run({ from, plant, open }, how, work) { const s = await host(site(from, plant)), a = await open(how, s.url); try { return await work(a, s); } finally { await a.close(); s.close(); } }
 
 const COMBOS = ['pt', 'en'].flatMap(lang => ['dark', 'light'].map(mode => ({ lang, mode })));
@@ -31,15 +38,15 @@ export const OFFLINE = {
   async 'offline: each address after a reload'(x) {
     const out = [], list = x.ADDRESSES.slice(0, 149), full = !!process.env.FRONT_FULL;
     await pool(COMBOS, 4, async ({ lang, mode }) => { const c = COMBOS.findIndex(o => o.lang === lang && o.mode === mode), mine = full ? list : list.filter((_, i) => i % 4 === c), saved = { ...(lang === 'en' && { 'wrh-lang': 'en' }), ...(mode === 'light' && { 'wrh-theme': 'light' }) };
-      await run(x, { low: true, flat: true, saved }, async (a, s) => { await a.load('#/'); const w = await ready(a.page); await cuts(a, s); let ok = 0; const bad = [];
+      await run(x, { low: true, flat: true, saved }, async (a, s) => { await a.load('#/'); const w = `${await ready(a.page)} with ${await kept(a.page)}`; await cuts(a, s); let ok = 0; const bad = [];
         for (const { hash } of mine) { try { await a.load(hash); await a.call('walk'); const l = await a.call('look'); let good = !l.broken.length && l.look === REC.states[`p390 ${lang} ${mode} ${hash}`]?.[0];
           if (!good && !l.broken.length) { const o = await x.open({ low: true, flat: true, saved }); try { await o.load(hash); await o.call('walk'); good = (await o.call('look')).look === l.look; } finally { await o.close(); } } // another machine draws other half pixels: then the same page with the network says
           if (good) ok++; else bad.push(`${hash} ${l.broken}`); } catch (e) { bad.push(`${hash} ${/ERR_\w+/.exec(e.message)?.[0] ?? e.message.split('\n')[0]}`); } }
         out[c] = `${lang} ${mode}: ${w}; ${ok === mine.length ? 'all' : ok} of its addresses open and look as with the network${bad.length ? `; not: ${bad.slice(0, 5).join(', ')}` : ''}`; }); }); return out; },
 
   async 'offline: what is asked for, and how often'(x) { // without sw.js: the browser asks for it when it has time
-    return run(x, { lasting: true }, async (a, s) => { const out = [], say = w => { const n = {}; for (const l of s.log.splice(0)) if (l.file !== 'sw.js') n[`${name(l.file)} ${l.status}`] = (n[`${name(l.file)} ${l.status}`] ?? 0) + 1; out.push(`${w}: ${Object.entries(n).sort().map(([k, v]) => k + (v > 1 ? ` ${v} times` : '')).join(', ') || 'nothing'}`); };
-      await a.load('#/'); out.push(await ready(a.page), await stores(a.page)); say('the first visit'); await a.load('#/kata/chinto'); await ready(a.page); await wait(300); say('the second visit'); await a.load('#/'); await renew(a.page); say('the third'); s.now = second(x.from, x.plant); await a.load('#/'); await renew(a.page); say('a second version'); return out; }); },
+    return run(x, { lasting: true }, async (a, s) => { const out = [], say = w => { const n = {}; for (const l of s.log.splice(0)) if (l.file !== 'sw.js') { const k = `${jpg(l.file) ? 'a picture' : name(l.file)} ${l.status}`; n[k] = (n[k] ?? 0) + 1; } out.push(`${w}: ${Object.entries(n).sort().map(([k, v]) => k + (v > 1 ? ` ${v} times` : '')).join(', ') || 'nothing'}`); };
+      await a.load('#/'); out.push(await ready(a.page), await stores(a.page), await kept(a.page)); say('the first visit'); await a.load('#/kata/chinto'); await ready(a.page); await wait(300); say('the second visit'); await a.load('#/'); await renew(a.page); say('the third'); s.now = second(x.from, x.plant); await a.load('#/'); await renew(a.page); say('a second version'); return out; }); },
 
   async 'offline: a second version, with a tab open'(x) {
     return run(x, { lasting: true }, async (a, s) => { const out = [], say = async (w, p, v) => out.push(`${w}: ${v ?? await seen(p)}`), tab = await a.context.newPage(), one = s.now;
@@ -84,12 +91,45 @@ export const OFFLINE = {
 
   async 'offline: a phone with a full store'(x) {
     const quota = async (a, s, bytes) => a.cdp.send('Storage.overrideQuotaForOrigin', { origin: new URL(s.url).origin, quotaSize: bytes }), out = [], errors = a => a.said.filter(l => /^error (?!Failed to load)/.test(l)).join(' ') || 'none';
-    await run(x, { lasting: true }, async (a, s) => { await quota(a, s, 2e6); out.push(`full at the first visit: ${await visit(a.page, s.url)}, ${await ready(a.page, 4000)}, errors ${errors(a)}`); await cuts(a, s); out.push(`  the network cut: ${await visit(a.page, s.url)}`); await returns(a, s); await a.cdp.send('Storage.overrideQuotaForOrigin', { origin: new URL(s.url).origin }); await visit(a.page, s.url); out.push(`  room again: ${await ready(a.page)}`); });
-    await run(x, { lasting: true }, async (a, s) => { await visit(a.page, s.url); await ready(a.page); const used = await a.page.evaluate(() => navigator.storage.estimate().then(e => e.usage)); await quota(a, s, used + 2e6); s.now = second(x.from, x.plant); out.push(`no room for the second version: ${await visit(a.page, s.url)}, errors ${errors(a)}`); await renew(a.page); for (let i = 0; i < 50 && / \+ /.test(await stores(a.page)); i++) await wait(100); out.push(`  the stores: ${await stores(a.page)}`); await cuts(a, s); out.push(`  the network cut: ${await visit(a.page, s.url)}`); }); return out; },
+    await run(x, { lasting: true }, async (a, s) => { await quota(a, s, 1e6); out.push(`full at the first visit: ${await visit(a.page, s.url)}, ${await ready(a.page, 4000)}, errors ${errors(a)}`); await cuts(a, s); out.push(`  the network cut: ${await visit(a.page, s.url)}`); await returns(a, s); await a.cdp.send('Storage.overrideQuotaForOrigin', { origin: new URL(s.url).origin }); await visit(a.page, s.url); out.push(`  room again: ${await ready(a.page)}`); });
+    await run(x, { lasting: true }, async (a, s) => { await quota(a, s, 5e6); out.push(`room for the page and some pictures: ${await visit(a.page, s.url)}, ${await ready(a.page)}, ${/^(\d\d+) /.test(await kept(a.page)) ? 'some pictures' : 'NO PICTURES'}, errors ${errors(a)}`); s.log.splice(0); await visit(a.page, s.url); await wait(1500); const n = s.log.filter(l => jpg(l.file)).length; out.push(`  the next visit asks for ${n > 8 ? 'ALL OF THEM' : 'a few'} again`);
+      s.now = second(x.from, x.plant); await visit(a.page, s.url); await renew(a.page); await cuts(a, s); out.push(`  a second version, a cut: ${await visit(a.page, s.url)}`); });
+    await run(x, { lasting: true }, async (a, s) => { s.rule = f => (jpg(f) ? 'gone' : undefined); await visit(a.page, s.url); await ready(a.page); const used = await a.page.evaluate(() => navigator.storage.estimate().then(e => e.usage)); await quota(a, s, used + 1e6); s.now = second(x.from, x.plant); out.push(`no room for the second version: ${await visit(a.page, s.url)}, errors ${errors(a)}`); await renew(a.page); for (let i = 0; i < 50 && / \+ /.test(await stores(a.page)); i++) await wait(100); out.push(`  the stores: ${await stores(a.page)}`); await cuts(a, s); out.push(`  the network cut: ${await visit(a.page, s.url)}`); }); return out; },
 
   async 'offline: a browser with no worker'(x) {
     const out = []; for (const [w, how] of [['has none', () => { delete Navigator.prototype.serviceWorker; }], ['says no', () => { if (navigator.serviceWorker) navigator.serviceWorker.register = () => Promise.reject(new Error('no')); }], ['stops at the question', () => { Object.defineProperty(navigator, 'serviceWorker', { get() { throw new Error('not here'); } }); }]])
       await run(x, {}, async (a, s) => { await a.context.addInitScript(how); out.push(`${w}: ${await visit(a.page, s.url)}, errors ${a.said.join(' ') || 'none'}`); await wait(300); s.now = second(x.from, x.plant); out.push(`  a second version, a reload: ${await a.page.reload({ waitUntil: 'load' }).then(() => wait(300)).then(() => seen(a.page))}`); }); return out; },
+
+  // ---- the pictures are files (step 3) ----
+  async 'offline: the pictures come after the page'(x) {
+    return run(x, { lasting: true }, async (a, s) => { const out = [], t = Date.now(); s.rule = f => (jpg(f) ? 'never' : undefined); out.push(`no picture ever comes: ${await visit(a.page, s.url)}, ${await ready(a.page)} ${Date.now() - t < 10000 ? 'soon' : 'AFTER A WAIT'}, ${await kept(a.page, 1, 500)}`); await cuts(a, s); out.push(`  the network cut: ${await visit(a.page, s.url + '#/kata/chinto')}, its picture ${await shown(a.page)}`); await returns(a, s);
+      s.rule = () => undefined; await visit(a.page, s.url + '#/kata/chinto'); out.push(`the next visit: ${await kept(a.page, 167, 25000)}`); await cuts(a, s); out.push(`  the network cut: ${await visit(a.page, s.url + '#/kata/chinto')}, its picture ${await shown(a.page)}`); return out; }); },
+  async 'offline: a picture that fails does not stop the others'(x) {
+    const out = [], at = (f, k) => f && name(f) === `assets/${k}.jpg`; await run(x, { lasting: true }, async (a, s) => { s.rule = f => (at(f, 'ashi_barai') ? 'gone' : at(f, 'chinto_photo') ? 'cut' : at(f, 'nage-1') ? { half: 'cut' } : at(f, 'yuko') ? { status: 503 } : undefined); await visit(a.page, s.url); await ready(a.page); out.push(`four fail, each in its way: ${await kept(a.page, 167, 3000)}`); s.rule = () => undefined; s.log.splice(0); await visit(a.page, s.url); out.push(`  the next visit: ${await kept(a.page)}, asked for ${s.log.filter(l => jpg(l.file)).length}`); });
+    for (const [w, rule] of [['the site says 429', { status: 429 }], ['the page of a hotel in place of each picture', '<!doctype html>Please pay']]) await run(x, { lasting: true }, async (a, s) => { let n = 0; s.rule = f => (jpg(f) ? (n++, rule) : undefined); const v = await visit(a.page, s.url); await ready(a.page); const k = await kept(a.page, 167, 1500); out.push(`${w}: ${v}, ${k}, asked ${n > 8 ? 'AGAIN AND AGAIN' : 'a few times'}`); s.rule = () => undefined; await visit(a.page, s.url); out.push(`  the next visit: ${await kept(a.page)}`); });
+    return out; },
+  async 'offline: the pictures and the next versions'(x) {
+    return run(x, { lasting: true }, async (a, s) => { const out = [], one = s.now, two = second(x.from, x.plant), asked = () => s.log.splice(0).filter(l => jpg(l.file)).map(l => name(l.file)); s.now = site(STEP2); await visit(a.page, s.url); await ready(a.page); out.push(`the version of step 2, its pictures in the script: ${await stores(a.page)}, ${await kept(a.page, 1, 500)}`);
+      s.now = one; asked(); await visit(a.page, s.url); await renew(a.page); out.push(`one visit with the files: ${await kept(a.page)}, asked for ${asked().length}`); const [old, bytes] = [...two].find(([f]) => name(f) === 'assets/chinto_photo.jpg');
+      s.now = two; await visit(a.page, s.url); await renew(a.page); out.push(`a second version, the same pictures: ${await kept(a.page)}, asked for ${asked().length}`);
+      const next = old.replace(/-[\w-]{8}\./, '-abcdefgh.'), sum = b => `sha256-${createHash('sha256').update(b).digest('base64')}`, other = Buffer.concat([bytes, Buffer.from('x')]); s.now = new Map([...second(x.from, x.plant, 3)].filter(([f]) => f !== old).map(([f, b]) => [f, /\.(js|html)$/.test(f) && f !== 'sw.js' ? Buffer.from(b.toString().replaceAll(old, next)) : b])); s.now.set(next, other);
+      { const list = JSON.parse(/const FILES = (\{[\s\S]*?\});/.exec(s.now.get('sw.js'))[1]); delete list[old]; for (const f of [...Object.keys(list), next]) list[f] = sum(s.now.get(f === './' ? 'index.html' : f)); s.now.set('sw.js', Buffer.from(s.now.get('sw.js').toString().replace(/const FILES = \{[\s\S]*?\};/, () => `const FILES = ${JSON.stringify(list)};`).replace(/'[0-9a-f]{12}'/, "'333333333333'"))); }
+      await visit(a.page, s.url); await renew(a.page); await wait(1000); out.push(`a third version, one picture is another one: ${await kept(a.page)}, asked for ${asked()}`); await cuts(a, s); out.push(`  the network cut: ${await visit(a.page, s.url + '#/kata/chinto')}, its picture ${await shown(a.page)}`); await returns(a, s);
+      s.now = site(STEP2); await visit(a.page, s.url); await renew(a.page); await cuts(a, s); out.push(`back to step 2, a cut: ${await visit(a.page, s.url + '#/kata/chinto')}, its picture ${await shown(a.page)}, ${await stores(a.page)}, ${await kept(a.page, 1, 500)}`); return out; }); },
+  async 'offline: a new version while pictures hang'(x) {
+    const out = [], gone = async p => { let n = 0; for (; n < 80 && await p.evaluate(async () => (await navigator.serviceWorker.getRegistrations()).length); n++) await wait(500); return n < 80 ? 'the worker is gone' : 'THE WORKER STAYS'; };
+    await run(x, { lasting: true }, async (a, s) => { s.rule = f => (jpg(f) ? 'never' : undefined); await visit(a.page, s.url); await ready(a.page); s.now = second(x.from, x.plant); await visit(a.page, s.url); await renew(a.page); await renew(a.page); s.rule = () => undefined; await cuts(a, s); out.push(`the second version comes, a cut: ${await visit(a.page, s.url)}`); });
+    await run(x, { lasting: true }, async (a, s) => { s.rule = f => (jpg(f) ? 'never' : undefined); await visit(a.page, s.url); await ready(a.page); s.now = new Map([...site(OLD), ['sw.js', readFileSync(join(ROOT, 'tools/way-back.js'))]]); await visit(a.page, s.url); out.push(`the way back: ${await gone(a.page)}, stores ${await stores(a.page)}, ${await kept(a.page, 1, 500)}`); });
+    return out; },
+  /** The place of each picture is there before the picture: with each one held back, then with all of them. */
+  async 'pictures: the place'(x) {
+    const out = [], list = [...new Set(readFileSync(join(HERE, 'record/pictures.txt'), 'utf8').split('\n').filter(l => l && l[0] !== '#').flatMap(l => l.split('\t')[1].split(' ')))].sort(), all = new Set();
+    await pool(['p390', 'd1440'], 2, async screen => { const a = await x.open({ screen, low: true, flat: true }); try { let held = [], hold = true, ok = 0; const bad = []; await a.context.addInitScript(() => { delete Navigator.prototype.serviceWorker; }); await a.context.route('**/*.jpg', r => (hold ? held.push(r) : r.continue()));
+      const places = () => a.page.evaluate(() => { scrollTo(0, 0); return JSON.stringify([document.documentElement.scrollHeight, ...[...document.images].map(i => { const r = i.getBoundingClientRect(); return [r.x, r.y, r.width, r.height].map(v => Math.round(v * 10) / 10); })]); });
+      await a.load('#/'); let n = 0; for (const hash of list) { hold = true; await a.go(hash); const before = await places(), none = await a.page.evaluate(() => [...document.images].every(i => !i.naturalWidth)); hold = false; for (const r of held.splice(0)) await r.continue().catch(() => 0); await a.call('walk'); const after = await places(); n += JSON.parse(after).length - 1; for (const src of await a.page.evaluate(() => [...document.images].filter(i => i.naturalWidth).map(i => i.src))) all.add(src);
+        if (before === after && none) ok++; else bad.push(`${hash}: ${none ? '' : 'a picture was there before, '}${before.slice(0, 120)} -> ${after.slice(0, 120)}`); }
+      out[screen === 'p390' ? 0 : 1] = `${screen}: ${n} pictures on ${list.length} addresses; nothing moves when they come: ${ok === list.length ? 'on all' : ok}${bad.length ? `; not: ${bad.slice(0, 3).join(', ')}` : ''}`; } finally { await a.close(); } });
+    return [...out, `${all.size} different pictures`]; },
 
   // docs/plans/w2/way-back.md: the site of v75, and the file tools/way-back.js at the address of the worker
   async 'offline: the way back'(x) {

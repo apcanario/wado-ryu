@@ -100,7 +100,7 @@ async function feel(b, url, names, from, plant = {}) { const list = Object.keys(
   const limit = (work, clock) => Promise.race([work, new Promise((_, no) => { clock = setTimeout(() => no(new Error('no end in 5 minutes')), 300000); })]).finally(() => clearTimeout(clock)); // a case that hangs is red, with its name
   const one = async n => { try { return `## ${n}\n${(await limit(CASES[n]({ b, url, from, plant, ADDRESSES, KINDS, open: (how, at = url) => open(b, at, how) }))).join('\n')}`; } catch (e) { return `## ${n}\nit stops: ${e.message.split('\n')[0].slice(0, 200)}`; } };
   // The cases of the worker wait for real seconds, so a busy machine makes them unsteady: they come after the others, a few at a time.
-  const own = list.filter(n => /^offline/.test(n)), rest = list.filter(n => !own.includes(n)), said = [...await pool(rest, WORKERS, one), ...await pool(own, 3, one)], got = list.map(n => said[[...rest, ...own].indexOf(n)]);
+  const own = list.filter(n => /^(offline|pictures)/.test(n)), rest = list.filter(n => !own.includes(n)), said = [...await pool(rest, WORKERS, one), ...await pool(own, 3, one)], got = list.map(n => said[[...rest, ...own].indexOf(n)]);
   return got.join('\n') + '\n'; }
 
 // ---- the words of a difference ----
@@ -141,7 +141,7 @@ async function check(b, from, plant, { list = parts, pick = {}, quiet = false } 
         console.log(`${p}: ${jobs.length} looks, ${Object.values(got).reduce((m, g) => m + g.pictures.length, 0)} pictures shown, ${n.size} different ones, none broken; ${secs()} s`); } }
     const compare = async (name, now, run) => { const was = blocks(name), is = blocks(now); for (const x of Object.keys(is).filter(x => !(x in was))) say(`${x}: not in the record\n${show(0, is[x].split('\n').slice(1), 40)}`);
       const k = Object.keys(is).filter(k => k in was && was[k] !== is[k]); if (!k.length) return;
-      const own = /^(offline|network|faces)/; // these lines are of the built site: the page of the record has no worker and cannot say them again
+      const own = /^(offline|network|faces|pictures)/; // these lines are of the built site: the page of the record has no worker and cannot say them again
       for (const x of k.filter(x => own.test(x))) say(`${x}\n${show(0, lines(was[x], is[x]))}`);
       const rest = k.filter(x => !own.test(x)); if (!rest.length) return;
       const again = blocks(await run(await before(), rest)); for (const x of rest) if (again[x] === is[x]) other++; else say(`${x}\n${show(0, lines(again[x], is[x]))}`); };

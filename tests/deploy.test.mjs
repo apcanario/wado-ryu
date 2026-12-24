@@ -21,7 +21,9 @@ test("the workflow builds the site, then uploads dist/ and nothing else", () => 
 
 test("dist/ holds the files of the app and no other", () => {
   const faces = readdirSync(new URL("../src/fonts/", import.meta.url)).filter((f) => f.endsWith(".woff2")).map((f) => `assets/${f}`);
-  assert.deepEqual(dist.map(plain).sort(), [...faces, "assets/index.js", "index.html", "sw.js", "tokens.css"].sort());
+  const pictures = readdirSync(new URL("../src/pictures/", import.meta.url), { recursive: true }).filter((f) => f.endsWith(".jpg")).map((f) => `assets/${f.split("/").pop()}`);
+  assert.ok(pictures.length >= 167, "no pictures found: the search is broken");
+  assert.deepEqual(dist.map(plain).sort(), [...faces, ...pictures, "assets/index.js", "index.html", "sw.js", "tokens.css"].sort());
 });
 
 test("tokens.css stays at its address for a page of v75 in a cache", () => assert.equal(read("dist/tokens.css"), read("src/tokens.css")));

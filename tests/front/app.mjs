@@ -39,7 +39,7 @@ export function site(from = ROOT, plant = {}) {
     else take(resolve(from));
   } finally { rmSync(dir, { recursive: true, force: true }); }
   for (const [f, how] of Object.entries(plant)) if (f[0] === '/') { const list = [...out.keys()].filter(x => plain(x) === f.slice(1)); if (!list.length) throw new Error(`the plant finds no file ${f}`);
-    for (const x of list) if (how) out.set(x, Buffer.from(change(f, out.get(x).toString(), how))); else out.delete(x); }
+    for (const x of list) if (how) { const text = x.endsWith('.jpg') ? 'latin1' : 'utf8'; out.set(x, Buffer.from(change(f, out.get(x).toString(text), how), text)); } else out.delete(x); }
   return out;
 }
 /** A server with one site at /wado-ryu/. `now`: the files; a case can put others in their place while a tab is open. `rule`: file => 'cut' (no answer), 'gone' (404), a text that comes in place of the file, { status }, { half: 'cut' or 'stop' } (half of the file, then an end or nothing more), 'never' (no answer and no end), or milliseconds to wait. */

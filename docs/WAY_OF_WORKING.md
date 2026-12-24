@@ -139,29 +139,9 @@ def update_entry_by_id(html_content, entry_id, old_desc, new_desc):
     return before + after
 ```
 
-### Pattern 2: Inject Base64 Image into an Images Object
+### Pattern 2: Add a Picture
 
-Use when adding a new image to `KATA_IMAGES`, `KIHON_IMAGES`, etc.
-
-```python
-def inject_image(html_content, object_name, image_key, base64_data):
-    """Add a new key-value pair to a JS object like KATA_IMAGES."""
-    # Find the object declaration
-    marker = f'const {object_name}={{'
-    # Also try with spaces
-    if marker not in html_content:
-        marker = f'const {object_name} = {{'
-    if marker not in html_content:
-        raise ValueError(f"Object '{object_name}' not found")
-
-    pos = html_content.find(marker)
-    insert_pos = pos + len(marker)
-
-    # Create the new entry (prepend to object)
-    new_entry = f'\n"{image_key}":"data:image/jpeg;base64,{base64_data}",\n'
-
-    return html_content[:insert_pos] + new_entry + html_content[insert_pos:]
-```
+Put the file in `src/pictures/<group>/<key>.jpg` and add `<key>: [width, height],` to that group in `src/pictures.js`. The screens find it as `KATA_IMAGES[key]`, `KIHON_IMAGES[key]` and so on. `npm test` fails when one of the two is missing or the size is wrong. No picture goes into a script as text (since 24 December 2026).
 
 ### Pattern 3: Replace a Block of Content by Surrounding Markers
 

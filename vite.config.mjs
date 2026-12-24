@@ -6,13 +6,15 @@ import { defineConfig } from 'vite';
 export default defineConfig({
   base: './', // the site is not at the root of its host
   publicDir: false,
+  // In the script an address is as the page sees it (all addresses of the app are one page). Without this it is made with import.meta, and a phone that does not know that gets an empty page.
+  experimental: { renderBuiltUrl: (file, { hostType }) => (hostType === 'js' ? { runtime: JSON.stringify(file) } : { relative: true }) },
   build: {
     target: 'es2015', // no phone that opened the page of v75 is lost: that is what its scripts needed too
     assetsInlineLimit: 0,
     cssMinify: false, // the CSS stays as it is written, with each -webkit- line
     modulePreload: false,
     reportCompressedSize: false,
-    chunkSizeWarningLimit: 20000, // the pictures are text in src/data.js until step 3 of the refactor
+    chunkSizeWarningLimit: 2000, // all the content is in the one script until step 4 of the refactor
   },
   oxc: { jsx: { runtime: 'classic' } }, // React.createElement, as Babel gave it
   plugins: [{
