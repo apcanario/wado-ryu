@@ -54,7 +54,7 @@ The handbook was developed iteratively in numbered versions (v7 → v75 today), 
 
 ### Tech, in one breath
 
-- **One page, built by [Vite](https://vite.dev)** in a second: `index.html` (with all the CSS), `src/app.jsx` (the screens) and `src/data.js` (the content) go to `dist/`. No server, no backend.
+- **One page, built by [Vite](https://vite.dev)** in a second: `index.html` (with all the CSS), `src/` (one file for each screen, one for each part of the content) go to `dist/`. No server, no backend.
 - **Design values** come from [`design/tokens.json`](design/tokens.json). Edit it, run `npm run tokens`, commit it with `src/tokens.css`. `npm test` builds the site and fails on drift, on a name that a script uses and does not define or import, and on an icon that is not in the icon face (`npm ci` first); it runs before each deploy.
 - **React 18.2.0** and **marked 12.0.1** from npm, in the one script of the page. Until 24 December 2026 they came from cdnjs, and Babel compiled the page on each visit, on the phone.
 - **Faces** are files of the site: DM Sans and Space Mono (SIL Open Font License 1.1), and Material Symbols Rounded (Apache License 2.0) with only the icons of `src/fonts/icons.txt`. A new icon: put its name in that list, get the face again from Google Fonts with `icon_names=` and the list, put it in `src/fonts/` and `tests/front/outside/`. `npm test` fails while the list and `src/` differ.
@@ -67,7 +67,7 @@ The handbook was developed iteratively in numbered versions (v7 → v75 today), 
 
 ### How edits actually work
 
-`src/data.js` is 0.9 MB of text, with lines of up to 250 kB, so editors never read it in full. Every change is a targeted, scripted string search/replace against named anchors (e.g. find `const KUMITE_FORMS = ` → splice in new entry → bump version footer). The workflow rules are written down in [`docs/WAY_OF_WORKING.md`](docs/WAY_OF_WORKING.md) and [`CLAUDE.md`](CLAUDE.md).
+The two largest libraries in `src/content/both/` have 240 and 290 kB, so editors never read them in full. Every change is a targeted, scripted string search/replace against named anchors (e.g. find `const KUMITE_FORMS = ` → splice in new entry → bump version footer). The workflow rules are written down in [`docs/WAY_OF_WORKING.md`](docs/WAY_OF_WORKING.md) and [`CLAUDE.md`](CLAUDE.md).
 
 ---
 
@@ -77,8 +77,11 @@ The handbook was developed iteratively in numbered versions (v7 → v75 today), 
 .
 ├── index.html                 The page: its head, all the CSS, the bar on top
 ├── src/
-│   ├── app.jsx                The screens
-│   ├── data.js                The content (0.9 MB: never read it in full)
+│   ├── app.jsx                The start: which screen an address shows
+│   ├── routes.js, language.js The addresses; the language and its switch
+│   ├── screens/               The 30 screens, one file each
+│   ├── parts/                 What the screens share: the bar, the drawer, the cards, the filters
+│   ├── content/               The content: en/, pt/, and both/ (entries that hold the two languages, or none)
 │   ├── pictures.js            The address and the size of each picture
 │   ├── pictures/              The 167 pictures, one folder for each group
 │   ├── tokens.css             The design values, built from design/tokens.json
@@ -90,7 +93,7 @@ The handbook was developed iteratively in numbered versions (v7 → v75 today), 
 ├── README.md                  You are here
 ├── .gitignore
 │
-├── data/                      JSON libraries as they were imported; src/data.js holds newer texts (only the warm-up file is equal)
+├── data/                      JSON libraries as they were imported; src/content/ holds newer texts (only the warm-up file is equal)
 │   ├── karate-warmup.json                          RAMP warmup framework
 │   ├── kumite-drills-library-bilingual.json        Sport kumite drills (v1)
 │   ├── kumite-drills-library-v1.2-bilingual.json   Sport kumite drills (v1.2, 88 drills)

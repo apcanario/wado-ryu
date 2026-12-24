@@ -13,7 +13,8 @@ The process is defined in `apcanario/personal-assistant-vault`, `system/pipeline
 ## Branch, check, board
 - Work on a branch and open a pull request: the checks `gate` and `guard` run there. A merge to `main` builds `dist/` from `index.html`, `src/` and `tools/sw.js`, and deploys that folder to GitHub Pages, and nothing else.
 - A new session runs `npm ci` first. `npm run dev` shows the page, `npm run build` writes `dist/`. `npm test` builds and checks; the Stop hook of the guard runs it.
-- A name of `src/data.js` that a screen uses must be in the import list of `src/app.jsx`. Without it the page is English in Portuguese, with no error; `npm test` finds it.
+- A file imports each name that it uses; `npm test` finds a lost one. Never write `typeof X!=='undefined'` before a text: with a lost import the page is then English in Portuguese, with no error.
+- A text or an exercise: `src/content/`. A new content file also goes into `src/content/index.js`. A text file ends in `.txt`, not `.md`: the gate calls each `.md` a document and runs no test for it.
 - The worker is `tools/sw.js`. It lives on the phones: read `docs/plans/w2/way-back.md` before you change or take away anything at the address `sw.js`.
 - `npm run gate` runs it only when a changed file can break it (`.agent/gate.toml`). `sh scripts/guard/verify.sh` is what the check `gate` runs on a pull request.
 - `npm run front` is the proof that the page looks and acts the same (`tests/front/`, about 10 minutes here; the gate shares it out). `--only '#/kata' --part first` for one place, `plant` for the planted faults. Plan of the refactor: `docs/plans/2026-12-23-refactor.md`.
@@ -28,7 +29,7 @@ A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado 
 
 ## The Rules That Cannot Be Broken
 
-1. **NEVER read `src/data.js` (0.9 MB, lines of up to 250 kB) or `src/app.jsx` (0.4 MB) in full.** It will blow your context window. Every edit is a targeted search and replace, or a script that does it.
+1. **NEVER read `src/content/both/kumite-drills.json` or `strength-mobility.json` (290 and 240 kB) in full, or all of `src/content/` (0.95 MB) at one time.** It will blow your context window. Every edit is a targeted search and replace, or a script that does it.
 
 2. **Clean up after yourself.** Every Python script, every temporary file, every rasterized page image, every intermediate crop — delete it at the end of the script. The working directory must contain ONLY the permanent files listed below. Nothing else survives. See `WAY_OF_WORKING.md` for the cleanup pattern.
 
@@ -47,8 +48,11 @@ A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado 
 ```
 index.html                                  # The page: its head, all the CSS in its order, the bar on top and the cards that come
 src/
-  app.jsx                                   # The screens (React, one file until step 4 of the refactor)
-  data.js                                   # The content
+  app.jsx                                   # The start: which screen an address shows
+  routes.js, language.js                    # The addresses; LANG, and setLang, the one place that writes it
+  screens/<Name>.jsx                        # The 30 screens, one file each
+  parts/                                    # What the screens share: page.jsx (bar, drawer, frame), library.jsx (filters, cards), ...
+  content/en, content/pt, content/both      # The content, one file for each part; both/: entries that hold the two languages, or none. index.js gives them their names
   pictures.js, pictures/<group>/<key>.jpg   # The 167 pictures, and the size of each one; a new picture needs both (tests/pictures.test.mjs)
   tokens.css                                # Built from design/tokens.json by `npm run tokens`; never edit by hand
   fonts/                                    # The faces, the two style sheets, icons.txt (the icons that the icon face holds)
@@ -65,7 +69,7 @@ scripts/guard/, .agent/, .github/           # The shared pipeline of apcanario/t
 marketing/, docs/decisions/, design/README.md, .copier-answers.yml, .gitleaks.toml   # From the toolkit template
 .gitignore
 
-data/                                       # JSON libraries as imported; src/data.js holds newer texts (only karate-warmup.json is equal)
+data/                                       # JSON libraries as imported; src/content/ holds newer texts (only karate-warmup.json is equal)
 docs/                                       # Plans, prompts, blueprints
   PLAN.md                                   # Build plan with phase status
   PROMPTS.md                                # Prompts for remaining phases
@@ -106,7 +110,7 @@ archive/                                    # Historical / legacy files
 | `sources/WIKFhandboek.PDF` | Rasterize with `pdftoppm` for image extraction | ✅ Yes — the ONLY image source |
 | `sources/WIKFhandboek__1_-english-translation.PDF` | Read for technique descriptions and text | ❌ No — plain text despite .PDF extension. NEVER rasterize |
 | `design/tokens.json` | Every CSS custom property. Edit here, then `npm run tokens` and commit `src/tokens.css` with it | N/A |
-| `index.html`, `src/app.jsx`, `src/data.js` | The page. Surgical edits only. Prior versions: git, and `archive/html-versions/` up to v73 | N/A |
+| `index.html`, `src/` | The page. Surgical edits only. Prior versions: git, and `archive/html-versions/` up to v73 | N/A |
 | `src/pictures/`, `src/pictures.js` | Each picture of the page as a file, and its width and height | ✅ Yes, as the page shows them |
 | `sources/logo_peito_-_pa_ssaro.svg` | Inline SVG logo. Bird fill switches by theme; red circle #FF1943 constant | N/A |
 | `docs/karate-app-blueprint-v3.html` | Sport Kumite drills (30) and sessions (3) data source | N/A |
@@ -114,7 +118,7 @@ archive/                                    # Historical / legacy files
 
 ## Content Authority
 
-- **Primary source**: The existing content of the page (`src/data.js`, `src/app.jsx`)
+- **Primary source**: The existing content of the page (`src/content/`, and the labels in `src/screens/`)
 - **History source of truth**: AWIKP website (wadoryu-portugal.com). WIKF founded 1989 (not 1991).
 - **WKF Rules source**: `sources/WKF_2026_Kumite_Competition_Rules.pdf` (Version 2026.01)
 - **Image source**: `sources/WIKFhandboek.PDF` only
