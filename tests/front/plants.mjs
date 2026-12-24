@@ -133,5 +133,6 @@ export const PLANTS = [
   { name: 'the worker does not go on when the network is back', files: page("navigator.serviceWorker.controller.postMessage('pictures');}", '}'), cases: ['offline: a picture that a person'] },
   { name: 'the worker holds the picture that a person waits for', files: worker('under.get(url).abort(); }', '}'), cases: ['offline: a picture that a person'] },
   { name: 'the worker takes the line from a person', files: worker('if (waited) {', 'if (false) {'), cases: ['offline: a picture that a person'] },
+  { name: 'a grey that can be read on a flat ground, but not on the glow of a tile', files: { 'src/tokens.css': t => t.replace('--text-muted: #696560;', '--text-muted: #746f6a;') }, cases: ['contrast: light, p390'] },
   { name: 'the worker asks a hotel for each picture', files: worker(' || bad >= 12', ''), cases: ['offline: a picture that fails'] },
 ];
