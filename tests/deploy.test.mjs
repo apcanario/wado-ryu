@@ -19,7 +19,8 @@ test("the workflow builds the site, then uploads dist/ and nothing else", () => 
 });
 
 test("dist/ holds the files of the app and no other", () => {
-  assert.deepEqual(dist.map(plain), ["assets/index.js", "index.html", "tokens.css"]);
+  const faces = readdirSync(new URL("../src/fonts/", import.meta.url)).filter((f) => f.endsWith(".woff2")).map((f) => `assets/${f}`);
+  assert.deepEqual(dist.map(plain).sort(), [...faces, "assets/index.js", "index.html", "tokens.css"].sort());
 });
 
 test("tokens.css stays at its address for a page of v75 in a cache", () => assert.equal(read("dist/tokens.css"), read("src/tokens.css")));
@@ -29,4 +30,11 @@ test("each file that the page asks of its own site is in dist/", () => {
   const own = [...html.matchAll(/<(?:link|script|img)\b[^>]*?\s(?:href|src)="(?!https?:|data:|#)([^"]+)"/g), ...html.matchAll(/url\((?!data:|https?:)["']?([^"')]+)/g)].map((m) => m[1]);
   assert.ok(own.length > 0, "no such file found: the search is broken");
   for (const file of own) assert.ok(existsSync(new URL(`../dist/${file.split("?")[0]}`, import.meta.url)), `${file} is not in dist/`);
+});
+
+test("the page and its script name no outside host but YouTube", () => {
+  // Text in the libraries, never asked for: the names of XML, the page of React that explains an error, the comment of marked.
+  const known = /^https?:\/\/(www\.w3\.org\/|reactjs\.org\/docs\/error-decoder|github\.com\/markedjs\/marked|www\.youtube\.com\/embed\/|$)/;
+  const hosts = dist.filter((f) => /\.(html|js|css)$/.test(f)).flatMap((f) => read(`dist/${f}`).match(/https?:\/\/[\w./-]*/g) ?? []);
+  assert.deepEqual(hosts.filter((h) => !known.test(h)), []);
 });
