@@ -63,7 +63,7 @@ export const PLANTS = [
   { name: 'chosen text has no ground', files: page('::selection{background:var(--selection)}', '::selection{background:transparent}'), looks: [D + '#/credits'] },
   { name: 'nobody can make the page larger', files: page('content="width=device-width, initial-scale=1.0"', 'content="width=device-width, initial-scale=1.0, user-scalable=no"'), looks: [D + '#/credits'] },
   // ---- language, mode, history, place, fingers, keys ----
-  { name: 'the language is lost at a link', files: page('const go=useCallback((v)=>{vt(()=>{setView(v);', "const go=useCallback((v)=>{vt(()=>{LANG='pt';setView(v);"), cases: ['language and mode'] },
+  { name: 'the language is lost at a link', files: { 'src/language.js': t => `${t}addEventListener('click',()=>{LANG='pt';},true);\n` }, cases: ['language and mode'] },
   { name: 'the language is not kept for the next visit', files: page("try{localStorage.setItem('wrh-lang',l);}catch(e){}", ''), cases: ['language and mode'] },
   { name: 'the mode is not kept for the next visit', files: page("localStorage.setItem('wrh-theme',n);", ''), cases: ['language and mode'] },
   { name: 'a blocked storage stops the page', files: page("try{localStorage.setItem('wrh-lang',l);}catch(e){}", "localStorage.setItem('wrh-lang',l);"), cases: ['language and mode'] },
@@ -86,8 +86,8 @@ export const PLANTS = [
   { name: 'the text of the syllabus does not come: marked is not imported', files: page("import { marked } from 'marked';\n", ''), looks: [D + '#/syllabus'] },
   // ---- the build, the faces and the worker (2026-12-24) ----
   { name: 'an icon that is not in the face', files: page('icon={MI({name:"translate",size:25})}', 'icon={MI({name:"zoom_in",size:25})}'), looks: [D + '#/'] },
-  { name: 'a name of the content is not imported: English in Portuguese', files: { 'src/app.jsx': t => t.replace(' EX_PT,', '') }, looks: [D + '#/category/Wado-Ry%C5%AB+Drills'] },
-  { name: 'the pictures of the kata are not imported', files: { 'src/app.jsx': t => t.replace(' KATA_IMAGES,', '') }, looks: [D + '#/kata/chinto'] },
+  { name: 'a name of the content is not imported: English in Portuguese', files: { 'src/screens/CategoryView.jsx': t => t.replace(' EX_PT }', ' }') }, looks: [D + '#/category/Wado-Ry%C5%AB+Drills'] },
+  { name: 'the pictures of the kata are not imported', files: { 'src/screens/KataDetailView.jsx': t => t.replace("import { KATA_IMAGES } from '../pictures.js';\n", '') }, looks: [D + '#/kata/chinto'] },
   { name: 'no worker comes', files: page("navigator.serviceWorker.register('sw.js')", "navigator.serviceWorker.register('worker.js')"), cases: ['offline: what is asked'] },
   { name: 'a worker that never updates: the page comes from the store', files: worker('if (own && Date.now() - failed < AGAIN) return own;', 'if (own) return own;'), cases: ['offline: a second version'] },
   { name: 'a worker that never updates: the new one waits', files: { 'tools/sw.js': t => t.replace('  await self.skipWaiting();\n', '').replace('setTimeout(() => self.skipWaiting(), later);', '') }, cases: ['offline: a second version'] },
