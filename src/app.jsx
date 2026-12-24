@@ -26,27 +26,13 @@ import { KataListView } from './screens/KataListView.jsx';
 import { KataDetailView } from './screens/KataDetailView.jsx';
 import { KihonView } from './screens/KihonView.jsx';
 import { KihonSectionView } from './screens/KihonSectionView.jsx';
+import { KumiteFormsView } from './screens/KumiteFormsView.jsx';
 import { CM } from './parts/categories.js';
 import { viewToHash, hashToView } from './routes.js';
 
 function LineageConnector({color}){
   var c=color||"var(--accent-orange)";
   return <div style={{height:32,width:1,borderLeft:"1px solid "+c,opacity:0.55,margin:"0 auto"}}/>;
-}
-function KumiteFormsView({onNav,onMenu,onHome}){
-  const KF=(LANG==='pt')?KUMITE_FORMS_PT:KUMITE_FORMS;const groups=[KF.sanbon,KF.ohyo,KF.kihon];
-  return <PageShell title={LANG==='pt'?"Formas de Kumite":"Kumite Forms"} subtitle="Sanbon, Ohyo & Kihon Kumite" onMenu={onMenu} onHome={onHome}>
-    {groups.map(g=><div key={g.name} style={{marginTop:"var(--sp-5)"}}>
-      <h3 style={{fontSize:"var(--text-lg)",color:"var(--accent-red)",fontWeight:700,fontFamily:mono,marginBottom:"0.45rem"}}>{g.name}</h3>
-      <p style={{fontSize:"var(--text-base)",color:"var(--text-muted)",marginBottom:"0.6rem"}}>{g.desc}</p>
-      <div className="lvgrid">{g.items.map(item=><button key={item.id} className={"nav-tile nav-tile-row tile-grad-red"} onClick={()=>onNav({type:"kumiteFormDetail",groupKey:g===KF.sanbon?"sanbon":g===KF.ohyo?"ohyo":"kihon",id:item.id})}>
-        <div style={{position:"relative",zIndex:1,display:"flex",alignItems:"center",gap:"0.6rem",width:"100%"}}>
-          {item.num!=null&&<span className="tile-icon-sm" style={{background:"var(--accent-red)22",color:"var(--accent-red)",fontFamily:mono,fontSize:"var(--text-sm)",fontWeight:700}}>{item.num}</span>}
-          <div style={{flex:1}}><div style={{fontWeight:700,fontSize:"var(--text-md)",color:"var(--text-primary)"}}>{item.name}</div></div>
-        </div>
-      </button>)}</div>
-    </div>)}
-  </PageShell>
 }
 function KumiteFormDetailView({groupKey,id,onMenu,onHome}){
   const group=(LANG==='pt'?KUMITE_FORMS_PT:KUMITE_FORMS)[groupKey];const form=group?group.items.find(x=>x.id===id):null;
