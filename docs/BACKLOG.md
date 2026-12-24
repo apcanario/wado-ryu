@@ -27,7 +27,7 @@ Source: docs/PLAN.md, What's Pending (Phase 13): homepage Wado-Ryū Syllabus and
 
 ### 07-pwa-and-android-app · PWA and Android app
 
-Source: docs/PLAN.md, Phase TBD: manifest, service worker, icons, offline cache, TWA wrapper. The worker and the offline copy are done (24 Dec 2026, `tools/sw.js`); the build makes its list. Left: manifest, icons, TWA wrapper. portfolio/case.toml names the offline layer as next if the project reopens.
+Source: docs/PLAN.md, Phase TBD: manifest, service worker, icons, offline cache, TWA wrapper. The worker and the offline copy are done (24 Dec 2026, `tools/sw.js`); the build makes its list. Left: manifest, icons, TWA wrapper.
 
 ### 08-portraits-for-wikf-and-goncalves-awikp-history-p · Portraits for WIKF and Gonçalves/AWIKP history pages
 

@@ -19,3 +19,4 @@ Not published.
 - 2026-12-24, measured: a first visit is 7.7 MB on the wire, 13.7 MB before. 5.3 MB of the difference is one icon face, cut from every icon of Google to the 43 in use.
 - 2026-12-24: a worker on a phone cannot be taken back with a revert. The way back was written and tried before the merge: a second worker that deletes the first one and itself.
 - 2026-12-24: the author's own tests of the update path were green. A fresh reader then broke it in eleven ways, among them an empty page on a bad network. Each one is a test now.
+- 2026-12-24: the texts of row PF9b are in, with five corrections by Pedro of the same day (the build, the offline copy, "maintain a server" for "maintain a build pipeline"). They answer the notes of 23 and 24 December above that name pull request 10.
