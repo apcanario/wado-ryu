@@ -23,8 +23,8 @@ The library has a part for some of these, and it would add nothing: in an app th
 ## 3. What does not move, because nothing is won
 - **Tiles and other buttons that lead on** (153): native buttons; `card`, `row` and `link` have no code. As real links they would open in a new tab, and a long press would show the menu of the browser. That is a change of the page and no matter of the library: a board item.
 - **The bar on top and the word Back**: native buttons with 44 px. `switch` fits the mode only with other words. The instrument `language` weighs 15 kB and sets the language of the page for a screen reader; board item 13 does that in one line.
-- **The four search fields**: `search` has a visible label and a button to empty it. The handbook has neither, so Escape alone would be left of the part.
-- **"Clear all", the small ✕, the chosen tag with its ✕**: native buttons. A ✕ has no name: part 6.
+- **The four search fields**: `search` has a visible label and a button to empty it. The handbook has neither, so Escape alone would be left of the part. A screen reader takes the waiting words as their name; two of them are English in Portuguese (D).
+- **"Clear all", the small ✕, the chosen tag with its ✕**: native buttons. A ✕ has no name of use: part 6.
 - **Pictures** (167), **films** (60 frames), **swipe from the edge**, **line of the scroll**, **cards that come**: no part, or no gain. `film` shows a still picture until a tap and asks nothing of YouTube before it. That is a gain (45 pages) and it is seen: later, with a picture for Pedro.
 - **Slider, tabs, toast, pager, form**: the page has none.
 - `glossary`, `facets`, `filter-rail`, `picture-dictionary`, `ladder`: they write their own rows and need their own layout, 11 to 19 kB each. A new page, not a move.
@@ -58,7 +58,21 @@ Nothing of this is done before his yes.
 - **A.** What one reaches with the Tab key has the ring that each button has, in the colour of the page (red, teal or gold): round the sign ⌄ of a card, and round a whole exam row. A finger never sees it. Picture: `2026-12-24-ring-point-a.png`.
 - **B.** The drawer has the name "Menu" for a screen reader, the word that its button has.
 - **C.** On Android the back button closes an open drawer and stays on the page.
-- **D.** Names that a screen reader hears, where today there is none or only English: the four fields, the ✕, the two rows, the button of the mode, the two signs of the search. The exact words: with slice 6.
+- **D.** Words, each one a proposal. The first two are seen, the others are only heard.
+
+| Where | Today, in both languages | English | Portuguese |
+|---|---|---|---|
+| Glossary, the field | Search Japanese or English... | stays | Pesquisar em japonês ou português… |
+| A category, the field | Filter... | stays | Filtrar… |
+| Glossary, the sign that opens the field | tune (the name of the icon) | Search the glossary | Pesquisar no glossário |
+| A category, the same sign | tune | Filter the exercises | Filtrar os exercícios |
+| The small ✕ at a filter that is on | ✕ | Remove filter: Attack | Retirar filtro: Ataque |
+| The chosen tag with its ✕ | Entry ✕ | Remove tag: Entry | Retirar etiqueta: Entrada |
+| The row of pills of the glossary | nothing | Groups of words | Grupos de palavras |
+| The row of pills of a category | nothing | Groups of exercises | Grupos de exercícios |
+| The button of the mode | Toggle light or dark theme | stays | Mudar entre modo claro e escuro |
+| The name of the site on top | Home | stays | Início |
+
 - **E.** The names of the icons are heard today ("home Início", "tune Filtros"). They would be quiet.
 - **F.** A field shows no ring when a person is in it. A ring there is seen by all, also after a tap. Picture: with slice 6.
 - **G.** The thin red line of the scroll lies over the open drawer today. It would lie under it.
