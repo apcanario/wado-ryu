@@ -3,12 +3,12 @@ import React, { useState, useMemo, useRef, useEffect, useCallback } from 'react'
 import ReactDOM from 'react-dom';
 import { marked } from 'marked';
 import {
-  EX, EX_PT, SYL, SYL_PT, EXAMS, EXAMS_PT, KIHON_SECTIONS, KUMITE_FORMS, WEAPONS_DATA, WEAPONS_DATA_PT, HISTORY_PAGES, HISTORY_PAGES_PT, HISTORY_C,
-  HISTORY_C_PT, PRINCIPLES_PAGES, PRINCIPLES_PAGES_PT, PRINCIPLES_C, PRINCIPLES_C_PT, CREDITS_C, CREDITS_C_PT, CREDITS_INTRO, CREDITS_INTRO_PT,
-  CREDITS_LINEAGE, CREDITS_LINEAGE_PT, ACK_INTRO, ACK_INTRO_PT, GLOSSARY, GLOSSARY_PT, WKF_RULES, WKF_RULES_PT, WKF_TERMINOLOGY, WKF_TERMINOLOGY_PT,
-  WKF_CATEGORIES, WKF_CATEGORIES_PT, KATA, WKF_GESTURES,
+  EX, EX_PT, SYL, SYL_PT, EXAMS, EXAMS_PT, KIHON_SECTIONS, KUMITE_FORMS, WEAPONS_DATA, HISTORY_PAGES, HISTORY_PAGES_PT, HISTORY_C, HISTORY_C_PT,
+  PRINCIPLES_PAGES, PRINCIPLES_PAGES_PT, PRINCIPLES_C, PRINCIPLES_C_PT, CREDITS_C, CREDITS_C_PT, CREDITS_INTRO, CREDITS_INTRO_PT, CREDITS_LINEAGE,
+  CREDITS_LINEAGE_PT, ACK_INTRO, ACK_INTRO_PT, GLOSSARY, GLOSSARY_PT, WKF_RULES, WKF_RULES_PT, WKF_TERMINOLOGY, WKF_TERMINOLOGY_PT, WKF_CATEGORIES,
+  WKF_CATEGORIES_PT, KATA, WKF_GESTURES,
 } from './content/index.js';
-import { HISTORY_IMAGES, CORNERSTONES_IMAGE, WEAPONS_IMAGES, WKF_IMAGES } from './pictures.js';
+import { HISTORY_IMAGES, CORNERSTONES_IMAGE, WKF_IMAGES } from './pictures.js';
 import { mono, monoLight } from './parts/fonts.js';
 import { glabel, LANG, tL, t } from './language.js';
 import { useSwipeBack, NavDrawer, TopBar, PageShell, NavTile, SecLabel, BackLink, BackgroundFX } from './parts/page.jsx';
@@ -29,22 +29,13 @@ import { KihonSectionView } from './screens/KihonSectionView.jsx';
 import { KumiteFormsView } from './screens/KumiteFormsView.jsx';
 import { KumiteFormDetailView } from './screens/KumiteFormDetailView.jsx';
 import { WeaponsView } from './screens/WeaponsView.jsx';
+import { WeaponDetailView } from './screens/WeaponDetailView.jsx';
 import { CM } from './parts/categories.js';
 import { viewToHash, hashToView } from './routes.js';
 
 function LineageConnector({color}){
   var c=color||"var(--accent-orange)";
   return <div style={{height:32,width:1,borderLeft:"1px solid "+c,opacity:0.55,margin:"0 auto"}}/>;
-}
-function WeaponDetailView({weaponGroup,id,onMenu,onHome}){
-  const group=(LANG==='pt'?WEAPONS_DATA_PT:WEAPONS_DATA).find(w=>w.id===weaponGroup);const item=group?group.items.find(x=>x.id===id):null;
-  if(!item) return <PageShell title="Not Found" onMenu={onMenu} onHome={onHome}><p style={{color:"var(--text-muted)"}}>Technique not found.</p></PageShell>;
-  return <PageShell title={item.name} subtitle={group.name} onMenu={onMenu} onHome={onHome}>
-    <div className="content-card" style={{padding:"var(--sp-5)",marginTop:"var(--sp-3)"}}>
-      <p style={{color:"var(--text-secondary)",fontSize:"var(--text-md)",lineHeight:1.7}}>{item.desc}</p>
-    </div>
-    {(item.attacker||item.defender)&&<div className="content-card" style={{padding:"var(--sp-5)",marginTop:"0.8rem"}}>{item.attacker&&<div style={{marginBottom:"0.7rem"}}><div style={{fontFamily:mono,fontSize:"var(--text-sm)",color:"var(--accent-red)",fontWeight:700,letterSpacing:"0.05em",marginBottom:"0.25rem"}}>ATTACKER</div><p style={{color:"var(--text-secondary)",fontSize:"var(--text-base)",lineHeight:1.7}}>{item.attacker}</p></div>}{item.defender&&<div><div style={{fontFamily:mono,fontSize:"var(--text-sm)",color:"var(--accent-teal)",fontWeight:700,letterSpacing:"0.05em",marginBottom:"0.25rem"}}>DEFENDER</div><p style={{color:"var(--text-secondary)",fontSize:"var(--text-base)",lineHeight:1.7}}>{item.defender}</p></div>}</div>}{(WEAPONS_IMAGES[item.id])?<div className="content-card" style={{padding:"var(--sp-5)",marginTop:"0.8rem"}}><div style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-sm)",color:monoLight,letterSpacing:"0.05em",marginBottom:"var(--sp-4)"}}>PHOTO SEQUENCE</div><img {...WEAPONS_IMAGES[item.id]} alt={item.name+" photo sequence"} style={{width:"100%",borderRadius:14,display:"block"}} /><div style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-xs)",color:monoLight,marginTop:"var(--sp-3)"}}>WIKF Belgium Handbook</div></div>:<div className="content-card" style={{padding:"var(--sp-6)",marginTop:"0.8rem",textAlign:"center"}}><div style={{fontSize:"var(--text-3xl)",marginBottom:"var(--sp-4)"}}>{MI({name:"photo_camera",size:60})}</div><p style={{color:"var(--text-muted)",fontSize:"var(--text-base)"}}>Photo sequence not yet available</p></div>}
-  </PageShell>
 }
 function HistoryView({onNav,onMenu,onHome}){
   var pages=(LANG==='pt'?HISTORY_PAGES_PT:HISTORY_PAGES);
