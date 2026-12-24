@@ -3,16 +3,15 @@ import React, { useState, useMemo, useRef, useEffect, useCallback } from 'react'
 import ReactDOM from 'react-dom';
 import { marked } from 'marked';
 import {
-  EX, EX_PT, SYL, SYL_PT, EXAMS, EXAMS_PT, KIHON_SECTIONS, KUMITE_FORMS, WEAPONS_DATA, PRINCIPLES_PAGES, PRINCIPLES_PAGES_PT, PRINCIPLES_C,
-  PRINCIPLES_C_PT, CREDITS_C, CREDITS_C_PT, CREDITS_INTRO, CREDITS_INTRO_PT, CREDITS_LINEAGE, CREDITS_LINEAGE_PT, ACK_INTRO, ACK_INTRO_PT, GLOSSARY,
-  GLOSSARY_PT, WKF_RULES, WKF_RULES_PT, WKF_TERMINOLOGY, WKF_TERMINOLOGY_PT, WKF_CATEGORIES, WKF_CATEGORIES_PT, KATA, WKF_GESTURES,
+  EX, EX_PT, SYL, SYL_PT, EXAMS, EXAMS_PT, KIHON_SECTIONS, KUMITE_FORMS, WEAPONS_DATA, CREDITS_C, CREDITS_C_PT, CREDITS_INTRO, CREDITS_INTRO_PT,
+  CREDITS_LINEAGE, CREDITS_LINEAGE_PT, ACK_INTRO, ACK_INTRO_PT, GLOSSARY, GLOSSARY_PT, WKF_RULES, WKF_RULES_PT, WKF_TERMINOLOGY, WKF_TERMINOLOGY_PT,
+  WKF_CATEGORIES, WKF_CATEGORIES_PT, KATA, WKF_GESTURES,
 } from './content/index.js';
 import { CORNERSTONES_IMAGE, WKF_IMAGES } from './pictures.js';
 import { mono, monoLight } from './parts/fonts.js';
 import { glabel, LANG, tL, t } from './language.js';
 import { useSwipeBack, NavDrawer, TopBar, PageShell, NavTile, BackLink, BackgroundFX } from './parts/page.jsx';
 import { MI } from './parts/icon.jsx';
-import { ContentHero, SectionTile } from './parts/cards.jsx';
 import { Home } from './screens/Home.jsx';
 import { StrengthMobilityPage } from './screens/StrengthMobilityPage.jsx';
 import { KumiteDrillsLibrary } from './screens/KumiteDrillsLibrary.jsx';
@@ -32,55 +31,10 @@ import { WeaponDetailView } from './screens/WeaponDetailView.jsx';
 import { HistoryView } from './screens/HistoryView.jsx';
 import { HistoryDetailView } from './screens/HistoryDetailView.jsx';
 import { PrinciplesView } from './screens/PrinciplesView.jsx';
+import { PrincipleDetailView } from './screens/PrincipleDetailView.jsx';
 import { CM } from './parts/categories.js';
 import { viewToHash, hashToView } from './routes.js';
 
-function PrincipleDetailView({id,onMenu,onHome}){
-  const page=(LANG==='pt'?PRINCIPLES_PAGES_PT:PRINCIPLES_PAGES).find(p=>p.id===id);
-  if(!page) return <PageShell title="Not Found" onMenu={onMenu} onHome={onHome}><p style={{color:"var(--text-muted)"}}>Page not found.</p></PageShell>;
-  const C=(LANG==='pt')?PRINCIPLES_C_PT:PRINCIPLES_C;
-  return <PageShell accent="var(--accent-orange)" onMenu={onMenu} onHome={onHome}>
-    <ContentHero title={page.name} subtitle={page.desc} accent="var(--accent-orange)"/>
-    {(function(){
-      var raw=C[id]||"Content not yet available.";
-      if(id==="kihon-foundations"){
-        var sections=raw.split("\n## ");
-        var intro=sections[0];
-        var rest=sections.slice(1);
-        return <><div style={{marginTop:"0.4rem"}}>{intro && <SectionTile markdownBody={intro}/>}</div>
-          <div className="lvgrid" style={{marginTop:"var(--sp-5)"}}>
-            {rest.map(function(s,i){
-              var nl=s.indexOf("\n");
-              var heading=nl<0?s:s.slice(0,nl);
-              var body=nl<0?"":s.slice(nl+1).trim();
-              return <SectionTile key={i} heading={heading} markdownBody={body}/>;
-            })}
-          </div></>;
-      }
-      if(id==="what-is-karate"){
-        var paras=raw.split("\n\n");
-        var groups=(LANG==='pt')?[
-          {heading:"PR\u00D3LOGO", from:0, to:2},
-          {heading:"TAKUAN E A MENTE PURA", from:2, to:4},
-          {heading:"A MENTE EM COMBATE", from:4, to:8},
-          {heading:"SEM APEGO", from:8, to:paras.length}
-        ]:[
-          {heading:"PROLOGUE", from:0, to:2},
-          {heading:"TAKUAN & THE PURE MIND", from:2, to:4},
-          {heading:"MIND IN COMBAT", from:4, to:8},
-          {heading:"NO ATTACHMENT", from:8, to:paras.length}
-        ];
-        return <div className="lvgrid" style={{marginTop:"0.4rem"}}>
-          {groups.map(function(g,i){
-            var body=paras.slice(g.from,g.to).join("\n\n");
-            return <SectionTile key={i} heading={g.heading} markdownBody={body}/>;
-          })}
-        </div>;
-      }
-      return <div style={{marginTop:"0.4rem"}}><SectionTile markdownBody={raw}/></div>;
-    })()}
-  </PageShell>;
-}
 function CreditsView({onMenu,onHome}){
   const C=(LANG==='pt')?CREDITS_C_PT:CREDITS_C;
   const ackIntro=(LANG==='pt')?ACK_INTRO_PT:ACK_INTRO;
