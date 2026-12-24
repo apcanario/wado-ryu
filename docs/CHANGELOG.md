@@ -2,6 +2,10 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 24 Dec 2026 · The content and the screens are files (step 4 of the refactor)
+
+- Done so far: the content is 52 files in `src/content/`, each compared with its old value; 33 quiet `typeof` tests and six parts that nothing used are gone; the tests take their list of files from the folder. The screens follow, one commit each.
+
 ## 24 Dec 2026 · The pictures are files (step 3 of the refactor, row W3)
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run; one fresh reader tried to break the first visit, the update and the visit with no network.
