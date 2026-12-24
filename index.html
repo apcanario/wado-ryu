@@ -364,7 +364,7 @@ a:focus-visible,button:focus-visible,[role="button"]:focus-visible{outline:2px s
 history.scrollRestoration='manual';addEventListener('load',function(){setTimeout(function(){history.scrollRestoration='auto';},0);});
 /* The worker keeps the files of the page for a visit with no network (tools/sw.js). A script that does not come: one new try, then the worker gives the version that it has. */
 addEventListener('error',function(e){try{if(e.target.type==='module'&&!sessionStorage.getItem('wrh-again')){sessionStorage.setItem('wrh-again','1');location.reload();}}catch(x){}},true);
-addEventListener('load',function(){try{if(document.getElementById('root').firstChild)sessionStorage.removeItem('wrh-again');navigator.serviceWorker.register('sw.js').catch(function(){});}catch(x){}});
+addEventListener('load',function(){try{setTimeout(function(){if(document.getElementById('root').firstChild)sessionStorage.removeItem('wrh-again');},500);navigator.serviceWorker.register('sw.js').catch(function(){});}catch(x){}});
 </script>
 </head>
 <body>

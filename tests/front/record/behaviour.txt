@@ -1262,3 +1262,6 @@ the first, the second, the first again, a third with no script, a cut: version 1
 ## offline: another site takes all stores away
 the next visit: version 1, page file 1
   the network cut: version 1, page file 1, 11 files with the page
+## offline: the way back, while a script stands still
+the second version, half of its script: version 1, page file 1
+the way back: the worker is gone, stores none
