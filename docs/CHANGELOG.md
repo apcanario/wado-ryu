@@ -9,14 +9,14 @@ Asked by the conductor session of Pedro's restructure run. Pedro said yes to all
 - Done: four texts and signs can be read, each with a colour that the page has already. The number on the filter button has the ground colour of the page (5.08 dark, 5.54 light; 3.31 and 2.88 before). The grey of the warm-up is the muted text colour in light (4.56; 3.13). The chosen filter of the Wado-Ryū drills keeps its blue on the ground of a card in dark (4.55; 4.39). The signs of the syllabus take the text colour; they had none, so the browser made them black.
 - Done: seven colours one small step stronger, everywhere, with a yes of Pedro on the same day. The flat grounds were at 4.5 before, but the coloured glow of a tile or a card was not measured: 586 of 20,084 texts stood at 3.9 to 4.5 on it. Light: `#746f6a` to `#696560`, `#726d67` to `#706b66`, `#856b1f` to `#7a621d`, `#9f5b1b` to `#945519`, `#1d776d` to `#1b6e65`. Dark: `#4e85a7` to `#5189ad`, `#b96a45` to `#bc6c46`. The ratios of the first point are those before this step.
 - Done: the proof measures the contrast on the real pixels too, in six new cases: both modes, phone and wide screen, and the start page while its coloured clouds move.
-- Done, found by them, with a yes of Pedro on the same day (board item 14), light mode only: the back link on the pages of the history and the principles is `#7a621d`, not `#876d1f` (4.42 before). The line under the title of the start page is `#1a1a1a`, not `#4a4a4a` (down to 4.10 on a wide screen and 4.16 on a phone before, while the clouds move; 8.06 or more now). The gold of the titles, the glow and the scroll bar on those pages stays `#876d1f`; the line under the link and the ring of the focus follow the link.
+- Done, found by them, with a yes of Pedro on the same day (board item 14), light mode only: the back link on the pages of the history and the principles is `#7a621d`, not `#876d1f` (4.42 before). The line under the title of the start page is `#1a1a1a`, not `#4a4a4a` (down to 4.10 on a wide screen and 4.16 on a phone before, while the clouds move; 8.06 or more now). The other pages with that gold back link get it too, because the link has one colour (weapons, among others). The gold of the titles, the glow and the scroll bar stays `#876d1f`; the line under the link and the ring of the focus follow the link.
 - By the measure of the proof no text is under the limit now, in dark and in light.
 - Done: the white belt on the page of the exams is white in light mode, with a thin edge. It was black there.
 - Done: the list of known weak texts in the proof is empty and gone, so each text under the limit is red now.
 - Done: `[outcome].next` of `portfolio/case.toml`, in words that Pedro approved.
 - Rejected: the picture of the page at rest as the measure for the start page; on a phone it hid the fault.
 - Not measured: a hover, the letters of a title that are filled with a gradient, a real screen, Safari, Firefox.
-- @@REC@@
+- The record of the proof is made again from the commit of the colours: 456 of 960 looks changed, compared value by value with the live page, in these colours alone. No text, no size, no picture changed. Two new planted faults.
 
 ## 24 Dec 2026 · A second search shows its own results (board item 10)
 
