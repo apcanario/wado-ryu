@@ -1,0 +1,650 @@
+[
+  {
+    "id": "001",
+    "name": "Kizami-tsuki — Entrada Deslizante",
+    "type": "OFF",
+    "level": ["intermédio","avançado"],
+    "season": "qualquer",
+    "intensity": "moderada",
+    "focus": ["técnico","velocidade"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "8–10 min",
+    "equipment": "Luvas de foco",
+    "score": "Kizami-tsuki = ~44% de todas as técnicas de mão pontuadas na WKF. Arma YUKO principal.",
+    "desc": "A partir de kamae livre a maai longo, puxa o pé de trás para junto do pé da frente (ganhando distância sem telegrafar) e dispara kizami-tsuki jodan numa única ação. O deslize 'compra um tempo' — o soco chega antes de o adversário registar o avanço. Estalo conduzido pelo ombro, não rotação total da anca. O parceiro segura a luva de foco a jodan e recua de forma imprevisível.",
+    "sets": "5 × 10 reps/lado, 30s descanso",
+    "roles": [
+      {"role":"Atleta","int":"match","cue":"Deslize + estalo à velocidade máxima. Vende o roubo de distância."},
+      {"role":"Quem segura a luva","int":"controlled","cue":"Recua de forma imprevisível. Dá um alvo vivo, não parado."}
+    ]
+  },
+  {
+    "id": "002",
+    "name": "Gyaku-tsuki — Linha de Potência",
+    "type": "OFF",
+    "level": ["iniciante","intermédio"],
+    "season": "pré-época / qualquer",
+    "intensity": "moderada",
+    "focus": ["técnico","físico"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "10 min",
+    "equipment": "Escudo de corpo",
+    "score": "Gyaku-tsuki = ~58% dos WAZA-ARI em competição. Mecânica de potência limpa é inegociável.",
+    "desc": "Impulsiona-te na perna de trás, roda a anca por completo, entrega gyaku-tsuki chudan ao escudo de corpo. Cadeia cinética completa: empurrão do calcanhar de trás → rotação da anca → extensão do ombro → punho. Tem de mostrar zanshin durante 1 segundo após o impacto antes de recompor.",
+    "sets": "4 × 8 reps/lado, 45s descanso",
+    "roles": [
+      {"role":"Atleta","int":"match","cue":"Cadeia cinética completa. Aterra com autoridade."},
+      {"role":"Quem segura o escudo","int":"light","cue":"Firma o escudo a chudan. Absorve, não resistas."}
+    ]
+  },
+  {
+    "id": "003",
+    "name": "Kizami → Gyaku — Soco Duplo",
+    "type": "OFF",
+    "level": ["intermédio","avançado"],
+    "season": "qualquer",
+    "intensity": "alta",
+    "focus": ["velocidade","tático"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "8 min",
+    "equipment": "Luvas de foco × 2",
+    "score": "Combinação de maior percentagem de pontuação na WKF. O segundo soco pontua porque o primeiro perturba a guarda.",
+    "desc": "Kizami-tsuki jodan puxa a guarda para cima → imediatamente gyaku-tsuki chudan à medida que as mãos sobem. Uma ação contínua — o kizami abre a porta, o gyaku pontua. Tem de cobrir a distância durante o kizami para o gyaku entrar sem um segundo passo. Progressão: o parceiro acrescenta movimento lateral aleatório.",
+    "sets": "5 × 8 reps, 30s descanso",
+    "roles": [
+      {"role":"Atleta","int":"match","cue":"Uma ação contínua. Cobre a distância no kizami."},
+      {
+        "role": "Quem segura a luva",
+        "int": "controlled",
+        "cue": "Apresenta alvos a jodan + chudan. Acrescenta movimento lateral na progressão."
+      }
+    ]
+  },
+  {
+    "id": "004",
+    "name": "Gyaku-tsuki → Mawashi-geri Chudan",
+    "type": "OFF",
+    "level": ["intermédio","avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "alta",
+    "focus": ["velocidade","tático"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "10 min",
+    "equipment": "Escudo de corpo + luva",
+    "score": "Preparação YUKO para finalização WAZA-ARI. A transição mão-perna é onde a maioria dos atletas telegrafa.",
+    "desc": "Gyaku-tsuki chudan puxa a guarda para baixo → imediatamente mawashi-geri chudan da perna de trás. Soco e pontapé numa só expiração — não dois tempos. O treinador segura o escudo para o soco e pivota para apresentar o lado aberto para o pontapé. As mãos ficam em cima entre técnicas.",
+    "sets": "4 × 6 reps/lado, 45s descanso",
+    "roles": [
+      {"role":"Atleta","int":"match","cue":"Uma expiração. Soco-pontapé, não soco… pontapé."},
+      {
+        "role": "Quem segura a luva",
+        "int": "controlled",
+        "cue": "Escudo para o soco, pivota para apresentar o lado aberto ao pontapé. Transição suave."
+      }
+    ]
+  },
+  {
+    "id": "005",
+    "name": "Kizami → Mawashi-geri Jodan da Perna da Frente",
+    "type": "OFF",
+    "level": ["avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "alta",
+    "focus": ["velocidade","tático"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "10 min",
+    "equipment": "Luvas de foco",
+    "score": "Preparação YUKO para finalização IPPON. Mawashi jodan da perna da frente = técnica de maior valor na WKF (3 pontos).",
+    "desc": "Kizami-tsuki da mão da frente puxa a guarda para cima → imediatamente mawashi-geri jodan da perna da frente para o lado exposto da cabeça. O pontapé sai do mesmo lado do soco — o braço recolhe enquanto a perna dispara, usando a rotação da anca para encadear. O pontapé tem de chegar antes de o adversário recompor a guarda.",
+    "sets": "4 × 6 reps/lado, 45s descanso",
+    "roles": [
+      {"role":"Atleta","int":"match","cue":"O kizami tem de ser convincente — vende o jab ou o pontapé nunca entra."},
+      {"role":"Quem segura a luva","int":"controlled","cue":"Segura a luva a jodan. Reage ao kizami como se estivesses em combate."}
+    ]
+  },
+  {
+    "id": "006",
+    "name": "Finta Mae-geri → Mawashi-geri Jodan",
+    "type": "OFF",
+    "level": ["avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "moderada–alta",
+    "focus": ["tático"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "10 min",
+    "equipment": "Nenhum",
+    "score": "Converte uma ameaça de WAZA-ARI numa pontuação IPPON. Sem a finta, o mawashi jodan tem baixa taxa de acerto.",
+    "desc": "Mostra um chamamento claro de mae-geri (joelho a subir, anca a impulsionar) para provocar a descida da guarda, depois converte a mesma subida em mawashi-geri jodan sem pousar o pé. O ponto de decisão é à altura do joelho. Progressão: o parceiro aprende a ler a finta e o atleta tem de tornar o chamamento mais convincente.",
+    "sets": "3 × 8 reps/lado, 60s descanso",
+    "roles": [
+      {"role":"Atleta","int":"match","cue":"O chamamento tem de ser indistinguível de um mae-geri real."},
+      {"role":"Parceiro","int":"controlled","cue":"Reage honestamente à finta. Se a conseguires ler, di-lo — é esse o ciclo de feedback."}
+    ]
+  },
+  {
+    "id": "007",
+    "name": "Gyaku-tsuki em Avanço Longo",
+    "type": "OFF",
+    "level": ["avançado","elite"],
+    "season": "pré-época / início de competição",
+    "intensity": "alta–máxima",
+    "focus": ["velocidade","físico"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "10 min",
+    "equipment": "Protetores de cabeça",
+    "score": "O YUKO 'tudo ou nada' — pontua o senshu na primeira troca se for cronometrado corretamente.",
+    "desc": "Gyaku-tsuki jodan em avanço de alcance máximo. A perna de trás impulsiona, a anca roda por completo, o ombro da frente estende-se para ganhar centímetros extra. Treinado contra um parceiro que recua a velocidade aleatória. Tem de comprometer através da linha do alvo. Controlo sun-dome: chega à distância WKF (2cm seniores, 5cm cadetes).",
+    "sets": "3 × 10 reps, 60s descanso",
+    "roles": [
+      {"role":"Atleta","int":"match","cue":"Compromisso total através da linha. Alcance máximo."},
+      {"role":"Parceiro","int":"controlled","cue":"Recua a velocidade aleatória. Sê um alvo móvel, não um saco de pancada."}
+    ]
+  },
+  {
+    "id": "008",
+    "name": "Troca de Passo Mae-geri → Kizami-tsuki",
+    "type": "OFF",
+    "level": ["intermédio","avançado"],
+    "season": "qualquer",
+    "intensity": "moderada",
+    "focus": ["técnico","tático"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "8 min",
+    "equipment": "Escudo de corpo",
+    "score": "A troca de guarda perturba a leitura de padrões. Mae-geri = WAZA-ARI, kizami de seguimento = YUKO.",
+    "desc": "A partir de kamae espelhado, troca a perna da frente (a de trás vem à frente, a da frente vai para trás), imediatamente mae-geri chudan da nova perna da frente, segue com kizami-tsuki na mesma linha. Progressão: acrescenta gyaku-tsuki chudan para uma cadeia de 3 golpes.",
+    "sets": "4 × 6 reps/lado, 30s descanso",
+    "roles": [
+      {"role":"Atleta","int":"match","cue":"Troca + pontapé é uma só ação. Sem pausa entre a mudança de guarda e a técnica."},
+      {"role":"Quem segura o escudo","int":"light","cue":"Segura o escudo a chudan. Base estável."}
+    ]
+  },
+  {
+    "id": "009",
+    "name": "Deslize Gyaku → Saída Mawashi-geri Jodan",
+    "type": "OFF",
+    "level": ["intermédio","avançado"],
+    "season": "meio da época / pico",
+    "intensity": "alta",
+    "focus": ["velocidade","técnico"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "8 min",
+    "equipment": "Escudo de corpo + luva",
+    "score": "Soco YUKO ao tronco para pontapé IPPON à cabeça. A disciplina de saída evita que o adversário empate.",
+    "desc": "Desliza para a distância com gyaku-tsuki chudan ao tronco → imediatamente mawashi-geri jodan da perna da frente enquanto o braço do gyaku recolhe (a rotação da cintura carrega o pontapé). Soco e pontapé numa só expiração. Após o pontapé, sai para maai seguro.",
+    "sets": "3 × 6 reps/lado, 60s descanso",
+    "roles": [
+      {"role":"Atleta","int":"match","cue":"Soco-pontapé-SAÍDA. Pontua e sai. Quem fica é empatado."},
+      {"role":"Quem segura a luva","int":"controlled","cue":"Escudo para o tronco, luva a jodan. Apresenta ambos os alvos em sequência."}
+    ]
+  },
+  {
+    "id": "010",
+    "name": "Mawashi-geri de Recuo com Empurrão",
+    "type": "TRN",
+    "level": ["intermédio","avançado"],
+    "season": "qualquer",
+    "intensity": "moderada",
+    "focus": ["técnico","tático"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "8 min",
+    "equipment": "Nenhum",
+    "score": "Converte impasses de distância morta em IPPON a partir de um ângulo inesperado.",
+    "desc": "Após uma troca encravada a curta distância, empurra o corpo/ombro do adversário com a mão da frente, cria um passo de distância, dispara mawashi-geri jodan da perna da frente em recuo. Ambas as pernas, ambos os lados. Resolve o problema específico da WKF das zonas mortas à distância do peito.",
+    "sets": "4 × 5 reps/lado, 30s descanso",
+    "roles": [
+      {"role":"Atleta","int":"match","cue":"O empurrão cria distância. O pontapé preenche-a. Um só ritmo."},
+      {"role":"Parceiro","int":"controlled","cue":"Dá pressão realista à distância do peito. Não colapses nem ajudes o empurrão."}
+    ]
+  },
+  {
+    "id": "011",
+    "name": "Contra-ataque Nagashi-uke → Gyaku-tsuki",
+    "type": "CTR",
+    "level": ["intermédio","avançado"],
+    "season": "qualquer",
+    "intensity": "moderada",
+    "focus": ["tático","técnico"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "12 min",
+    "equipment": "Nenhum (contacto leve)",
+    "score": "Contra-ataque go-no-sen. A primeira técnica limpa de uma troca pontua — o contra tem de chegar antes de o atacante recompor.",
+    "desc": "O parceiro ataca kizami-tsuki jodan. O defensor usa nagashi-uke (parada de desvio) com a mão da frente para redirecionar o soco para fora da linha central, transferindo simultaneamente o peso para a perna de trás. Quando o soco passa, dispara gyaku-tsuki chudan ao tronco aberto. Parada e contra são uma só ação. Mantém zanshin 1 segundo.",
+    "sets": "5 × 8 reps/lado, 30s descanso",
+    "roles": [
+      {
+        "role": "Atacante (alimentador)",
+        "int": "controlled",
+        "cue": "Kizami-tsuki comprometido e honesto. Nem tão lento que seja falso, nem tão rápido que sufoque a aprendizagem."
+      },
+      {"role":"Defensor (ativo)","int":"match","cue":"Parada e contra são UMA ação. Velocidade máxima no contra."}
+    ]
+  },
+  {
+    "id": "012",
+    "name": "Interceção Tai-sabaki vs Mawashi Jodan",
+    "type": "CTR",
+    "level": ["avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "alta",
+    "focus": ["velocidade","tático"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "10 min",
+    "equipment": "Protetores de cabeça",
+    "score": "Converte a tentativa de IPPON do adversário no teu YUKO. Se a interceção chegar primeiro, o pontapé dele é anulado.",
+    "desc": "O atacante chama mawashi-geri jodan. O defensor lê a subida do joelho, desloca-se na diagonal para a frente e para dentro (tai-sabaki) e dispara kizami-tsuki à cabeça enquanto o pontapé ainda viaja. Sen-no-sen — simultâneo com o ataque. O passo diagonal entra no interior do arco do pontapé, onde este não tem potência.",
+    "sets": "3 × 6 reps/lado, 60s descanso",
+    "roles": [
+      {"role":"Atacante","int":"match","cue":"Chamamento real de mawashi jodan. Quanto menos telegrafares, mais o defensor aprende."},
+      {"role":"Defensor (ativo)","int":"match","cue":"Lê o joelho. Entra PARA DENTRO do arco do pontapé. Exercício de coragem."}
+    ]
+  },
+  {
+    "id": "013",
+    "name": "Contra-ataque Mawashi-geri com Recuo",
+    "type": "CTR",
+    "level": ["intermédio","avançado"],
+    "season": "qualquer",
+    "intensity": "moderada–alta",
+    "focus": ["tático","velocidade"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "10 min",
+    "equipment": "Protetores de cabeça",
+    "score": "Converte ataque YUKO em contra IPPON. Pontapé à cabeça em recuo = alta percentagem porque o impulso do atacante impede a recuperação.",
+    "desc": "O atacante entra com gyaku-tsuki chudan. O defensor recua, desvia com nagashi-uke da mão de trás, imediatamente dispara mawashi-geri jodan da perna da frente na rotação — sem recompor, sem pausa. O recuo cria distância de pontapé; a rotação usa o impulso para trás para carregar a anca.",
+    "sets": "4 × 6 reps/lado, 45s descanso",
+    "roles": [
+      {
+        "role": "Atacante (alimentador)",
+        "int": "controlled",
+        "cue": "Entra com gyaku-tsuki comprometido. Intenção suficiente para ser real, controlo suficiente para o contra se desenvolver."
+      },
+      {"role":"Defensor (ativo)","int":"match","cue":"Recua, desvia, pontapeia — sem pausa. Usa o impulso para trás."}
+    ]
+  },
+  {
+    "id": "014",
+    "name": "Bloqueio em Triângulo → Gyaku-tsuki Angulado",
+    "type": "CTR",
+    "level": ["avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "alta",
+    "focus": ["tático","mental"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "10 min",
+    "equipment": "Protetores de cabeça + escudo de corpo",
+    "score": "Anula a tentativa de IPPON do adversário e cria YUKO a partir de um ângulo indefensável.",
+    "desc": "O atacante lança mawashi-geri jodan. O defensor entra para o interior do arco do pontapé (em direção à perna que pontapeia), cobre a cabeça com ambos os antebraços formando um triângulo do lado do pontapé. De dentro, pivota para o ângulo e dispara gyaku-tsuki chudan ao tronco aberto. Exige coragem.",
+    "sets": "3 × 6 reps/lado, 60s descanso",
+    "roles": [
+      {"role":"Atacante","int":"match","cue":"Mawashi jodan real. Potência controlada — isto é contacto à altura da cabeça."},
+      {
+        "role": "Defensor (ativo)",
+        "int": "match",
+        "cue": "Entra PARA DENTRO do arco. Triângulo primeiro, contra depois. A coragem é a variável de treino."
+      }
+    ]
+  },
+  {
+    "id": "015",
+    "name": "Contra-ataque Uraken-uchi com Esquiva",
+    "type": "CTR",
+    "level": ["intermédio","avançado"],
+    "season": "qualquer",
+    "intensity": "moderada–alta",
+    "focus": ["tático","velocidade"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "10 min",
+    "equipment": "Protetores de cabeça",
+    "score": "Uraken-uchi pontua como YUKO (categoria uchi). Chega de um ângulo cego — alta taxa de sucesso contra atacantes comprometidos.",
+    "desc": "O atacante compromete gyaku-tsuki chudan. O defensor esquiva para fora da linha central (ombro da frente desce, peso desloca-se lateralmente), deixa o soco passar, dispara uraken-uchi jodan à têmpora durante a rotação comprometida do atacante. Tem de chegar durante a fase de recuperação, não após recompor.",
+    "sets": "4 × 8 reps/lado, 30s descanso",
+    "roles": [
+      {
+        "role": "Atacante (alimentador)",
+        "int": "controlled",
+        "cue": "Gyaku-tsuki comprometido. Não o puxes — o defensor precisa de aprender a ler o compromisso."
+      },
+      {"role":"Defensor (ativo)","int":"match","cue":"A esquiva é a preparação. O uraken chega durante a recuperação dele, não depois."}
+    ]
+  },
+  {
+    "id": "016",
+    "name": "Fluxo Contra-Contra (Kaeshi)",
+    "type": "CTR",
+    "level": ["avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "alta",
+    "focus": ["tático","mental"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "12 min",
+    "equipment": "Equipamento WKF completo",
+    "score": "Os combates de elite decidem-se na camada contra-contra. Só a primeira técnica limpa de uma troca pontua.",
+    "desc": "A partir de maai livre: (A) ataca com kizami-tsuki comprometido → (B) para e contra-ataca com gyaku-tsuki → (A) defende o contra e entrega um contra de segunda vaga. Cadeia de três elos. Ambos se comprometem por completo. Rodam de papel a cada 5 trocas. Progressão: escolha livre de técnica.",
+    "sets": "5 trocas × 5 rondas/papel, 60s descanso",
+    "roles": [
+      {
+        "role": "Ambos os atletas",
+        "int": "match",
+        "cue": "Ambos se comprometem por completo. Uma cadeia de três elos exige intenção honesta em cada elo."
+      }
+    ]
+  },
+  {
+    "id": "017",
+    "name": "Reação de Gyaku-tsuki à Luva",
+    "type": "REA",
+    "level": ["intermédio","avançado","elite"],
+    "season": "qualquer",
+    "intensity": "alta",
+    "focus": ["velocidade","mental"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "16 min",
+    "equipment": "Luvas de foco",
+    "score": "Tempo de resposta reduzido → vantagem senshu na troca de abertura.",
+    "desc": "O treinador segura a luva de foco em posições/intervalos aleatórios. O atleta mantém kamae com footwork em pulsação. Quando a luva aparece, dispara gyaku-tsuki com atraso de reação mínimo. O treinador varia a altura (chudan/jodan), o ângulo e o tempo (regular → irregular → com fintas).",
+    "sets": "4 × rondas de 3 min, 1 min descanso",
+    "roles": [
+      {"role":"Atleta","int":"match","cue":"Dispara à vista. Atraso de reação mínimo."},
+      {
+        "role": "Treinador / quem segura a luva",
+        "int": "controlled",
+        "cue": "Varia altura, ângulo, tempo. Acrescenta fintas nas rondas seguintes. ÉS TU que controlas a dificuldade."
+      }
+    ]
+  },
+  {
+    "id": "018",
+    "name": "Exercício de Decisão Multi-Luva",
+    "type": "REA",
+    "level": ["intermédio","avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "alta–máxima",
+    "focus": ["velocidade","mental"],
+    "format": "a pares",
+    "slot": "final",
+    "duration": "10 min",
+    "equipment": "Várias luvas",
+    "score": "Os combates WKF exigem escolher a arma certa. Desenvolve a seleção de arma sob pressão de tempo.",
+    "desc": "O treinador segura várias luvas a alturas/ângulos variados. As luvas aparecem de forma imprevisível — o atleta seleciona a arma correta: kizami para jodan, gyaku para chudan, mawashi para lateral, uraken para angulado. Velocidade de decisão, não só de reação.",
+    "sets": "4 × rondas de 90s, 60s descanso",
+    "roles": [
+      {"role":"Atleta","int":"max","cue":"Decisão E execução à velocidade máxima. É o exercício-teto."},
+      {
+        "role": "Treinador / quem segura a luva",
+        "int": "controlled",
+        "cue": "Varia posição, tempo e ângulo da luva. Cria pressão de decisão real."
+      }
+    ]
+  },
+  {
+    "id": "019",
+    "name": "Exercício de Reação à Queda da Bola",
+    "type": "REA",
+    "level": ["crianças","cadete","iniciante"],
+    "season": "qualquer",
+    "intensity": "baixa–moderada",
+    "focus": ["velocidade","mental"],
+    "format": "a pares",
+    "slot": "aquecimento",
+    "duration": "8 min",
+    "equipment": "Bola de ténis",
+    "score": "Constrói a base de reação de que depende toda a pontuação WKF. Divertido para crianças, desenvolvimental para cadetes.",
+    "desc": "O parceiro segura a bola de ténis à altura do ombro e larga-a sem aviso. O atleta executa kizami-tsuki para intercetar antes de tocar no chão. Progressão: baixar a altura de queda; duas bolas, só uma cai — tem de ler qual.",
+    "sets": "3 × 15 quedas, 30s descanso",
+    "roles": [
+      {"role":"Atleta","int":"match","cue":"Reage à queda. Interceta antes de tocar no chão."},
+      {"role":"Parceiro (lançador)","int":"light","cue":"Segura à altura do ombro. Larga sem aviso — sem pistas."}
+    ]
+  },
+  {
+    "id": "020",
+    "name": "Exercício de Footwork em Espelho",
+    "type": "DEF",
+    "level": ["iniciante","intermédio","avançado"],
+    "season": "qualquer",
+    "intensity": "baixa–moderada",
+    "focus": ["tático"],
+    "format": "a pares",
+    "slot": "aquecimento",
+    "duration": "9 min",
+    "equipment": "Nenhum",
+    "score": "O controlo de maai é pré-requisito de toda a pontuação na WKF. Sem ele, não se entra à distância sun-dome.",
+    "desc": "Dois atletas em kamae. Um lidera com footwork (deslizes para dentro/fora, corte lateral, pivô diagonal, fintas). O outro espelha em tempo real com zero atraso. Os papéis trocam a cada 60s. Progressão: o líder acrescenta kizami-tsuki aleatório — o seguidor tem de parar sem quebrar o ritmo.",
+    "sets": "6 × rondas de 60s, 30s descanso",
+    "roles": [
+      {
+        "role": "Líder",
+        "int": "controlled",
+        "cue": "Define o ritmo. Variedade de footwork — frente, trás, lateral, diagonal. Acrescenta kizami na progressão."
+      },
+      {"role":"Seguidor (ativo)","int":"match","cue":"Zero atraso. Espelha instantaneamente. Para sem quebrar o ritmo na progressão."}
+    ]
+  },
+  {
+    "id": "021",
+    "name": "Técnica Chamada — Fogo Rápido",
+    "type": "REA",
+    "level": ["iniciante","intermédio","avançado"],
+    "season": "qualquer",
+    "intensity": "moderada–alta",
+    "focus": ["velocidade","mental"],
+    "format": "turma",
+    "slot": "principal",
+    "duration": "10 min",
+    "equipment": "Nenhum / luvas opcional",
+    "score": "Desenvolve a velocidade de seleção de técnica. A adição de 'jogai!' treina o controlo de impulso sob pressão.",
+    "desc": "O treinador chama nomes de técnicas ao acaso ('kizami!', 'mawashi!', 'ura-mawashi!', 'uraken!'). O atleta executa a partir de kamae o mais rápido possível. Progressão: acrescenta chamadas 'jogai!' em que o atleta dá um passo lateral em vez de golpear.",
+    "sets": "4 × rondas de 90s, 60s descanso",
+    "roles": [{"role":"Todos os atletas","int":"match","cue":"Executa a partir de kamae o mais rápido possível. Sem telegrafar, sem balanço."}]
+  },
+  {
+    "id": "022",
+    "name": "Precisão em Luva de Foco em Movimento",
+    "type": "OFF",
+    "level": ["intermédio","avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "moderada–alta",
+    "focus": ["velocidade","técnico"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "12 min",
+    "equipment": "Luvas de foco",
+    "score": "A pontuação WKF exige distância correta sobre um alvo móvel. Desenvolve a precisão de acompanhamento ao vivo.",
+    "desc": "O treinador segura as luvas e move-se constantemente — frente, trás, lateralmente, em pivô. Alvos pequenos. O atleta acompanha, fecha a distância e acerta kizami ou gyaku limpo na luva em movimento. O treinador varia a velocidade e aplica pressão leve entre apresentações.",
+    "sets": "3 × rondas de 3 min, 1 min descanso",
+    "roles": [
+      {"role":"Atleta","int":"match","cue":"Acompanha, fecha, acerta. Precisão sobre um alvo móvel."},
+      {
+        "role": "Treinador / quem segura a luva",
+        "int": "controlled",
+        "cue": "Move-te de forma imprevisível. Alvos pequenos. Aplica encontrões de ombro entre apresentações."
+      }
+    ]
+  },
+  {
+    "id": "023",
+    "name": "Kabe Kumite (Combate à Parede)",
+    "type": "DEF",
+    "level": ["avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "alta–máxima",
+    "focus": ["mental","tático"],
+    "format": "a pares",
+    "slot": "final",
+    "duration": "12 min",
+    "equipment": "Equipamento WKF completo",
+    "score": "O tatami de 8m da WKF significa que o limite está sempre perto. Combater junto à parede evita jogai e cria pontuação de contra.",
+    "desc": "O defensor fica com os calcanhares contra a parede/limite do tatami. O atacante ataca livremente. O defensor não pode recuar — tem de usar tai-sabaki, nagashi-uke ou contras sen-no-sen. Desenvolve a competência de combater sem ter para onde ir.",
+    "sets": "6 × rondas de 60s (3/papel), 60s descanso",
+    "roles": [
+      {"role":"Atacante","int":"match","cue":"Pressão ofensiva total. Encurrala e pontua."},
+      {"role":"Defensor (ativo)","int":"match","cue":"Sem recuo. Tai-sabaki, contra, ou aguenta. A pressão é o professor."}
+    ]
+  },
+  {
+    "id": "024",
+    "name": "Exercício em U (Pressão de Corte de Ângulo)",
+    "type": "POS",
+    "level": ["intermédio","avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "moderada",
+    "focus": ["tático"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "8 min",
+    "equipment": "Nenhum",
+    "score": "O corte de ringue força o adversário para o limite do tatami (jogai). O domínio posicional cria pontuação sem velocidade pura.",
+    "desc": "O atleta segue um percurso em U: pressão em frente → corte lateral → pressão em frente na nova linha. O parceiro recua a direito — o U corta-lhe o ângulo. Primeiro só footwork, depois kizami a cada mudança de direção, depois escolha livre de técnica.",
+    "sets": "4 × 4 padrões em U/dir, 30s descanso",
+    "roles": [
+      {"role":"Atleta (pressionador)","int":"match","cue":"Domina os ângulos. Corta as linhas de recuo."},
+      {
+        "role": "Parceiro (recuado)",
+        "int": "light",
+        "cue": "Recua em linha reta. Sê o boneco de treino para o corte de ângulo — não lutes contra."
+      }
+    ]
+  },
+  {
+    "id": "025",
+    "name": "Exercício de Footwork em Pulsação",
+    "type": "POS",
+    "level": ["iniciante","intermédio","avançado"],
+    "season": "qualquer",
+    "intensity": "baixa–moderada",
+    "focus": ["técnico","físico"],
+    "format": "individual / turma",
+    "slot": "aquecimento",
+    "duration": "8 min",
+    "equipment": "Nenhum",
+    "score": "A pulsação é a base de todo o movimento WKF. Sem ela, cada técnica começa de paragem total.",
+    "desc": "Mantém o ritmo de pulsação na ponta dos pés em kamae — micro-saltos constantes que mantêm o corpo carregado para qualquer direção. Fase 1: só pulsação (2 min). Fase 2: acrescenta kizami aleatório (2 min). Fase 3: acrescenta mawashi aleatório (2 min).",
+    "sets": "3 × fases de 2 min, 30s descanso",
+    "roles": [{"role":"Todos os atletas","int":"controlled","cue":"Ritmo primeiro, velocidade depois. Mantém-te na ponta dos pés."}]
+  },
+  {
+    "id": "026",
+    "name": "Exercício do Cinto em Círculo",
+    "type": "POS",
+    "level": ["intermédio","avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "moderada–alta",
+    "focus": ["tático","mental"],
+    "format": "grupo pequeno",
+    "slot": "principal",
+    "duration": "12 min",
+    "equipment": "Cinto + equipamento WKF",
+    "score": "Treina a consciência espacial de 360 graus dentro do limite do ringue WKF.",
+    "desc": "Cinto disposto em círculo no tatami. 3–4 atletas trabalham footwork à volta do círculo mantendo kamae e pulsação. Ao sinal do treinador, qualquer atleta pode atacar qualquer outro. Tem de manter consciência de 360°.",
+    "sets": "4 × rondas de 2 min, 1 min descanso",
+    "roles": [{"role":"Todos os atletas","int":"match","cue":"Consciência de 360°. Ataca ao sinal, defende por instinto."}]
+  },
+  {
+    "id": "027",
+    "name": "Happo Kumite (8 Direções)",
+    "type": "REA",
+    "level": ["avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "alta–máxima",
+    "focus": ["tático","mental","físico"],
+    "format": "grupo pequeno",
+    "slot": "final",
+    "duration": "15 min",
+    "equipment": "Equipamento WKF completo",
+    "score": "Replica a carga cognitiva de múltiplas ameaças da competição WKF.",
+    "desc": "Defensor ao centro. 4–8 atacantes nos pontos cardeais. Cada um ataca com uma única técnica comprometida a intervalos aleatórios. O defensor responde com o contra apropriado (variando de cada vez). 30s para cadetes, até 2 min para elite.",
+    "sets": "3–4 rondas/defensor, 90s descanso",
+    "roles": [
+      {"role":"Defensor (centro)","int":"max","cue":"Todas as direções estão vivas. Responde com o contra certo de cada vez."},
+      {
+        "role": "Atacantes (anel)",
+        "int": "controlled",
+        "cue": "Uma única técnica comprometida. Intenção honesta mas sem tentar sufocar — um de cada vez."
+      }
+    ]
+  },
+  {
+    "id": "028",
+    "name": "Exercício de Fuga do Canto",
+    "type": "POS",
+    "level": ["avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "alta",
+    "focus": ["tático","mental"],
+    "format": "a pares",
+    "slot": "principal",
+    "duration": "12 min",
+    "equipment": "Equipamento WKF completo",
+    "score": "O atleta encurralado que foge e pontua vence. O pressionador que sela força jogai.",
+    "desc": "Dois atletas em combate livre, um empurrado para o canto do tatami. O atleta encurralado pratica: pivô no pé de trás, deslize diagonal para fora do canto, contra sen-no-sen à pressão que entra. Inverte papéis a cada 60s.",
+    "sets": "6 × rondas de 60s (3/papel), 60s descanso",
+    "roles": [
+      {"role":"Pressionador","int":"match","cue":"Sela o canto. Força jogai ou pontua."},
+      {"role":"Encurralado (ativo)","int":"match","cue":"Foge e pontua. Pivô, deslize ou contra — mas sai."}
+    ]
+  },
+  {
+    "id": "029",
+    "name": "Exercício em Linha de Jiyu Kumite",
+    "type": "TRN",
+    "level": ["intermédio","avançado","elite"],
+    "season": "meio da época / pico",
+    "intensity": "moderada–alta",
+    "focus": ["tático","mental"],
+    "format": "turma",
+    "slot": "principal",
+    "duration": "15 min",
+    "equipment": "Equipamento WKF completo",
+    "score": "O senshu (primeira pontuação) vence empates. Treina vencer a troca de abertura — o ativo tático mais valioso.",
+    "desc": "Duas linhas frente a frente. Os atletas dão um passo até maai e tomam kamae. Uma única troca — a primeira técnica limpa pontua. Roda para o fim da linha oposta. O treinador chama YAME após cada troca e identifica a técnica que pontuou.",
+    "sets": "15–20 trocas/atleta, contínuo",
+    "roles": [
+      {
+        "role": "Ambos os atletas",
+        "int": "match",
+        "cue": "Uma troca, a primeira técnica limpa vence. Compromisso total desde o primeiro passo."
+      }
+    ]
+  },
+  {
+    "id": "030",
+    "name": "Aquecimento Dinâmico com Banda Elástica",
+    "type": "WU",
+    "level": ["intermédio","avançado","elite"],
+    "season": "qualquer",
+    "intensity": "moderada",
+    "focus": ["físico","velocidade"],
+    "format": "individual / turma",
+    "slot": "aquecimento",
+    "duration": "12 min",
+    "equipment": "Banda elástica (~10% PC)",
+    "score": "Revisto por pares: ~7,3% mais rápido no tempo de reação do soco face a aquecimento só com peso corporal.",
+    "desc": "Protocolo de 12 minutos com banda elástica vestível a ~10% da massa corporal. Alongamento dinâmico, padrões de movimento específicos de kumite (deslizes, pivôs, mudanças de nível), sombras de técnica sob resistência.",
+    "sets": "Protocolo contínuo de 12 min",
+    "roles": [
+      {
+        "role": "Todos os atletas",
+        "int": "controlled",
+        "cue": "Foca-te na qualidade do movimento sob resistência. Não é um exercício de condição física — é um primer."
+      }
+    ]
+  }
+]

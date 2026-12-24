@@ -1,0 +1,28 @@
+[
+  {"cmd":"Shobu Hajime","desc":"Iniciar o encontro ou combate. Após anunciá-lo, o Árbitro dá um passo atrás."},
+  {"cmd":"Ato Shibaraku","desc":"Resta pouco tempo. Soa um sinal sonoro 15 segundos antes do fim do combate."},
+  {"cmd":"Yame","desc":"Parar — uma interrupção ou o fim do combate. O Árbitro faz um movimento descendente de corte."},
+  {"cmd":"Moto no Ichi","desc":"Posição original. Atletas e Árbitro regressam às suas posições iniciais."},
+  {"cmd":"Tsuzukete","desc":"Continuar a combater. Retomar o combate, ou ordem informal para ser mais ativo."},
+  {"cmd":"Tsuzukete Hajime","desc":"Retomar o combate — começar. A ordem formal de recomeço."},
+  {"cmd":"Fukushin Shugo","desc":"Juízes chamados. O Árbitro chama os Juízes para se reunirem."},
+  {"cmd":"Hantei","desc":"Decisão. Chamada no fim de um combate inconclusivo; os Juízes votam e o Árbitro indica o vencedor."},
+  {"cmd":"Hikiwake","desc":"Empate. O Árbitro cruza e depois estende os braços, com as palmas para a frente."},
+  {"cmd":"Aka (Ao) no Kachi","desc":"Vermelho (Azul) vence. O Árbitro levanta o braço do lado do vencedor."},
+  {"cmd":"Aka (Ao) Ippon","desc":"Vermelho (Azul) marca três pontos. Braço levantado a 45 graus do lado de quem pontuou."},
+  {"cmd":"Aka (Ao) Waza-Ari","desc":"Vermelho (Azul) marca dois pontos. Braço estendido à altura do ombro do lado de quem pontuou."},
+  {"cmd":"Aka (Ao) Yuko","desc":"Vermelho (Azul) marca um ponto. Braço estendido para baixo a 45 graus do lado de quem pontuou."},
+  {"cmd":"Chui","desc":"Aviso. O sinal de infração seguido de 1 a 3 dedos para o primeiro, segundo ou terceiro aviso."},
+  {"cmd":"Hansoku-Chui","desc":"Aviso de desqualificação. O sinal de infração seguido de um dedo apontado ao cinto do infrator."},
+  {"cmd":"Hansoku","desc":"Desqualificação. O Árbitro aponta ao rosto do infrator e anuncia a vitória do adversário."},
+  {"cmd":"Jogai","desc":"Saída da área de competição não provocada pelo adversário. O indicador aponta para o lado do infrator."},
+  {
+    "cmd": "Senshu",
+    "desc": "Vantagem do primeiro ponto não respondido. O Árbitro chama AKA (AO) SENSHU com o braço dobrado, palma virada ao próprio rosto."
+  },
+  {"cmd":"Shikkaku","desc":"Desqualificação do torneio. Aponta ao rosto do infrator e depois para fora da área."},
+  {"cmd":"Torimasen","desc":"Anulação. Uma decisão é anulada; o Árbitro cruza as mãos num movimento descendente."},
+  {"cmd":"Kiken","desc":"Renúncia. O Árbitro aponta para baixo a 45 graus na direção do lado do atleta que desiste."},
+  {"cmd":"Mubobi","desc":"Autoexposição ao perigo. O Árbitro toca no rosto e depois move o gume da mão para a frente e para trás."},
+  {"cmd":"Wakarete","desc":"Separar. Ordem para separar de um clinch ou posição peito-com-peito; os atletas param até ao Tsuzukete."}
+]

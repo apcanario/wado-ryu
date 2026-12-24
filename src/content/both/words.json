@@ -1,0 +1,24 @@
+{
+  "en": {
+    "back": "Back",
+    "search": "Search",
+    "searchPlaceholder": "Search…",
+    "searchExercises": "Search exercises…",
+    "reference": "Reference",
+    "technique": "Technique",
+    "competition": "Competition",
+    "exerciseLibrary": "Exercise Library",
+    "supporting": "Supporting"
+  },
+  "pt": {
+    "back": "Voltar",
+    "search": "Pesquisar",
+    "searchPlaceholder": "Pesquisar…",
+    "searchExercises": "Pesquisar exercícios…",
+    "reference": "Referência",
+    "technique": "Técnica",
+    "competition": "Competição",
+    "exerciseLibrary": "Biblioteca de Exercícios",
+    "supporting": "Apoio"
+  }
+}

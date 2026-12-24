@@ -1,0 +1,27 @@
+[
+  {
+    "group": "Sénior (18+ anos)",
+    "male": ["-60 kg","-67 kg","-75 kg","-84 kg","+84 kg"],
+    "female": ["-50 kg","-55 kg","-61 kg","-68 kg","+68 kg"]
+  },
+  {
+    "group": "Sub-21 (18 a <21 anos)",
+    "male": ["-60 kg","-67 kg","-75 kg","-84 kg","+84 kg"],
+    "female": ["-50 kg","-55 kg","-61 kg","-68 kg","+68 kg"]
+  },
+  {
+    "group": "Júnior (16 a <18 anos)",
+    "male": ["-55 kg","-61 kg","-68 kg","-76 kg","+76 kg"],
+    "female": ["-48 kg","-53 kg","-59 kg","-66 kg","+66 kg"]
+  },
+  {
+    "group": "Cadete (14 a <16 anos)",
+    "male": ["-52 kg","-57 kg","-63 kg","-70 kg","+70 kg"],
+    "female": ["-47 kg","-54 kg","-61 kg","+61 kg"]
+  },
+  {
+    "group": "Sub-14 (12 a <14 anos)",
+    "male": ["-40 kg","-45 kg","-50 kg","-55 kg","+55 kg"],
+    "female": ["-42 kg","-47 kg","-52 kg","+52 kg"]
+  }
+]

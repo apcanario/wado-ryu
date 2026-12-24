@@ -1,0 +1,51 @@
+[
+  {
+    "id": "karate-origins",
+    "name": "Origens do Karate",
+    "dates": "Pankration → China → Okinawa",
+    "desc": "Como o karate evoluiu a partir da luta livre da Grécia antiga, passando pela Índia e pela China até chegar a Okinawa. Suzuki, 1967.",
+    "icon": "public"
+  },
+  {
+    "id": "karate-schools-japan",
+    "name": "Karate no Japão",
+    "dates": "Escolas · Sumo · Jujitsu",
+    "desc": "As quatro escolas, a cronologia da chegada do karate ao Japão continental e as artes irmãs do Sumo e do Jujitsu. Suzuki, 1967.",
+    "icon": "hub"
+  },
+  {
+    "id": "otsuka",
+    "name": "Hironori Ōtsuka",
+    "dates": "1892–1982",
+    "desc": "Fundador do Wado-Ryū. Fundiu o Jūjutsu Shindō Yōshin-ryū com o karate de Okinawa.",
+    "icon": "account_balance"
+  },
+  {
+    "id": "suzuki",
+    "name": "Tatsuo Suzuki",
+    "dates": "1928–2011",
+    "desc": "8.º Dan Hanshi. Difundiu o Wado-Ryū pela Europa. Fundou a WIKF em 1989.",
+    "icon": "public"
+  },
+  {
+    "id": "wikf",
+    "name": "WIKF Organization",
+    "dates": "Est. 1989",
+    "desc": "Wado Kokusai Karate-Dō Renmei — preserva os ensinamentos autênticos de Ōtsuka através de Suzuki.",
+    "icon": "domain"
+  },
+  {
+    "id": "joaquim",
+    "name": "Joaquim Gonçalves",
+    "dates": "7.º Dan · Diretor Técnico AWIKP",
+    "desc": "Aluno direto de Suzuki. Diretor Técnico da AWIKP. Começou o Wado-Ryū em Braga, 1989.",
+    "icon": "person"
+  },
+  {
+    "id": "awikp",
+    "name": "AWIKP",
+    "dates": "Est. 1996 · Braga, Portugal",
+    "desc": "Associação Wado Internacional Karate-do Portugal. Fundada sob a direção de Joaquim Gonçalves.",
+    "icon": "flag"
+  }
+]

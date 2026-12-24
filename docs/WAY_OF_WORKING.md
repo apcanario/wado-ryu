@@ -2,7 +2,7 @@
 
 This document contains the operational patterns for editing the karate handbook HTML. Read `CLAUDE.md` first for the project overview and rules.
 
-**Since 24 December 2026 the page is built.** Where this document says `index.html` for a text, an exercise or a picture, the place is `src/data.js` (the content) or `src/app.jsx` (the screens); `index.html` holds the head and the CSS. The copy in `archive/html-versions/` is no longer made: git holds each version. After an edit: `npm test`, then `npm run front`.
+**Since 24 December 2026 the page is built.** Where this document says `index.html` for a text, an exercise or a picture, the place is a file of `src/content/` (the content) or of `src/screens/` (the screens); `index.html` holds the head and the CSS. The copy in `archive/html-versions/` is no longer made: git holds each version. After an edit: `npm test`, then `npm run front`.
 
 ---
 
@@ -30,7 +30,7 @@ import re
 # ──────────────────────────────────────────────
 CURRENT_VERSION = 64  # the version currently in index.html
 NEW_VERSION = 65
-INDEX_HTML = 'src/data.js'  # or src/app.jsx, or index.html for the CSS
+INDEX_HTML = 'src/content/en/exercises.json'  # the file that holds the text; index.html for the CSS
 SCRIPT_PATH = os.path.abspath(__file__)
 
 # List of temporary files this script creates (for cleanup)
@@ -164,15 +164,17 @@ def replace_between_markers(html_content, start_marker, end_marker, new_content)
 
 ### Pattern 4: Version Bump
 
-The footer says the version, in `src/app.jsx` six times. No copy goes to the archive: git holds each version (AGENTS.md, rule 4).
+The footer says the version six times, in `src/parts/` and `src/screens/` (`grep -rn "Wado-Ryū Handbook v" src`). No copy goes to the archive: git holds each version (AGENTS.md, rule 4).
 
 ```python
 def bump(current_version, new_version):
-    with open('src/app.jsx', 'r', encoding='utf-8') as f:
-        content = f.read()
-    content = content.replace(f'Wado-Ryū Handbook v{current_version}', f'Wado-Ryū Handbook v{new_version}')
-    with open('src/app.jsx', 'w', encoding='utf-8') as f:
-        f.write(content)
+    for path in glob.glob('src/**/*.jsx', recursive=True):
+        with open(path, 'r', encoding='utf-8') as f:
+            content = f.read()
+        changed = content.replace(f'Wado-Ryū Handbook v{current_version}', f'Wado-Ryū Handbook v{new_version}')
+        if changed != content:
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(changed)
 ```
 
 ---

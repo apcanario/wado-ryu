@@ -1,0 +1,288 @@
+{
+  "Sport Kumite": [
+    {
+      "name": "Movement Speed — Unloaded / Weighted Vest / Elastic (resisted & assisted)",
+      "desc": "The core footwork-speed series: stepping speed performed with no load, with a weighted vest, and with elastic resistance both opposing and assisting the movement — the contrast develops fast, controlled displacement.",
+      "chapter": "Sport Kumite",
+      "group": "Footwork"
+    },
+    {
+      "name": "Ladder — Kamae In-and-Out, Lateral (and with Guard Switch)",
+      "desc": "Agility-ladder footwork from the fighting stance: lateral in-and-out steps, one version switching guard.",
+      "chapter": "Sport Kumite",
+      "group": "Footwork"
+    },
+    {
+      "name": "Cones — Simple Step-In Entry (and 2-Beat + Gyaku)",
+      "desc": "Cone-based footwork drill for the basic kumite entry step. Cones mark start and target positions. The athlete practises the forward slide-step entry used to close distance before attacking. Version 1: single-step entry. Version 2: a two-beat entry (step-adjust-step) finished with gyaku-tsuki (reverse punch). Develops the controlled distance-closing that precedes every WKF scoring technique — the entry step must cover ground without telegraphing intent.",
+      "chapter": "Sport Kumite",
+      "group": "Footwork"
+    },
+    {
+      "name": "Oi-zuki Speed — Unloaded",
+      "desc": "Lunge-punch (oi-zuki) speed repetitions performed without external load. From fighting kamae, the athlete drives forward with a committed lunge punch at maximum velocity, resets, and repeats. Pure speed work — no resistance bands, no weighted vest. Establishes the baseline movement speed against which loaded variations (elastic resisted, elastic assisted, weighted) are compared. Speed work must always include unloaded sets to prevent the nervous system from 'forgetting' what maximal velocity feels like.",
+      "chapter": "Sport Kumite",
+      "group": "Arms"
+    },
+    {
+      "name": "Gyaku Speed — Elastic (resisted & assisted) and Weighted",
+      "desc": "Reverse-punch speed with elastic opposing the punch, elastic assisting it, and with added weight — a contrast method for hand speed.",
+      "chapter": "Sport Kumite",
+      "group": "Arms"
+    },
+    {
+      "name": "Gyaku Explosion",
+      "desc": "Explosive reverse punch (gyaku-tsuki) repetitions from the fighting stance at absolute maximum effort. Each rep is a single, all-out gyaku-tsuki — full hip rotation, full extension, maximum acceleration. Short sets (3–5 reps) with full recovery between sets to maintain neural quality. Trains the rate of force development specific to the competition reverse punch — the ability to go from stationary kamae to full-speed gyaku in the shortest time possible.",
+      "chapter": "Sport Kumite",
+      "group": "Arms"
+    },
+    {
+      "name": "Lateral Jump with Gyaku (v1 & v2)",
+      "desc": "A lateral jump immediately combined with gyaku-tsuki (reverse punch) on landing. The athlete jumps sideways (changing angle), lands in kamae, and fires the reverse punch in one fluid action. Trains the ability to link footwork displacement to the striking action — in competition, athletes rarely punch from a static base. The lateral angle change makes the gyaku harder to read and defend. Two versions: v1 from open stance, v2 from closed/mirrored stance.",
+      "chapter": "Sport Kumite",
+      "group": "Arms"
+    },
+    {
+      "name": "Plastron Reaction — Punch/Kick Combinations",
+      "desc": "Reacting to a coach's body-shield cues with combinations: punch, punch+punch, punch+kick, kick+kick.",
+      "chapter": "Sport Kumite",
+      "group": "Arms"
+    },
+    {
+      "name": "Kumite — Arm/Tsuki Circuit",
+      "desc": "A circuit of punching stations for kumite training. Stations may include: kizami-tsuki to focus mitts, gyaku-tsuki to body shield, double-punch combinations, speed punches against resistance bands, and reaction punching to coach cues. Typically 30–45 seconds per station with 15 seconds transition. Develops both punching technique and the specific endurance to maintain hand speed through a full competition bout.",
+      "chapter": "Sport Kumite",
+      "group": "Arms"
+    },
+    {
+      "name": "Leg Speed — Unloaded / Elastic / Weighted",
+      "desc": "Kicking-leg speed drilled with no load, with elastic, and with added weight (two unloaded versions).",
+      "chapter": "Sport Kumite",
+      "group": "Legs"
+    },
+    {
+      "name": "Geri Technique — Skill and Control",
+      "desc": "Two-part kicking drill: the first part develops kicking skill (correct trajectory, chamber, extension, retraction), the second develops controlled accuracy (landing the kick precisely on a small target without excessive force). Addresses the WKF requirement that kicks must land with controlled contact — sun-dome distance of 5cm for foot techniques. A kick that is powerful but uncontrolled will not score; a kick that is accurate and controlled at the correct distance will.",
+      "chapter": "Sport Kumite",
+      "group": "Legs"
+    },
+    {
+      "name": "Mawashi Geri Technical Work & Reinforcement with Chair",
+      "desc": "Roundhouse kick (mawashi geri) technique and strength drill using a chair for balance support. The athlete holds the back of a chair with one hand and performs slow, controlled mawashi geri repetitions with the free leg — focusing on hip rotation, knee chamber, extension, and retraction. The chair removes the balance variable, allowing pure technical focus. Also used as a strengthening exercise: slow-tempo kicks build the hip abductor and rotator endurance needed for sustained kicking quality.",
+      "chapter": "Sport Kumite",
+      "group": "Legs"
+    },
+    {
+      "name": "Mawashi and Ura Mawashi (Partners)",
+      "desc": "Partnered drilling of mawashi geri (roundhouse kick) and ura mawashi geri (reverse roundhouse / hook kick). Athletes alternate between the two kick types to partner-held targets. Develops the ability to transition between a forward-rotating kick (mawashi) and a reverse-rotating kick (ura mawashi) — opposite hip actions that share the same initial chamber. In competition, chaining these two creates an unpredictable kicking sequence that is extremely difficult to defend.",
+      "chapter": "Sport Kumite",
+      "group": "Legs"
+    },
+    {
+      "name": "Geri Leg Circuit",
+      "desc": "A circuit of kicking stations designed for leg technique and conditioning. Stations typically include: mae geri (front kick) to a pad, mawashi geri (roundhouse) to a target, yoko geri (side kick) to a shield, ura mawashi geri (hook kick) to a focus mitt, and speed kicks against elastic resistance. Timed rounds (30–45 seconds per station) with brief transitions. Builds kicking endurance and technical consistency across the full kicking vocabulary.",
+      "chapter": "Sport Kumite",
+      "group": "Basics & Defence"
+    },
+    {
+      "name": "Plastron Reaction — Leg and Arm Attacks",
+      "desc": "Coach holds plastrons (body shields) and presents them as cues for mixed attacks — the athlete must react with the appropriate technique depending on how the shield is presented. A shield held high and forward cues a punch; held laterally cues a kick; held at body level cues a body-shot combination. Trains the decision-making speed of selecting the right weapon (arm or leg) for the target, not just the reaction speed of executing a technique. Directly simulates the read-and-respond demands of WKF competition.",
+      "chapter": "Sport Kumite",
+      "group": "Basics & Defence"
+    },
+    {
+      "name": "Kizami + Gyaku on the Ladder",
+      "desc": "Jab (kizami-tsuki) and reverse punch (gyaku-tsuki) combination drilled while moving through an agility ladder. The athlete steps through the ladder using kumite footwork and fires the kizami → gyaku combination at each ladder square. Links hand technique to footwork in a structured, repeatable pattern. The ladder constrains step length and rhythm, preventing the common error of over-striding or under-striding when transitioning from movement to punch.",
+      "chapter": "Sport Kumite",
+      "group": "Basics & Defence"
+    },
+    {
+      "name": "Zone Defence — Static",
+      "desc": "Drilling defensive coverage of the WKF scoring zones from a stationary base. The coach calls or cues a target zone (jodan / chudan / gedan), and the athlete executes the corresponding defensive technique: jodan age-uke (rising block) or hand cover, chudan soto-uke or body rotation, gedan barai (downward sweep). Static = no footwork involved, isolating the upper-body defensive reactions. Builds the correct guard positions before adding movement complexity.",
+      "chapter": "Sport Kumite",
+      "group": "Basics & Defence"
+    },
+    {
+      "name": "Zone Defence + Movement — Figure-of-Eight",
+      "desc": "Zone defence combined with footwork tracing a figure-of-eight (infinity symbol) pattern on the tatami. The athlete moves in the figure-of-eight while responding to zone cues with the appropriate defensive technique. Adds the challenge of defending while in motion — directly replicating the WKF competition reality where defensive actions must happen during footwork, not from a static position. The figure-of-eight pattern trains multi-directional movement and prevents linear-only thinking.",
+      "chapter": "Sport Kumite",
+      "group": "Basics & Defence"
+    },
+    {
+      "name": "Reaction to NKS Attack",
+      "desc": "A reaction drill where the athlete must respond to a defined NKS (national karate squad) attack pattern. The attack is pre-set — the defender knows what's coming but not when. Trains the reaction speed to respond to a known threat, removing the decision variable and isolating pure reactive motor speed. Once the reaction time to the known pattern is fast enough, the drill progresses to randomised attack selection.",
+      "chapter": "Sport Kumite",
+      "group": "Basics & Defence"
+    },
+    {
+      "name": "Karate Rules — What Is Kumite (Olympic Committee)",
+      "desc": "An educational reference video produced by the Olympic Committee explaining the rules and format of competition kumite: the scoring areas (head, body, back), the point values (YUKO 1pt for punches/strikes, WAZA-ARI 2pt for body kicks, IPPON 3pt for head kicks or techniques to downed opponents), match duration, and the senshu (first-score) advantage rule. Essential viewing for any athlete transitioning from club training to competition.",
+      "chapter": "Sport Kumite",
+      "group": "Rules"
+    },
+    {
+      "name": "Karate Rules — Kumite Scoring System (WKF)",
+      "desc": "A reference video from the World Karate Federation (WKF) explaining the kumite scoring system in detail: what constitutes a valid score, the required controlled contact distance (sun-dome), the role of the judges, and the criteria for awarding or rejecting points. Covers the 2026 WKF rules including the 2cm hand / 5cm foot contact distance for seniors and the 5cm / 10cm distances for cadets and juniors.",
+      "chapter": "Sport Kumite",
+      "group": "Rules"
+    }
+  ],
+  "Wado-Ryū Drills": [
+    {
+      "name": "Kette Junzuki — Elastic Contrast (Unloaded / Resisted / Assisted)",
+      "desc": "The first dan-grade basic technique drilled using the elastic contrast method. Three sets: (1) unloaded — full-speed kette junzuki from kamae, focusing on the stepping-punch coordination. (2) Elastic resisted — band around the waist anchored behind, forcing the athlete to drive harder through the step. (3) Elastic assisted — band anchored ahead, accelerating the step beyond normal speed. The contrast between resisted and assisted sets develops faster, more powerful stepping punches. 6 reps per set, full recovery between.",
+      "group": "Kihon Tsuki & Keri",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Kette Gyakuzuki — Elastic Contrast (Unloaded / Resisted / Assisted)",
+      "desc": "The second dan-grade basic: stepping reverse punch drilled with the elastic contrast method. The band resistance loads the hip rotation that powers the gyaku-tsuki — the athlete must rotate harder against the band. The assisted set then lets the hip rotate faster than normal, reprogramming the nervous system for higher-velocity rotation. Directly addresses the gyaku-tsuki hip-drive that Wado-Ryū emphasises as central to power generation.",
+      "group": "Kihon Tsuki & Keri",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Nagashizuki Speed — Unloaded / Weighted Vest / Elastic",
+      "desc": "The fifth dan-grade basic: the flowing/deflecting punch unique to Wado-Ryū. Drilled in three conditions: unloaded (pure speed), weighted vest (strength-speed under load), and elastic resistance (overloading the forward drive). Nagashi-zuki requires a simultaneous parry and counter — the contrast method develops the explosive forward commitment the technique demands while maintaining the deflecting hand's precision.",
+      "group": "Kihon Tsuki & Keri",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Surikomi Jodan Sokuto — Chair Support Technical Drill",
+      "desc": "The eighth dan-grade basic: sliding side kick to head level. Using a chair for balance support (proven physical preparation methodology), the athlete practises the surikomi sliding entry and the high sokuto extension in slow, controlled repetitions. The chair removes the balance variable so the athlete can focus on: (1) the slide timing, (2) the hip rotation that drives the blade of the foot upward, (3) the full extension at jodan height. Build to unsupported once form is clean.",
+      "group": "Kihon Tsuki & Keri",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Jodan Mawashigeri — Hoop Chamber Drill",
+      "desc": "The sixth dan-grade basic: jodan roundhouse kick. Using a hoop laid on the floor as a positional reference for the support foot, the athlete drills the lateral knee chamber and hip rotation that powers mawashi-geri to head height. The hoop constrains the pivot foot position — ensuring the athlete doesn't drift forward during the kick. Progress from chamber-only (knee raise to lateral position) to full extension at jodan height.",
+      "group": "Kihon Tsuki & Keri",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Chudan Ushirogeri — Wall Drive Progression",
+      "desc": "The seventh dan-grade basic: mid-level back kick. Progressive drill using a wall: (1) Face the wall, hands on wall, chamber the knee and extend ushiro-geri backward with control — the wall provides stability. (2) Stand sideways to wall, one hand on wall, execute the full turning back kick. (3) Free-standing, full-speed ushiro-geri to a body shield held by a partner. The wall progression isolates the hip extension and heel-strike trajectory before adding the turn.",
+      "group": "Kihon Tsuki & Keri",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Taisabaki — Cone Evasion Circuit (Sokushin, Kaishin, Chinshin, Soremi, Hikimi)",
+      "desc": "A circuit training all five Wado-Ryū taisabaki (body evasion) methods using cones as attackers. Station 1 (Sokushin): step sideways past a cone as partner swings a pool noodle. Station 2 (Kaishin): rotating evasion around a cone. Station 3 (Chinshin): drop the body under a horizontal pool noodle held at chest height. Station 4 (Soremi): lean upper body backward under a noodle at face height. Station 5 (Hikimi): evade middle/lower body backward. 30 seconds per station, 3 rounds. Builds all five evasion patterns as distinct motor skills.",
+      "group": "Taisabaki & Principles",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Noru / Nagasu / Inasu — Partner Timing Drill",
+      "desc": "Drilling the three core Wado-Ryū countering principles against a live partner. Partner attacks with junzuki at moderate speed. Defender practises: (1) NORU — ride the attack, intercept early, stay close and counter immediately. (2) NAGASU — let the attack flow past, parry and redirect, counter from the side. (3) INASU — evade entirely, drop or move around, counter from a new angle. Coach calls which principle before each exchange. Develops the tactical vocabulary that distinguishes Wado-Ryū from other styles.",
+      "group": "Taisabaki & Principles",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Ayumi-ashi / Tsugi-ashi / Yori-ashi — Ladder Footwork",
+      "desc": "All three fundamental Wado-Ryū footwork patterns drilled on an agility ladder. Ayumi-ashi (normal step) through the ladder squares. Tsugi-ashi (sliding step — rear foot catches up) along the ladder. Yori-ashi (simultaneous slide — both feet move together) laterally beside the ladder. Each pattern is drilled at walking speed first, then at combat tempo, then with a technique (junzuki, gyakuzuki) at each ladder exit. The ladder constrains step length and enforces the correct footwork rhythm.",
+      "group": "Taisabaki & Principles",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Sanbon Kumite Preparation — Reaction Pad Drill",
+      "desc": "Preparing for three-step sparring using pad reactions. Coach holds two pads representing jodan and chudan targets. Coach attacks three times at moderate speed (simulating the sanbon attacker); athlete performs the appropriate block sequence (e.g., chudan soto-uke, chudan soto-uke, chudan soto-uke) then fires a counter to the pad. Progress from pre-announced attacks (athlete knows the attack) to randomised (jodan or chudan on each step). Builds the defensive reactions needed for Sanbon Kumite with live timing rather than mechanical repetition.",
+      "group": "Kumite Forms Prep",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Kihon Kumite Ipponme — Isolated Kaishin Rotation",
+      "desc": "Isolating the kaishin (rotating evasion) that defines the first Kihon Kumite. Without a partner, the athlete practises the rotation: from shizentai, the left foot slides forward and outward while the body rotates to avoid the punch line. A cone placed on the floor marks the attack line — the athlete must rotate far enough that the cone (representing the punch) passes the body. Once the rotation is automatic, add the nagashi-soto-uke and the nakadaka-ippon-ken counter. Then add a live partner attacking with tobikomizuki-jodan.",
+      "group": "Kumite Forms Prep",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Kihon Kumite Entry — Nijiri-ashi Cone Drill",
+      "desc": "Drilling the nijiri-ashi (crawling foot) approach used at the start of every Ohyo Kumite and Kihon Kumite. Cones are set at the starting distance (approximately 2 metres apart). The attacker practises creeping forward with small, weighted slides, maintaining kamae throughout. The defender practises creeping backward, maintaining ma-ai. Coach signals 'go' at random — attacker launches the initial technique on the signal. Develops the tension, timing, and distance management that makes the kihon kumite opening realistic rather than mechanical.",
+      "group": "Kumite Forms Prep",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Ohyo Kumite Ipponme — Ashi-barai Isolation with Hoop",
+      "desc": "Isolating the foot sweep that defines the first Ohyo Kumite. Using a hoop laid on the floor to mark the partner's foot position: the attacking athlete practises the ashi-barai sweep timing — the foot must contact the partner's support foot at the exact moment they are mid-step and their weight is committed. The hoop constrains the target zone. Progress from slow-motion partner work (partner steps deliberately) to combat-speed application. The sweep is the signature technique of Ohyo Kumite Ipponme and must be trained as a distinct skill.",
+      "group": "Kumite Forms Prep",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Renraku Waza Ipponme — Segmented Combination Drill",
+      "desc": "Breaking down the first Renraku Waza (combination technique) into trainable segments. Segment 1: Okuriashi-uraken-chudan-jodan + gyakuzuki-chudan (the opening two techniques). Segment 2: Surikomi-ashi-barai-ushirogeri (sweep to back kick). Segment 3: Uraken-jodan + gyakuzuki-chudan (second uraken-gyaku pair). Segment 4: Migi-mawashigeri-gedan + hidari-mawashigeri-chudan (double roundhouse finish). Drill each segment 10 times, then chain segments 1+2, then 2+3, then 3+4, then the full combination. Avoids the common error of learning the whole sequence badly instead of each segment well.",
+      "group": "Renraku Waza",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Renraku Waza — Speed Layering (Walk / Half / Full)",
+      "desc": "All three Renraku Waza combinations drilled at three progressive speeds. Walk speed: each technique delivered slowly with emphasis on form, trajectory, and stance transitions — essentially a moving kata. Half speed: techniques delivered at 50% tempo, adding body connection and hip engagement. Full speed: combat tempo, emphasis on explosive transitions and kime on each technique. The speed layering prevents the common error of rushing to full speed before the pattern is clean. Walk speed reveals technical faults that full speed hides.",
+      "group": "Renraku Waza",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Pinan Kata — Direction-Change Plyometric Drill",
+      "desc": "A conditioning drill based on the direction changes in the Pinan kata series. The athlete performs explosive direction changes (180° and 90° turns with jumps) matching the embusen (floor pattern) of each Pinan kata, but without the techniques — just the footwork pattern at maximum explosive speed. Builds the rotational power, balance, and spatial awareness needed to perform the Pinan kata with speed and precision. Each Pinan has a distinct floor pattern — drill all five for comprehensive directional agility.",
+      "group": "Kata Conditioning",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Kata Stance-Endurance Circuit",
+      "desc": "A circuit of timed isometric holds in every stance used across the WIKF kata repertoire. Station 1: Junzuki-dachi (30s per side). Station 2: Gyakuzuki-dachi/Kokutsu-dachi (30s per side). Station 3: Neko-ashi-dachi (30s per side). Station 4: Kiba-dachi (30s). Station 5: Seishan-dachi (30s per side). Station 6: Shiko-dachi (30s). 3 rounds with 15 seconds transition between stations. Builds the leg endurance and positional strength to hold kata stances under the fatigue of a grading or competition performance.",
+      "group": "Kata Conditioning",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Nage-Waza Entry — Kuzushi Partner Drill",
+      "desc": "Drilling the kuzushi (balance-breaking) entries for Wado-Ryū's nine throwing techniques. Partner stands in natural stance. The thrower practises the entry — closing distance, creating the off-balancing grip or body contact, and disrupting the partner's centre of gravity — WITHOUT completing the throw. Focuses on the first 70% of the throw, which is where most failures occur. The throw itself is relatively simple once kuzushi is achieved. Drill entries for: Byobu Daoshi (folding-screen topple), Koma Nage (spinning-top), Kubi Wa (neck ring), progressing through all nine.",
+      "group": "Nage-Waza Prep",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Tsubame Gaeshi — Crash Mat Progression",
+      "desc": "Progressive training for Tsubame Gaeshi (Swallow Reversal throw). Stage 1: partner attacks, thrower practises the entry and hip position on a crash mat without completing the throw. Stage 2: slow-speed execution onto the crash mat with partner cooperation. Stage 3: full-speed execution with committed attack and dynamic response. The crash mat removes the fear of falling that prevents committed practice of throwing techniques. Tsubame Gaeshi requires a fast, committed reversal — tentative practice produces tentative technique.",
+      "group": "Nage-Waza Prep",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Tanto Dori — Reaction Drill with Foam Knife",
+      "desc": "Reaction training for knife defence using a foam training knife. Partner attacks with randomised knife strikes (overhead, thrust, lateral slash) at increasing speed. Defender must identify the attack angle and execute the initial evasion/parry — WITHOUT completing the disarm technique. The foam knife allows realistic speed without injury risk. Develops the read-and-react skills that make tanto dori functional rather than choreographic. Progress from announced attacks to fully randomised.",
+      "group": "Weapons Defence",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Tanto Dori — Wrist-Lock Isolation (Compliance Drill)",
+      "desc": "Isolating the joint-locking and disarming finishes common across the 10 tanto dori sequences. Partner holds a foam knife in a static grip. The defender practises the wrist control, lever application, and disarm from a slow, controlled starting position. Emphasis on correct hand placement, leverage angle, and the body positioning that makes the lock effective. Each tanto dori ends with a control technique — these must be drilled separately from the evasion/entry phase to develop real competence.",
+      "group": "Weapons Defence",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Idori — Seiza-to-Action Explosive Start Drill",
+      "desc": "Developing the explosive transition from seiza (formal kneeling) to the defensive action required in Idori techniques. From seiza, on coach's signal, the athlete must rise to a defensive position as fast as possible. Timed with a stopwatch — measure improvement across sessions. The seated starting position is uniquely challenging because normal athletic readiness (bent knees, loaded legs) is absent. The drill builds the hip-flexor power and trunk control to generate defensive movement from a kneeling base.",
+      "group": "Weapons Defence",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "San Mi-Ittai — Three-Phase Counter Drill",
+      "desc": "Drilling the three-body unity (ten-i, ten-tai, ten-gi) that defines Wado-Ryū's kihon kumite. Phase 1 (ten-i — position shift): partner attacks, defender shifts position only — no body turn, no technique. Phase 2 (ten-tai — body realignment): same attack, defender shifts AND rotates/realigns the body to reduce target area. Phase 3 (ten-gi — technique execution): same attack, defender shifts, realigns, AND executes the counter technique while the attack passes. Isolating each phase prevents the common error of jumping straight to technique without proper evasion.",
+      "group": "Taisabaki & Principles",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Go no Sen / Sen no Sen / Sen Sen no Sen — Timing Ladder",
+      "desc": "A progressive timing drill for the three Wado-Ryū timing tactics. Using the same attack (junzuki-chudan) from a partner: Round 1 (Go no Sen): defender blocks the attack AFTER it arrives, then counters. Round 2 (Sen no Sen): defender intercepts SIMULTANEOUSLY — technique and counter happen at the same time. Round 3 (Sen Sen no Sen): defender attacks BEFORE the opponent's technique completes. Each round represents a higher level of timing sophistication. The drill makes the abstract timing concepts concrete and measurable.",
+      "group": "Taisabaki & Principles",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Kiba-dachi Stability — Partner Push Drill (Wado-Ryū Stances)",
+      "desc": "Partner-resisted stance stability specifically for the Wado-Ryū stance repertoire. The athlete assumes each stance (junzuki-dachi, gyakuzuki-dachi, neko-ashi-dachi, kiba-dachi, seishan-dachi) while the partner applies pushing forces from all four directions. The athlete must maintain the stance without shifting feet. Develops the rooted quality that makes Wado-Ryū stances functional under the pressure of combat — stances must absorb and redirect force, not merely look correct.",
+      "group": "Kihon Tsuki & Keri",
+      "chapter": "Wado-Ryū Drills"
+    },
+    {
+      "name": "Empi-uchi Power — Medicine Ball Rotation Throw",
+      "desc": "Developing the rotational power for empi-uchi (elbow strike) — a technique featured in multiple Wado-Ryū combinations and kata. Standing perpendicular to a wall, the athlete rotates explosively and throws a medicine ball against the wall, catching and repeating. The rotation pattern mimics the hip-driven elbow strike. Variations: parallel to wall (horizontal empi), facing wall (age-empi / rising elbow). The medicine ball provides resistance that overloads the rotation, building the power that makes empi strikes decisive.",
+      "group": "Kihon Tsuki & Keri",
+      "chapter": "Wado-Ryū Drills"
+    }
+  ]
+}

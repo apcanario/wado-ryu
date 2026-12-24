@@ -1,0 +1,541 @@
+[
+  {
+    "grade": "8th Kyu",
+    "belt": "Amarelo",
+    "color": "var(--accent-gold)",
+    "from": "Branco (9.º Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Junzuki","d":"Soco avancado com passo — mao e pe do mesmo lado avancam juntos"},
+          {"t":"Gyakuzuki","d":"Soco invertido — a mao de tras soca a partir de uma posicao parada"},
+          {"t":"Maegeri","d":"Pontape frontal seco — a base dos dedos golpeia a frente com retracao rapida"},
+          {"t":"Surikomi Maegeri","d":"Pontape frontal deslizante — entrada em deslize fecha a distancia antes do pontape"},
+          {"t":"Sokuto Fumikomi","d":"Pontape lateral de pisao — o gume do pe crava para baixo no alvo"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {"t":"Maegeri — Tobikomizuki","d":"Pontape frontal e depois um soco de arranque atras do pontape"},
+          {"t":"Surikomi Maegeri — Tobikomizuki","d":"Pontape frontal deslizante e depois um soco de arranque"},
+          {"t":"Maegeri — Gyakuzuki","d":"Pontape frontal seguido de soco invertido ao aterrar"},
+          {"t":"Surikomi Maegeri — Gyakuzuki","d":"Pontape frontal deslizante seguido de soco invertido"}
+        ]
+      },
+      {
+        "title": "Defesas (Uke)",
+        "items": [
+          {"t":"Chudan Soto Uke Gyakuzuki","d":"Defesa media de fora para dentro e contra-ataque com soco invertido"},
+          {"t":"Chudan Uchi Uke Gyakuzuki","d":"Defesa media de dentro para fora e contra-ataque com soco invertido"}
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "7th Kyu",
+    "belt": "Laranja",
+    "color": "var(--accent-orange)",
+    "from": "Amarelo (8.º Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Junzuki No Tsukomi","d":"Soco avancado penetrante — versao comprometida que atravessa o alvo"},
+          {"t":"Gyakuzuki No Tsukomi","d":"Soco invertido penetrante — soco invertido comprometido e penetrante"},
+          {"t":"Mawashigeri","d":"Pontape circular — pontape circular com o peito do pe, a rotacao da anca conduz o arco"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {"t":"Maegeri — Mawashigeri — Gyakuzuki","d":"Pontape frontal, pontape circular (mesma perna) e soco invertido ao aterrar"},
+          {"t":"Surikomi Maegeri — Mawashigeri — Gyakuzuki","d":"Pontape frontal deslizante, pontape circular e soco invertido"}
+        ]
+      },
+      {"title":"Sanbon Kumite","items":["Chudan Soto Uke","Chudan Uchi Uke","Chudan Maegeri Ipponme (1)","Chudan Maegeri Nihonme (2)"]},
+      {"title":"Kata","items":["Pinan Nidan"]}
+    ]
+  },
+  {
+    "grade": "6th Kyu",
+    "belt": "Verde",
+    "color": "var(--accent-teal)",
+    "from": "Laranja (7.º Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Kette Junzuki","d":"Soco avancado com pontape — pontape frontal e depois passo a frente para soco avancado do mesmo lado"},
+          {"t":"Kette Gyakuzuki","d":"Soco invertido com pontape — pontape frontal e depois passo a frente para soco invertido"},
+          {"t":"Tobikomizuki","d":"Soco de arranque — soco avancado explosivo com salto a frente para fechar a distancia depressa"},
+          {
+            "t": "Surikomi Mawashigeri Chudan",
+            "d": "Pontape circular deslizante ao nivel medio — entrada em deslize para um circular ao corpo"
+          },
+          {"t":"Surikomi Sokuto Chudan","d":"Pontape lateral deslizante ao nivel medio — entrada em deslize, gume do pe ao corpo"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {
+            "t": "Maegeri — Sokuto Fumikomi — Gyakuzuki Chudan",
+            "d": "Pontape frontal, pontape lateral de pisao e soco invertido ao nivel medio"
+          },
+          {
+            "t": "Surikomi Maegeri — Sokuto Chudan — Gyakuzuki Chudan",
+            "d": "Pontape frontal deslizante, pontape lateral ao nivel medio e soco invertido"
+          }
+        ]
+      },
+      {
+        "title": "Sanbon Kumite",
+        "items": ["Jodan Uke Ipponme (1)","Jodan Uke Nihonme (2)","Chudan Maegeri Gohonme (5)","Chudan Maegeri Ropponme (6)"]
+      },
+      {"title":"Ohyo Kumite","items":["Ipponme (1)"]},
+      {"title":"Kata","items":["Pinan Shodan","Pinan Sandan"]},
+      {"title":"Kumite","items":["Ji Yu Kumite"]}
+    ]
+  },
+  {
+    "grade": "5th Kyu",
+    "belt": "Azul",
+    "color": "var(--accent-blue)",
+    "from": "Verde (6.º Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Kette Junzuki","d":"Soco avancado com pontape — pontape frontal e depois soco com passo do mesmo lado"},
+          {"t":"Kette Gyakuzuki","d":"Soco invertido com pontape — pontape frontal e depois soco invertido com passo"},
+          {
+            "t": "Kette Junzuki No Tsukomi",
+            "d": "Soco avancado penetrante com pontape — pontape frontal e depois soco avancado comprometido e penetrante"
+          },
+          {
+            "t": "Kette Gyakuzuki No Tsukomi",
+            "d": "Soco invertido penetrante com pontape — pontape frontal e depois soco invertido comprometido"
+          },
+          {"t":"Nagashizuki","d":"Soco fluido — desvio simultaneo com a mao da frente e soco de contra-ataque, exclusivo do Wado-Ryū"},
+          {"t":"Ushirogeri Gedan","d":"Pontape para tras, nivel baixo — rodar para cravar o calcanhar para tras num alvo baixo"},
+          {"t":"Sokuto Chudan","d":"Pontape lateral, nivel medio — o gume do pe projeta-se lateralmente ao corpo"},
+          {"t":"Nidangeri Jodan","d":"Pontape duplo, nivel da cabeca — dois pontapes sem o pe voltar ao chao"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {
+            "t": "Mawashigeri Chudan — Ushirogeri Gedan — Gyakuzuki Chudan",
+            "d": "Circular ao nivel medio, pontape para tras baixo (continuando a rotacao) e soco invertido"
+          },
+          {
+            "t": "Surikomi Sokuto Fumikomi — Ushirogeri Gedan — Uraken Jodan",
+            "d": "Pontape lateral de pisao deslizante, pontape para tras baixo e golpe com o dorso do punho ao nivel da cabeca"
+          }
+        ]
+      },
+      {
+        "title": "Sanbon Kumite",
+        "items": ["Jodan Uke Sanbonme (3)","Jodan Uke Yonhonme (4)","Chudan Maegeri Sanbonme (3)","Chudan Maegeri Yonhonme (4)"]
+      },
+      {"title":"Ohyo Kumite","items":["Nihonme (2)"]},
+      {"title":"Kata","items":["Pinan Sandan","Pinan Yodan"]},
+      {"title":"Kumite","items":["Ji Yu Kumite"]}
+    ]
+  },
+  {
+    "grade": "4th Kyu",
+    "belt": "Vermelho",
+    "color": "var(--accent-red)",
+    "from": "Azul (5.º Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Kette Junzuki","d":"Soco avancado com pontape"},
+          {"t":"Kette Gyakuzuki","d":"Soco invertido com pontape"},
+          {"t":"Kette Junzuki No Tsukomi","d":"Soco avancado penetrante com pontape"},
+          {"t":"Kette Gyakuzuki No Tsukomi","d":"Soco invertido penetrante com pontape"},
+          {"t":"Nagashizuki","d":"Soco fluido — desvio e contra-ataque simultaneos, exclusivo do Wado-Ryū"},
+          {"t":"Mawashigeri Chudan","d":"Pontape circular, nivel medio — pontape circular ao corpo com o peito do pe"},
+          {"t":"Ushirogeri Chudan","d":"Pontape para tras, nivel medio — golpe de calcanhar em rotacao ao corpo"},
+          {"t":"Sokuto Chudan","d":"Pontape lateral, nivel medio — gume do pe ao corpo"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {
+            "t": "Maegeri Chudan — Nagashizuki Jodan — Gyakuzuki Chudan",
+            "d": "Pontape frontal ao nivel medio, soco fluido ao nivel da cabeca e soco invertido ao nivel medio"
+          },
+          {
+            "t": "Surikomi Maegeri Chudan — Nagashizuki Jodan — Mawashigeri Chudan",
+            "d": "Pontape frontal deslizante ao corpo, soco fluido ao nivel da cabeca e pontape circular ao nivel medio"
+          },
+          {
+            "t": "Maegeri Chudan — Sokuto Fumikomi — Ushirogeri Gedan — Gyakuzuki Chudan",
+            "d": "Pontape frontal, pontape lateral de pisao, pontape para tras baixo e soco invertido — encadeamento de quatro tecnicas"
+          }
+        ]
+      },
+      {
+        "title": "Sanbon Kumite",
+        "items": [
+          "Jodan Uke Ipponme (1)",
+          "Jodan Uke Sanbonme (3)",
+          "Chudan Maegeri Yonhonme (4)",
+          "Chudan Maegeri Gohonme (5)",
+          "Chudan Soto Uke",
+          "Chudan Uchi Uke"
+        ]
+      },
+      {"title":"Ohyo Kumite","items":["Sanbonme (3)"]},
+      {"title":"Kata","items":["Pinan Yodan","Pinan Godan"]},
+      {"title":"Kumite","items":["Ji Yu Kumite"]}
+    ]
+  },
+  {
+    "grade": "3rd Kyu",
+    "belt": "Castanho I",
+    "color": "var(--accent-brown)",
+    "from": "Vermelho (4.º Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Kette Junzuki","d":"Soco avancado com pontape"},
+          {"t":"Kette Gyakuzuki","d":"Soco invertido com pontape"},
+          {"t":"Kette Junzuki No Tsukomi","d":"Soco avancado penetrante com pontape"},
+          {"t":"Kette Gyakuzuki No Tsukomi","d":"Soco invertido penetrante com pontape"},
+          {"t":"Tobikomizuki","d":"Soco de arranque — soco avancado explosivo com salto a frente"},
+          {"t":"Nagashizuki","d":"Soco fluido — desvio e contra-ataque simultaneos"},
+          {"t":"Mawashigeri Jodan","d":"Pontape circular, nivel da cabeca — pontape circular a cabeca com o peito do pe"},
+          {"t":"Ushirogeri Chudan","d":"Pontape para tras, nivel medio — golpe de calcanhar em rotacao ao corpo"},
+          {"t":"Sokuto Chudan","d":"Pontape lateral, nivel medio — gume do pe ao corpo"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {
+            "t": "Surikomi Maegeri Chudan — Mawashigeri Chudan — Ushirogeri Chudan — Gyakuzuki Chudan",
+            "d": "Pontape frontal deslizante, pontape circular, pontape para tras (todos ao nivel do corpo) e soco invertido"
+          },
+          {
+            "t": "Maegeri Chudan — Nagashizuki Jodan — Gyakuzuki Chudan — Mawashigeri Chudan",
+            "d": "Pontape frontal, soco fluido ao nivel da cabeca, soco invertido e pontape circular — encadeamento misto de maos e pernas"
+          },
+          {
+            "t": "Surikomi Maegeri Chudan — Sokuto Fumikomi — Ushirogeri Chudan — Uraken Jodan",
+            "d": "Pontape frontal deslizante, pontape lateral de pisao, pontape para tras e dorso do punho ao nivel da cabeca — encadeamento de quatro pontapes terminando com um golpe"
+          }
+        ]
+      },
+      {
+        "title": "Sanbon Kumite",
+        "items": [
+          "Jodan Uke Nihonme (2)",
+          "Jodan Uke Yonhonme (4)",
+          "Chudan Maegeri Ipponme (1)",
+          "Chudan Maegeri Sanbonme (3)",
+          "Chudan Maegeri Gohonme (5)"
+        ]
+      },
+      {"title":"Ohyo Kumite","items":["Ipponme (1)","Nihonme (2)","Yonhonme (4)"]},
+      {"title":"Kihon Kumite","items":["Ipponme (1)","Nihonme (2)"]},
+      {"title":"Kata","items":["Kūshankū"]},
+      {"title":"Kumite","items":["Ji Yu Kumite"]}
+    ]
+  },
+  {
+    "grade": "2nd Kyu",
+    "belt": "Castanho II",
+    "color": "var(--accent-brown)",
+    "from": "Castanho I (3.º Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Kette Junzuki","d":"Soco avancado com pontape"},
+          {"t":"Kette Gyakuzuki","d":"Soco invertido com pontape"},
+          {"t":"Kette Junzuki No Tsukomi","d":"Soco avancado penetrante com pontape"},
+          {"t":"Kette Gyakuzuki No Tsukomi","d":"Soco invertido penetrante com pontape"},
+          {"t":"Nagashizuki","d":"Soco fluido — desvio e contra-ataque simultaneos"},
+          {
+            "t": "Surikomi Mawashigeri Jodan",
+            "d": "Pontape circular deslizante, nivel da cabeca — entrada em deslize para um pontape a cabeca"
+          },
+          {"t":"Surikomi Sokuto Jodan","d":"Pontape lateral deslizante, nivel da cabeca — entrada em deslize, gume do pe a cabeca"},
+          {"t":"Ushirogeri Chudan","d":"Pontape para tras, nivel medio — golpe de calcanhar em rotacao ao corpo"},
+          {"t":"Nidan Geri Jodan","d":"Pontape duplo, nivel da cabeca — dois pontapes sem o pe tocar no chao"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {
+            "t": "Surikomi Maegeri Chudan — Nagashizuki Jodan — Mawashigeri Jodan — Maegeri Chudan — Sokuto Chudan — Ushirogeri Chudan — Gyakuzuki Chudan",
+            "d": "Encadeamento de sete tecnicas: pontape frontal deslizante, soco fluido, circular a cabeca, pontape frontal, pontape lateral, pontape para tras e soco invertido"
+          },
+          {
+            "t": "Zenshinshite Jodan — Renzuki Chudan — Surikomi Maegeri Chudan — Mawashigeri Chudan — Gyakuzuki Chudan",
+            "d": "Avancar com soco ao nivel da cabeca, soco duplo ao nivel medio, pontape frontal deslizante, circular e soco invertido"
+          }
+        ]
+      },
+      {
+        "title": "Sanbon Kumite",
+        "items": [
+          "Jodan Uke Ipponme (1)",
+          "Jodan Uke Yonhonme (4)",
+          "Chudan Maegeri Nihonme (2)",
+          "Chudan Maegeri Yonhonme (4)",
+          "Chudan Maegeri Ropponme (6)",
+          "Chudan Soto Uke",
+          "Chudan Uchi Uke"
+        ]
+      },
+      {"title":"Ohyo Kumite","items":["Sanbonme (3)","Yonhonme (4)","Gohonme (5)"]},
+      {"title":"Kihon Kumite","items":["Sanbonme (3)","Yonhonme (4)"]},
+      {"title":"Kata","items":["Kūshankū","Naihanchi"]},
+      {"title":"Kumite","items":["Ji Yu Kumite"]}
+    ]
+  },
+  {
+    "grade": "1st Kyu",
+    "belt": "Castanho III",
+    "color": "var(--accent-brown)",
+    "from": "Castanho II (2.º Kyu)",
+    "sections": [
+      {
+        "title": "Kihon",
+        "items": [
+          {"t":"Kette Junzuki","d":"Soco avancado com pontape"},
+          {"t":"Kette Gyakuzuki","d":"Soco invertido com pontape"},
+          {"t":"Kette Junzuki No Tsukomi","d":"Soco avancado penetrante com pontape"},
+          {"t":"Kette Gyakuzuki No Tsukomi","d":"Soco invertido penetrante com pontape"},
+          {"t":"Nagashizuki","d":"Soco fluido — desvio e contra-ataque simultaneos"},
+          {"t":"Surikomi Mawashigeri Jodan","d":"Pontape circular deslizante, nivel da cabeca"},
+          {"t":"Mawashigeri Jodan","d":"Pontape circular, nivel da cabeca — rotacao completa da anca conduzindo o peito do pe a cabeca"},
+          {"t":"Ushirogeri Chudan","d":"Pontape para tras, nivel medio — golpe de calcanhar em rotacao ao corpo"},
+          {"t":"Surikomi Sokuto Jodan","d":"Pontape lateral deslizante, nivel da cabeca — gume do pe conduzido a altura da cabeca"}
+        ]
+      },
+      {
+        "title": "Renraku Waza",
+        "items": [
+          {
+            "t": "Zenshinshite Jodan — Renzuki Chudan — Maegeri Chudan — Mawashigeri Chudan — Ushirogeri Chudan — Gyakuzuki Chudan",
+            "d": "Avancar com soco a cabeca, soco duplo ao corpo, pontape frontal, circular, pontape para tras e soco invertido — encadeamento de seis tecnicas"
+          },
+          {
+            "t": "Surikomi Jodan — Renzuki Chudan — Surikomi Maegeri Chudan — Mawashigeri Chudan — Ushirogeri Chudan — Uraken Jodan",
+            "d": "Soco deslizante a cabeca, soco duplo ao corpo, pontape frontal deslizante, circular, pontape para tras e dorso do punho a cabeca"
+          },
+          {
+            "t": "Zenshinshite Jodan — Renzuki Chudan — Maegeri Chudan — Nagashizuki Jodan — Gyakuzuki Chudan — Mawashigeri Chudan",
+            "d": "Avancar com soco a cabeca, soco duplo ao corpo, pontape frontal, soco fluido, soco invertido e circular — encadeamento misto de armas"
+          }
+        ]
+      },
+      {
+        "title": "Sanbon Kumite",
+        "items": [
+          "Jodan Uke Ipponme (1)",
+          "Jodan Uke Nihonme (2)",
+          "Jodan Uke Sanbonme (3)",
+          "Maegeri Chudan Ipponme (1)",
+          "Maegeri Chudan Yonhonme (4)",
+          "Maegeri Chudan Gohonme (5)",
+          "Chudan Soto Uke",
+          "Chudan Uchi Uke"
+        ]
+      },
+      {"title":"Ohyo Kumite","items":["Gohonme (5)","Ropponme (6)","Nanahonme (7)"]},
+      {"title":"Kihon Kumite","items":["Ropponme (6)","Nanahonme (7)"]},
+      {"title":"Kata","items":["Seishān","Chintō"]},
+      {"title":"Kumite","items":["Ji Yu Kumite"]}
+    ]
+  },
+  {
+    "grade": "Shodan",
+    "belt": "1.º Dan",
+    "color": "var(--text-primary)",
+    "from": "Castanho III (1.º Kyu)",
+    "min": "9 meses como 1.º Kyu",
+    "sections": [
+      {"title":"Kihon Tsuki & Keri","items":["Todos os 8 fundamentos de grau Dan"]},
+      {
+        "title": "Renraku Waza",
+        "note": "Todas as sequências devem ser executadas em hidari hanmi gamae e migi hanmi gamae.",
+        "items": [
+          {
+            "t": "Ipponme",
+            "d": "Okuriashi → Uraken Chudan-Jodan → Gyakuzuki Chudan → Surikomi Ashi-Barai → Ushirogeri → Uraken Jodan → Gyakuzuki Chudan → Mawashigeri Gedan → Mawashigeri Chudan"
+          },
+          {
+            "t": "Nihonme",
+            "d": "Tobikomizuki Jodan → Gyakuzuki Chudan → Nagashizuki Jodan → Mawate Uraken Jodan → Gyakuzuki Chudan → Surikomi Mawashigeri Chudan → Uchiashi-Barai → Gyakuzuki Chudan"
+          },
+          {
+            "t": "Sanbonme",
+            "d": "Zenshinshite Nagashizuki Jodan → Gyakuzuki Chudan → Surikomi Maegeri Chudan → (Maegeri Uke) Gyakuzuki Chudan → Hizageri → Furiuchi Empi"
+          }
+        ]
+      },
+      {"title":"Sanbon Kumite","items":["Jodan Uke 2 & 3","Maegeri Uke 3 & 5"]},
+      {"title":"Ohyo Kumite","items":["Nihonme (2)","Sanbonme (3)"]},
+      {"title":"Kihon Kumite","items":["Ipponme (1)","Yonhonme (4)"]},
+      {"title":"Kata","items":["Naihanchi","Seishān"]},
+      {"title":"Jiyū Kumite","items":["Combate livre"]},
+      {"title":"Prova Escrita","items":["Conhecimentos teoricos"]}
+    ]
+  },
+  {
+    "grade": "Nidan",
+    "belt": "2.º Dan",
+    "color": "var(--text-primary)",
+    "from": "Shodan",
+    "min": "18 meses como Shodan",
+    "sections": [
+      {"title":"Kihon Tsuki & Keri","items":["Todos os 8 fundamentos de grau Dan"]},
+      {
+        "title": "Renraku Waza",
+        "note": "Todas as sequências devem ser executadas em hidari hanmi gamae e migi hanmi gamae.",
+        "items": [
+          {
+            "t": "Ipponme",
+            "d": "Okuriashi → Uraken Chudan-Jodan → Gyakuzuki Chudan → Surikomi Ashi-Barai → Ushirogeri → Uraken Jodan → Gyakuzuki Chudan → Mawashigeri Gedan → Mawashigeri Chudan"
+          },
+          {
+            "t": "Nihonme",
+            "d": "Tobikomizuki Jodan → Gyakuzuki Chudan → Nagashizuki Jodan → Mawate Uraken Jodan → Gyakuzuki Chudan → Surikomi Mawashigeri Chudan → Uchiashi-Barai → Gyakuzuki Chudan"
+          },
+          {
+            "t": "Sanbonme",
+            "d": "Zenshinshite Nagashizuki Jodan → Gyakuzuki Chudan → Surikomi Maegeri Chudan → (Maegeri Uke) Gyakuzuki Chudan → Hizageri → Furiuchi Empi"
+          }
+        ]
+      },
+      {"title":"Sanbon Kumite","items":["Jodan Uke 2 & 3","Maegeri Uke 3 & 5"]},
+      {"title":"Ohyo Kumite","items":["Ipponme (1)","Nanahonme (7)"]},
+      {"title":"Kihon Kumite","items":["Ropponme (6)","Hachihonme (8)"]},
+      {"title":"Tanto Dori","items":["Ipponme (1)","Sanbonme (3)"]},
+      {"title":"Kata","items":["Seishān","Jitte","+ Pinan escolhido no dia"]},
+      {"title":"Jiyū Kumite","items":["Combate livre"]},
+      {"title":"Prova Escrita","items":["Conhecimentos teoricos"]}
+    ]
+  },
+  {
+    "grade": "Sandan",
+    "belt": "3.º Dan",
+    "color": "var(--text-primary)",
+    "from": "Nidan",
+    "min": "3 anos como Nidan",
+    "sections": [
+      {"title":"Kihon Tsuki & Keri","items":["Todos os 8 fundamentos de grau Dan"]},
+      {
+        "title": "Renraku Waza",
+        "note": "Todas as sequências devem ser executadas em hidari hanmi gamae e migi hanmi gamae.",
+        "items": [
+          {
+            "t": "Ipponme",
+            "d": "Okuriashi → Uraken Chudan-Jodan → Gyakuzuki Chudan → Surikomi Ashi-Barai → Ushirogeri → Uraken Jodan → Gyakuzuki Chudan → Mawashigeri Gedan → Mawashigeri Chudan"
+          },
+          {
+            "t": "Nihonme",
+            "d": "Tobikomizuki Jodan → Gyakuzuki Chudan → Nagashizuki Jodan → Mawate Uraken Jodan → Gyakuzuki Chudan → Surikomi Mawashigeri Chudan → Uchiashi-Barai → Gyakuzuki Chudan"
+          },
+          {
+            "t": "Sanbonme",
+            "d": "Zenshinshite Nagashizuki Jodan → Gyakuzuki Chudan → Surikomi Maegeri Chudan → (Maegeri Uke) Gyakuzuki Chudan → Hizageri → Furiuchi Empi"
+          }
+        ]
+      },
+      {"title":"Sanbon Kumite","items":["Jodan Uke 2 & 3","Maegeri Uke 3 & 5"]},
+      {"title":"Ohyo Kumite","items":["Yonhonme (4)","Hachihonme (8)"]},
+      {"title":"Kihon Kumite","items":["Nanahonme (7)","Kyūhonme (9)"]},
+      {"title":"Tanto Dori","items":["Yonhonme (4)","Ropponme (6)"]},
+      {"title":"Idori","items":["Ipponme (1)"]},
+      {"title":"Kata","items":["Seishān","Niseishi","+ Pinan escolhido no dia"]},
+      {"title":"Jiyū Kumite","items":["Combate livre"]},
+      {"title":"Prova Escrita","items":["Conhecimentos teoricos"]}
+    ]
+  },
+  {
+    "grade": "Yondan",
+    "belt": "4.º Dan",
+    "color": "var(--text-primary)",
+    "from": "Sandan",
+    "min": "4 anos como Sandan",
+    "sections": [
+      {"title":"Kihon Tsuki & Keri","items":["Todos os 8 fundamentos de grau Dan"]},
+      {
+        "title": "Renraku Waza",
+        "note": "Todas as sequências devem ser executadas em hidari hanmi gamae e migi hanmi gamae.",
+        "items": [
+          {
+            "t": "Ipponme",
+            "d": "Okuriashi → Uraken Chudan-Jodan → Gyakuzuki Chudan → Surikomi Ashi-Barai → Ushirogeri → Uraken Jodan → Gyakuzuki Chudan → Mawashigeri Gedan → Mawashigeri Chudan"
+          },
+          {
+            "t": "Nihonme",
+            "d": "Tobikomizuki Jodan → Gyakuzuki Chudan → Nagashizuki Jodan → Mawate Uraken Jodan → Gyakuzuki Chudan → Surikomi Mawashigeri Chudan → Uchiashi-Barai → Gyakuzuki Chudan"
+          },
+          {
+            "t": "Sanbonme",
+            "d": "Zenshinshite Nagashizuki Jodan → Gyakuzuki Chudan → Surikomi Maegeri Chudan → (Maegeri Uke) Gyakuzuki Chudan → Hizageri → Furiuchi Empi"
+          }
+        ]
+      },
+      {"title":"Ohyo Kumite","items":["Quaisquer dois"]},
+      {"title":"Kihon Kumite","items":["Quaisquer dois"]},
+      {"title":"Tanto Dori","items":["Nanahonme (7)","Jipponme (10)"]},
+      {"title":"Idori","items":["Gohonme (5)"]},
+      {"title":"Tachi Dori","items":["Ipponme (1)","Gohonme (5)"]},
+      {"title":"Kata","items":["Jion","+ um kata avancado","+ Pinan escolhido no dia"]},
+      {"title":"Jiyū Kumite","items":["Combate livre"]},
+      {"title":"Prova Escrita","items":["Conhecimentos teoricos"]}
+    ]
+  },
+  {
+    "grade": "Godan",
+    "belt": "5.º Dan",
+    "color": "var(--text-primary)",
+    "from": "Yondan",
+    "min": "5 anos como Yondan",
+    "sections": [
+      {"title":"Kihon Tsuki & Keri","items":["Todos os 8 fundamentos de grau Dan"]},
+      {
+        "title": "Renraku Waza",
+        "note": "Todas as sequências devem ser executadas em hidari hanmi gamae e migi hanmi gamae.",
+        "items": [
+          {
+            "t": "Ipponme",
+            "d": "Okuriashi → Uraken Chudan-Jodan → Gyakuzuki Chudan → Surikomi Ashi-Barai → Ushirogeri → Uraken Jodan → Gyakuzuki Chudan → Mawashigeri Gedan → Mawashigeri Chudan"
+          },
+          {
+            "t": "Nihonme",
+            "d": "Tobikomizuki Jodan → Gyakuzuki Chudan → Nagashizuki Jodan → Mawate Uraken Jodan → Gyakuzuki Chudan → Surikomi Mawashigeri Chudan → Uchiashi-Barai → Gyakuzuki Chudan"
+          },
+          {
+            "t": "Sanbonme",
+            "d": "Zenshinshite Nagashizuki Jodan → Gyakuzuki Chudan → Surikomi Maegeri Chudan → (Maegeri Uke) Gyakuzuki Chudan → Hizageri → Furiuchi Empi"
+          }
+        ]
+      },
+      {"title":"Ohyo Kumite","items":["Quaisquer dois"]},
+      {"title":"Kihon Kumite","items":["Quaisquer dois"]},
+      {"title":"Tanto Dori","items":["Quaisquer dois"]},
+      {"title":"Idori","items":["Quaisquer dois"]},
+      {"title":"Tachi Dori","items":["Quaisquer dois"]},
+      {"title":"Kata","items":["Quaisquer dois","+ Pinan escolhido no dia"]},
+      {"title":"Jiyū Kumite","items":["Combate livre"]},
+      {"title":"Prova Escrita","items":["Conhecimentos teoricos"]}
+    ]
+  }
+]

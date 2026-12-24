@@ -1,0 +1,21 @@
+{
+  "light": {
+    "label": "Light",
+    "range": "30–50%",
+    "color": "var(--accent-teal)",
+    "desc": "Feeding, cooperating. Predictable, controlled output so the active athlete can build."
+  },
+  "controlled": {
+    "label": "Controlled",
+    "range": "50–70%",
+    "color": "var(--accent-orange)",
+    "desc": "Realistic but measured. Enough pressure to be honest, not enough to disrupt learning."
+  },
+  "match": {"label":"Match","range":"80–100%","color":"var(--accent-red)","desc":"Competition speed and intent. Full commitment within WKF rules."},
+  "max": {
+    "label": "Max",
+    "range": "100%+",
+    "color": "var(--accent-purple)",
+    "desc": "Supramaximal bursts. Short duration, explosive, beyond normal competition output."
+  }
+}

@@ -1,0 +1,274 @@
+[
+  {
+    "cat": "Stances (Dachi)",
+    "terms": [
+      {"jp":"Hachiji dachi","en":"Natural stance, feet shoulder-width with toes slightly outward"},
+      {"jp":"Heiko dachi","en":"Parallel stance, feet parallel at shoulder width"},
+      {"jp":"Heisoku dachi","en":"Closed stance, feet together"},
+      {"jp":"Musubi dachi","en":"Attention stance, heels together and toes turned out"},
+      {"jp":"Zenkutsu dachi","en":"Front (forward-leaning) stance, about 70% weight on the front leg"},
+      {"jp":"Kokutsu dachi","en":"Back stance, about 70% weight on the rear leg"},
+      {"jp":"Kiba dachi","en":"Horse-riding stance"},
+      {"jp":"Shiko dachi","en":"Square or sumo stance, feet pointing outward"},
+      {"jp":"Neko ashi dachi","en":"Cat stance, about 90% weight on the rear leg"},
+      {"jp":"Sanchin dachi","en":"Hourglass stance"},
+      {"jp":"Hangetsu dachi","en":"Half-moon stance"},
+      {"jp":"Fudo dachi","en":"Rooted, immovable stance"},
+      {"jp":"Kosa dachi","en":"Crossed-leg stance"},
+      {"jp":"Tsuru ashi dachi","en":"Crane stance on one leg"},
+      {"jp":"Renoji dachi","en":"L-shaped stance"},
+      {"jp":"Teiji dachi","en":"T-shaped stance"},
+      {"jp":"Shizentai","en":"Natural posture"},
+      {"jp":"Kamae","en":"Fighting stance or ready posture"}
+    ]
+  },
+  {
+    "cat": "Punches and Thrusts (Tsuki)",
+    "terms": [
+      {"jp":"Choku tsuki","en":"Straight punch"},
+      {"jp":"Oi tsuki","en":"Lunge punch, same side as the leading leg"},
+      {"jp":"Gyaku tsuki","en":"Reverse punch, opposite side to the leading leg"},
+      {"jp":"Jun tsuki","en":"Front-arm thrust"},
+      {"jp":"Kizami tsuki","en":"Leading-hand snap punch (jab)"},
+      {"jp":"Nagashi tsuki","en":"Flowing punch delivered while shifting off the line"},
+      {"jp":"Kagi tsuki","en":"Hook punch"},
+      {"jp":"Mawashi tsuki","en":"Roundhouse punch"},
+      {"jp":"Ura tsuki","en":"Short close-range punch"},
+      {"jp":"Tate tsuki","en":"Vertical-fist punch"},
+      {"jp":"Age tsuki","en":"Rising punch"},
+      {"jp":"Otoshi zuki","en":"Dropping downward punch"},
+      {"jp":"Yama tsuki","en":"Wide U-shaped double punch"},
+      {"jp":"Awase tsuki","en":"U-punch to throat and solar plexus together"},
+      {"jp":"Heiko tsuki","en":"Parallel double punch"},
+      {"jp":"Hasami tsuki","en":"Scissor punch"},
+      {"jp":"Morote tsuki","en":"Double-handed punch"},
+      {"jp":"Ren tsuki","en":"Consecutive punches with alternating hands"},
+      {"jp":"Sanbon tsuki","en":"Three punches in succession (jodan, chudan, gedan)"},
+      {"jp":"Nukite","en":"Spear-hand thrust"},
+      {"jp":"Tobikomi tsuki","en":"Jumping or lunging thrust"}
+    ]
+  },
+  {
+    "cat": "Strikes (Uchi)",
+    "terms": [
+      {"jp":"Uraken uchi","en":"Back-fist strike"},
+      {"jp":"Tettsui uchi","en":"Hammer-fist strike (little-finger side of the fist)"},
+      {"jp":"Shuto uchi","en":"Knife-hand strike"},
+      {"jp":"Haito uchi","en":"Ridge-hand strike (thumb side of the hand)"},
+      {"jp":"Haishu uchi","en":"Back-hand strike"},
+      {"jp":"Empi uchi","en":"Elbow strike (also hiji uchi)"},
+      {"jp":"Otoshi empi uchi","en":"Downward elbow strike"},
+      {"jp":"Yoko empi uchi","en":"Sideways elbow strike"},
+      {"jp":"Teisho uchi","en":"Palm-heel strike"},
+      {"jp":"Hirate uchi","en":"Open-hand (flat-hand) strike"}
+    ]
+  },
+  {
+    "cat": "Kicks (Geri)",
+    "terms": [
+      {"jp":"Mae geri","en":"Front kick"},
+      {"jp":"Mawashi geri","en":"Roundhouse kick"},
+      {"jp":"Yoko geri keage","en":"Side snap kick"},
+      {"jp":"Yoko geri kekomi","en":"Side thrust kick"},
+      {"jp":"Ushiro geri","en":"Back kick"},
+      {"jp":"Kakato geri","en":"Heel kick, dropping from top to bottom"},
+      {"jp":"Mikazuki geri","en":"Crescent kick"},
+      {"jp":"Ura mawashi geri","en":"Reverse roundhouse kick"},
+      {"jp":"Kansetsu geri","en":"Joint kick to the knee with the foot edge"},
+      {"jp":"Kin geri","en":"Groin kick"},
+      {"jp":"Kizami geri","en":"Leading-leg snap kick"},
+      {"jp":"Mae tobi geri","en":"Jumping front kick"},
+      {"jp":"Fumikomi","en":"Stamping kick"},
+      {"jp":"Mae ren geri","en":"Consecutive front kicks"},
+      {"jp":"Nami ashi","en":"Returning (inside snapping) wave kick"}
+    ]
+  },
+  {
+    "cat": "Blocks (Uke)",
+    "terms": [
+      {"jp":"Age uke","en":"Rising block"},
+      {"jp":"Soto uke","en":"Outside block, forearm moving outside to inside"},
+      {"jp":"Uchi uke","en":"Inside block, forearm moving inside to outside"},
+      {"jp":"Gedan barai","en":"Downward sweeping (low) block"},
+      {"jp":"Shuto uke","en":"Knife-hand block"},
+      {"jp":"Juji uke","en":"X-block with crossed arms"},
+      {"jp":"Morote uke","en":"Augmented two-handed block"},
+      {"jp":"Nagashi uke","en":"Sweeping, flowing block"},
+      {"jp":"Osae uke","en":"Pressing block"},
+      {"jp":"Otoshi uke","en":"Dropping block"},
+      {"jp":"Kakewake uke","en":"Wedge block, parting the arms outward"},
+      {"jp":"Haishu uke","en":"Back-hand block"},
+      {"jp":"Haiwan uke","en":"Back-arm block"},
+      {"jp":"Teisho uke","en":"Palm-heel block"},
+      {"jp":"Sukui uke","en":"Scooping block"},
+      {"jp":"Tate shuto uke","en":"Vertical knife-hand block"}
+    ]
+  },
+  {
+    "cat": "Body and Striking Surfaces",
+    "terms": [
+      {"jp":"Seiken","en":"Fore-fist, the normal closed fist"},
+      {"jp":"Shuto","en":"Knife-hand (sword hand), little-finger edge"},
+      {"jp":"Haito","en":"Ridge-hand, thumb side of the hand"},
+      {"jp":"Empi (hiji)","en":"Elbow"},
+      {"jp":"Sokuto","en":"Knife-edge of the foot"},
+      {"jp":"Haisoku","en":"Instep of the foot"},
+      {"jp":"Chusoku","en":"Ball of the foot"},
+      {"jp":"Kakato","en":"Heel"},
+      {"jp":"Koshi","en":"Hip; also the ball of the foot in kicking"},
+      {"jp":"Te","en":"Hand"},
+      {"jp":"Ude","en":"Arm or forearm"},
+      {"jp":"Ashi","en":"Foot or leg"},
+      {"jp":"Hiza","en":"Knee"},
+      {"jp":"Atama","en":"Head"},
+      {"jp":"Ganmen","en":"Face"},
+      {"jp":"Ago","en":"Chin"},
+      {"jp":"Hara","en":"Abdomen, the body's centre"},
+      {"jp":"Kubi","en":"Neck or throat"}
+    ]
+  },
+  {
+    "cat": "Sparring (Kumite)",
+    "terms": [
+      {"jp":"Kumite","en":"Sparring"},
+      {"jp":"Gohon kumite","en":"Five-step sparring"},
+      {"jp":"Sanbon kumite","en":"Three-step sparring"},
+      {"jp":"Ippon kumite","en":"One-step sparring"},
+      {"jp":"Kihon ippon kumite","en":"Basic one-step sparring"},
+      {"jp":"Jiyu ippon kumite","en":"Free one-step sparring"},
+      {"jp":"Jiyu kumite","en":"Free sparring"},
+      {"jp":"Yakusoku kumite","en":"Pre-arranged (promise) sparring"},
+      {"jp":"Kaeshi ippon kumite","en":"Reaction one-step sparring, countering the defender's response"},
+      {"jp":"Okuri ippon kumite","en":"Repeating one-step sparring"},
+      {"jp":"Ohyo kumite","en":"Application sparring using kata techniques"},
+      {"jp":"Shiai kumite","en":"Competition sparring"},
+      {"jp":"Randori","en":"Free practice"},
+      {"jp":"Maai","en":"Combative engagement distance"},
+      {"jp":"Taisabaki","en":"Body shifting and evasion"}
+    ]
+  },
+  {
+    "cat": "Training and Kata",
+    "terms": [
+      {"jp":"Kihon","en":"Basics, fundamental techniques"},
+      {"jp":"Kata","en":"Form, a set pattern of techniques"},
+      {"jp":"Bunkai","en":"Analysis and application of kata"},
+      {"jp":"Embusen","en":"The performance line of a kata"},
+      {"jp":"Renraku waza","en":"Combination techniques"},
+      {"jp":"Tokui kata","en":"A practitioner's favourite or chosen kata"},
+      {"jp":"Shitei kata","en":"Prescribed kata for grading"},
+      {"jp":"Makiwara","en":"Striking post for conditioning the hands and feet"},
+      {"jp":"Hojo undo","en":"Supplementary conditioning exercises"},
+      {"jp":"Taiso","en":"Warm-up and calisthenics"},
+      {"jp":"Waza","en":"Technique"},
+      {"jp":"Tori","en":"The attacker, the one who applies the technique"},
+      {"jp":"Uke","en":"The defender, the one who receives the attack"}
+    ]
+  },
+  {
+    "cat": "Ranks and Titles",
+    "terms": [
+      {"jp":"Sensei","en":"Teacher or instructor"},
+      {"jp":"Sempai","en":"Senior student"},
+      {"jp":"Kohai","en":"Junior student"},
+      {"jp":"Renshi","en":"Polished-instructor title"},
+      {"jp":"Kyoshi","en":"Senior teacher title, awarded up to about 7th Dan"},
+      {"jp":"Hanshi","en":"Master teacher title, the highest, up to about 9th Dan"},
+      {"jp":"Shihan","en":"Master instructor"},
+      {"jp":"Kancho","en":"Head or founder of a style"},
+      {"jp":"Kaicho","en":"Head of an association"}
+    ]
+  },
+  {
+    "cat": "Zones and Directions",
+    "terms": [
+      {"jp":"Jodan","en":"Upper level, the head and neck"},
+      {"jp":"Chudan","en":"Middle level, the torso"},
+      {"jp":"Gedan","en":"Lower level, below the hips"},
+      {"jp":"Migi","en":"Right"},
+      {"jp":"Hidari","en":"Left"},
+      {"jp":"Mae","en":"Front, forward"},
+      {"jp":"Ushiro","en":"Rear, backward"},
+      {"jp":"Yoko","en":"Side"},
+      {"jp":"Soto","en":"Outside"},
+      {"jp":"Uchi","en":"Inside"},
+      {"jp":"Ura","en":"Reverse, back"}
+    ]
+  },
+  {
+    "cat": "Commands and Etiquette",
+    "terms": [
+      {"jp":"Rei","en":"Bow, salutation"},
+      {"jp":"Ritsurei","en":"Standing bow"},
+      {"jp":"Zarei","en":"Kneeling bow"},
+      {"jp":"Seiza","en":"Formal kneeling position"},
+      {"jp":"Mokuso","en":"Meditation with the eyes closed"},
+      {"jp":"Mokuso yame","en":"End the meditation"},
+      {"jp":"Yoi","en":"Ready"},
+      {"jp":"Hajime","en":"Begin"},
+      {"jp":"Yame","en":"Stop"},
+      {"jp":"Mawate","en":"Turn around"},
+      {"jp":"Naore","en":"Return to the normal position"},
+      {"jp":"Yasume","en":"Relax, at ease"},
+      {"jp":"Kiritsu","en":"Stand up"},
+      {"jp":"Otagai ni rei","en":"Bow to one another"},
+      {"jp":"Sensei ni rei","en":"Bow to the teacher"},
+      {"jp":"Shomen ni rei","en":"Bow to the front"},
+      {"jp":"Osu","en":"Expression of respect and perseverance"},
+      {"jp":"Hayaku","en":"Fast, quickly"},
+      {"jp":"Yukkuri","en":"Slowly"},
+      {"jp":"Kiai","en":"Spirit shout, a focused expression of energy"}
+    ]
+  },
+  {
+    "cat": "Counting (Numbers)",
+    "terms": [
+      {"jp":"Ichi","en":"One"},
+      {"jp":"Ni","en":"Two"},
+      {"jp":"San","en":"Three"},
+      {"jp":"Shi (yon)","en":"Four"},
+      {"jp":"Go","en":"Five"},
+      {"jp":"Roku","en":"Six"},
+      {"jp":"Shichi (nana)","en":"Seven"},
+      {"jp":"Hachi","en":"Eight"},
+      {"jp":"Ku (kyu)","en":"Nine"},
+      {"jp":"Ju","en":"Ten"}
+    ]
+  },
+  {
+    "cat": "Belt Colours",
+    "terms": [
+      {"jp":"Shiro","en":"White"},
+      {"jp":"Kiiro","en":"Yellow"},
+      {"jp":"Orenji iro","en":"Orange"},
+      {"jp":"Midori","en":"Green"},
+      {"jp":"Ao","en":"Blue"},
+      {"jp":"Aka","en":"Red"},
+      {"jp":"Cha iro","en":"Brown"},
+      {"jp":"Kuro","en":"Black"}
+    ]
+  },
+  {
+    "cat": "Budo and General Concepts",
+    "terms": [
+      {"jp":"Budo","en":"The martial way"},
+      {"jp":"Bushido","en":"The way of the warrior"},
+      {"jp":"Do","en":"Way, path, method"},
+      {"jp":"Dojo","en":"Training hall, the place of the way"},
+      {"jp":"Dojo kun","en":"The rules or code of the dojo"},
+      {"jp":"Karate-do","en":"The way of the empty hand"},
+      {"jp":"Kara","en":"Empty"},
+      {"jp":"Ki","en":"Spirit, energy, life force"},
+      {"jp":"Kime","en":"Focus; concentration of energy at the instant of impact"},
+      {"jp":"Kokyu","en":"Breathing"},
+      {"jp":"Ibuki","en":"Hard, controlled forceful breathing"},
+      {"jp":"Nogare","en":"Soft, controlled breathing"},
+      {"jp":"Zanshin","en":"Sustained alertness and awareness"},
+      {"jp":"Mubobi","en":"Leaving oneself unguarded"},
+      {"jp":"Gi (dogi)","en":"Training uniform"},
+      {"jp":"Obi","en":"Belt"},
+      {"jp":"Kyu","en":"Student grade, below black belt"},
+      {"jp":"Dan","en":"Black-belt grade"}
+    ]
+  }
+]

@@ -3,6 +3,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
+import { source } from "./source.mjs";
 
 const read = (file) => readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
 const css = read("src/tokens.css"), pairs = JSON.parse(read("design/tokens.json")).$extensions["com.apcanario.toolkit"].pairs;
@@ -40,7 +41,7 @@ export function named(html, app) {
   return [...out].sort();
 }
 test("each pair that a style of the page names is in the list", () => {
-  const found = named(read("index.html"), read("src/app.jsx")), list = pairs.map((p) => `${p.fg} on ${p.bg}`);
+  const found = named(read("index.html"), Object.values(source(undefined, /\.jsx$/)).join("\n")), list = pairs.map((p) => `${p.fg} on ${p.bg}`);
   assert.ok(found.length >= 3, `only ${found.length} pairs found: the search is broken`);
   assert.deepEqual(found.filter((p) => !list.includes(p) && !/-faint$/.test(p)), [], "put these in the pairs of design/tokens.json");
 });

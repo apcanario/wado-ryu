@@ -4,10 +4,11 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
+import { source } from "./source.mjs";
 
 const read = (file, how = "utf8") => readFileSync(new URL(`../${file}`, import.meta.url), how);
 const files = readdirSync(new URL("../src/pictures/", import.meta.url), { recursive: true }).filter((f) => /\.\w+$/.test(f)).sort();
-const code = read("src/pictures.js"), app = read("src/app.jsx");
+const code = read("src/pictures.js"), app = Object.values(source(undefined, /\.jsx$/)).join("\n");
 const SIZES = new Function(`return ${/const SIZES = (\{[\s\S]*?\n\});/.exec(code)[1]}`)();
 const table = Object.entries(SIZES).flatMap(([group, all]) => Object.entries(all).map(([key, size]) => [`${group}/${key}.jpg`, size.join("x")]));
 
@@ -30,7 +31,7 @@ test("the 167 pictures of v75 have the same bytes, each at its old key", () => {
 });
 
 test("no picture stands as text in a script or in the page, and each <img> takes its size and its address together", () => {
-  for (const f of ["index.html", "src/app.jsx", "src/data.js", ...readdirSync(new URL("../dist/assets/", import.meta.url)).filter((f) => f.endsWith(".js")).map((f) => `dist/assets/${f}`)]) assert.ok(!read(f).includes(";base64,"), f);
+  for (const f of ["index.html", ...Object.keys(source()), ...readdirSync(new URL("../dist/assets/", import.meta.url)).filter((f) => f.endsWith(".js")).map((f) => `dist/assets/${f}`)]) assert.ok(!read(f).includes(";base64,"), f);
   const tags = app.match(/<img [^>]*/g);
   assert.ok(tags.length >= 9, "the search is broken");
   assert.deepEqual(tags.filter((t) => !/\{\.\.\.(\w+_IMAGES\[|c\.image\})/.test(t) || /\b(src|width|height)=/.test(t)), []);

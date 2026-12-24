@@ -2,6 +2,22 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 24 Dec 2026 · The content and the screens are files (step 4 of the refactor)
+
+Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
+
+- Done: `src/data.js` and the texts of `src/app.jsx` are 52 files in `src/content/` (`en/`, `pt/`, `both/`). A script took each one out by the syntax tree and compared its value with the old one. Seven texts that stood inside the screens are files too.
+- Done: `src/app.jsx` holds the start of the page alone (8 kB, 380 kB before). 30 screens are one file each, one commit each, with the proof of its addresses after each one. What they share is in `src/parts/`, `src/language.js` and `src/routes.js`.
+- Done: 33 tests `typeof X!=='undefined'` are gone. With a lost import they made the page quietly English. `npm test` finds a lost import, and forbids a new test of this kind.
+- Done: six parts that nothing used are gone (`accentFaint`, `accentGlow`, `PlaceholderBadge`, `SKSessionCard`, `SKBlock`, `BIRD_BODY`), and the constant `T`. The type checker found them, not a search for the name.
+- Done: the tests take the list of the source files from the folder (`tests/source.mjs`), so a new file is looked at by itself.
+- Decided: `src/content/both/` for constants that hold the two languages in each entry. Texts end in `.txt`, because the gate runs no test for a change of a `.md`. Both languages are loaded at the start, as before.
+- Decided: the field `key` of a referee sign is `picture` now. The secret scan took two names of signs for keys (the known false alarm, in a new file), and the ignore list is a guarded file.
+- Proof: all six parts `EQUAL` with the old record: 960 looks, 2,070 controls, 47 cases. Each of the 92 parts of the old file is in one new file, byte for byte. 15 planted faults follow the new files, and each one is found.
+- Done after that, in commits of their own, with words that Pedro approved (24 December 2026): the credits page says that part of the sport-kumite drills comes from multiple coaches, thanks "six people", and has "à sua paixão"; 47 words of its Portuguese have their accents again, and no other letter changed (a second reader compared all 532 words). Three sentences of `portfolio/case.toml` are true again. The record of the proof is made again for these texts alone.
+- Measured: the script is 412 kB on the wire, 407 kB before.
+- Not changed: the pictures, the worker, `portfolio/case.md`. The version stays v75: the footer is a text that nobody asked to change.
+
 ## 24 Dec 2026 · The pictures are files (step 3 of the refactor, row W3)
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run; one fresh reader tried to break the first visit, the update and the visit with no network.

@@ -53,7 +53,7 @@ export async function live(ADDRESSES, KINDS, see, id, differ, what) {
   async function whole(b) {
     for (const w of await files(SITE)) fail(w);
     for (const p of ['', 'tokens.css', 'sw.js']) { const r = await ask(SITE + p); console.log(`SITE HEAD ${p || 'the page'}: ${r.status} ${['cache-control', 'etag', 'content-length', 'content-encoding', 'last-modified'].map(h => `${h}=${r.headers?.get(h)}`).join(' ')}`); }
-    const page = readFileSync(join(ROOT, 'src/app.jsx'), 'utf8'), v = page.slice(page.indexOf('const KATA_VIDEOS'), page.indexOf('function KataDetailView')), films = [...new Set([...v.matchAll(/(?:id:|":)"([\w-]{11})"/g)].map(m => m[1]))];
+    const v = ['kata-videos', 'kumite-videos'].map(f => readFileSync(join(ROOT, `src/content/both/${f}.json`), 'utf8')).join('\n'), films = [...new Set([...v.matchAll(/: ?"([\w-]{11})"/g)].map(m => m[1]))];
     for (const f of films) { const r = await ask(`https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${f}&format=json`); console.log(`FILM ${f} ${r.status} ${r.ok ? (await r.json()).title : ''}`); }
     const a = await open(b, SITE, { lasting: true }); try { await a.load('#/kata'); console.log(`CUT the live page opens (${await ready(a.page)}): ${await a.page.evaluate(() => document.querySelector('h1').innerText)}`); await a.context.setOffline(true);
       const how = async (w, p, go) => console.log(`CUT ${w}: ${await go().then(() => 'opens', e => /ERR_\w+/.exec(e.message)?.[0] ?? e.message)}; ${await p.evaluate(() => `${document.querySelector('#root')?.innerText.length ?? 'no'} letters, faces ${[...document.fonts].filter(f => f.status === 'loaded').length}`).catch(() => 'no page')}`);

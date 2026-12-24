@@ -1,0 +1,274 @@
+[
+  {
+    "cat": "Posicoes (Dachi)",
+    "terms": [
+      {"jp":"Hachiji dachi","en":"Posicao natural, pes a largura dos ombros com as pontas ligeiramente abertas"},
+      {"jp":"Heiko dachi","en":"Posicao paralela, pes paralelos a largura dos ombros"},
+      {"jp":"Heisoku dachi","en":"Posicao fechada, pes juntos"},
+      {"jp":"Musubi dachi","en":"Posicao de sentido, calcanhares juntos e pontas dos pes abertas"},
+      {"jp":"Zenkutsu dachi","en":"Posicao avancada (inclinada para a frente), cerca de 70% do peso na perna da frente"},
+      {"jp":"Kokutsu dachi","en":"Posicao recuada, cerca de 70% do peso na perna de tras"},
+      {"jp":"Kiba dachi","en":"Posicao do cavaleiro"},
+      {"jp":"Shiko dachi","en":"Posicao quadrada ou de sumo, pes virados para fora"},
+      {"jp":"Neko ashi dachi","en":"Posicao do gato, cerca de 90% do peso na perna de tras"},
+      {"jp":"Sanchin dachi","en":"Posicao em ampulheta"},
+      {"jp":"Hangetsu dachi","en":"Posicao de meia-lua"},
+      {"jp":"Fudo dachi","en":"Posicao enraizada e imovel"},
+      {"jp":"Kosa dachi","en":"Posicao de pernas cruzadas"},
+      {"jp":"Tsuru ashi dachi","en":"Posicao da grua sobre uma perna"},
+      {"jp":"Renoji dachi","en":"Posicao em forma de L"},
+      {"jp":"Teiji dachi","en":"Posicao em forma de T"},
+      {"jp":"Shizentai","en":"Postura natural"},
+      {"jp":"Kamae","en":"Posicao de combate ou postura de prontidao"}
+    ]
+  },
+  {
+    "cat": "Socos e Estocadas (Tsuki)",
+    "terms": [
+      {"jp":"Choku tsuki","en":"Soco direto"},
+      {"jp":"Oi tsuki","en":"Soco avancado, do mesmo lado da perna da frente"},
+      {"jp":"Gyaku tsuki","en":"Soco invertido, do lado oposto a perna da frente"},
+      {"jp":"Jun tsuki","en":"Estocada com o braco da frente"},
+      {"jp":"Kizami tsuki","en":"Soco seco com a mao da frente (direto)"},
+      {"jp":"Nagashi tsuki","en":"Soco fluido dado ao sair da linha"},
+      {"jp":"Kagi tsuki","en":"Soco em gancho"},
+      {"jp":"Mawashi tsuki","en":"Soco circular"},
+      {"jp":"Ura tsuki","en":"Soco curto a curta distancia"},
+      {"jp":"Tate tsuki","en":"Soco de punho vertical"},
+      {"jp":"Age tsuki","en":"Soco ascendente"},
+      {"jp":"Otoshi zuki","en":"Soco descendente"},
+      {"jp":"Yama tsuki","en":"Soco duplo largo em forma de U"},
+      {"jp":"Awase tsuki","en":"Soco em U a garganta e ao plexo solar em simultaneo"},
+      {"jp":"Heiko tsuki","en":"Soco duplo paralelo"},
+      {"jp":"Hasami tsuki","en":"Soco tesoura"},
+      {"jp":"Morote tsuki","en":"Soco com as duas maos"},
+      {"jp":"Ren tsuki","en":"Socos consecutivos com maos alternadas"},
+      {"jp":"Sanbon tsuki","en":"Tres socos em sequencia (jodan, chudan, gedan)"},
+      {"jp":"Nukite","en":"Estocada com a mao em lanca"},
+      {"jp":"Tobikomi tsuki","en":"Estocada saltada ou avancada"}
+    ]
+  },
+  {
+    "cat": "Golpes (Uchi)",
+    "terms": [
+      {"jp":"Uraken uchi","en":"Golpe com o dorso do punho"},
+      {"jp":"Tettsui uchi","en":"Golpe com o punho-martelo (lado do dedo mindinho)"},
+      {"jp":"Shuto uchi","en":"Golpe com a mao em sabre"},
+      {"jp":"Haito uchi","en":"Golpe com o gume interno da mao (lado do polegar)"},
+      {"jp":"Haishu uchi","en":"Golpe com o dorso da mao"},
+      {"jp":"Empi uchi","en":"Cotovelada (tambem hiji uchi)"},
+      {"jp":"Otoshi empi uchi","en":"Cotovelada descendente"},
+      {"jp":"Yoko empi uchi","en":"Cotovelada lateral"},
+      {"jp":"Teisho uchi","en":"Golpe com a base da palma"},
+      {"jp":"Hirate uchi","en":"Golpe de mao aberta (espalmada)"}
+    ]
+  },
+  {
+    "cat": "Pontapes (Geri)",
+    "terms": [
+      {"jp":"Mae geri","en":"Pontape frontal"},
+      {"jp":"Mawashi geri","en":"Pontape circular"},
+      {"jp":"Yoko geri keage","en":"Pontape lateral seco"},
+      {"jp":"Yoko geri kekomi","en":"Pontape lateral de impulso"},
+      {"jp":"Ushiro geri","en":"Pontape para tras"},
+      {"jp":"Kakato geri","en":"Pontape de calcanhar, descendo de cima para baixo"},
+      {"jp":"Mikazuki geri","en":"Pontape em crescente"},
+      {"jp":"Ura mawashi geri","en":"Pontape circular invertido"},
+      {"jp":"Kansetsu geri","en":"Pontape ao joelho com o gume do pe"},
+      {"jp":"Kin geri","en":"Pontape a virilha"},
+      {"jp":"Kizami geri","en":"Pontape seco com a perna da frente"},
+      {"jp":"Mae tobi geri","en":"Pontape frontal saltado"},
+      {"jp":"Fumikomi","en":"Pontape de pisao"},
+      {"jp":"Mae ren geri","en":"Pontapes frontais consecutivos"},
+      {"jp":"Nami ashi","en":"Pontape em onda (recolhido para dentro)"}
+    ]
+  },
+  {
+    "cat": "Defesas (Uke)",
+    "terms": [
+      {"jp":"Age uke","en":"Defesa ascendente"},
+      {"jp":"Soto uke","en":"Defesa exterior, antebraco de fora para dentro"},
+      {"jp":"Uchi uke","en":"Defesa interior, antebraco de dentro para fora"},
+      {"jp":"Gedan barai","en":"Defesa baixa de varrimento descendente"},
+      {"jp":"Shuto uke","en":"Defesa com a mao em sabre"},
+      {"jp":"Juji uke","en":"Defesa em X com os bracos cruzados"},
+      {"jp":"Morote uke","en":"Defesa reforcada com as duas maos"},
+      {"jp":"Nagashi uke","en":"Defesa de varrimento, fluida"},
+      {"jp":"Osae uke","en":"Defesa de pressao"},
+      {"jp":"Otoshi uke","en":"Defesa descendente"},
+      {"jp":"Kakewake uke","en":"Defesa em cunha, separando os bracos para fora"},
+      {"jp":"Haishu uke","en":"Defesa com o dorso da mao"},
+      {"jp":"Haiwan uke","en":"Defesa com o dorso do braco"},
+      {"jp":"Teisho uke","en":"Defesa com a base da palma"},
+      {"jp":"Sukui uke","en":"Defesa de colher (recolha)"},
+      {"jp":"Tate shuto uke","en":"Defesa vertical com a mao em sabre"}
+    ]
+  },
+  {
+    "cat": "Corpo e Superficies de Impacto",
+    "terms": [
+      {"jp":"Seiken","en":"Frente do punho, o punho fechado normal"},
+      {"jp":"Shuto","en":"Mao em sabre (mao-espada), gume do dedo mindinho"},
+      {"jp":"Haito","en":"Gume interno da mao, lado do polegar"},
+      {"jp":"Empi (hiji)","en":"Cotovelo"},
+      {"jp":"Sokuto","en":"Gume do pe"},
+      {"jp":"Haisoku","en":"Peito do pe"},
+      {"jp":"Chusoku","en":"Base dos dedos do pe"},
+      {"jp":"Kakato","en":"Calcanhar"},
+      {"jp":"Koshi","en":"Anca; tambem a base do pe no pontape"},
+      {"jp":"Te","en":"Mao"},
+      {"jp":"Ude","en":"Braco ou antebraco"},
+      {"jp":"Ashi","en":"Pe ou perna"},
+      {"jp":"Hiza","en":"Joelho"},
+      {"jp":"Atama","en":"Cabeca"},
+      {"jp":"Ganmen","en":"Face"},
+      {"jp":"Ago","en":"Queixo"},
+      {"jp":"Hara","en":"Abdomen, o centro do corpo"},
+      {"jp":"Kubi","en":"Pescoco ou garganta"}
+    ]
+  },
+  {
+    "cat": "Combate (Kumite)",
+    "terms": [
+      {"jp":"Kumite","en":"Combate"},
+      {"jp":"Gohon kumite","en":"Combate de cinco passos"},
+      {"jp":"Sanbon kumite","en":"Combate de tres passos"},
+      {"jp":"Ippon kumite","en":"Combate de um passo"},
+      {"jp":"Kihon ippon kumite","en":"Combate basico de um passo"},
+      {"jp":"Jiyu ippon kumite","en":"Combate livre de um passo"},
+      {"jp":"Jiyu kumite","en":"Combate livre"},
+      {"jp":"Yakusoku kumite","en":"Combate pre-combinado (de promessa)"},
+      {"jp":"Kaeshi ippon kumite","en":"Combate de um passo de reacao, contra-atacando a resposta do defensor"},
+      {"jp":"Okuri ippon kumite","en":"Combate de um passo repetido"},
+      {"jp":"Ohyo kumite","en":"Combate de aplicacao com tecnicas de kata"},
+      {"jp":"Shiai kumite","en":"Combate de competicao"},
+      {"jp":"Randori","en":"Pratica livre"},
+      {"jp":"Maai","en":"Distancia de combate"},
+      {"jp":"Taisabaki","en":"Deslocamento e evasao do corpo"}
+    ]
+  },
+  {
+    "cat": "Treino e Kata",
+    "terms": [
+      {"jp":"Kihon","en":"Fundamentos, tecnicas basicas"},
+      {"jp":"Kata","en":"Forma, um padrao fixo de tecnicas"},
+      {"jp":"Bunkai","en":"Analise e aplicacao do kata"},
+      {"jp":"Embusen","en":"A linha de execucao de um kata"},
+      {"jp":"Renraku waza","en":"Tecnicas de combinacao"},
+      {"jp":"Tokui kata","en":"O kata preferido ou escolhido de um praticante"},
+      {"jp":"Shitei kata","en":"Kata prescrito para o exame"},
+      {"jp":"Makiwara","en":"Poste de impacto para condicionar as maos e os pes"},
+      {"jp":"Hojo undo","en":"Exercicios complementares de condicao"},
+      {"jp":"Taiso","en":"Aquecimento e calistenia"},
+      {"jp":"Waza","en":"Tecnica"},
+      {"jp":"Tori","en":"O atacante, quem aplica a tecnica"},
+      {"jp":"Uke","en":"O defensor, quem recebe o ataque"}
+    ]
+  },
+  {
+    "cat": "Graus e Titulos",
+    "terms": [
+      {"jp":"Sensei","en":"Professor ou instrutor"},
+      {"jp":"Sempai","en":"Aluno mais antigo"},
+      {"jp":"Kohai","en":"Aluno mais novo"},
+      {"jp":"Renshi","en":"Titulo de instrutor experiente"},
+      {"jp":"Kyoshi","en":"Titulo de professor senior, atribuido ate cerca do 7.º Dan"},
+      {"jp":"Hanshi","en":"Titulo de mestre-professor, o mais alto, ate cerca do 9.º Dan"},
+      {"jp":"Shihan","en":"Mestre-instrutor"},
+      {"jp":"Kancho","en":"Chefe ou fundador de um estilo"},
+      {"jp":"Kaicho","en":"Chefe de uma associacao"}
+    ]
+  },
+  {
+    "cat": "Zonas e Direcoes",
+    "terms": [
+      {"jp":"Jodan","en":"Nivel superior, a cabeca e o pescoco"},
+      {"jp":"Chudan","en":"Nivel medio, o tronco"},
+      {"jp":"Gedan","en":"Nivel inferior, abaixo das ancas"},
+      {"jp":"Migi","en":"Direita"},
+      {"jp":"Hidari","en":"Esquerda"},
+      {"jp":"Mae","en":"Frente, para a frente"},
+      {"jp":"Ushiro","en":"Atras, para tras"},
+      {"jp":"Yoko","en":"Lado"},
+      {"jp":"Soto","en":"Exterior"},
+      {"jp":"Uchi","en":"Interior"},
+      {"jp":"Ura","en":"Inverso, atras"}
+    ]
+  },
+  {
+    "cat": "Comandos e Etiqueta",
+    "terms": [
+      {"jp":"Rei","en":"Saudacao, vénia"},
+      {"jp":"Ritsurei","en":"Vénia de pe"},
+      {"jp":"Zarei","en":"Vénia ajoelhada"},
+      {"jp":"Seiza","en":"Posicao formal de joelhos"},
+      {"jp":"Mokuso","en":"Meditacao de olhos fechados"},
+      {"jp":"Mokuso yame","en":"Terminar a meditacao"},
+      {"jp":"Yoi","en":"Prontos"},
+      {"jp":"Hajime","en":"Comecar"},
+      {"jp":"Yame","en":"Parar"},
+      {"jp":"Mawate","en":"Voltar (rodar)"},
+      {"jp":"Naore","en":"Voltar a posicao normal"},
+      {"jp":"Yasume","en":"Descansar, a vontade"},
+      {"jp":"Kiritsu","en":"Levantar-se"},
+      {"jp":"Otagai ni rei","en":"Saudar-se mutuamente"},
+      {"jp":"Sensei ni rei","en":"Saudar o professor"},
+      {"jp":"Shomen ni rei","en":"Saudar a frente"},
+      {"jp":"Osu","en":"Expressao de respeito e perseveranca"},
+      {"jp":"Hayaku","en":"Rapido, depressa"},
+      {"jp":"Yukkuri","en":"Devagar"},
+      {"jp":"Kiai","en":"Grito de espirito, uma expressao concentrada de energia"}
+    ]
+  },
+  {
+    "cat": "Contagem (Numeros)",
+    "terms": [
+      {"jp":"Ichi","en":"Um"},
+      {"jp":"Ni","en":"Dois"},
+      {"jp":"San","en":"Tres"},
+      {"jp":"Shi (yon)","en":"Quatro"},
+      {"jp":"Go","en":"Cinco"},
+      {"jp":"Roku","en":"Seis"},
+      {"jp":"Shichi (nana)","en":"Sete"},
+      {"jp":"Hachi","en":"Oito"},
+      {"jp":"Ku (kyu)","en":"Nove"},
+      {"jp":"Ju","en":"Dez"}
+    ]
+  },
+  {
+    "cat": "Cores dos Cintos",
+    "terms": [
+      {"jp":"Shiro","en":"Branco"},
+      {"jp":"Kiiro","en":"Amarelo"},
+      {"jp":"Orenji iro","en":"Laranja"},
+      {"jp":"Midori","en":"Verde"},
+      {"jp":"Ao","en":"Azul"},
+      {"jp":"Aka","en":"Vermelho"},
+      {"jp":"Cha iro","en":"Castanho"},
+      {"jp":"Kuro","en":"Preto"}
+    ]
+  },
+  {
+    "cat": "Budo e Conceitos Gerais",
+    "terms": [
+      {"jp":"Budo","en":"O caminho marcial"},
+      {"jp":"Bushido","en":"O caminho do guerreiro"},
+      {"jp":"Do","en":"Caminho, via, metodo"},
+      {"jp":"Dojo","en":"Sala de treino, o lugar do caminho"},
+      {"jp":"Dojo kun","en":"As regras ou o codigo do dojo"},
+      {"jp":"Karate-do","en":"O caminho da mao vazia"},
+      {"jp":"Kara","en":"Vazio"},
+      {"jp":"Ki","en":"Espirito, energia, forca vital"},
+      {"jp":"Kime","en":"Foco; concentracao de energia no instante do impacto"},
+      {"jp":"Kokyu","en":"Respiracao"},
+      {"jp":"Ibuki","en":"Respiracao forcada, dura e controlada"},
+      {"jp":"Nogare","en":"Respiracao suave e controlada"},
+      {"jp":"Zanshin","en":"Alerta e consciencia sustentados"},
+      {"jp":"Mubobi","en":"Deixar-se desprotegido"},
+      {"jp":"Gi (dogi)","en":"Uniforme de treino"},
+      {"jp":"Obi","en":"Cinto"},
+      {"jp":"Kyu","en":"Grau de aluno, abaixo do cinto preto"},
+      {"jp":"Dan","en":"Grau de cinto preto"}
+    ]
+  }
+]
