@@ -90,7 +90,7 @@ export const PLANTS = [
   { name: 'the pictures of the kata are not imported', files: { 'src/app.jsx': t => t.replace(' KATA_IMAGES,', '') }, looks: [D + '#/kata/chinto'] },
   { name: 'no worker comes', files: page("navigator.serviceWorker.register('sw.js')", "navigator.serviceWorker.register('worker.js')"), cases: ['offline: what is asked'] },
   { name: 'a worker that never updates: the page comes from the store', files: worker('if (own && Date.now() - failed < AGAIN) return own;', 'if (own) return own;'), cases: ['offline: a second version'] },
-  { name: 'a worker that never updates: the new one waits', files: { 'tools/sw.js': t => t.replace('  await self.skipWaiting();\n', '') }, cases: ['offline: a second version'] },
+  { name: 'a worker that never updates: the new one waits', files: { 'tools/sw.js': t => t.replace('  await self.skipWaiting();\n', '').replace('setTimeout(() => self.skipWaiting(), later);', '') }, cases: ['offline: a second version'] },
   { name: 'the store has the wrong number: the second version has the store of the first', files: { 'tools/sw.js': t => t.replace("'__VERSION__'", "'one'") }, cases: ['offline: a second version'] },
   { name: 'one file that fails stops the others', files: worker('if (lost.some(needed)) {', 'if (lost.length) {'), cases: ['offline: the first visit'] },
   { name: 'a new worker takes over with a page and no script in its store', files: { 'tools/sw.js': t => t.replace('if (lost.some(needed)) {', 'if (false) {').replace("if (!out.lost.some(needed)) await take('./')", "if (true) await take('./')") }, cases: ['offline: the network goes away'] },
