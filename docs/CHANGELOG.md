@@ -2,6 +2,15 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 24 Dec 2026 · The last weak texts, and a white belt that is white (board item 12)
+
+Asked by the conductor session of Pedro's restructure run. Pedro said yes to all three points on 24 December 2026. Models: not named here, by a rule of this run.
+
+- Done: four texts and signs can be read, each with a colour that the page has already. The number on the filter button has the ground colour of the page (5.08 dark, 5.54 light; 3.31 and 2.88 before). The grey of the warm-up is the muted text colour in light (4.56; 3.13). The chosen filter of the Wado-Ryū drills keeps its blue on the ground of a card in dark (4.55; 4.39). The signs of the syllabus take the text colour; they had none, so the browser made them black.
+- Done: the white belt on the page of the exams is white in light mode, with a thin edge. It was black there.
+- Done: the list of known weak texts in the proof is empty and gone, so each text under the limit is red now.
+- Done: `[outcome].next` of `portfolio/case.toml`, in words that Pedro approved.
+
 ## 24 Dec 2026 · A second search shows its own results (board item 10)
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.

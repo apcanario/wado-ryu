@@ -25,7 +25,7 @@ stack = "One page, built with Vite. React, hash routing, an offline copy on the 
 result = "The whole Suzuki-lineage syllabus, a sport kumite drill library, conditioning and a glossary in one place, in English and Portuguese, on a phone."
 use = "I reference it in my training, and I've given it to other people. Colleagues of mine from other countries already use it in their schools."
 learned = "I had planned a generator to go with the handbook, but the handbook was already useful without it, so I put it online. Later the file got too big for AI to read, which made me write down the plan and the rules, and every project since has started that way."
-next = "Next, the belt and drill colours get enough contrast to read in light mode."
+next = "Next, the handbook moves onto the parts that my other apps share."
 
 [[stats]]
 value = "2 days"
