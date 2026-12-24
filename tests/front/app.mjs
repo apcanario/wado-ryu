@@ -54,7 +54,8 @@ export async function host(files) {
   await new Promise(done => server.listen(0, '127.0.0.1', done));
   const port = server.address().port;
   return Object.assign(s, { url: `http://127.0.0.1:${port}${PATH}`, close: () => { server.closeAllConnections(); server.close(); },
-    cut: () => new Promise(done => { server.close(done); server.closeAllConnections(); }), back: () => new Promise(done => server.listen(port, '127.0.0.1', done)) });
+    // a request can come in while the server closes: without `again` it would never end, and close() with it
+    cut: () => new Promise(done => { const again = setInterval(() => server.closeAllConnections(), 50); server.close(() => { clearInterval(again); done(); }); server.closeAllConnections(); }), back: () => new Promise(done => server.listen(port, '127.0.0.1', done)) });
 }
 
 // ---- the outside hosts: what they answer, with their own cache times ----

@@ -97,7 +97,10 @@ async function press(b, url, jobs) {
 
 // ---- the cases: what a person does (cases.mjs) ----
 async function feel(b, url, names, from, plant = {}) { const list = Object.keys(CASES).filter(n => !names || names.some(o => n.startsWith(o)));
-  const got = await pool(list, WORKERS, async n => { try { return `## ${n}\n${(await CASES[n]({ b, url, from, plant, ADDRESSES, KINDS, open: (how, at = url) => open(b, at, how) })).join('\n')}`; } catch (e) { return `## ${n}\nit stops: ${e.message.split('\n')[0].slice(0, 200)}`; } });
+  const limit = (work, clock) => Promise.race([work, new Promise((_, no) => { clock = setTimeout(() => no(new Error('no end in 5 minutes')), 300000); })]).finally(() => clearTimeout(clock)); // a case that hangs is red, with its name
+  const one = async n => { try { return `## ${n}\n${(await limit(CASES[n]({ b, url, from, plant, ADDRESSES, KINDS, open: (how, at = url) => open(b, at, how) }))).join('\n')}`; } catch (e) { return `## ${n}\nit stops: ${e.message.split('\n')[0].slice(0, 200)}`; } };
+  // The cases of the worker wait for real seconds, so a busy machine makes them unsteady: they come after the others, a few at a time.
+  const own = list.filter(n => /^offline/.test(n)), rest = list.filter(n => !own.includes(n)), said = [...await pool(rest, WORKERS, one), ...await pool(own, 3, one)], got = list.map(n => said[[...rest, ...own].indexOf(n)]);
   return got.join('\n') + '\n'; }
 
 // ---- the words of a difference ----
