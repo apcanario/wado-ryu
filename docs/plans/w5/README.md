@@ -55,7 +55,7 @@ The library has a part for some of these, and it would add nothing: in an app th
 
 ## 6. The list for Pedro
 Nothing of this is done before his yes.
-- **A.** What one reaches with the Tab key, a card or an exam row, has the red ring that each button has. A finger never sees it. Picture: with slice 3.
+- **A.** What one reaches with the Tab key has the ring that each button has, in the colour of the page (red, teal or gold): round the sign ⌄ of a card, and round a whole exam row. A finger never sees it. Picture: `2026-12-24-ring-point-a.png`.
 - **B.** The drawer has the name "Menu" for a screen reader, the word that its button has.
 - **C.** On Android the back button closes an open drawer and stays on the page.
 - **D.** Names that a screen reader hears, where today there is none or only English: the four fields, the ✕, the two rows, the button of the mode, the two signs of the search. The exact words: with slice 6.
