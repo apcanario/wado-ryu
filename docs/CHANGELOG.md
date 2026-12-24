@@ -13,6 +13,8 @@ Asked by the conductor session of Pedro's restructure run; Pedro said yes to a d
 - Decided: `tools/tokens.mjs` is a file of the guard and is not changed; it takes the two paths as arguments. No other line of `deploy.yml` changed, so its step "Remove the test tools (the upload takes the whole folder)" stays, and its name is no longer true.
 - Decided: no new copy in `archive/html-versions/` (rule 4 of `AGENTS.md`): the page did not change, and v75 is in git as `index.html` at `5445898`. `archive/`, `sources/`, `images/` and `data/` stay on `main`; they only leave the deploy.
 - Gone from the web, by plan: the old copies, the PDF files, `docs/start-here.html` and all other files of the repo answer 404 after the deploy. No page of the app links to them; they are on GitHub.
+- Proof: the upload, packed with the command of the deploy action and served alone, against the record: `EQUAL`, six parts: 960 looks, 2,070 controls pressed, 27 cases, 167 pictures, none broken. `main` before the change: `EQUAL` too.
+- Found, not repaired: the part `live` of the gate is unsteady. In the first run of this pull request the text on 3 of 32 addresses was a small part of a pixel narrower with the real hosts (0.05 px at most in the lines that the log shows); in the second run these three were equal and two others got no answer in time. The page had the same bytes each time. Run 51477616107 of row W0b, before this change, failed the same way on 4 addresses. The cause is not proved.
 - Not changed: the page, the record of the proof, `archive/`, the branch `archive-2026-12-23`, `portfolio/case.toml` and `case.md`.
 
 ## 23 Dec 2026 · Five cards that emptied the page repaired (v75), and the records (row W0b)
