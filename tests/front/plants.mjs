@@ -140,7 +140,10 @@ export const PLANTS = [
   { name: 'the worker takes the line from a person', files: worker('if (waited) {', 'if (false) {'), cases: ['offline: a picture that a person'] },
   { name: 'a grey that can be read on a flat ground, but not on the glow of a tile', files: { 'src/tokens.css': t => t.replace('--text-muted: #696560;', '--text-muted: #746f6a;') }, cases: ['contrast: light, p390'] },
   { name: 'the fields keep their dark ground in light mode', files: page('[data-theme="light"] input[style*="linear-gradient(160deg"]', '[data-theme="light"] input.none'), cases: ['contrast: the fields, light', 'contrast: the fields, dark, the mode'] },
-  { name: 'the words that wait in a field are too light in light mode', files: page('[data-theme="light"] input::placeholder { color: var(--text-muted);', '[data-theme="light"] input::placeholder { color: #8a9097;'), cases: ['contrast: the fields, light'] },
+  { name: 'the words that wait in a field are too light in light mode', files: page('input::placeholder { color: var(--text-muted);', 'input::placeholder { color: #8a9097;'), cases: ['contrast: the fields, light'] },
+  { name: 'the words that wait in a field have the grey of the browser in dark mode', files: page('input::placeholder { color: var(--text-muted);', '[data-theme="light"] input::placeholder { color: var(--text-muted);'), cases: ['contrast: the fields, dark'] },
+  { name: 'the edge of the filter button is nearly black in light mode', files: page('[data-theme="light"] .line-edge {', '[data-theme="light"] .line-none {'), looks: [L + '#/sport-kumite/drills'] },
+  { name: 'the line in an open card is nearly black in light mode', files: page('[data-theme="light"] .line-in {', '[data-theme="light"] .line-none {'), cases: ['lines: none'] },
   { name: 'the line under the title is hard to read when the clouds move', files: page('[data-theme="light"] .hero-line{color:var(--text-primary)}', ''), cases: ['contrast: light, the moving'] },
   { name: 'the worker asks a hotel for each picture', files: worker(' || bad >= 12', ''), cases: ['offline: a picture that fails'] },
 ];

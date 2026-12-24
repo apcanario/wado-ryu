@@ -16,5 +16,5 @@ export function smNote(title,col,bg,brd,body){return <div style={{marginTop:"0.2
 export function smZoneHeader(name,relevance,muscles,accent){return <div style={{margin:"0.2rem 0 0.7rem",paddingBottom:"var(--sp-3)",borderBottom:"var(--surface-border)"}}>
   <div style={{fontFamily:mono,fontSize:"var(--text-lg)",fontWeight:700,color:accent}}>{name}</div>
   {relevance&&<p style={{fontSize:"var(--text-base)",color:"var(--text-secondary)",lineHeight:1.6,margin:"0.35rem 0 0"}}>{relevance}</p>}
-  {muscles&&muscles.length>0&&<div style={{display:"flex",flexWrap:"wrap",gap:"var(--sp-2)",marginTop:"0.45rem"}}>{muscles.map(function(m,i){return <span key={i} style={{fontSize:"var(--text-xs)",fontFamily:mono,padding:"2px 8px",borderRadius:10,border:"1px solid #2a2a30",color:"var(--text-muted)"}}>{smL(m)}</span>;})}</div>}
+  {muscles&&muscles.length>0&&<div style={{display:"flex",flexWrap:"wrap",gap:"var(--sp-2)",marginTop:"0.45rem"}}>{muscles.map(function(m,i){return <span key={i} className="line-edge" style={{fontSize:"var(--text-xs)",fontFamily:mono,padding:"2px 8px",borderRadius:10,border:"1px solid #2a2a30",color:"var(--text-muted)"}}>{smL(m)}</span>;})}</div>}
 </div>;}

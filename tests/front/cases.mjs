@@ -69,6 +69,12 @@ export const CASES = {
       out.push(...f.map((x, i) => `${name}: "${x.words}"${x.waits ? ' waits there' : ''}, ${each[i] >= 4.5 ? 'can be read' : `hard to read, ${each[i]?.toFixed(1)}:1`}`)); }
     return out.length === 2 ? out : [`${name}: ${out.length} fields`]; })))).flat()])),
 
+  // A line in light mode with a literal colour of dark mode is nearly black. Looked at with the first things open.
+  async 'lines: none is nearly black in light mode'({ open, KINDS }) { const out = []; let n = 0; await pool(KINDS, 4, async ({ kind, hash }) => inside(open, { low: true, flat: true, saved: { 'wrh-theme': 'light' } }, async a => { await a.load(hash);
+    await a.page.evaluate(() => { for (const s of ['.lib-grid > div', '.lib-filter-panel ~ div', '#root [aria-expanded]', '.responsive-container > .content-card > div']) for (const e of [...document.querySelectorAll(s)].slice(0, 2)) (e.matches('[aria-expanded]') || getComputedStyle(e).cursor === 'pointer' ? e : e.firstElementChild)?.click?.(); }); await a.call('settle'); if (await a.where() !== hash) { await a.load(hash); }
+    const r = await a.page.evaluate(() => { const bad = new Set(); let n = 0; for (const e of document.querySelectorAll('#root *')) { const s = getComputedStyle(e); if (!e.getClientRects().length) continue; for (const d of ['Top', 'Right', 'Bottom', 'Left']) { if (!parseFloat(s[`border${d}Width`]) || s[`border${d}Style`] === 'none' || s.borderImageSource !== 'none') continue; n++; const [r, g, b, a = 1] = s[`border${d}Color`].match(/[\d.]+/g).map(Number); if (a > .5 && Math.max(r, g, b) < 60) bad.add(`${e.localName} ${r},${g},${b}`); } } return { n, bad: [...bad] }; }); n += r.n; out.push(...r.bad.map(l => `${kind}: ${l}`)); }));
+    return [`${n > 500 ? 'many' : n} lines, nearly black: ${out.length || 'none'}`, ...out.sort()]; },
+
   // ---- the drawer and the search ----
   async 'drawer: open, shut, its links'({ open }) {
     return inside(open, {}, async a => { const out = []; await a.load('#/kihon'); await tap(a, sel.menu); out.push(await drawer(a)); const items = await a.page.evaluate(() => [...document.querySelectorAll('#root [style*="z-index: 1000"] button')].map(b => b.innerText.replace(/\s+/g, ' '))); out.push(`its links: ${items.join(', ')}`);

@@ -2,6 +2,17 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 24 Dec 2026 · Two leftovers of dark mode (board item 15)
+
+Asked by the conductor session of Pedro's restructure run. Pedro said yes to both points on 24 December 2026. Models: not named here, by a rule of this run.
+
+- Done, dark mode: the words that wait in the four search fields have the muted text colour (`#8a9097`). They had the grey of the browser, 4.0 to 4.1 to 1; now 4.5 or more. No text of the page is under the limit now by the measure of the proof, the fields too.
+- Done, light mode: three thin lines are no longer nearly black. The edge of the filter button and the edge of the small words for muscles have `--border-active`; the line in an open card of the warm-up and in the box of the injuries has `--border`.
+- Dark mode keeps its lines: their colours there are not those of the two names, so the change is for light mode alone.
+- Done: a new case, `lines: none is nearly black in light mode`, red on the page before. Three planted faults.
+- Found, not changed: two lines that fade out keep `#2a2a32` too, the one in an open card of the libraries and the one beside a heading of the start page. A fade is no edge, and Pedro was not asked about them.
+- The record of the proof is made again, for these colours alone.
+
 ## 24 Dec 2026 · The plan for the shared parts, and the first one: the filters (row W5, slice 1)
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run; one fresh reader attacked the plan.
