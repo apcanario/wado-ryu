@@ -24,7 +24,7 @@ export const PLANTS = [
   { name: 'one word on the start page, in English alone', files: page(`"Os 15 kata do programa":"All 15 kata of the syllabus"} color`, `"Os 15 kata do programa":"All 15 katas of the syllabus"} color`), looks: [E + '#/'] },
   { name: 'the footer of every page', files: each('AWIKP (EN+PT)', 'AWIKP (PT+EN)'), looks: [D + '#/credits'] },
   { name: 'the words of a picture for a screen reader', files: page('alt={k.name+" embusen diagram"}', 'alt=""'), looks: [D + '#/kata/pinan-godan'] },
-  { name: 'the text of the page has another language in English', files: page("(LANG==='pt'&&typeof GLOSSARY_PT!=='undefined')?GLOSSARY_PT:GLOSSARY;", 'GLOSSARY_PT;'), looks: [E + '#/glossary'] },
+  { name: 'the text of the page has another language in English', files: page("(LANG==='pt')?GLOSSARY_PT:GLOSSARY;", 'GLOSSARY_PT;'), looks: [E + '#/glossary'] },
   // ---- pictures ----
   { name: 'one picture is another one', files: page('{...KATA_IMAGES[photoKey]}', '{...KATA_IMAGES[k.id==="chinto"?"bassai_photo":photoKey]}'), looks: [D + '#/kata/chinto'] },
   { name: 'one picture does not load: a file that is not there', files: page('{...KATA_IMAGES[photoKey]}', '{...KATA_IMAGES[photoKey]} {...(k.id==="bassai"&&{src:"images/none.jpg"})}'), looks: [D + '#/kata/bassai'] },

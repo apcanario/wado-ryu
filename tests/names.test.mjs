@@ -1,7 +1,7 @@
 // Every name that the scripts of the page use must be defined: in the file, by an import, or by the browser.
 // A view that uses an undefined name draws a blank page and gives no build error, so this fails instead.
-// And no `typeof X!=='undefined'` may be false by accident: 32 places of src/app.jsx ask that before they take the Portuguese text or a picture.
-// A name that is not imported makes such a place quietly English, or empty, with no error (trap 1 of docs/plans/2026-12-23-refactor.md).
+// And no `typeof X!=='undefined'`: until step 4 of the refactor 33 places asked that before they took the Portuguese text or a picture. A name that
+// is not imported makes such a place quietly English, or empty, with no error (trap 1 of docs/plans/2026-12-23-refactor.md).
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { test } from "node:test";
@@ -27,8 +27,7 @@ export function names(files) {
   host.getSourceFile = (name, ...rest) => (name in at ? ts.createSourceFile(name, at[name], options.target, true) : source(name, ...rest));
   host.fileExists = (name) => name in at || ts.sys.fileExists(name);
   const program = ts.createProgram(Object.keys(at), options, host);
-  const checker = program.getTypeChecker();
-  const out = { syntax: [], names: [], asked: [], lost: [] };
+  const out = { syntax: [], names: [], asked: [] };
   for (const [name, path] of Object.keys(files).map((n) => [n, root + n])) {
     const file = program.getSourceFile(path);
     const line = (pos) => `${name} line ${file.getLineAndCharacterOfPosition(pos).line + 1}`;
@@ -36,10 +35,7 @@ export function names(files) {
     out.names.push(...program.getSemanticDiagnostics(file).filter((d) => UNDEFINED_NAME.has(d.code) && !text(d, path)).map((d) => `${line(d.start)}: ${file.text.slice(d.start, d.start + d.length)}`));
     (function visit(node) {
       if (ts.isBinaryExpression(node) && ts.isTypeOfExpression(node.left) && node.right.text === "undefined") {
-        const what = node.left.expression;
-        out.asked.push(what.getText());
-        const symbol = ts.isIdentifier(what) && checker.getSymbolAtLocation(what);
-        if (!symbol?.declarations?.length) out.lost.push(`${line(node.pos)}: ${what.getText()}`);
+        out.asked.push(`${line(node.pos)}: ${node.left.expression.getText()}`);
       }
       ts.forEachChild(node, visit);
     })(file);
@@ -57,10 +53,7 @@ const page = names(files);
 
 test("the scripts parse", () => assert.deepEqual(page.syntax, []));
 test("every name the scripts use is defined", () => assert.deepEqual(page.names, [], `used and not defined: ${page.names.join("; ")}`));
-test("no typeof X!=='undefined' is false by accident", () => {
-  assert.ok(page.asked.length >= 32, `only ${page.asked.length} such tests found: the search is broken`);
-  assert.deepEqual(page.lost, [], `these names are not there, so the page shows English in Portuguese: ${page.lost.join("; ")}`);
-});
+test("no typeof X!=='undefined' stands before a text or a picture", () => assert.deepEqual(page.asked, [], "import the name, and take the test away: with a lost import it is quietly false"));
 test("the scripts in index.html parse, and their names are defined", () => {
   const code = inline(read("index.html"));
   assert.ok(code.includes("wrh-theme"), "no script found in index.html: the search is broken");
@@ -72,9 +65,8 @@ test("the scripts in index.html parse, and their names are defined", () => {
 test("a name that is not imported is found", () => {
   const gone = ["KIHON_SECTIONS_PT", "KATA_IMAGES", "marked"];
   const none = (text) => text.replace("import { marked } from 'marked';", "").replace(/^import \{[^}]*\} from/gm, (line) => line.replace(/\b(KIHON_SECTIONS_PT|KATA_IMAGES)\b,?/g, "")).replace(/^import (KIHON_SECTIONS_PT|KATA_IMAGES) .*$/gm, "");
-  const { names: undefinedNames, lost } = names(Object.fromEntries(Object.entries(files).map(([f, t]) => [f, f.endsWith("x") ? none(t) : t])));
+  const { names: undefinedNames } = names(Object.fromEntries(Object.entries(files).map(([f, t]) => [f, f.endsWith("x") ? none(t) : t])));
   for (const name of gone) {
     assert.ok(undefinedNames.some((l) => l.endsWith(`: ${name}`)), `${name}: not found as a name`);
-    assert.ok(lost.some((l) => l.endsWith(`: ${name}`)), `${name}: not found as a typeof`);
   }
 });
