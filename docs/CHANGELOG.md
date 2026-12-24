@@ -2,6 +2,19 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 24 Dec 2026 · The search fields in light mode
+
+Reported by Pedro from his phone, with a picture, on 24 December 2026: the search field in the drawer was nearly black in light mode. Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
+
+- Done: the four search fields (the drawer, the search page, the glossary, a category) have the light ground of a card in light mode, and the words that wait in them have the muted text colour. Before: 1.0 to 1.9 to 1; now 4.5 or more. Dark mode did not change.
+- The cause: a style in the page has the ground of dark mode, and one rule of the CSS replaces it in light mode. The rule named `div` and `button`, not `input`. It is old: the page of 23 May 2026 has it already, and the copies v58 to v73. The colours of the same day (pull request 26) did not bring it.
+- Looked for in light mode on one address of each kind, at rest, with things opened, and with the drawer: no other ground has the fault. Also looked at: a phone in dark mode with the page in light, and a change of the mode while the drawer is open.
+- Why the proof was green: it reads the text of the page, and what stands in a field is no text of the page. The flat measure does not see a gradient. The drawer and two of the fields come only after a press.
+- Done: four new cases, `contrast: the fields`, look into each field, empty and with words, on the real pixels. On the page before this repair they are red. Two planted faults.
+- Found by them, not changed, because dark mode stays as it is: the words that wait in a field are 4.0 to 4.1 in dark mode. The record says so in words. With three kinds of dark lines in light mode this is board item 15, for Pedro.
+- The record of the proof is made again, for the ground of the fields and their waiting words in light mode alone.
+- Picture: `docs/plans/w5/2026-12-24-fields-before-after.png`.
+
 ## 24 Dec 2026 · The last weak texts, and a white belt that is white (board item 12)
 
 Asked by the conductor session of Pedro's restructure run. Pedro said yes to all three points on 24 December 2026. Models: not named here, by a rule of this run.
