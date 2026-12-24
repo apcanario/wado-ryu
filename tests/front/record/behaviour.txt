@@ -301,7 +301,7 @@ the third card open: Shisei — Posicoes, 1205 letters
 the next address: Tsuki — Socos, 971 letters
 the same, from the list: Tsuki — Socos, 971 letters
 a card of a category open: Kumite Desportivo, 1779 letters
-the other category: Drills de Wado-Ryū, 2491 letters
+the other category: Drills de Wado-Ryū, 1949 letters
 a second search: the field says "geri"
 ## swipe: from the left edge, and those that do nothing
 edge, 100 px: #/kata

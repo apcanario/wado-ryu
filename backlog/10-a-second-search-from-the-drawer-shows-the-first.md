@@ -2,7 +2,7 @@
 id: 10-a-second-search-from-the-drawer-shows-the-first
 type: code
 size: S
-state: inbox
+state: done
 blocked_by: []
 touches:
 needs_pedro:
@@ -10,6 +10,7 @@ place:
 model:
 done_when: a second search from the drawer shows its own word and results
 claim:
+closed: 2026-12-24
 ---
 
 # A second search from the drawer shows the first one

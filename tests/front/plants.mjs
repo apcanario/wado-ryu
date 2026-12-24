@@ -47,6 +47,9 @@ export const PLANTS = [
   { name: 'the search begins at one letter', files: page("if(!q||q.length<2) return [];const ql", "if(!q||q.length<1) return [];const ql"), cases: ['search: from the drawer'] },
   { name: 'the search sees large letters as other letters', files: page('const ql=q.toLowerCase();const r=[];', 'const ql=q;const r=[];'), cases: ['search: from the drawer'] },
   { name: 'a list where the card expects one text empties the page', files: page('Array.isArray(body)?', 'false?'), cases: ['cards with a warning'] },
+  { name: 'a second search shows the first one', files: page('<SearchView key={visit.current.n} query=', '<SearchView query='), cases: ['search: a second'] },
+  { name: 'the word of the address again shows another word', files: page('<SearchView key={visit.current.n} query=', '<SearchView key={view.query} query='), cases: ['search: a second'] },
+  { name: 'an open card of one section is open in the next', files: page('<KihonSectionView key={visit.current.n} id=', '<KihonSectionView id='), cases: ['one kind'] },
   { name: 'the drawer stays after a link', files: page('const go=(v)=>{onNav(v);onClose();};', 'const go=(v)=>{onNav(v);};'), cases: ['drawer'] },
   // ---- what the first fresh reader found (2026-12-23) ----
   { name: 'the text of one drill under the sessions', files: { 'src/content/pt/session-drills.json': t => t.replace('"desc": "', '"desc": "X') }, cases: ['sessions'] },
