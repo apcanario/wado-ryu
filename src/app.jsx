@@ -24,32 +24,13 @@ import { SportKumiteHub } from './screens/SportKumiteHub.jsx';
 import { SportKumiteSessionsView } from './screens/SportKumiteSessionsView.jsx';
 import { KataListView } from './screens/KataListView.jsx';
 import { KataDetailView } from './screens/KataDetailView.jsx';
+import { KihonView } from './screens/KihonView.jsx';
 import { CM } from './parts/categories.js';
 import { viewToHash, hashToView } from './routes.js';
 
 function LineageConnector({color}){
   var c=color||"var(--accent-orange)";
   return <div style={{height:32,width:1,borderLeft:"1px solid "+c,opacity:0.55,margin:"0 auto"}}/>;
-}
-function KihonView({onNav,onMenu,onHome}){
-  return <PageShell title={LANG==='pt'?"Refer\u00EAncia Kihon":"Kihon Reference"} subtitle={LANG==='pt'?"T\u00E9cnicas fundamentais do Wado-Ryū":"Fundamental techniques of Wado-Ryū"} onMenu={onMenu} onHome={onHome}>
-    <p style={{fontSize:"var(--text-base)",color:"var(--text-muted)",margin:"var(--sp-2) 0 0.8rem",lineHeight:1.6}}>The building blocks of all Wado-Ryū technique. Tap a section for illustrated reference sheets and descriptions from the WIKF Belgium Handbook.</p>
-    <div className="lvgrid">
-      {(LANG==='pt'?KIHON_SECTIONS_PT:KIHON_SECTIONS).map(s=><button key={s.id} className={"nav-tile nav-tile-row tile-grad-red-gold"} onClick={()=>onNav({type:"kihonSection",id:s.id})}>
-        <div style={{position:"relative",zIndex:1,display:"flex",alignItems:"center",gap:"0.8rem",width:"100%"}}>
-          <span className="tile-icon" style={{background:"var(--accent-orange)15",color:"var(--accent-orange)"}}>{MI({name:s.icon,size:20})}</span>
-          <div style={{flex:1,minWidth:0}}>
-            <div style={{fontWeight:700,fontSize:"var(--text-lg)",color:"var(--text-primary)"}}>{s.name}</div>
-            <div style={{fontSize:"var(--text-sm)",color:monoLight,marginTop:"var(--sp-1)",fontFamily:mono,fontWeight:500}}>{s.count} {LANG==='pt'?'técnicas':'techniques'}</div>
-          </div>
-          <span style={{color:"var(--text-dim)",fontSize:"var(--text-md)",flexShrink:0}}>{"›"}</span>
-        </div>
-      </button>)}
-    </div>
-    <div className="content-card" style={{textAlign:"center",marginTop:"var(--sp-5)",padding:"0.6rem"}}>
-      <p style={{fontSize:"var(--text-sm)",color:monoLight,fontFamily:mono,fontWeight:500}}>Illustrations: WIKF Belgium Handbook (Stan Weckx, 2020)</p>
-    </div>
-  </PageShell>
 }
 function KihonSectionView({id,onMenu,onHome}){
   const section=(LANG==='pt'?KIHON_SECTIONS_PT:KIHON_SECTIONS).find(s=>s.id===id);
