@@ -1,4 +1,5 @@
-// The build: index.html and src/ -> dist/, the folder that the deploy sends. `npm run build`.
+// The build: index.html, src/ and tools/sw.js -> dist/, the folder that the deploy sends. `npm run build`.
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { defineConfig } from 'vite';
 
@@ -17,5 +18,12 @@ export default defineConfig({
   plugins: [{
     name: 'tokens.css at its old address', // for one version: a page of v75 in the cache of a phone asks for it
     generateBundle() { this.emitFile({ type: 'asset', fileName: 'tokens.css', source: readFileSync(new URL('src/tokens.css', import.meta.url)) }); },
+  }, {
+    name: 'the worker, with the list of the files and what their bytes must be',
+    generateBundle: { order: 'post', handler(_, bundle) {
+      const sha = (how, x) => createHash(how).update(x), files = Object.values(bundle).filter(f => f.fileName !== 'tokens.css').map(f => [f.fileName === 'index.html' ? './' : f.fileName, `sha256-${sha('sha256', f.code ?? f.source).digest('base64')}`]).sort();
+      const list = JSON.stringify(Object.fromEntries(files), null, 2), worker = readFileSync(new URL('tools/sw.js', import.meta.url), 'utf8');
+      this.emitFile({ type: 'asset', fileName: 'sw.js', source: worker.replace('__FILES__', () => list).replace('__VERSION__', sha('sha256', list).digest('hex').slice(0, 12)) });
+    } },
   }],
 });

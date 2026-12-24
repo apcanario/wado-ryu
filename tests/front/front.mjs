@@ -3,8 +3,8 @@
 //   node tests/front/front.mjs plant           planted faults: each one must be found
 //   node tests/front/front.mjs twice           two runs of the same page, the second in the other order: 0 differences
 //   node tests/front/front.mjs write <commit>  make the record again, from a commit of main (never to make a red check green)
-//   node tests/front/front.mjs live            the real cdnjs, Google and YouTube, not the stand-ins (needs a network that is open)
-//   node tests/front/front.mjs live files      each file of the repo on the live site: site/ answers 200, all else 404 (seconds)
+//   node tests/front/front.mjs live            the real YouTube, and the real hosts of the page of the record, not the stand-ins (needs a network that is open)
+//   node tests/front/front.mjs live files      each file on the live site: those of the built site answer 200, all else of the repo 404 (seconds)
 //   --only a,b  addresses or cases that begin with a or b    --part first,again,wide,press-pt,press-en,cases    --shots <dir>  keep the pictures that differ
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -96,8 +96,8 @@ async function press(b, url, jobs) {
 }
 
 // ---- the cases: what a person does (cases.mjs) ----
-async function feel(b, url, names) { const list = Object.keys(CASES).filter(n => !names || names.some(o => n.startsWith(o)));
-  const got = await pool(list, WORKERS, async n => { try { return `## ${n}\n${(await CASES[n]({ b, url, ADDRESSES, KINDS, open: how => open(b, url, how) })).join('\n')}`; } catch (e) { return `## ${n}\nit stops: ${e.message.split('\n')[0].slice(0, 200)}`; } });
+async function feel(b, url, names, from, plant = {}) { const list = Object.keys(CASES).filter(n => !names || names.some(o => n.startsWith(o)));
+  const got = await pool(list, WORKERS, async n => { try { return `## ${n}\n${(await CASES[n]({ b, url, from, plant, ADDRESSES, KINDS, open: (how, at = url) => open(b, at, how) })).join('\n')}`; } catch (e) { return `## ${n}\nit stops: ${e.message.split('\n')[0].slice(0, 200)}`; } });
   return got.join('\n') + '\n'; }
 
 // ---- the words of a difference ----
@@ -136,10 +136,14 @@ async function check(b, from, plant, { list = parts, pick = {}, quiet = false } 
           say(`${k}: ${l.length} values\n${show(0, l)}`); } }
       if (!pick.looks && !only && !quiet && p !== 'wide') { const n = new Set(Object.values(got).flatMap(g => g.pictures)), all = read('pictures.txt').split('\n').filter(l => l && l[0] !== '#').map(l => l.split('\t')[0]), gone = all.filter(x => !n.has(x)); if (gone.length) say(`${gone.length} of ${all.length} pictures are on no address: ${gone.slice(0, 5)}`);
         console.log(`${p}: ${jobs.length} looks, ${Object.values(got).reduce((m, g) => m + g.pictures.length, 0)} pictures shown, ${n.size} different ones, none broken; ${secs()} s`); } }
-    const compare = async (name, now, run) => { const was = blocks(name), is = blocks(now), k = Object.keys(is).filter(k => was[k] !== is[k]); if (!k.length) return;
-      const again = blocks(await run(await before(), k)); for (const x of k) if (again[x] === is[x]) other++; else say(`${x}\n${show(0, lines(again[x], is[x]))}`); };
+    const compare = async (name, now, run) => { const was = blocks(name), is = blocks(now); for (const x of Object.keys(is).filter(x => !(x in was))) say(`${x}: not in the record\n${show(0, is[x].split('\n').slice(1), 40)}`);
+      const k = Object.keys(is).filter(k => k in was && was[k] !== is[k]); if (!k.length) return;
+      const own = /^(offline|network|faces)/; // these lines are of the built site: the page of the record has no worker and cannot say them again
+      for (const x of k.filter(x => own.test(x))) say(`${x}\n${show(0, lines(was[x], is[x]))}`);
+      const rest = k.filter(x => !own.test(x)); if (!rest.length) return;
+      const again = blocks(await run(await before(), rest)); for (const x of rest) if (again[x] === is[x]) other++; else say(`${x}\n${show(0, lines(again[x], is[x]))}`); };
     if (list.some(p => /^press/.test(p))) { const j = pick.press ? PRESS.filter(j => pick.press.includes(`${j.lang} ${j.hash}`)) : pressed(list); if (j.length) { const now = await press(b, s.url, j); await compare(zip('press.txt.gz'), now, (u, k) => press(b, u, PRESS.filter(j => k.includes(`${j.lang} ${j.hash}`)))); if (!quiet) console.log(`${list.filter(p => /^press/.test(p))}: ${now.split('\n').length - 1 - j.length} controls on ${j.length} addresses; ${secs()} s`); } }
-    if (list.includes('cases')) { const now = await feel(b, s.url, pick.cases ?? only); if (now.trim()) { await compare(read('behaviour.txt'), now, (u, k) => feel(b, u, k)); if (!quiet) console.log(`cases: ${now.split(/^## /m).length - 1}; ${secs()} s`); } }
+    if (list.includes('cases')) { const now = await feel(b, s.url, pick.cases ?? only, from, plant); if (now.trim()) { await compare(read('behaviour.txt'), now, (u, k) => feel(b, u, k, `git:${rec.app}`)); if (!quiet) console.log(`cases: ${now.split(/^## /m).length - 1}; ${secs()} s`); } }
     if (!quiet && !only && !part) { const have = new Set(Object.values(LOOKS).flat().map(id)), lost = Object.keys(rec.states).filter(k => !have.has(k)); if (lost.length) say(`${lost.length} states of the record are opened no more: ${lost.slice(0, 5)}`); }
   } finally { s.close(); old?.close(); }
   if (other && !quiet) console.log(`  ${other} are not as in the record, and equal to the page of the record drawn on this machine`);
@@ -166,11 +170,11 @@ else { const b = await browser(); try {
     console.log(`${L.length} looks, ${pics.size} pictures; ${secs()} s`);
     }
     if (parts.includes('press-pt') && parts.includes('press-en')) writeFileSync(at('press.txt.gz'), gzipSync(await press(b, s.url, PRESS), { level: 9 })); console.log(`presses; ${secs()} s`);
-    if (parts.includes('cases')) writeFileSync(at('behaviour.txt'), await feel(b, s.url)); s.close(); console.log(`the record, from ${app}; ${secs()} s`);
+    if (parts.includes('cases')) writeFileSync(at('behaviour.txt'), await feel(b, s.url, undefined, `git:${app}`)); s.close(); console.log(`the record, from ${app}; ${secs()} s`);
   } else if (command === 'twice') {
     const s = await serve(from); let n = 0;
     for (const p of parts.filter(p => LOOKS[p])) { const j = jobsOf(p), full = !!only, x = await see(b, s.url, j, full), y = await see(b, s.url, [...j].reverse(), full), d = j.filter(k => x[id(k)].look !== y[id(k)].look || (k.shot && far(x[id(k)].png, y[id(k)].png))); n += d.length; for (const k of d) if (k.shot) keep(id(k), x[id(k)].png, y[id(k)].png); console.log(`${p}: ${j.length} looks twice, ${d.length} differ: ${d.slice(0, 5).map(id)}; ${secs()} s`); for (const k of d.slice(0, 10)) console.log(show(0, [id(k), ...x[id(k)].broken, ...y[id(k)].broken, ...(full ? [...differ(x[id(k)], y[id(k)]), k.shot && x[id(k)].png ? `${far(x[id(k)].png, y[id(k)].png)} pixels` : ''] : [])])); }
-    for (const [p, run] of [...['press-pt', 'press-en'].map(p => [p, () => press(b, s.url, pressed([p]))]), ['cases', () => feel(b, s.url, only)]]) if (parts.includes(p)) { const x = blocks(await run()), y = blocks(await run()), d = Object.keys(x).filter(k => x[k] !== y[k]); n += d.length; console.log(`${p}: ${Object.keys(x).length} twice, ${d.length} differ; ${secs()} s`); for (const k of d.slice(0, 10)) console.log(`  ${k}\n${show(0, lines(x[k], y[k]))}`); }
+    for (const [p, run] of [...['press-pt', 'press-en'].map(p => [p, () => press(b, s.url, pressed([p]))]), ['cases', () => feel(b, s.url, only, from ?? ROOT)]]) if (parts.includes(p)) { const x = blocks(await run()), y = blocks(await run()), d = Object.keys(x).filter(k => x[k] !== y[k]); n += d.length; console.log(`${p}: ${Object.keys(x).length} twice, ${d.length} differ; ${secs()} s`); for (const k of d.slice(0, 10)) console.log(`  ${k}\n${show(0, lines(x[k], y[k]))}`); }
     s.close(); bad = n; console.log(`${n} differences`);
   } else if (command === 'plant') {
     let n = 0;

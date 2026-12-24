@@ -2,10 +2,11 @@
 // A wrong path in the workflow gives a green deploy of an empty or a far too large site, so this fails before it.
 // dist/ is the built site: `npm test` builds it first.
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 
-const read = (file) => readFileSync(new URL(`../${file}`, import.meta.url), "utf8");
+const read = (file, how = "utf8") => readFileSync(new URL(`../${file}`, import.meta.url), how);
 const dist = readdirSync(new URL("../dist/", import.meta.url), { recursive: true, withFileTypes: true }).filter((f) => f.isFile()).map((f) => `${f.parentPath}/${f.name}`.split("/dist/").at(-1).replace(/^\/+/, "")).sort();
 const plain = (file) => file.replace(/-[\w-]{8}(\.\w+)$/, "$1");
 
@@ -20,7 +21,7 @@ test("the workflow builds the site, then uploads dist/ and nothing else", () => 
 
 test("dist/ holds the files of the app and no other", () => {
   const faces = readdirSync(new URL("../src/fonts/", import.meta.url)).filter((f) => f.endsWith(".woff2")).map((f) => `assets/${f}`);
-  assert.deepEqual(dist.map(plain).sort(), [...faces, "assets/index.js", "index.html", "tokens.css"].sort());
+  assert.deepEqual(dist.map(plain).sort(), [...faces, "assets/index.js", "index.html", "sw.js", "tokens.css"].sort());
 });
 
 test("tokens.css stays at its address for a page of v75 in a cache", () => assert.equal(read("dist/tokens.css"), read("src/tokens.css")));
@@ -37,4 +38,11 @@ test("the page and its script name no outside host but YouTube", () => {
   const known = /^https?:\/\/(www\.w3\.org\/|reactjs\.org\/docs\/error-decoder|github\.com\/markedjs\/marked|www\.youtube\.com\/embed\/|$)/;
   const hosts = dist.filter((f) => /\.(html|js|css)$/.test(f)).flatMap((f) => read(`dist/${f}`).match(/https?:\/\/[\w./-]*/g) ?? []);
   assert.deepEqual(hosts.filter((h) => !known.test(h)), []);
+});
+
+test("the worker has each file of the site in its list, with the bytes that are there", () => {
+  const worker = read("dist/sw.js"), files = JSON.parse(/const FILES = (\{[\s\S]*?\});/.exec(worker)[1]);
+  assert.deepEqual(Object.keys(files).sort(), dist.filter((f) => f !== "sw.js" && f !== "tokens.css").map((f) => (f === "index.html" ? "./" : f)).sort());
+  for (const [f, sum] of Object.entries(files)) assert.equal(sum, `sha256-${createHash("sha256").update(read(`dist/${f === "./" ? "index.html" : f}`, null)).digest("base64")}`, f);
+  assert.match(worker, /'wado-ryu-', STORE = OURS \+ '[0-9a-f]{12}'/);
 });
