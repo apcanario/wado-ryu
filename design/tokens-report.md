@@ -312,6 +312,8 @@ Every token starts as primitive. Accept or refuse each proposed semantic name by
 | light | `--accent-orange` on `--bg-code` | 4.20 | `.syl code`, line 114 |
 | dark | `--accent-purple` on `--surface-bg` | 4.49 | pair declared for cards; no single line checked |
 
+Repaired 24 Dec 2026: the chip has `--bg` for its text (5.08 dark, 5.54 light), light `--accent-orange` is `#9f5b1b` (4.51), dark `--accent-purple` is `#9b5ee5` (4.53). `tests/contrast.test.mjs` holds all pairs now.
+
 The pairs were picked by hand from `color` and `background` in the CSS and the inline styles. Gradients, `-faint` tints and literal colours are not measured.
 `contrast.py` does not check the teal and gold accent sets. `--accent-ink` on `--bg` and `--surface-bg`, computed apart, is 4.5:1 or more in all four.
 

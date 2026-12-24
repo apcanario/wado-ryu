@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { HERE, host, pool, ROOT, site } from './app.mjs';
 
 const REC = JSON.parse(readFileSync(join(HERE, 'record/looks.json'), 'utf8')), wait = ms => new Promise(d => setTimeout(d, ms));
-const OLD = `git:${REC.app}`; // the page of v75: one file and tokens.css, no worker
+const OLD = 'git:b32e9daa15fc7f50eef5cf409e988b41c640c1df'; // the page of v75 before the build: one file and tokens.css, no worker
 const STEP2 = 'git:20b8ae988d096648864d2a2b2c46c50224c51caf'; // the last commit of step 2: a worker, and the pictures as text in the script
 const shown = page => page.evaluate(async () => { const i = document.images[0]; if (!i) return 'IS NOT IN THE PAGE'; i.scrollIntoView(); for (let n = 0; n < 60 && !i.complete; n++) await new Promise(d => setTimeout(d, 50)); return i.naturalWidth ? 'is there' : 'is not there'; });
 const SECOND = 'AWIKP (EN+PT)', cuts = async (a, s) => { await a.context.setOffline(true); await s.cut(); }, returns = async (a, s) => { await s.back(); await a.context.setOffline(false); };

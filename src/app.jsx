@@ -749,7 +749,7 @@ function KumiteDrillsLibrary({onMenu,onHome}){
       </div>}
       {tag&&<div style={{display:"flex",alignItems:"center",gap:"0.4rem",marginTop:"0.4rem"}}>
         <span style={{fontSize:"var(--text-sm)",color:"var(--text-muted)",fontFamily:mono}}>{LANG==='pt'?"Etiqueta:":"Tag:"}</span>
-        <button onClick={function(){setTag(null);}} style={{fontSize:"var(--text-sm)",fontFamily:mono,padding:"3px 9px",borderRadius:12,border:"1px solid var(--accent-red)",background:"var(--accent-red)",color:"var(--text-primary)",fontWeight:700,cursor:"pointer"}}>{tag} ✕</button>
+        <button onClick={function(){setTag(null);}} style={{fontSize:"var(--text-sm)",fontFamily:mono,padding:"3px 9px",borderRadius:12,border:"1px solid var(--accent-red)",background:"var(--accent-red)",color:"var(--bg)",fontWeight:700,cursor:"pointer"}}>{tag} ✕</button>
       </div>}
     </div>
     <div style={{fontFamily:mono,fontSize:"var(--text-sm)",color:"var(--text-muted)",margin:"0 0 0.7rem"}}>{drills.length} {LANG==='pt'?(drills.length===1?"exercício":"exercícios"):(drills.length===1?"drill":"drills")}</div>
