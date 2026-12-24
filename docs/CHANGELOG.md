@@ -2,6 +2,21 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 24 Dec 2026 · The pictures are files (step 3 of the refactor, row W3)
+
+Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run; one fresh reader tried to break the first visit, the update and the visit with no network.
+
+- Done: a script took the 167 pictures out of `src/data.js` and `src/app.jsx` into `src/pictures/<group>/<key>.jpg`, by the list of step 0 (`docs/plans/w0/pictures.txt`): the same bytes. `tests/pictures.test.mjs` holds that, and the size of each one.
+- Done: `src/pictures.js` gives each picture its address, width and height; the page keeps the place free, so nothing moves when it comes. Each picture has a `key`: without it the page showed the picture of the last kata until the next one came.
+- Done: the worker takes the pictures after it is at work, four at a time, with a low priority. They have one store for all versions. One that fails does not stop the others; a full phone, an answer 429 and a hotel page do, until the next visit. A new version may take their room.
+- Done: README says that the sport-kumite drills are a collection from multiple coaches (Pedro's words, 24 December 2026). The credit of the named coach stays.
+- Found by the proof, and repaired: with a picture in its place at once, cards below it came with a motion that they never had (39 looks on a phone, 56 on wide screens). A new picture counts as nothing there when the page decides that.
+- The proof: `width`, `height` and the form that the browser takes from them are left out of the look, on an `<img>` alone; the record of the looks did not change. New cases: `pictures: the place`, and four about the pictures and the network. New lines, by plan, in the cases of the network. Seven planted faults of the pictures are written new, twelve more came.
+- Decided: the version stays v75, because no text of the site changes. The credits page of the site still says that the drills are of one coach: a text of the site is a row of its own.
+- Rejected: a store for the pictures of each version (each update would copy 7.4 MB); the pictures in the install of the worker (a person who closes the page in the first minute would have no page with no network); an address made with `import.meta` (an older phone gets an empty page).
+- Measured (gzip): what the first visit needs is 0.63 MB, 7.7 MB before. The pictures, 7.4 MB, come after it. The script is 1.4 MB, 11.2 MB before; on the wire 0.41 MB, 7.5 MB before.
+- Not changed: `archive/`, `sources/`, `images/`, `data/`, the branch `archive-2026-12-23`, `portfolio/case.toml` and `case.md`.
+
 ## 24 Dec 2026 · The page is built, and opens with no network (step 2 of the refactor, row W2)
 
 Asked by the conductor session of Pedro's restructure run. Pedro said yes to the build step in `deploy.yml` on 24 December 2026. Models: not named here, by a rule of this run; one fresh reader tried to break the update path.
