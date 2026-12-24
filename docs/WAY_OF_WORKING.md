@@ -28,7 +28,7 @@ import re
 # ──────────────────────────────────────────────
 CURRENT_VERSION = 64  # the version currently in index.html
 NEW_VERSION = 65
-INDEX_HTML = 'index.html'
+INDEX_HTML = 'site/index.html'
 ARCHIVE_HTML = f'archive/html-versions/karate-handbook-v{CURRENT_VERSION}.html'
 SCRIPT_PATH = os.path.abspath(__file__)
 
@@ -183,7 +183,7 @@ def replace_between_markers(html_content, start_marker, end_marker, new_content)
 
 ### Pattern 4: Version Bump
 
-The deliverable is always `index.html` at the repo root. Before any edits, snapshot the current `index.html` to `archive/html-versions/karate-handbook-v{current}.html`. Then edit `index.html` in place and bump the footer string.
+The deliverable is always `site/index.html`. Before any edits, snapshot the current `site/index.html` to `archive/html-versions/karate-handbook-v{current}.html`. Then edit `site/index.html` in place and bump the footer string.
 
 ```python
 import os
@@ -195,11 +195,11 @@ def archive_and_bump(current_version, new_version):
     # 1. Snapshot current index.html into the archive (idempotent — overwrites
     #    if the archive entry already exists, which is fine when contents match).
     os.makedirs('archive/html-versions', exist_ok=True)
-    shutil.copy2('index.html', archive_path)
+    shutil.copy2('site/index.html', archive_path)
     print(f"  ✓ Archived index.html → {archive_path}")
 
     # 2. Edit index.html in place: bump every footer occurrence.
-    with open('index.html', 'r', encoding='utf-8') as f:
+    with open('site/index.html', 'r', encoding='utf-8') as f:
         content = f.read()
 
     content = content.replace(
@@ -207,7 +207,7 @@ def archive_and_bump(current_version, new_version):
         f'Wado-Ryū Handbook v{new_version}'
     )
 
-    with open('index.html', 'w', encoding='utf-8') as f:
+    with open('site/index.html', 'w', encoding='utf-8') as f:
         f.write(content)
 
     print(f"  ✓ index.html now at v{new_version}")
@@ -307,7 +307,7 @@ Before running any script, verify:
 
 After every script completes:
 
-1. ☐ `index.html` at repo root has the new content + bumped version footer
+1. ☐ `site/index.html` has the new content + bumped version footer
 2. ☐ `archive/html-versions/karate-handbook-v{previous}.html` exists (the snapshot of what `index.html` was before the bump)
 3. ☐ No `.py` scripts remain
 4. ☐ No `page-*`, `temp_*`, `tmp_*` files remain
@@ -318,7 +318,7 @@ After every script completes:
 
 Close of a row: write docs/NEXT.md.
 
-Design values: change `design/tokens.json`, run `npm run tokens`, commit it with `tokens.css`. `npm ci` once, then `npm test` before a push: it also fails on a name the page uses and does not define.
+Design values: change `design/tokens.json`, run `npm run tokens`, commit it with `site/tokens.css`. `npm ci` once, then `npm test` before a push: it also fails on a name the page uses and does not define.
 
 ---
 
@@ -327,9 +327,9 @@ Design values: change `design/tokens.json`, run `npm run tokens`, commit it with
 If a script fails partway through:
 
 - Temp files are still cleaned up (the `finally` block in the template handles this)
-- The archive copy (`archive/html-versions/karate-handbook-v{previous}.html`) is the rollback point — restore by copying it back over `index.html`
+- The archive copy (`archive/html-versions/karate-handbook-v{previous}.html`) is the rollback point — restore by copying it back over `site/index.html`
 - Fix the issue and re-run. The script should be idempotent where possible.
-- If `index.html` was partially written, `cp archive/html-versions/karate-handbook-v{previous}.html index.html` to roll back, then re-run.
+- If `site/index.html` was partially written, `cp archive/html-versions/karate-handbook-v{previous}.html site/index.html` to roll back, then re-run.
 
 ---
 
@@ -394,4 +394,4 @@ content = content.replace(
     f'Wado-Ryū Handbook v{new}'
 )
 ```
-(Always edit `index.html` in place after archiving — see Pattern 4 above.)
+(Always edit `site/index.html` in place after archiving — see Pattern 4 above.)

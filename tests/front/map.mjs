@@ -1,5 +1,5 @@
 // The map of the page on the day of the record: docs/plans/w0/map.md and docs/plans/w0/pictures.txt. For the person who takes the page apart.
-//   node tests/front/map.mjs     reads index.html, addresses.txt and record/. It is no part of the check.
+//   node tests/front/map.mjs     reads site/index.html, addresses.txt and record/. It is no part of the check.
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -7,7 +7,7 @@ import { gunzipSync } from 'node:zlib';
 import { HERE, ROOT } from './app.mjs';
 
 const OUT = join(ROOT, 'docs/plans/w0'), read = f => readFileSync(f, 'utf8'), sha = b => createHash('sha256').update(b).digest('hex').slice(0, 16);
-const page = read(join(ROOT, 'index.html')).split('\n'), slim = page.map(l => l.replace(/;base64,[A-Za-z0-9+/=]+/g, ';base64,'));
+const page = read(join(ROOT, 'site/index.html')).split('\n'), slim = page.map(l => l.replace(/;base64,[A-Za-z0-9+/=]+/g, ';base64,'));
 const line = re => { const i = slim.findIndex(l => re.test(l)); return i < 0 ? '-' : i + 1; };
 const list = read(join(HERE, 'addresses.txt')).split('\n').filter(l => l && !/^# /.test(l)).map(l => l.split('\t'));
 const shown = new Map(read(join(HERE, 'record/pictures.txt')).split('\n').filter(l => l && l[0] !== '#').map(l => { const [k, v] = l.split('\t'); return [k.split(' ')[0], { size: k.split(' ')[2], on: v.split(' ') }]; }));

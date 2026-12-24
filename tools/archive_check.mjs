@@ -17,9 +17,9 @@ if (!kept.size) { console.error(`${BRANCH} has no archive: that proves nothing`)
 for (const [path, f] of kept) { const n = now.get(path); if (!n) bad.push(`gone      ${path}`); else if (n.blob !== f.blob) bad.push(`changed   ${path}`); }
 const added = [...now.keys()].filter(p => !kept.has(p));
 
-// the history: each blob that index.html ever was, on every branch, and what ever happened to a file of the two folders
+// the history: each blob that index.html ever was (in site/ since 2026-12-24), on every branch, and what ever happened to a file of the two folders
 const pages = new Map(); let at = '';
-for (const l of git('log', '--all', '--no-renames', '--raw', '--no-abbrev', '--format=@%H %as', '--', 'index.html').split('\n')) { if (l[0] === '@') at = l.slice(1); else if (l[0] === ':') { const blob = l.split(' ')[3]; if (!/^0+$/.test(blob)) pages.set(blob, at); } }
+for (const l of git('log', '--all', '--no-renames', '--raw', '--no-abbrev', '--format=@%H %as', '--', 'index.html', 'site/index.html').split('\n')) { if (l[0] === '@') at = l.slice(1); else if (l[0] === ':') { const blob = l.split(' ')[3]; if (!/^0+$/.test(blob)) pages.set(blob, at); } }
 const events = new Set(), born = new Map();
 for (const l of git('-c', 'core.quotePath=false', 'log', BRANCH, '-m', '--no-renames', '--name-status', '--format=@%h %as', '--', ...FOLDERS).split('\n')) { if (l[0] === '@') at = l.slice(1); else if (l) { const [how, path] = l.split('\t'); if (how === 'A') born.set(path, at); else events.add(`${how === 'D' ? 'taken away' : 'changed'}  ${at}  ${path}`); } }
 const lost = [...events].filter(e => e.startsWith('taken')).filter(e => !kept.has(e.split('  ')[2]));

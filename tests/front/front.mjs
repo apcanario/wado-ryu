@@ -4,6 +4,7 @@
 //   node tests/front/front.mjs twice           two runs of the same page, the second in the other order: 0 differences
 //   node tests/front/front.mjs write <commit>  make the record again, from a commit of main (never to make a red check green)
 //   node tests/front/front.mjs live            the real cdnjs, Google and YouTube, not the stand-ins (needs a network that is open)
+//   node tests/front/front.mjs live files      each file of the repo on the live site: site/ answers 200, all else 404 (seconds)
 //   --only a,b  addresses or cases that begin with a or b    --part first,again,wide,press-pt,press-en,cases    --shots <dir>  keep the pictures that differ
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -148,7 +149,7 @@ const keep = (k, was, now) => { if (!shots) return; mkdirSync(shots, { recursive
 const NEAR = 2; // of 255: other rounding when a layer is put together in another order. Nobody sees it
 function far(a, b) { const p = pixels(a), q = pixels(b); if (p.length !== q.length) return 'all'; let n = 0; for (let i = 0; i < p.length; i += 3) if (Math.max(Math.abs(p[i] - q[i]), Math.abs(p[i + 1] - q[i + 1]), Math.abs(p[i + 2] - q[i + 2])) > NEAR) n++; return n; }
 
-if (parts.includes('live') || command === 'live') { process.exitCode = await live(ADDRESSES, KINDS, see, id, differ, from === 'site'); }
+if (parts.includes('live') || command === 'live') { process.exitCode = await live(ADDRESSES, KINDS, see, id, differ, from); }
 else { const b = await browser(); try {
   if (command === 'write') {
     if (!from || only) throw new Error('write <commit>: the whole record, from a commit of main (or --part press-pt,press-en or cases: that file alone)');

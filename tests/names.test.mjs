@@ -1,12 +1,12 @@
 // Every name the page's scripts use must be defined: by the scripts, by the browser, or by a library the page loads.
 // A view that uses an undefined name draws a blank page and gives no build error, so this fails instead.
-// It reads every inline script of every root page (all views, opened or not) and asks TypeScript for unresolved names.
+// It reads every inline script of every page in site/ (all views, opened or not) and asks TypeScript for unresolved names.
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import ts from "typescript";
 
-const root = new URL("../", import.meta.url);
+const root = new URL("../site/", import.meta.url);
 const pages = readdirSync(root).filter((name) => name.endsWith(".html"));
 
 // Globals from the <script src> libraries. A new library needs its global here.
@@ -36,6 +36,9 @@ export function undefinedNames(html) {
   const names = program.getSemanticDiagnostics(source).filter((d) => UNDEFINED_NAME.has(d.code)).map((d) => `line ${source.getLineAndCharacterOfPosition(d.start).line + 1}: ${source.text.slice(d.start, d.start + d.length)}`);
   return { syntax, names };
 }
+
+// With no page there is no case below, and no case is a pass.
+test("there is a page to read", () => assert.ok(pages.includes("index.html"), "site/ has no index.html"));
 
 for (const name of pages) {
   const { syntax, names } = undefinedNames(readFileSync(new URL(name, root), "utf8"));

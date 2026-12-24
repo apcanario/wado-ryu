@@ -1,14 +1,14 @@
-// The app pages (the .html files in the root) take their custom properties from tokens.css.
+// The app pages (the .html files in site/) take their custom properties from tokens.css.
 // A page without the link draws without colours and sizes and gives no error, so this fails instead.
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 
-const root = new URL("../", import.meta.url);
+const root = new URL("../site/", import.meta.url);
 const pages = readdirSync(root).filter((name) => name.endsWith(".html"));
 const LINK = /<link\b(?=[^>]*\brel="stylesheet")(?=[^>]*\bhref="tokens\.css")[^>]*>/;
 
-test("the root has a page and tokens.css", () => {
+test("site/ has a page and tokens.css", () => {
   assert.ok(pages.includes("index.html"));
   assert.ok(existsSync(new URL("tokens.css", root)));
 });

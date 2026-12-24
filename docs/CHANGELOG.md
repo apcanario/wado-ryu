@@ -2,6 +2,21 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 24 Dec 2026 · The deploy sends the app only (step 1 of the refactor, row W1)
+
+Asked by the conductor session of Pedro's restructure run; Pedro said yes to a deploy of the site folder only. Models: not named here, by a rule of this run.
+
+- Done: `index.html` and `tokens.css` are in `site/`, moved with `git mv`, not one byte changed (v75 stays). `deploy.yml` sends `site` in place of the whole folder: 2 files, 11.2 MB, where it sent 217 files, 383 MB.
+- Done: the tools and tests follow the move: `package.json` (the two token commands name `site/tokens.css`), `tests/front/`, `tests/page.test.mjs`, `tests/names.test.mjs`, `tools/archive_check.mjs`; README, AGENTS and `docs/WAY_OF_WORKING.md` name the new place.
+- Done: `tests/names.test.mjs` has a case that says there is a page: with none it had no case, and passed. New: `tests/deploy.test.mjs` (the workflow sends `site`, `site/` holds these two files and no other, each own file that the page asks for is there).
+- Done: `node tests/front/front.mjs live files` asks the live site for each file of the repo: the files of `site/` must answer 200, each other one 404. `live site` does it too, and now fails on a wrong answer; before, it only wrote the list.
+- Decided: `tools/tokens.mjs` is a file of the guard and is not changed; it takes the two paths as arguments. No other line of `deploy.yml` changed, so its step "Remove the test tools (the upload takes the whole folder)" stays, and its name is no longer true.
+- Decided: no new copy in `archive/html-versions/` (rule 4 of `AGENTS.md`): the page did not change, and v75 is in git as `index.html` at `5445898`. `archive/`, `sources/`, `images/` and `data/` stay on `main`; they only leave the deploy.
+- Gone from the web, by plan: the old copies, the PDF files, `docs/start-here.html` and all other files of the repo answer 404 after the deploy. No page of the app links to them; they are on GitHub.
+- Proof: the upload, packed with the command of the deploy action and served alone, against the record: `EQUAL`, six parts: 960 looks, 2,070 controls pressed, 27 cases, 167 pictures, none broken. `main` before the change: `EQUAL` too.
+- Found, not repaired: the part `live` of the gate is unsteady. In the first run of this pull request the text on 3 of 32 addresses was a small part of a pixel narrower with the real hosts (0.05 px at most in the lines that the log shows); in the second run these three were equal and two others got no answer in time. The page had the same bytes each time. Run 51477616107 of row W0b, before this change, failed the same way on 4 addresses. The cause is not proved.
+- Not changed: the page, the record of the proof, `archive/`, the branch `archive-2026-12-23`, `portfolio/case.toml` and `case.md`.
+
 ## 23 Dec 2026 · Five cards that emptied the page repaired (v75), and the records (row W0b)
 
 Asked by the conductor session of Pedro's restructure run; Pedro approved the repair on 23 December. Models: not named here, by a rule of this run.
