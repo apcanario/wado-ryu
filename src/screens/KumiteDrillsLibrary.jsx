@@ -3,6 +3,7 @@ import { KUMITE_DRILLS } from '../content/index.js';
 import { ink } from '../parts/grade.js';
 import { mono } from '../parts/fonts.js';
 import { MI } from '../parts/icon.jsx';
+import { PillRow } from '../parts/choice.jsx';
 import { LANG } from '../language.js';
 import { PageShell } from '../parts/page.jsx';
 import { LIB_FILTER_ROW_STYLE, FilterPill, FilterLabel, FilterToggle, FilterSummaryPill, ClearAllBtn, ExpandableCard } from '../parts/library.jsx';
@@ -34,23 +35,23 @@ export function KumiteDrillsLibrary({onMenu,onHome}){
   return <PageShell title={LANG==='pt'?"Exercícios de Kumite":"Kumite Drills"} subtitle={LANG==='pt'?"88 exercícios de combate de competição WKF":"88 WKF competition sparring drills"} accent={accent} onMenu={onMenu} onHome={onHome}>
     <div style={{position:"sticky",top:48,zIndex:90,background:"var(--bg)",margin:"0 -1rem 0.8rem",padding:"0.6rem var(--sp-5) var(--sp-3)",borderBottom:"var(--surface-border)"}}>
       {fBtn}
-      <div className={"lib-filter-panel"+(fOpen?" open":"")}>
+      <div className={"lib-filter-panel"+(fOpen?" open":"")} inert={fOpen?undefined:""}>
         <div className="content-card" style={{padding:16,marginTop:"var(--sp-3)",boxShadow:"0 2px 12px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.02)"}}>
-          <FilterLabel>{LANG==='pt'?"Categoria":"Category"}</FilterLabel>
-          <div style={rowStyle}>
+          <FilterLabel id="filter-1">{LANG==='pt'?"Categoria":"Category"}</FilterLabel>
+          <PillRow label="filter-1" style={rowStyle}>
             {pill('c-all',allLbl,cnt({cat:'all'}),cat==='all',accent,function(){setCat('all');})}
             {cats.map(function(c){return pill('c-'+c.id,L(c.name),cnt({cat:c.id}),cat===c.id,ink(c.color),function(){setCat(cat===c.id?'all':c.id);});})}
-          </div>
-          <FilterLabel>{LANG==='pt'?"Nível":"Level"}</FilterLabel>
-          <div style={rowStyle}>
+          </PillRow>
+          <FilterLabel id="filter-2">{LANG==='pt'?"Nível":"Level"}</FilterLabel>
+          <PillRow label="filter-2" style={rowStyle}>
             {pill('l-all',allLbl,cnt({lvl:'all'}),lvl==='all',accent,function(){setLvl('all');})}
             {Object.keys(levels).map(function(k){return pill('l-'+k,L(levels[k].label),cnt({lvl:k}),lvl===k,ink(levels[k].color),function(){setLvl(lvl===k?'all':k);});})}
-          </div>
-          <FilterLabel>{LANG==='pt'?"Formato":"Format"}</FilterLabel>
-          <div style={rowStyle}>
+          </PillRow>
+          <FilterLabel id="filter-3">{LANG==='pt'?"Formato":"Format"}</FilterLabel>
+          <PillRow label="filter-3" style={rowStyle}>
             {pill('f-all',allLbl,cnt({fmt:'all'}),fmt==='all',accent,function(){setFmt('all');})}
             {Object.keys(formats).map(function(k){return pill('f-'+k,L(formats[k].label),cnt({fmt:k}),fmt===k,"var(--accent-aqua)",function(){setFmt(fmt===k?'all':k);});})}
-          </div>
+          </PillRow>
           <ClearAllBtn onClick={clearAll} color={accent}/>
         </div>
       </div>

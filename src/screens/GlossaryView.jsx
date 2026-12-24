@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { GLOSSARY, GLOSSARY_PT } from '../content/index.js';
 import { mono, monoLight } from '../parts/fonts.js';
 import { MI } from '../parts/icon.jsx';
+import { PillRow, pillState } from '../parts/choice.jsx';
 import { LANG } from '../language.js';
 import { TopBar, BackLink } from '../parts/page.jsx';
 
@@ -16,7 +17,7 @@ export function GlossaryView({onMenu,onHome}){
     <div className="responsive-container" style={{paddingTop:0,paddingBottom:"var(--sp-7)"}}>
     <div style={{padding:"var(--sp-5) 0 0.6rem",display:"flex",alignItems:"center",gap:"var(--sp-3)"}}><span style={{fontSize:"var(--text-xl)"}}>{MI({name:"translate",size:25})}</span><h2 style={{fontSize:"var(--text-xl)",fontWeight:700,color:"var(--accent-orange)"}}>Japanese Glossary</h2><span style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-sm)",color:monoLight}}>{total}</span></div><BackLink/>
     {showSearch&&<input value={q} onChange={e=>setQ(e.target.value)} placeholder="Search Japanese or English..." autoFocus style={{width:"100%",background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px solid var(--border-active)",borderRadius:14,padding:"0.6rem 0.9rem",color:"var(--text-primary)",fontSize:"var(--text-md)",fontFamily:"'DM Sans',sans-serif",marginBottom:"0.6rem",outline:"none"}}/>}
-    <div style={{display:"flex",gap:"var(--sp-2)",overflowX:"auto",WebkitOverflowScrolling:"touch",paddingBottom:"var(--sp-3)",marginBottom:"var(--sp-4)"}}>{cats.map(c=><button key={c} onClick={()=>setCat(c)} style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-xs)",padding:"0.4rem 0.7rem",minHeight:36,borderRadius:14,border:"1px solid "+(cat===c?"var(--accent-orange)":"var(--border)"),background:cat===c?"var(--accent-orange)18":"transparent",color:cat===c?"var(--accent-orange)":"var(--text-muted)",cursor:"pointer",whiteSpace:"nowrap",flexShrink:0}}>{c}</button>)}</div>
+    <PillRow style={{display:"flex",gap:"var(--sp-2)",overflowX:"auto",WebkitOverflowScrolling:"touch",paddingBottom:"var(--sp-3)",marginBottom:"var(--sp-4)"}}>{cats.map(c=><button key={c} {...pillState(cat===c)} onClick={()=>setCat(c)} style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-xs)",padding:"0.4rem 0.7rem",minHeight:36,borderRadius:14,border:"1px solid "+(cat===c?"var(--accent-orange)":"var(--border)"),background:cat===c?"var(--accent-orange)18":"transparent",color:cat===c?"var(--accent-orange)":"var(--text-muted)",cursor:"pointer",whiteSpace:"nowrap",flexShrink:0}}>{c}</button>)}</PillRow>
     <div className="lvgrid3">{groups.map((g,i)=><div key={i} className="content-card" style={{padding:"var(--sp-5)"}}>
       <div style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-sm)",color:"var(--accent-orange)",letterSpacing:"0.05em",marginBottom:"var(--sp-4)"}}>{g.cat}</div>
       {g.terms.map((t,j)=><div key={j} style={{padding:"0.4rem 0",borderTop:j===0?"none":"var(--surface-border)"}}><div style={{fontWeight:700,fontSize:"var(--text-base)",color:"var(--text-primary)"}}>{t.jp}</div><div style={{fontSize:"var(--text-base)",color:"var(--text-secondary)",marginTop:"0.1rem",lineHeight:1.5}}>{t.en}</div></div>)}

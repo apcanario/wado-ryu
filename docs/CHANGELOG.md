@@ -2,6 +2,22 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 24 Dec 2026 · The plan for the shared parts, and the first one: the filters (row W5, slice 1)
+
+Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run; one fresh reader attacked the plan.
+
+- Done: the plan, `docs/plans/w5/README.md`: each control of the page, how often it is there, and what the library `ui/lib` of apcanario/toolkit gives it. Two pieces move onto the library: the rows of pills and the drawer. Four are repaired with native means. The rest stays, because nothing is won. Six slices, and a list of seven points for Pedro.
+- Done, slice 1: `src/lib` holds two files of the library, by copy, with a lock (`81103dd`). The arrow keys, Home and End go along a row of pills (75 pills in 10 rows). A screen reader hears which pill is on, in the three libraries the words that stand over the row, and if the filter panel is open.
+- Done: the Tab key goes past a closed filter panel. It went through 46 pills that nobody sees.
+- Not changed: what one sees, what a finger does, any text. The library gets no tap: each pill keeps its own click, so a page on which the library does not start has all its filters. A case holds that.
+- Decided: pressed buttons and no radios, because a second tap on a pill lets go of it. The style sheet of the library is not linked.
+- Decided, after the fresh reader: `disclosure` stays out. In a page that draws its own state it only passes the tap on. The first version of the plan sent each tap through the library, which was its one risk; that is gone.
+- Done: `tests/front/named.mjs` draws two commits side by side and wants a name for each kind of difference (`docs/plans/w5/slice-1.json`). `tests/library.test.mjs` holds the lock. Two new cases, four planted faults.
+- Measured: 1.9 kB more on the wire (413.6 kB). A change of filter over 88 cards, six times slower: 191 ms before, 183 ms now.
+- For the toolkit: six notes in `docs/plans/w5/toolkit.md`.
+- The record of the proof is made again, for the named attributes alone.
+- Not tested: a person with a screen reader, a real phone, Safari, Firefox.
+
 ## 24 Dec 2026 · The search fields in light mode
 
 Reported by Pedro from his phone, with a picture, on 24 December 2026: the search field in the drawer was nearly black in light mode. Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.

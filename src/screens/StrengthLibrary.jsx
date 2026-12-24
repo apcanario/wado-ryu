@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { STRENGTH_MOBILITY } from '../content/index.js';
 import { mono } from '../parts/fonts.js';
 import { MI } from '../parts/icon.jsx';
+import { PillRow } from '../parts/choice.jsx';
 import { LANG } from '../language.js';
 import { PageShell } from '../parts/page.jsx';
 import { LevelBadge, MetaBadge, FilterLabel, FilterToggle, FilterSummaryPill, ClearAllBtn, ExpandableCard } from '../parts/library.jsx';
@@ -27,18 +28,18 @@ export function StrengthLibrary({onMenu,onHome}){
   return <PageShell title={LANG==='pt'?"Força":"Strength"} subtitle={LANG==='pt'?"13 padrões de movimento · 39 exercícios para karate":"13 movement patterns · 39 karate-specific exercises"} accent={accent} onMenu={onMenu} onHome={onHome}>
     <div style={{position:"sticky",top:48,zIndex:90,background:"var(--bg)",margin:"0 -1rem 0.8rem",padding:"0.6rem var(--sp-5) var(--sp-3)",borderBottom:"var(--surface-border)"}}>
       {fBtn}
-      <div className={"lib-filter-panel"+(fOpen?" open":"")}>
+      <div className={"lib-filter-panel"+(fOpen?" open":"")} inert={fOpen?undefined:""}>
         <div className="content-card" style={{padding:16,marginTop:"var(--sp-3)",boxShadow:"0 2px 12px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.02)"}}>
-          <FilterLabel>{LANG==='pt'?"Nível":"Level"}</FilterLabel>
-          <div style={SM_ROW}>
+          <FilterLabel id="filter-1">{LANG==='pt'?"Nível":"Level"}</FilterLabel>
+          <PillRow label="filter-1" style={SM_ROW}>
             {smPill('l-all',allLbl,exCount('all',pat),lvl==='all',accent,function(){setLvl('all');})}
             {Object.keys(SM_LEVELS).map(function(k){return smPill('l-'+k,smL(SM_LEVELS[k].l),exCount(k,pat),lvl===k,SM_LEVELS[k].c,function(){setLvl(lvl===k?'all':k);});})}
-          </div>
-          <FilterLabel>{LANG==='pt'?"Padrão":"Pattern"}</FilterLabel>
-          <div style={SM_ROW}>
+          </PillRow>
+          <FilterLabel id="filter-2">{LANG==='pt'?"Padrão":"Pattern"}</FilterLabel>
+          <PillRow label="filter-2" style={SM_ROW}>
             {smPill('p-all',allLbl,null,pat==='all',accent,function(){setPat('all');})}
             {patterns.map(function(P){return smPill('p-'+P.pattern_id,smL(P.pattern),null,pat===P.pattern_id,"var(--accent-aqua)",function(){setPat(pat===P.pattern_id?'all':P.pattern_id);});})}
-          </div>
+          </PillRow>
           <ClearAllBtn onClick={clearAll} color={accent}/>
         </div>
       </div>
