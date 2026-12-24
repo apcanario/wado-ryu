@@ -54,13 +54,16 @@ jobs:
       - name: Test (page links, tokens.css, undefined names)
         run: npm test
 
+      - name: Build the site (index.html and src/ to dist/)
+        run: npm run build
+
       - name: Remove the test tools (the upload takes the whole folder)
         run: rm -rf node_modules
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
         with:
-          path: site
+          path: dist
 
       - name: Deploy to GitHub Pages
         id: deployment
