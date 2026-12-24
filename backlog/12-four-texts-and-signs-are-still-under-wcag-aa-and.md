@@ -2,7 +2,7 @@
 id: 12-four-texts-and-signs-are-still-under-wcag-aa-and
 type: code
 size: S
-state: inbox
+state: done
 blocked_by: []
 touches:
 needs_pedro:
@@ -10,6 +10,7 @@ place:
 model:
 done_when: the list KNOWN in tests/front/page.js is empty and the front proof is green
 claim:
+closed: 2026-12-24
 ---
 
 # Four texts and signs are still under WCAG AA, and the white belt is black in light mode

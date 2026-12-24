@@ -85,9 +85,9 @@ Every token starts as primitive. Accept or refuse each proposed semantic name by
 | `--bg-glass` | light | color | `rgba(247,245,240,0.92)` | - |
 | `--text-primary` | light | color | `#1a1a1a` | color.text.text-primary |
 | `--text-secondary` | light | color | `#4a4a4a` | color.text.text-secondary |
-| `--text-muted` | light | color | `#746f6a` | color.text.text-muted |
-| `--text-dim` | light | color | `#726d67` | - |
-| `--text-ghost` | light | color | `#726d67` | - |
+| `--text-muted` | light | color | `#696560` | color.text.text-muted |
+| `--text-dim` | light | color | `#706b66` | - |
+| `--text-ghost` | light | color | `#706b66` | - |
 | `--accent-red` | light | color | `#c41230` | color.text.accent-red |
 | `--accent-aqua` | light | color | `#0b7580` | - |
 | `--accent-orange` | light | color | `#a65f1c` | color.text.accent-orange |
@@ -314,6 +314,8 @@ Every token starts as primitive. Accept or refuse each proposed semantic name by
 
 Repaired 24 Dec 2026: the chip has `--bg` for its text (5.08 dark, 5.54 light), light `--accent-orange` is `#9f5b1b` (4.51), dark `--accent-purple` is `#9b5ee5` (4.53). `tests/contrast.test.mjs` holds all pairs now.
 The same day, approved by Pedro from a picture: texts in belt and drill colours take the readable colour of the same hue (`ink()` and `gradeColor()` in `src/parts/grade.js`). New: `--belt-red-ink`, `#ff6b6b` dark and `#c41230` light. One small step: light `--accent-teal` `#1d776d` and `--accent-gold` `#856b1f`, dark `--accent-blue` `#4e85a7` and `--accent-brown` `#b96a45`. The stripes of the belts keep `--belt-red`, `--belt-blue`, `--belt-brown`. The front proof measures each text that is drawn; board item 12 has the four states that are left.
+
+Later the same day, also approved by Pedro (board item 12): the proof measures the real pixels behind each text too, so the glow of a tile counts. Light: `--text-muted` and `--neutral-gray` `#696560`, `--text-dim` and `--text-ghost` `#706b66`, `--accent-gold` `#7a621d`, `--accent-orange` `#945519`, `--accent-teal` `#1b6e65`. Dark: `--accent-blue` `#5189ad`, `--accent-brown` `#bc6c46`. New: `--belt-white`, `--accent-blue-chosen`. Two texts in light mode are still under 4.5 (board item 14): `--accent-ink` `#876d1f` of the set `light-3` on the back link (4.42), and `--text-secondary` on the moving clouds of the start page (4.10).
 
 The pairs were picked by hand from `color` and `background` in the CSS and the inline styles. Gradients, `-faint` tints and literal colours are not measured.
 `contrast.py` does not check the teal and gold accent sets. `--accent-ink` on `--bg` and `--surface-bg`, computed apart, is 4.5:1 or more in all four.
