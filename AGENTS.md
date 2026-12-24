@@ -11,7 +11,7 @@
 The process is defined in `apcanario/personal-assistant-vault`, `system/pipeline/`. This repo holds only what is special to it.
 
 ## Branch, check, board
-- Work on a branch and open a pull request: the checks `gate` and `guard` run there. A merge to `main` deploys to GitHub Pages.
+- Work on a branch and open a pull request: the checks `gate` and `guard` run there. A merge to `main` deploys the folder `site/` to GitHub Pages, and nothing else.
 - A new session runs `npm ci` first. `npm test` is the whole check; the Stop hook of the guard runs it.
 - `npm run gate` runs it only when a changed file can break it (`.agent/gate.toml`). `sh scripts/guard/verify.sh` is what the check `gate` runs on a pull request.
 - `npm run front` is the proof that the page looks and acts the same (`tests/front/`, about 10 minutes here; the gate shares it out). `--only '#/kata' --part first` for one place, `plant` for the planted faults. Plan of the refactor: `docs/plans/2026-12-23-refactor.md`.
@@ -22,7 +22,7 @@ The process is defined in `apcanario/personal-assistant-vault`, `system/pipeline
 
 ## What This Is
 
-A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado Internacional Karate-do Portugal) dojos. Built as a single HTML file, plus `tokens.css` for its design values. First in English, later translated to Portuguese.
+A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado Internacional Karate-do Portugal) dojos. Built as a single HTML file, plus `tokens.css` for its design values, both in `site/`. First in English, later translated to Portuguese.
 
 ## The Rules That Cannot Be Broken
 
@@ -32,7 +32,7 @@ A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado 
 
 3. **When PDF content conflicts with existing HTML content, STOP.** Flag the conflict to Pedro. Do not reconcile.
 
-4. **Archive every shipped version.** Before overwriting `index.html` with a new version, copy the current file to `archive/html-versions/karate-handbook-v{current}.html`. The archive preserves every shipped version. Never delete from `archive/html-versions/`.
+4. **Archive every shipped version.** Before overwriting `site/index.html` with a new version, copy the current file to `archive/html-versions/karate-handbook-v{current}.html`. The archive preserves every shipped version. Never delete from `archive/html-versions/`.
 
 5. **Keep `portfolio/` true.** A change that alters anything stated in `portfolio/` (version, counts, status, screens) updates it in the same commit; a decision worth telling goes into `portfolio/notes.md`. Its shape is `docs/CONTRACT.md` in `apcanario/portfolio`.
 
@@ -43,9 +43,10 @@ A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado 
 ## Directory Structure
 
 ```
-index.html                                  # THE deliverable (served by GitHub Pages)
+site/                                       # The app: all that the deploy sends. A new file here is a public address (tests/deploy.test.mjs has the list)
+  index.html                                # THE deliverable (served by GitHub Pages)
+  tokens.css                                # Built from design/tokens.json by `npm run tokens`; never edit by hand
 CLAUDE.md                                   # This file
-tokens.css                                  # Built from design/tokens.json by `npm run tokens`; never edit by hand
 design/                                     # tokens.json (the one source of CSS custom properties) and its report
 tools/tokens.mjs, tests/, package.json      # Token build and check, undefined-name check; `npm ci`, then `npm test`
 tests/front/, tools/archive_check.mjs       # The proof of the page (`npm run front`) with its record; is archive/ the same as on the branch archive-2026-12-23
@@ -96,8 +97,8 @@ archive/                                    # Historical / legacy files
 |------|---------|---------|
 | `sources/WIKFhandboek.PDF` | Rasterize with `pdftoppm` for image extraction | ✅ Yes — the ONLY image source |
 | `sources/WIKFhandboek__1_-english-translation.PDF` | Read for technique descriptions and text | ❌ No — plain text despite .PDF extension. NEVER rasterize |
-| `design/tokens.json` | Every CSS custom property. Edit here, then `npm run tokens` and commit `tokens.css` with it | N/A |
-| `index.html` | The output (root, served by Pages). Surgical Python edits only. Prior versions live in `archive/html-versions/` | N/A — base64 images in JS objects |
+| `design/tokens.json` | Every CSS custom property. Edit here, then `npm run tokens` and commit `site/tokens.css` with it | N/A |
+| `site/index.html` | The output (served by Pages). Surgical Python edits only. Prior versions live in `archive/html-versions/` | N/A — base64 images in JS objects |
 | `sources/logo_peito_-_pa_ssaro.svg` | Inline SVG logo. Bird fill switches by theme; red circle #FF1943 constant | N/A |
 | `docs/karate-app-blueprint-v3.html` | Sport Kumite drills (30) and sessions (3) data source | N/A |
 | `sources/WKF_2026_Kumite_Competition_Rules.pdf` | WKF 2026 kumite rules — gesture illustrations pp.50-55 | ✅ Images |
@@ -129,7 +130,7 @@ archive/                                    # Historical / legacy files
 
 - `poppler-utils` (provides `pdftoppm`)
 - Python 3 with `Pillow` (`pip install Pillow`)
-- `index.html` in working directory (latest version is always the root file)
+- `site/index.html` (always the latest version)
 
 ## How Phases Work
 

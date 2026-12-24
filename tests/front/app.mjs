@@ -5,7 +5,7 @@ import { createServer } from 'node:http';
 import { createServer as secure } from 'node:https';
 import { execFileSync } from 'node:child_process';
 import { createHash, X509Certificate } from 'node:crypto';
-import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { availableParallelism, tmpdir } from 'node:os';
 import { dirname, extname, join, resolve, sep } from 'node:path';
@@ -17,11 +17,12 @@ const need = createRequire(import.meta.url), PAGE = readFileSync(join(HERE, 'pag
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp' };
 const PATH = '/wado-ryu/', AT = /^(\/old)?\/wado-ryu\//; // the site is not at the root of its host
 
-// ---- the site. from: a folder, or 'git:<commit>'. plant: { file: text => text }, a change that is not on the disk; null: the file is not there ----
+// ---- the site. from: a folder, or 'git:<commit>'; the app is in its site/, and in a commit from before 2026-12-24 (or a folder that is the upload itself) at its top. plant: { file: text => text }, a change that is not on the disk; null: the file is not there ----
 export async function serve(from = ROOT, plant = {}) {
-  const kept = new Map(), root = resolve(from);
+  const kept = new Map(), commit = from.startsWith('git:') && from.slice(4), root = !commit && existsSync(join(from, 'site/index.html')) ? resolve(from, 'site') : resolve(from);
+  const top = commit && execFileSync('git', ['ls-tree', '--name-only', commit, 'site/index.html'], { cwd: ROOT }).length ? 'site/' : '';
   const read = file => { if (!kept.has(file)) { let body; if (plant[file] === null) throw new Error('planted: not there');
-    if (from.startsWith('git:')) body = execFileSync('git', ['show', `${from.slice(4)}:${file}`], { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 28 });
+    if (commit) body = execFileSync('git', ['show', `${commit}:${top}${file}`], { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 28 });
     else { const path = resolve(root, file); if (!path.startsWith(root + sep)) throw new Error('outside'); body = readFileSync(path); }
     if (plant[file]) { const text = body.toString(), next = plant[file](text); if (next === text) throw new Error(`the plant in ${file} changes nothing`); body = Buffer.from(next); }
     kept.set(file, body); } return kept.get(file); };

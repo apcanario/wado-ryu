@@ -54,14 +54,14 @@ The handbook was developed iteratively in numbered versions (v7 → v75 today), 
 
 ### Tech, in one breath
 
-- **One HTML file** (11 MB) and **`tokens.css`** beside it — no bundler, no server. A copy of `index.html` alone has no colours or sizes; take both files.
+- **One HTML file** (11 MB) and **`tokens.css`** beside it — no bundler, no server. A copy of `index.html` alone has no colours or sizes; take both files. They are in `site/`.
 - **Design values** come from [`design/tokens.json`](design/tokens.json). Edit it, run `npm run tokens`, commit both files. `npm test` fails on drift or a missing link, and on any name the page's scripts use and do not define (`npm ci` first); it runs before each deploy.
 - **React 18** via CDN (cdnjs), JSX compiled in-browser by Babel Standalone. Chosen so the file stays human-editable forever, with no toolchain rot.
 - **All images base64-embedded** as JPEGs inside JS data structures (`KATA_IMAGES`, `KUMITE_FORMS`, `WEAPONS_DATA`, etc.) — all of them are there when the page has loaded. With the network cut an open page goes on; a reload fails, and a new tab opens only within the ten minutes that GitHub Pages lets a browser keep the page. The films need the network.
 - **Hash-based router** with browser back-button support, swipe-from-edge back gesture, and `popstate` plumbing so every navigation path is reversible.
 - **Bilingual at runtime** — a single `LANG` flag toggles between English and Portuguese; every component reads `EX_PT`, `LABELS_PT`, `_PT`-suffixed data when active.
 - **Brutalist dark design** — rounded cards, animated contour-line background, AWIKP bird logo, DM Sans + Space Mono. Mobile-first, 44px minimum touch targets.
-- **Hosted on GitHub Pages** straight from `main` — `index.html` and `tokens.css` at the repo root are the app.
+- **Hosted on GitHub Pages** straight from `main` — `index.html` and `tokens.css` in `site/` are the app, and that folder is all that is deployed.
 
 ### How edits actually work
 
@@ -73,7 +73,10 @@ Because the file is enormous and full of base64 blobs, editors never read the fu
 
 ```
 .
-├── index.html                 The deliverable. GitHub Pages serves this.
+├── site/                      The app. GitHub Pages serves this folder and nothing else.
+│   ├── index.html             The deliverable
+│   └── tokens.css             Its design values, built from design/tokens.json
+│
 ├── CLAUDE.md                  Build instructions for AI-assisted editing
 ├── README.md                  You are here
 ├── .gitignore
@@ -110,7 +113,7 @@ Because the file is enormous and full of base64 blobs, editors never read the fu
     └── misc/                  Old diagrams, trackers, duplicate assets
 ```
 
-The active deliverable is `index.html` at the root. Everything else exists either to source content into it (`data/`, `sources/`, `images/`) or to preserve the project's history and reasoning (`docs/`, `archive/`).
+The active deliverable is `site/index.html`. Everything else exists either to source content into it (`data/`, `sources/`, `images/`) or to preserve the project's history and reasoning (`docs/`, `archive/`).
 
 ---
 
@@ -120,14 +123,14 @@ There is no build step. Either:
 
 ```bash
 # Option 1 — open directly
-open index.html         # macOS
-xdg-open index.html     # Linux
-start index.html        # Windows
+open site/index.html         # macOS
+xdg-open site/index.html     # Linux
+start site/index.html        # Windows
 ```
 
 ```bash
 # Option 2 — serve over HTTP (recommended; some browsers restrict file:// fetches)
-python3 -m http.server 8000
+python3 -m http.server 8000 --directory site
 # then visit http://localhost:8000
 ```
 
