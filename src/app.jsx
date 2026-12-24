@@ -1,181 +1,33 @@
-// The screens, line for line as they were in the page (v75).
-// Each name of content/ must be in this list: a name that is not there makes the page English in Portuguese, with no error (tests/names.test.mjs looks).
-import React from 'react';
+// The start of the page: which screen an address shows. Each screen is a file of screens/, the content is in content/.
+import React, { useState, useMemo, useRef, useEffect, useCallback } from 'react';
 import ReactDOM from 'react-dom';
 import { marked } from 'marked';
 import {
   EX, EX_PT, SYL, SYL_PT, EXAMS, EXAMS_PT, KATA_INTRO, KATA_INTRO_PT, KIHON_SECTIONS, KIHON_SECTIONS_PT, KUMITE_FORMS, KUMITE_FORMS_PT, WEAPONS_DATA,
   WEAPONS_DATA_PT, HISTORY_PAGES, HISTORY_PAGES_PT, HISTORY_C, HISTORY_C_PT, PRINCIPLES_PAGES, PRINCIPLES_PAGES_PT, PRINCIPLES_C, PRINCIPLES_C_PT,
   CREDITS_C, CREDITS_C_PT, CREDITS_INTRO, CREDITS_INTRO_PT, CREDITS_LINEAGE, CREDITS_LINEAGE_PT, ACK_INTRO, ACK_INTRO_PT, SK_DRILLS, SK_DRILLS_PT,
-  SK_RI, SK_RI_PT, GLOSSARY, GLOSSARY_PT, WKF_RULES, WKF_RULES_PT, WKF_TERMINOLOGY, WKF_TERMINOLOGY_PT, WKF_CATEGORIES, WKF_CATEGORIES_PT, LABELS_PT,
-  KUMITE_DRILLS, STRENGTH_MOBILITY, WARMUP_DATA, KUMITE_SESSIONS, KATA, UI, WKF_GESTURES, KATA_VIDEOS, KUMITE_VIDEOS,
+  SK_RI, SK_RI_PT, GLOSSARY, GLOSSARY_PT, WKF_RULES, WKF_RULES_PT, WKF_TERMINOLOGY, WKF_TERMINOLOGY_PT, WKF_CATEGORIES, WKF_CATEGORIES_PT,
+  KUMITE_DRILLS, STRENGTH_MOBILITY, WARMUP_DATA, KUMITE_SESSIONS, KATA, WKF_GESTURES, KATA_VIDEOS, KUMITE_VIDEOS,
 } from './content/index.js';
 import { KIHON_IMAGES, KATA_IMAGES, KUMITE_IMAGES, HISTORY_IMAGES, CORNERSTONES_IMAGE, WEAPONS_IMAGES, WKF_IMAGES } from './pictures.js';
-
-const {useState,useMemo,useRef,useEffect,useCallback}=React;
-const mono="'Space Mono',monospace";const monoLight="var(--text-primary)";function glabel(g){if(LANG==='pt'&&typeof g==='string'){var m=g.match(/^(\d+)(st|nd|rd|th)\s+Kyu$/i);if(m)return m[1]+'.º Kyu';var d=g.match(/^(\d+)(st|nd|rd|th)\s+Dan$/i);if(d)return d[1]+'.º Dan';}return g;}
-
-/* ─── Swipe-back hook ─── */
-function useSwipeBack(onBack,enabled){
-  const ref=useRef({startX:0,startY:0,tracking:false});
-  useEffect(()=>{
-    if(!enabled) return;
-    const onStart=e=>{
-      const t=e.touches[0];
-      if(t.clientX<30){ref.current={startX:t.clientX,startY:t.clientY,tracking:true};}
-      else{ref.current.tracking=false;}
-    };
-    const onMove=e=>{
-      if(!ref.current.tracking) return;
-      const t=e.touches[0];
-      const dx=t.clientX-ref.current.startX;
-      const dy=Math.abs(t.clientY-ref.current.startY);
-      if(dx>10&&dy<dx){e.preventDefault();}
-    };
-    const onEnd=e=>{
-      if(!ref.current.tracking) return;
-      const t=e.changedTouches[0];
-      const dx=t.clientX-ref.current.startX;
-      const dy=Math.abs(t.clientY-ref.current.startY);
-      if(dx>70&&dy<dx*1.5){onBack();}
-      ref.current.tracking=false;
-    };
-    document.addEventListener("touchstart",onStart,{passive:true});
-    document.addEventListener("touchmove",onMove,{passive:false});
-    document.addEventListener("touchend",onEnd,{passive:true});
-    return ()=>{
-      document.removeEventListener("touchstart",onStart);
-      document.removeEventListener("touchmove",onMove);
-      document.removeEventListener("touchend",onEnd);
-    };
-  },[onBack,enabled]);
-}
-
-function MI({name, size, color, style}) {
-  return React.createElement('span', {
-    className: 'material-symbols-rounded' + (size === 18 ? ' icon-sm' : size === 24 ? ' icon-lg' : ' icon-md'),
-    style: Object.assign({color: color || 'currentColor', flexShrink: 0}, style || {}),
-  }, name);
-}
-
-/* ─── NavDrawer ─── */
-function NavDrawer({open,onClose,onNav}){
-  const go=(v)=>{onNav(v);onClose();};
-  const [q,setQ]=useState("");
-  if(!open) return null;
-  return <div style={{position:"fixed",inset:0,zIndex:1000,display:"flex"}} onClick={onClose}>
-    <div style={{position:"absolute",inset:0,background:"rgba(0,0,0,0.7)",backdropFilter:"blur(4px)"}} />
-    <div onClick={e=>e.stopPropagation()} style={{
-      position:"relative",width:"82%",maxWidth:320,height:"100%",background:"var(--bg-glass)",backdropFilter:"blur(16px)",WebkitBackdropFilter:"blur(16px)",
-      borderRight:"var(--surface-border)",overflowY:"auto",WebkitOverflowScrolling:"touch",
-      animation:"slideIn 0.2s ease-out"
-    }}>
-      <style>{`@keyframes slideIn{from{transform:translateX(-100%)}to{transform:translateX(0)}}`}</style>
-      <div onClick={()=>go({type:"home"})} style={{padding:"var(--sp-6) var(--sp-5) var(--sp-5)",borderBottom:"var(--surface-border)",display:"flex",alignItems:"center",gap:"0.6rem",cursor:"pointer"}}>
-        <Logo size={34}/>
-        <div>
-          <div style={{fontFamily:mono,fontSize:"var(--text-base)",fontWeight:700,color:"var(--accent-red)"}}>{LANG==="pt"?"MANUAL DE WADO-RYŪ":"WADO RYU HANDBOOK"}</div>
-          <div style={{fontSize:"var(--text-sm)",color:"var(--text-muted)",lineHeight:1.4}}>{LANG==='pt'?"Manual interativo de Karate para atletas e treinadores de Wado-Ryū tradicional e Kumite WKF":"Interactive Karate Handbook for Athletes and Coaches of Traditional Wado-Ryū and WKF Kumite Karate"}</div>
-        </div>
-      </div>
-      <div style={{padding:"0.8rem 0.6rem"}}>
-        <input value={q} onChange={e=>setQ(e.target.value)} onKeyDown={e=>{if(e.key==="Enter"&&q.trim().length>=2)go({type:"search",query:q.trim()})}} placeholder={t('searchExercises')} style={{width:"100%",background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px solid var(--border-active)",borderRadius:14,padding:"0.6rem 0.8rem",color:"var(--text-primary)",fontSize:"var(--text-md)",fontFamily:"'DM Sans',sans-serif",outline:"none",marginBottom:"0.6rem"}}/>
-        <div style={navSec("var(--accent-red)")}>{LANG==='pt'?'Navegar':'Navigate'}</div>
-        <button onClick={()=>go({type:"home"})} style={navBtn()}>{MI({name:"home",size:22})}<span>{LANG==='pt'?'Início':'Home'}</span></button>
-        <button onClick={()=>go({type:"sportKumite"})} style={navBtn()}>{MI({name:"sports_mma",size:22})}<span>{tL("Sport Kumite")}</span></button>
-        <button onClick={()=>go({type:"strengthMobility"})} style={navBtn()}>{MI({name:"fitness_center",size:22})}<span>{tL("Strength & Mobility")}</span></button>
-        <button onClick={()=>go({type:"syllabus"})} style={navBtn()}>{MI({name:"description",size:22})}<span>{tL('Full WIKF Syllabus')}</span></button>
-        <button onClick={()=>go({type:"exams"})} style={navBtn()}>{MI({name:"school",size:22})}<span>{tL('Exam Syllabus')}</span></button>
-      </div>
-    </div>
-  </div>
-}
-function navBtn(){return{width:"100%",background:"transparent",border:"none",borderRadius:14,padding:"0.55rem var(--sp-3)",cursor:"pointer",textAlign:"left",display:"flex",alignItems:"center",gap:"0.6rem",fontSize:"var(--text-md)",color:"var(--text-secondary)",fontFamily:"'DM Sans',sans-serif"}}
-function navSec(c){return{fontFamily:mono,fontSize:"var(--text-xs)",color:c,fontWeight:700,textTransform:"uppercase",letterSpacing:"0.05em",padding:"0.8rem var(--sp-3) var(--sp-2)"}}
-
-function Logo({size=28}){return (<svg width={size} height={size} viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg" style={{flexShrink:0,display:"block"}}><path fillRule="evenodd" clipRule="evenodd" d="M400.776 111.766C280.08 112.14 182.353 210.099 182.353 330.882C182.353 385.635 202.428 435.685 235.626 474.095C247.463 487.79 263.793 495.72 281.662 504.398L282.661 504.883C299.488 513.058 317.525 521.969 331.429 537.44C342.718 533.868 349.937 527.544 354.521 519.798C359.667 511.102 361.765 500.134 361.765 488.235C361.765 482.416 360.016 479.007 357.913 476.841C355.68 474.543 352.48 473.069 348.733 472.243C345.009 471.421 341.162 471.335 338.157 471.483C336.675 471.556 335.447 471.683 334.606 471.789C334.187 471.842 333.866 471.89 333.662 471.922C333.56 471.938 333.487 471.95 333.446 471.957L333.418 471.962L333.414 471.962L333.41 471.963L333.407 471.964C333.405 471.964 333.404 471.964 333.406 471.964L326.471 473.24V466.176C326.471 459.82 329.057 447.795 337.739 437.253C346.656 426.425 361.606 417.647 385.294 417.647C400.322 417.647 412.632 425.143 422.427 435.866C432.167 446.528 439.791 460.748 445.708 475.334C456.133 501.028 461.724 529.032 463.942 543.965C480.392 542.957 489.732 537.067 496.92 530.219C500.08 527.208 502.773 524.072 505.598 520.781C506.524 519.702 507.465 518.606 508.441 517.493C512.245 513.154 516.493 508.675 521.881 505.306C583.925 466.515 620.588 409.175 620.588 330.882C620.588 214.111 529.246 118.673 414.114 112.123C409.698 111.898 405.251 111.778 400.776 111.766ZM632.353 330.882C632.353 269.61 608.485 213.911 569.539 172.579C619.068 214.566 650 274.669 650 341.176C650 408.299 618.577 468.789 568.286 510.824L566.177 512.588V515.338C566.177 520.819 564.785 526.927 562.191 533.363C558.253 543.133 551.726 553.206 544.048 562.238C536.815 570.746 528.729 578.133 521.162 583.341C513.358 588.714 506.961 591.176 502.941 591.176H497.059V597.059C497.059 607.527 494.69 618.26 490.252 628.554C487.899 634.01 484.971 639.331 481.52 644.406C464.461 669.499 434.933 688.235 400 688.235C364.672 688.235 334.872 669.072 317.908 643.555C314.704 638.737 311.97 633.706 309.748 628.554C305.31 618.26 302.941 607.527 302.941 597.059C302.941 575.817 316.23 556.22 331.293 549.709C347.229 545.623 357.994 537.03 364.645 525.79C371.248 514.633 373.529 501.336 373.529 488.235C373.529 479.778 370.866 473.291 366.352 468.644C361.967 464.129 356.344 461.873 351.267 460.754C346.896 459.79 342.616 459.598 339.208 459.674C340.351 455.292 342.643 449.804 346.82 444.732C353.344 436.81 364.865 429.412 385.294 429.412C396.002 429.412 405.383 434.651 413.741 443.8C422.153 453.01 429.143 465.798 434.807 479.757C446.124 507.651 451.549 538.712 452.983 550.699L453.603 555.882H458.824C481.779 555.882 495.128 548.175 505.035 538.737C508.665 535.279 511.888 531.522 514.789 528.141L514.794 528.135C515.652 527.134 516.483 526.166 517.287 525.249C520.959 521.06 524.27 517.688 528.119 515.282C593.248 474.56 632.353 413.629 632.353 330.882ZM309.831 652.581C317.834 663.929 328.169 674.078 340.305 682.046C299.573 673.468 262.009 656.289 229.603 632.498C237.911 635.316 246.745 638.092 255.462 640.633C267.023 644.003 278.513 646.997 288.479 649.155C296.676 650.929 304.14 652.206 309.831 652.581ZM258.754 629.338C235.975 622.699 213.089 614.627 201.204 608.71C194.094 601.936 187.329 594.801 180.939 587.337C213.451 599.463 251.381 602.66 291.386 602.923C292.117 613.207 294.74 623.458 298.945 633.211C299.902 635.431 300.941 637.627 302.06 639.793C298.775 639.258 295.052 638.54 290.968 637.656C281.34 635.572 270.127 632.653 258.754 629.338ZM271.193 590.73C230.608 589.21 194.411 583.405 165.226 567.253C156.677 555.275 149.022 542.615 142.359 529.37C149.994 535.036 159.216 540.966 169.572 546.54C194.085 559.733 225.449 571.19 257.566 572.012C261.221 578.977 265.858 585.493 271.193 590.73ZM144.663 516.297C136.66 509.884 131.87 504.652 130.213 501.684C120.621 476.247 114.523 449.096 112.505 420.817C122.195 444.913 137.454 468.37 154.973 488.131C170.096 505.19 187.149 519.782 204.25 529.867C219.16 538.659 234.518 544.262 248.87 544.681C249.426 549.731 250.647 554.921 252.386 560C224.589 558.172 197.229 548.065 175.148 536.18C162.974 529.628 152.538 522.608 144.663 516.297ZM100 400C100 389.897 100.499 379.911 101.475 370.064C101.472 369.748 101.471 369.433 101.471 369.118H101.57C117.03 217.941 244.742 100 400 100C400.261 100 400.522 100 400.783 100.001C401.012 100 401.241 100 401.471 100C404.986 100 408.484 100.079 411.961 100.234C572.102 106.513 700 238.321 700 400C700 565.685 565.685 700 400 700C234.315 700 100 565.685 100 400ZM163.777 480.327C135.062 447.937 113.815 406.477 113.247 370.587C118.651 317.266 138.589 268.24 169.037 227.531C149.39 261.352 138.235 300.026 138.235 341.176C138.235 414.435 176.062 484.737 232.271 529.839C225.226 527.61 217.818 524.21 210.226 519.733C194.377 510.387 178.249 496.651 163.777 480.327ZM489.531 653.476C481.621 664.463 471.512 674.288 459.695 682.046C501.056 673.336 539.149 655.757 571.894 631.392C564.382 634.032 556.295 636.733 548.186 639.29C536.087 643.106 523.771 646.655 513.011 649.257C504.031 651.429 495.758 653.037 489.531 653.476ZM617.39 589.271C611.829 595.653 605.992 601.788 599.896 607.656L599.893 607.649C591.648 611.907 568.691 620.488 544.647 628.07C532.708 631.836 520.663 635.303 510.245 637.822C505.54 638.96 501.268 639.879 497.546 640.548C498.815 638.137 499.987 635.689 501.055 633.211C505.262 623.453 507.886 613.197 508.615 602.908C535.748 602.596 562.901 600.074 585.717 596.242C597.59 594.248 608.363 591.887 617.39 589.271ZM657.227 530.19C649.958 544.525 641.525 558.171 632.053 571.003C628.274 573.189 622.479 575.509 614.813 577.767C606.206 580.303 595.647 582.645 583.768 584.64C568.024 587.284 550.099 589.295 531.546 590.35C538.269 585.267 545.06 578.915 551.279 571.859C565.237 571.167 587.703 565.478 610.339 556.106C626.412 549.451 643.072 540.735 657.227 530.19ZM687.428 421.741C685.285 450.477 678.928 478.04 668.974 503.813C668.484 504.115 668.031 504.494 667.632 504.95C653.053 521.611 629.378 535.49 605.838 545.236C589.351 552.063 573.487 556.636 561.543 558.774C565.493 553.071 568.97 547.097 571.694 541.059C574.806 540.509 578.197 539.401 581.674 537.953C586.858 535.793 592.742 532.657 599.016 528.676C611.569 520.709 625.995 509.157 639.908 494.646C658.408 475.351 676.235 450.57 687.428 421.741ZM630.963 227.531C661.927 268.929 682.021 318.928 687.015 373.299C686.904 373.667 686.828 374.053 686.79 374.451C682.543 419.751 658.061 458.713 631.416 486.504C618.122 500.369 604.424 511.31 592.712 518.743C586.853 522.461 581.57 525.251 577.15 527.093C576.912 527.192 576.679 527.287 576.449 527.38C577.181 524.293 577.667 521.203 577.854 518.142C629.379 474.164 661.765 411.205 661.765 341.176C661.765 300.026 650.61 261.352 630.963 227.531ZM291.546 590.25C293.706 570.305 305.101 551.965 319.985 542.453C308.248 530.649 293.353 523.157 277.52 515.465L276.77 515.101L275.662 514.563L275.661 514.563C258.465 506.221 240.175 497.348 226.725 481.788C191.75 441.322 170.588 388.566 170.588 330.882C170.588 263.886 199.124 203.554 244.704 161.379C186.932 203.479 150 268.504 150 341.176C150 418.022 194.138 492.067 257.64 533.762L260.294 535.504V538.679C260.294 546.259 262.559 555.192 266.553 563.67C270.22 571.455 275.18 578.504 280.692 583.524C284.326 586.833 287.996 589.087 291.546 590.25ZM382.355 458.824C387.228 458.824 391.178 454.873 391.178 450C391.178 445.127 387.228 441.177 382.355 441.177C377.481 441.177 373.531 445.127 373.531 450C373.531 454.873 377.481 458.824 382.355 458.824Z" fill="var(--logo-body)"/><path d="M529.574 260.14C529.574 331.703 471.561 389.716 399.998 389.716C328.435 389.716 270.422 331.703 270.422 260.14C270.422 188.577 328.435 130.564 399.998 130.564C471.561 130.564 529.574 188.577 529.574 260.14Z" fill="var(--accent-red)"/></svg>);}
-
-/* ===== i18n framework (Phase 8A) ===== */
-let LANG=(function(){try{var l=localStorage.getItem('wrh-lang');return (l==='pt'||l==='en')?l:'pt';}catch(e){return 'pt';}})();
-function tL(s){return (LANG==='pt'&&LABELS_PT&&LABELS_PT[s])?LABELS_PT[s]:s;}
-function t(k){var d=UI[LANG]||UI.en;return (d&&Object.prototype.hasOwnProperty.call(d,k))?d[k]:(UI.en[k]!==undefined?UI.en[k]:k);}
-function setLang(l){LANG=l;try{localStorage.setItem('wrh-lang',l);}catch(e){}try{window.dispatchEvent(new Event('langchange'));}catch(e){}}
-function LanguageToggle(){return <button onClick={()=>setLang(LANG==='en'?'pt':'en')} aria-label="Switch language / Mudar idioma" title={LANG==='en'?'English (tap for Português)':'Português (toque para English)'} style={{background:"none",border:"none",fontFamily:mono,fontSize:"var(--text-sm)",fontWeight:700,letterSpacing:"0.05em",cursor:"pointer",padding:"var(--sp-1) 0.4rem",minWidth:44,minHeight:44,display:"flex",alignItems:"center",justifyContent:"center",lineHeight:1,color:"var(--text-primary)"}}>{LANG==='en'?'EN':'PT'}</button>;}
-function ThemeToggle(){const [t,setT]=useState(()=>{try{return document.documentElement.getAttribute('data-theme')||'dark';}catch(e){return 'dark';}});const toggle=()=>{const n=t==='light'?'dark':'light';try{document.documentElement.setAttribute('data-theme',n);localStorage.setItem('wrh-theme',n);}catch(e){}setT(n);};return <button onClick={toggle} aria-label="Toggle light or dark theme" style={{background:"none",border:"none",color:"var(--text-secondary)",fontSize:"var(--text-lg)",cursor:"pointer",padding:"var(--sp-1) 0.4rem",minWidth:44,minHeight:44,display:"flex",alignItems:"center",justifyContent:"center"}}>{t==='light'?MI({name:'dark_mode',size:18}):MI({name:'light_mode',size:18})}</button>;}
-function TopBar({onMenu,onHome,right}){
-  const brand=<><Logo size={26}/><span style={{fontFamily:mono,fontSize:"var(--text-base)",fontWeight:700,marginLeft:"0.45rem",color:"var(--accent-red)",letterSpacing:"0.03em",lineHeight:1}}>{LANG==="pt"?"MANUAL DE WADO-RYŪ":"WADO RYU HANDBOOK"}</span></>;
-  return <div style={{position:"sticky",top:0,zIndex:100,background:"var(--bg-glass)",backdropFilter:"blur(12px)",WebkitBackdropFilter:"blur(12px)",borderBottom:"var(--surface-border)",padding:"0.6rem var(--sp-3) 0.6rem 0.6rem",display:"flex",alignItems:"center",gap:"0.2rem"}}>
-    <button onClick={onMenu} aria-label="Menu" style={{background:"none",border:"none",color:"var(--text-secondary)",fontSize:"var(--text-xl)",cursor:"pointer",padding:"var(--sp-1) 0.4rem",minWidth:44,minHeight:44,display:"flex",alignItems:"center",justifyContent:"center"}}>{MI({name:"menu",size:25})}</button>
-    {onHome
-      ? <button onClick={onHome} aria-label="Home" style={{background:"none",border:"none",cursor:"pointer",padding:"var(--sp-1) 0.2rem",minHeight:44,display:"flex",alignItems:"center",flex:1,textAlign:"left"}}>{brand}</button>
-      : <div style={{display:"flex",alignItems:"center",flex:1,padding:"0 0.2rem"}}>{brand}</div>}
-    <LanguageToggle/><ThemeToggle/>
-    {right}
-  </div>
-}
-
-
-function ContentHero({title,subtitle,stats,accent}){
-  var c=accent||"var(--accent-red)";
-  return <div className="subpage-hero">
-    <h1>{title}</h1>
-    {subtitle&&<p className="subpage-hero-subtitle">{subtitle}</p>}
-    {stats&&<div className="subpage-hero-stats">{stats}</div>}
-    <div className="hero-divider" style={{height:"1px",background:"linear-gradient(90deg,transparent,"+c+",transparent)",margin:"var(--sp-6) auto 0",maxWidth:"60%"}}/>
-  </div>;
-}
-
-function ContentTile({icon,title,subtitle,body,color,onClick,gradClass,big,fullWidth}){
-  var c=color||"var(--accent-red)";
-  var inner=<div style={{position:"relative",zIndex:1,display:"flex",flexDirection:"column",gap:"var(--sp-3)",width:"100%"}}>
-    {(icon||title)&&<div className="tile-header">
-      {icon&&<span className={"tile-icon"+(big?" tile-icon-big":"")} style={{background:c+"15",color:c}}>{icon}</span>}
-      <div style={{display:"flex",flexDirection:"column",flex:1,minWidth:0}}>
-        {title&&<span style={{fontFamily:"'DM Sans',sans-serif",fontWeight:700,fontSize:big?"var(--text-lg)":"var(--text-md)",color:"var(--text-primary)",lineHeight:1.2}}>{title}</span>}
-        {subtitle&&<span style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-sm)",color:c,marginTop:"var(--sp-1)"}}>{subtitle}</span>}
-      </div>
-    </div>}
-    {body&&<div style={{fontSize:"var(--text-base)",color:"var(--text-secondary)",lineHeight:1.6}}>{body}</div>}
-  </div>;
-  var cls="nav-tile "+(big?"nav-tile-big ":"")+(gradClass||"tile-grad-red");
-  var wrap=fullWidth?{width:"100%",maxWidth:"100%"}:null;
-  return onClick
-    ? <button className={cls} onClick={onClick} style={wrap}>{inner}</button>
-    : <div className={cls} style={Object.assign({cursor:"default",textAlign:"left"},wrap||{})}>{inner}</div>;
-}
-
-function SectionTile({heading,markdownBody,accent}){
-  var c=accent||"var(--accent-orange)";
-  return <div className="content-card" style={{padding:"var(--sp-5)"}}>
-    {heading&&<div style={{fontFamily:mono,fontWeight:700,fontSize:"var(--text-sm)",color:c,letterSpacing:"0.04em",marginBottom:"0.6rem",textTransform:"uppercase"}}>{heading}</div>}
-    {(markdownBody||"").split("\n\n").map(function(block,i){
-      if(block.indexOf("## ")===0) return <h3 key={i} style={{color:"var(--text-primary)",fontSize:"var(--text-lg)",fontWeight:700,marginTop:i===0?"0":"1.2rem",marginBottom:"var(--sp-3)",letterSpacing:"-0.01em"}}>{block.slice(3)}</h3>;
-      if(block.indexOf("### ")===0) return <h4 key={i} style={{color:"var(--text-primary)",fontSize:"var(--text-md)",fontWeight:600,marginTop:"0.8rem",marginBottom:"var(--sp-2)"}}>{block.slice(4)}</h4>;
-      return <div key={i} style={{marginBottom:"0.6rem"}}>{block.split("\n").map(function(line,j){return <p key={j} style={{color:line.match(/^\d\./)?"var(--text-primary)":"var(--text-secondary)",fontSize:"var(--text-md)",lineHeight:1.7,fontWeight:line.match(/^\d\./)?"600":"400",marginBottom:"var(--sp-2)"}}>{line}</p>;})}</div>;
-    })}
-  </div>;
-}
+import { mono, monoLight } from './parts/fonts.js';
+import { glabel, LANG, tL, t } from './language.js';
+import { useSwipeBack, NavDrawer, Logo, TopBar, PageShell, NavTile, SecLabel, BackLink, BackgroundFX } from './parts/page.jsx';
+import { MI } from './parts/icon.jsx';
+import { ContentHero, ContentTile, SectionTile } from './parts/cards.jsx';
+import {
+  LevelBadge, MetaBadge, LIB_FILTER_ROW_STYLE, FilterPill, FilterLabel, FilterToggle, FilterSummaryPill, ClearAllBtn, ExpandableCard,
+} from './parts/library.jsx';
+import { SM_LEVELS, smL, smPill, SM_ROW, smSec, smPara, smList, smNote, smZoneHeader } from './parts/strength.jsx';
+import { gradeColor } from './parts/grade.js';
+import { CM } from './parts/categories.js';
+import { TOPO_SVG } from './parts/art.js';
+import { viewToHash, hashToView } from './routes.js';
 
 function LineageConnector({color}){
   var c=color||"var(--accent-orange)";
   return <div style={{height:32,width:1,borderLeft:"1px solid "+c,opacity:0.55,margin:"0 auto"}}/>;
 }
-
-function PageShell({title,subtitle,accent,onMenu,onHome,children}){
-  return <div>
-    <TopBar onMenu={onMenu} onHome={onHome} />
-    <div className="responsive-container" style={{paddingTop:0,paddingBottom:"var(--sp-7)"}}>
-      <div style={{padding:"1.2rem 0 0.6rem"}}>
-        <h1 style={{fontSize:"clamp(2.5rem, 5vw, 3.5rem)",fontWeight:800,letterSpacing:"-0.02em",fontFamily:"'DM Sans',sans-serif",background:"linear-gradient(135deg, #f0eeeb, #c0bfbb)",WebkitBackgroundClip:"text",WebkitTextFillColor:"transparent"}}>{title}</h1>
-        {subtitle&&<p style={{fontSize:"var(--text-base)",color:"var(--text-muted)",lineHeight:1.6,marginTop:"var(--sp-2)",fontWeight:400}}>{subtitle}</p>}
-      </div>
-      <BackLink/>
-      {children}
-      <div style={{textAlign:"center",padding:"var(--sp-6) 0 var(--sp-3)",color:"var(--text-dim)",fontSize:"var(--text-xs)",fontFamily:mono}}>Wado-Ryū Handbook v75 · AWIKP (EN+PT)<br/><span style={{color:"var(--text-ghost)"}}>{LANG==='pt'?"Projeto criado e desenvolvido por Pedro Canário":"Project created and curated by Pedro Canário"}</span></div>
-    </div>
-  </div>
-}
-
 function HeroHeader(){
   return <div className="hero" style={{borderRadius:16,padding:"var(--sp-7) 1.2rem 1.8rem",textAlign:"center",paddingTop:"5rem",paddingBottom:"4rem"}}>
     <div className="bgfx-topo hero-topo" style={{zIndex:0}} dangerouslySetInnerHTML={{__html:TOPO_SVG}}/>
@@ -184,26 +36,6 @@ function HeroHeader(){
     <p style={{position:"relative",zIndex:1,fontSize:"var(--text-base)",fontWeight:700,letterSpacing:"0.15em",textTransform:"uppercase",color:"var(--text-secondary)",marginTop:"0.7rem",maxWidth:560,marginLeft:"auto",marginRight:"auto",lineHeight:1.6,fontFamily:"'DM Sans',system-ui,sans-serif"}}>{LANG==='pt'?"Manual interativo de Karate para atletas e treinadores de Wado-Ryū tradicional e Kumite WKF":"Interactive Karate Handbook for Athletes and Coaches of Traditional Wado-Ryū and WKF Kumite Karate"}</p>
   </div>;
 }
-
-function NavTile({icon,name,desc,color,onClick,big,className,gradClass,badge,row}){
-  var c=color||"var(--accent-red)";
-  return <button className={"nav-tile "+(big?"nav-tile-big ":"")+(row?"nav-tile-row ":"")+(gradClass||"tile-grad-red")+" "+(className||"")} onClick={onClick}>
-    {big&&<div className="bgfx-topo tile-topo" style={{zIndex:0}} dangerouslySetInnerHTML={{__html:TOPO_SVG}}/>}
-    <div style={{position:"relative",zIndex:1,display:"flex",flexDirection:row?"row":"column",gap:row?"0.8rem":"0.4rem"}}>
-      <div className="tile-header">
-        <span className={"tile-icon"+(big?" tile-icon-big":"")} style={{background:c+"15",color:c}}>{icon}</span>
-        <span style={{fontFamily:"'DM Sans',sans-serif",fontWeight:700,fontSize:big?"var(--text-lg)":"var(--text-md)",color:"var(--text-primary)",lineHeight:1.2}}>{tL(name)}</span>
-        {badge}
-      </div>
-      {desc&&<span style={{fontSize:"var(--text-base)",color:"var(--text-secondary)",lineHeight:1.5}}>{tL(desc)}</span>}
-    </div>
-  </button>;
-}
-
-function SecLabel({children}){
-  return <div className="home-seclabel" style={{fontFamily:mono,fontSize:"var(--text-xs)",color:monoLight,fontWeight:700,letterSpacing:"0.08em",textTransform:"uppercase",alignItems:"center",gap:"var(--sp-3)",margin:"2.5rem 0 var(--sp-5)"}}><span>{children}</span><span style={{flex:1,height:1,background:"linear-gradient(90deg, #2a2a32, transparent)"}}/></div>;
-}
-
 function Home({onNav,onMenu}){
   return <div className="home-fade">
     <TopBar onMenu={onMenu} />
@@ -248,7 +80,6 @@ function Home({onNav,onMenu}){
     </div>
   </div>;
 }
-
 function StrengthMobilityPage({onNav,onMenu,onHome}){
   return <PageShell accent="var(--accent-teal)" onMenu={onMenu} onHome={onHome}>
     <div className="subpage-hero">
@@ -265,13 +96,10 @@ function StrengthMobilityPage({onNav,onMenu,onHome}){
     </div>
   </PageShell>;
 }
-
 const SK_TC={OFF:"var(--accent-red)",DEF:"var(--belt-blue)",CTR:"var(--accent-orange)",REA:"var(--accent-purple)",TRN:"var(--accent-teal)",POS:"var(--accent-gold)",WU:"var(--neutral-gray)","—":"var(--neutral-gray)"};
 const SK_TL={OFF:"Offensive",DEF:"Defensive",CTR:"Counter",REA:"Reactive",TRN:"Transition",POS:"Positional",WU:"Warm-up","—":"Warm-up"};
 const SK_TL_PT={OFF:"Ofensivo",DEF:"Defensivo",CTR:"Contra-ataque",REA:"Reativo",TRN:"Transição",POS:"Posicional",WU:"Aquecimento","—":"Aquecimento"};
-
 function SKTag({children,color}){return <span style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-xs)",padding:"0.12rem 0.38rem",borderRadius:14,background:color+"22",color,display:"inline-block",margin:"0.08rem 0.12rem"}}>{children}</span>}
-
 function SKRoleRow({r}){
   const RIM=(LANG==='pt'?SK_RI_PT:SK_RI);const ri=RIM[r.int]||RIM.controlled;
   return <div style={{display:"flex",alignItems:"flex-start",gap:"var(--sp-3)",padding:"0.35rem 0",borderBottom:"var(--surface-border)"}}>
@@ -280,7 +108,6 @@ function SKRoleRow({r}){
     <span style={{fontSize:"var(--text-sm)",color:"var(--text-muted)"}}>{r.cue}</span>
   </div>;
 }
-
 function SKDrillCard({d,open,toggle}){
   const c=SK_TC[d.type]||"var(--neutral-gray)";
   return <div onClick={toggle} style={{background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px solid rgba(255,255,255,0.04)",borderRadius:14,padding:"var(--sp-5)",marginBottom:"0.6rem",cursor:"pointer"}}>
@@ -312,9 +139,6 @@ function SKDrillCard({d,open,toggle}){
     </div>}
   </div>;
 }
-
-
-
 function RIScaleLegend(){
   return <div className="content-card" style={{padding:"var(--sp-5)",marginBottom:"1.2rem"}}>
     <div style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-xs)",color:monoLight,textTransform:"uppercase",letterSpacing:"0.06em",marginBottom:"var(--sp-4)"}}>{LANG==='pt'?"Escala de Intensidade de Papel":"Role Intensity Scale"}</div>
@@ -324,48 +148,6 @@ function RIScaleLegend(){
     </div>)}
   </div>;
 }
-
-/* ===== Shared library primitives (v55) ===== */
-
-function LevelBadge({label,color}){
-  return <span style={{fontFamily:mono,fontSize:"var(--text-xs)",fontWeight:700,color:color,background:color+"15",border:"none",borderRadius:4,padding:"2px 6px"}}>{label}</span>;
-}
-
-function MetaBadge({children}){
-  return <span style={{fontFamily:mono,fontSize:"var(--text-xs)",fontWeight:700,color:"var(--text-secondary)",background:"rgba(255,255,255,0.04)",border:"none",borderRadius:4,padding:"2px 6px"}}>{children}</span>;
-}
-
-const LIB_FILTER_PILL_STYLE=function(active,color){return {height:44,padding:"0 14px",fontSize:"var(--text-sm)",borderRadius:18,border:"1px solid "+(active?color:"var(--text-floor)"),background:active?color:"var(--border)",color:active?"var(--bg)":"var(--text-secondary)",fontWeight:active?700:500,whiteSpace:"nowrap",cursor:"pointer",fontFamily:mono,flexShrink:0,display:"inline-flex",alignItems:"center",gap:6,lineHeight:1};};
-
-const LIB_FILTER_ROW_STYLE={display:"flex",gap:"0.4rem",overflowX:"auto",paddingBottom:"0.45rem",WebkitOverflowScrolling:"touch"};
-
-function FilterPill({pillKey,label,count,active,color,onClick}){
-  return <button key={pillKey} onClick={onClick} style={LIB_FILTER_PILL_STYLE(active,color)}><span>{label}</span>{count!=null&&<span style={{fontSize:"var(--text-sm)",opacity:0.85}}>{count}</span>}</button>;
-}
-
-function FilterLabel({children}){
-  return <div style={{fontSize:"var(--text-sm)",textTransform:"uppercase",letterSpacing:"0.05em",color:"var(--text-muted)",fontFamily:mono,fontWeight:700,margin:"0.55rem 0 var(--sp-2)"}}>{children}</div>;
-}
-
-function FilterToggle({activeCount,isOpen,onClick,accent}){
-  return <button onClick={onClick} style={{height:44,padding:"0 16px",display:"inline-flex",alignItems:"center",gap:8,background:"var(--border)",border:"1px solid #2a2a32",borderRadius:20,color:"var(--text-primary)",fontFamily:mono,fontSize:"var(--text-base)",fontWeight:700,cursor:"pointer"}}><span style={{fontSize:"var(--text-base)"}}>{MI({name:"tune",size:20})}</span><span>{LANG==='pt'?"Filtros":"Filters"}</span>{activeCount>0&&<span style={{background:accent,color:"var(--text-primary)",borderRadius:10,minWidth:18,height:18,padding:"0 5px",fontSize:"var(--text-sm)",fontWeight:700,display:"inline-flex",alignItems:"center",justifyContent:"center"}}>{activeCount}</span>}<span style={{fontSize:"var(--text-base)",color:"var(--text-muted)",transform:isOpen?"rotate(180deg)":"none",transition:"transform .2s ease"}}>⌄</span></button>;
-}
-
-function FilterSummaryPill({label,color,onClear}){
-  return <span style={{minHeight:32,display:"inline-flex",alignItems:"center",gap:6,background:"var(--border)",borderRadius:6,padding:"0 6px",fontSize:"var(--text-sm)",fontFamily:mono,color:"var(--text-secondary)",whiteSpace:"nowrap"}}><span>{label}</span><button onClick={onClear} style={{background:"none",border:"none",color:"var(--text-muted)",cursor:"pointer",fontSize:"var(--text-sm)",lineHeight:1,padding:"0 2px"}}>✕</button></span>;
-}
-
-function ClearAllBtn({onClick,color}){
-  return <div style={{textAlign:"right",marginTop:"0.4rem"}}><button onClick={onClick} style={{background:"none",border:"none",color:color,fontFamily:mono,fontSize:"var(--text-sm)",cursor:"pointer",textDecoration:"underline",padding:0}}>{LANG==='pt'?"Limpar tudo":"Clear all"}</button></div>;
-}
-
-function ExpandableCard({accentColor,isExpanded,onToggle,header,children}){
-  return <div style={{background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",borderRadius:14,border:"1px solid rgba(255,255,255,0.04)",boxShadow:"0 2px 12px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.02)",padding:"0.85rem 0.9rem"}}>
-    <div onClick={onToggle} style={{cursor:"pointer"}}>{header}</div>
-    {isExpanded&&<div style={{marginTop:"var(--sp-4)",paddingTop:"var(--sp-4)",borderTop:"1px solid transparent",borderImage:"linear-gradient(90deg, transparent, #2a2a32, transparent) 1"}}>{children}</div>}
-  </div>;
-}
-
 function KumiteDrillsLibrary({onMenu,onHome}){
   const [cat,setCat]=useState('all');
   const [lvl,setLvl]=useState('all');
@@ -468,22 +250,6 @@ function KumiteDrillsLibrary({onMenu,onHome}){
     })}</div>
   </PageShell>;
 }
-
-var SM_LEVELS={foundation:{c:"var(--accent-teal)",l:{en:"Foundation",pt:"Fundação"}},performance:{c:"var(--accent-orange)",l:{en:"Performance",pt:"Desempenho"}},competition:{c:"var(--belt-red)",l:{en:"Competition",pt:"Competição"}}};
-function smL(s){return (s&&typeof s==='object'&&!Array.isArray(s))?(s[LANG]!==undefined?s[LANG]:s.en):s;}
-function smPillStyle(active,color){return {height:44,padding:"0 14px",fontSize:"var(--text-sm)",borderRadius:18,border:"1px solid "+(active?color:"var(--text-floor)"),background:active?color:"var(--border)",color:active?"var(--bg)":"var(--text-secondary)",fontWeight:active?700:500,whiteSpace:"nowrap",cursor:"pointer",fontFamily:mono,flexShrink:0,display:"inline-flex",alignItems:"center",gap:6,lineHeight:1};}
-function smPill(key,label,count,active,color,onClick){return <button key={key} onClick={onClick} style={smPillStyle(active,color)}><span>{label}</span>{count!=null&&<span style={{fontSize:"var(--text-sm)",opacity:0.85}}>{count}</span>}</button>;}
-var SM_ROW={display:"flex",gap:"0.4rem",overflowX:"auto",paddingBottom:"0.45rem",WebkitOverflowScrolling:"touch"};
-function smSec(title,col,body){return <div style={{marginBottom:"0.7rem"}}><div style={{fontFamily:mono,fontSize:"var(--text-xs)",fontWeight:700,letterSpacing:"0.04em",color:col,marginBottom:"var(--sp-2)"}}>{title}</div>{body}</div>;}
-function smPara(t){return <p style={{fontSize:"var(--text-base)",color:"var(--text-secondary)",lineHeight:1.6,margin:0}}>{t}</p>;}
-function smList(arr){return <ul style={{margin:0,paddingLeft:"1.1rem",display:"flex",flexDirection:"column",gap:"var(--sp-2)"}}>{arr.map(function(x,i){return <li key={i} style={{fontSize:"var(--text-base)",color:"var(--text-secondary)",lineHeight:1.5}}>{x}</li>;})}</ul>;}
-function smNote(title,col,bg,brd,body){return <div style={{marginTop:"0.2rem",marginBottom:"0.6rem",background:bg,border:"1px solid "+brd,borderRadius:8,padding:"0.6rem 0.7rem"}}><div style={{fontFamily:mono,fontSize:"var(--text-xs)",fontWeight:700,letterSpacing:"0.04em",color:col,marginBottom:"var(--sp-2)"}}>{title}</div>{Array.isArray(body)?smList(body.map(smL)):<p style={{fontSize:"var(--text-base)",color:"var(--text-secondary)",lineHeight:1.6,margin:0}}>{body}</p>}</div>;}
-function smZoneHeader(name,relevance,muscles,accent){return <div style={{margin:"0.2rem 0 0.7rem",paddingBottom:"var(--sp-3)",borderBottom:"var(--surface-border)"}}>
-  <div style={{fontFamily:mono,fontSize:"var(--text-lg)",fontWeight:700,color:accent}}>{name}</div>
-  {relevance&&<p style={{fontSize:"var(--text-base)",color:"var(--text-secondary)",lineHeight:1.6,margin:"0.35rem 0 0"}}>{relevance}</p>}
-  {muscles&&muscles.length>0&&<div style={{display:"flex",flexWrap:"wrap",gap:"var(--sp-2)",marginTop:"0.45rem"}}>{muscles.map(function(m,i){return <span key={i} style={{fontSize:"var(--text-xs)",fontFamily:mono,padding:"2px 8px",borderRadius:10,border:"1px solid #2a2a30",color:"var(--text-muted)"}}>{smL(m)}</span>;})}</div>}
-</div>;}
-
 function StrengthLibrary({onMenu,onHome}){
   const [lvl,setLvl]=useState('all');
   const [pat,setPat]=useState('all');
@@ -567,7 +333,6 @@ function StrengthLibrary({onMenu,onHome}){
     })}
   </PageShell>;
 }
-
 function MobilityLibrary({onMenu,onHome}){
   const [lvl,setLvl]=useState('all');
   const [zone,setZone]=useState('all');
@@ -664,7 +429,6 @@ function MobilityLibrary({onMenu,onHome}){
     })}
   </PageShell>;
 }
-
 function WarmupLibrary({onMenu,onHome}){
   const [open,setOpen]=useState(null);
   const accent="var(--accent-red)";
@@ -718,7 +482,6 @@ function WarmupLibrary({onMenu,onHome}){
     })}
   </PageShell>;
 }
-
 function SportKumiteHub({onNav,onMenu,onHome}){
   const scoring=LANG==='pt'?[["YUKO","1 pt","Tsuki (soco) ou uchi (golpe) à cabeça ou ao tronco","var(--accent-gold)"],["WAZA-ARI","2 pts","Geri (pontapé) ao tronco","var(--accent-orange)"],["IPPON","3 pts","Pontapé à cabeça, ou técnica pontuada sobre adversário projetado/no chão","var(--accent-red)"]]:[["YUKO","1 pt","Tsuki (punch) or uchi (strike) to head or body","var(--accent-gold)"],["WAZA-ARI","2 pts","Geri (kick) to the body","var(--accent-orange)"],["IPPON","3 pts","Kick to the head, or a scoring technique on a thrown/downed opponent","var(--accent-red)"]];
   return <PageShell accent="var(--accent-red)" onMenu={onMenu} onHome={onHome}>
@@ -747,7 +510,6 @@ function SportKumiteHub({onNav,onMenu,onHome}){
     </div>
   </PageShell>;
 }
-
 function SportKumiteSessionsView({onNav,onMenu,onHome}){
   var [openId,setOpenId]=useState(null);
   var [openDrill,setOpenDrill]=useState(null);
@@ -797,9 +559,6 @@ function SportKumiteSessionsView({onNav,onMenu,onHome}){
     {showLib&&<div className="lvgrid">{(LANG==='pt'?SK_DRILLS_PT:SK_DRILLS).map(function(d){return <SKDrillCard key={d.id} d={d} open={openDrill===d.id} toggle={function(){setOpenDrill(openDrill===d.id?null:d.id);}}/>;})}</div>}
   </PageShell>;
 }
-
-function gradeColor(g){const m={"7th Kyu":"var(--accent-gold)","6th Kyu":"var(--accent-teal)","5th Kyu":"var(--belt-blue)","4th Kyu":"var(--belt-red)","3rd Kyu":"var(--belt-brown)","2nd Kyu":"var(--belt-brown)","1st Kyu":"var(--belt-brown)","Nidan":"var(--logo-body)","Sandan":"var(--logo-body)","Yondan":"var(--logo-body)"};return m[g]||"var(--text-muted)";}
-
 function KataListView({onNav,onMenu,onHome}){
   const pinan=KATA.filter(k=>k.series==="Pinan");const adv=KATA.filter(k=>k.series==="Advanced");
   const renderKata=(list)=>list.map(k=><button key={k.id} className={"nav-tile nav-tile-row tile-grad-gold-red"} onClick={()=>onNav({type:"kataDetail",id:k.id})}>
@@ -818,7 +577,6 @@ function KataListView({onNav,onMenu,onHome}){
     <h3 style={{fontSize:"var(--text-md)",color:"var(--accent-orange)",fontWeight:700,marginBottom:"var(--sp-4)",marginTop:"1.2rem"}}>{LANG==='pt'?'Kata Avan\u00e7ados':'Advanced Kata'}</h3><div className="lvgrid">{renderKata(adv)}</div>
   </PageShell>
 }
-
 function KataDetailView({id,onMenu,onHome}){
   const k=KATA.find(x=>x.id===id);
   if(!k) return <PageShell title="Not Found" onMenu={onMenu} onHome={onHome}><p style={{color:"var(--text-muted)"}}>Kata not found.</p></PageShell>;
@@ -852,7 +610,6 @@ function KataDetailView({id,onMenu,onHome}){
   {(KATA_VIDEOS[k.id]&&KATA_VIDEOS[k.id].length>0)?<div style={{marginTop:"0.8rem"}}><div style={{display:"flex",alignItems:"center",gap:"var(--sp-3)",marginBottom:"var(--sp-4)"}}><span style={{fontFamily:mono,fontSize:"var(--text-sm)",color:"var(--accent-red)",fontWeight:700,letterSpacing:"0.05em"}}>{LANG==='pt'?'VÍDEO':'VIDEO'}</span><div style={{flex:1,height:1,background:"var(--border)"}}></div></div>{KATA_VIDEOS[k.id].map(v=><div key={v.id} style={cardStyle}><div style={labelStyle}>{v.label}</div><iframe src={"https://www.youtube.com/embed/"+v.id} loading="lazy" allowFullScreen title={k.name+" — "+v.label} style={{width:"100%",aspectRatio:"16 / 9",border:0,display:"block"}}></iframe></div>)}</div>:null}
   </PageShell>
 }
-
 function KihonView({onNav,onMenu,onHome}){
   return <PageShell title={LANG==='pt'?"Refer\u00EAncia Kihon":"Kihon Reference"} subtitle={LANG==='pt'?"T\u00E9cnicas fundamentais do Wado-Ryū":"Fundamental techniques of Wado-Ryū"} onMenu={onMenu} onHome={onHome}>
     <p style={{fontSize:"var(--text-base)",color:"var(--text-muted)",margin:"var(--sp-2) 0 0.8rem",lineHeight:1.6}}>The building blocks of all Wado-Ryū technique. Tap a section for illustrated reference sheets and descriptions from the WIKF Belgium Handbook.</p>
@@ -873,7 +630,6 @@ function KihonView({onNav,onMenu,onHome}){
     </div>
   </PageShell>
 }
-
 function KihonSectionView({id,onMenu,onHome}){
   const section=(LANG==='pt'?KIHON_SECTIONS_PT:KIHON_SECTIONS).find(s=>s.id===id);
   const [expanded,setExpanded]=useState(null);
@@ -904,7 +660,6 @@ function KihonSectionView({id,onMenu,onHome}){
     </div>
   </PageShell>
 }
-
 function KumiteFormsView({onNav,onMenu,onHome}){
   const KF=(LANG==='pt')?KUMITE_FORMS_PT:KUMITE_FORMS;const groups=[KF.sanbon,KF.ohyo,KF.kihon];
   return <PageShell title={LANG==='pt'?"Formas de Kumite":"Kumite Forms"} subtitle="Sanbon, Ohyo & Kihon Kumite" onMenu={onMenu} onHome={onHome}>
@@ -920,7 +675,6 @@ function KumiteFormsView({onNav,onMenu,onHome}){
     </div>)}
   </PageShell>
 }
-
 function KumiteFormDetailView({groupKey,id,onMenu,onHome}){
   const group=(LANG==='pt'?KUMITE_FORMS_PT:KUMITE_FORMS)[groupKey];const form=group?group.items.find(x=>x.id===id):null;
   if(!form) return <PageShell title="Not Found" onMenu={onMenu} onHome={onHome}><p style={{color:"var(--text-muted)"}}>Form not found.</p></PageShell>;
@@ -933,7 +687,6 @@ function KumiteFormDetailView({groupKey,id,onMenu,onHome}){
   {(KUMITE_VIDEOS[form.id])?<div className="content-card" style={{padding:"var(--sp-5)",marginTop:"0.8rem"}}><div style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-sm)",color:monoLight,letterSpacing:"0.05em",marginBottom:"var(--sp-4)"}}>{(LANG==='pt'?'VÍDEO':'VIDEO')+' — SUZUKI SENSEI'}</div><iframe src={"https://www.youtube.com/embed/"+KUMITE_VIDEOS[form.id]} loading="lazy" allowFullScreen title={form.name+" — Suzuki Sensei"} style={{width:"100%",aspectRatio:"16 / 9",border:0,display:"block"}}></iframe></div>:null}
   </PageShell>
 }
-
 function WeaponsView({onNav,onMenu,onHome}){
   return <PageShell title={LANG==='pt'?"Armas e Defesa":"Weapons & Defence"} subtitle="Tanto Dori, Idori, Tachi Dori, Nage-Waza" onMenu={onMenu} onHome={onHome}>
     {(LANG==='pt'?WEAPONS_DATA_PT:WEAPONS_DATA).map(w=><div key={w.id} style={{marginTop:"var(--sp-5)"}}>
@@ -948,7 +701,6 @@ function WeaponsView({onNav,onMenu,onHome}){
     </div>)}
   </PageShell>
 }
-
 function WeaponDetailView({weaponGroup,id,onMenu,onHome}){
   const group=(LANG==='pt'?WEAPONS_DATA_PT:WEAPONS_DATA).find(w=>w.id===weaponGroup);const item=group?group.items.find(x=>x.id===id):null;
   if(!item) return <PageShell title="Not Found" onMenu={onMenu} onHome={onHome}><p style={{color:"var(--text-muted)"}}>Technique not found.</p></PageShell>;
@@ -959,7 +711,6 @@ function WeaponDetailView({weaponGroup,id,onMenu,onHome}){
     {(item.attacker||item.defender)&&<div className="content-card" style={{padding:"var(--sp-5)",marginTop:"0.8rem"}}>{item.attacker&&<div style={{marginBottom:"0.7rem"}}><div style={{fontFamily:mono,fontSize:"var(--text-sm)",color:"var(--accent-red)",fontWeight:700,letterSpacing:"0.05em",marginBottom:"0.25rem"}}>ATTACKER</div><p style={{color:"var(--text-secondary)",fontSize:"var(--text-base)",lineHeight:1.7}}>{item.attacker}</p></div>}{item.defender&&<div><div style={{fontFamily:mono,fontSize:"var(--text-sm)",color:"var(--accent-teal)",fontWeight:700,letterSpacing:"0.05em",marginBottom:"0.25rem"}}>DEFENDER</div><p style={{color:"var(--text-secondary)",fontSize:"var(--text-base)",lineHeight:1.7}}>{item.defender}</p></div>}</div>}{(WEAPONS_IMAGES[item.id])?<div className="content-card" style={{padding:"var(--sp-5)",marginTop:"0.8rem"}}><div style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-sm)",color:monoLight,letterSpacing:"0.05em",marginBottom:"var(--sp-4)"}}>PHOTO SEQUENCE</div><img {...WEAPONS_IMAGES[item.id]} alt={item.name+" photo sequence"} style={{width:"100%",borderRadius:14,display:"block"}} /><div style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-xs)",color:monoLight,marginTop:"var(--sp-3)"}}>WIKF Belgium Handbook</div></div>:<div className="content-card" style={{padding:"var(--sp-6)",marginTop:"0.8rem",textAlign:"center"}}><div style={{fontSize:"var(--text-3xl)",marginBottom:"var(--sp-4)"}}>{MI({name:"photo_camera",size:60})}</div><p style={{color:"var(--text-muted)",fontSize:"var(--text-base)"}}>Photo sequence not yet available</p></div>}
   </PageShell>
 }
-
 function HistoryView({onNav,onMenu,onHome}){
   var pages=(LANG==='pt'?HISTORY_PAGES_PT:HISTORY_PAGES);
   var find=function(id){return pages.find(function(h){return h.id===id;});};
@@ -1005,7 +756,6 @@ function HistoryView({onNav,onMenu,onHome}){
     </div>
   </PageShell>;
 }
-
 function HistoryDetailView({id,onMenu,onHome}){
   const page=(LANG==='pt'?HISTORY_PAGES_PT:HISTORY_PAGES).find(h=>h.id===id);
   if(!page) return <PageShell title="Not Found" onMenu={onMenu} onHome={onHome}><p style={{color:"var(--text-muted)"}}>Page not found.</p></PageShell>;
@@ -1034,7 +784,6 @@ function HistoryDetailView({id,onMenu,onHome}){
     {(HISTORY_IMAGES[id])?<div className="content-card" style={{padding:"var(--sp-5)",marginTop:"0.8rem"}}><div style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-sm)",color:monoLight,letterSpacing:"0.05em",marginBottom:"var(--sp-4)",textAlign:"center"}}>PORTRAIT</div><img {...HISTORY_IMAGES[id]} alt={page.name+" portrait"} style={{width:"100%",maxWidth:300,borderRadius:14,display:"block",margin:"0 auto"}} /><div style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-xs)",color:monoLight,marginTop:"var(--sp-3)",textAlign:"center"}}>{id==="joaquim"?"AWIKP":"WIKF Belgium Handbook"}</div></div>:null}
   </PageShell>;
 }
-
 function PrinciplesView({onNav,onMenu,onHome}){
   var pages=(LANG==='pt'?PRINCIPLES_PAGES_PT:PRINCIPLES_PAGES);
   var find=function(id){return pages.find(function(p){return p.id===id;});};
@@ -1061,7 +810,6 @@ function PrinciplesView({onNav,onMenu,onHome}){
     </div>
   </PageShell>;
 }
-
 function PrincipleDetailView({id,onMenu,onHome}){
   const page=(LANG==='pt'?PRINCIPLES_PAGES_PT:PRINCIPLES_PAGES).find(p=>p.id===id);
   if(!page) return <PageShell title="Not Found" onMenu={onMenu} onHome={onHome}><p style={{color:"var(--text-muted)"}}>Page not found.</p></PageShell>;
@@ -1108,7 +856,6 @@ function PrincipleDetailView({id,onMenu,onHome}){
     })()}
   </PageShell>;
 }
-
 function CreditsView({onMenu,onHome}){
   const C=(LANG==='pt')?CREDITS_C_PT:CREDITS_C;
   const ackIntro=(LANG==='pt')?ACK_INTRO_PT:ACK_INTRO;
@@ -1158,8 +905,6 @@ function GlossaryView({onMenu,onHome}){
     <div style={{textAlign:"center",padding:"0.8rem",color:"var(--text-dim)",fontSize:"var(--text-xs)",fontFamily:mono}}>Wado-Ryū Handbook v75 · AWIKP (EN+PT)<br/><span style={{color:"var(--text-ghost)"}}>{LANG==='pt'?"Projeto criado e desenvolvido por Pedro Canário":"Project created and curated by Pedro Canário"}</span></div>
   </div></div>
 }
-/* Colour and icon of each exercise category: the values of the tile that opens it (home: Sport Kumite; Strength & Mobility: Karate Specific). */
-const CM=[["Sport Kumite","sports_mma","var(--accent-red)","var(--accent-red-faint)"],["Wado-Ryū Drills","exercise","var(--accent-blue)","var(--accent-blue-faint)"]];
 function CategoryView({name,onMenu,onHome}){
   const [exp,setExp]=useState(null);const [sub,setSub]=useState("All");const [q,setQ]=useState("");const [showSearch,setShowSearch]=useState(false);
   const cc=CM.find(m=>m[0]===name);const color=cc?cc[2]:"var(--accent-red)";const tint=cc?cc[3]:"var(--accent-red-faint)";const icon=cc?MI({name:cc[1],size:24}):"";const exs=((LANG==='pt'&&EX_PT[name])?EX_PT[name]:EX[name])||[];
@@ -1175,7 +920,6 @@ function CategoryView({name,onMenu,onHome}){
     <div style={{textAlign:"center",padding:"0.8rem",color:"var(--text-dim)",fontSize:"var(--text-xs)",fontFamily:mono}}>Wado-Ryū Handbook v75 · AWIKP (EN+PT)<br/><span style={{color:"var(--text-ghost)"}}>{LANG==='pt'?"Projeto criado e desenvolvido por Pedro Canário":"Project created and curated by Pedro Canário"}</span></div>
   </div></div>
 }
-
 function SearchView({query,onMenu,onHome}){
   const [q,setQ]=useState(query);const [exp,setExp]=useState(null);
   const results=useMemo(()=>{if(!q||q.length<2) return [];const ql=q.toLowerCase();const r=[];const SRC=(LANG==='pt')?EX_PT:EX;for(const [cat,list] of Object.entries(SRC)){for(const e of list){if(e.name.toLowerCase().includes(ql)||e.desc.toLowerCase().includes(ql)){r.push({...e,_cat:cat});}}}return r;},[q,LANG]);
@@ -1187,7 +931,6 @@ function SearchView({query,onMenu,onHome}){
     <div style={{textAlign:"center",padding:"0.8rem",color:"var(--text-dim)",fontSize:"var(--text-xs)",fontFamily:mono}}>Wado-Ryū Handbook v75 · AWIKP (EN+PT)<br/><span style={{color:"var(--text-ghost)"}}>{LANG==='pt'?"Projeto criado e desenvolvido por Pedro Canário":"Project created and curated by Pedro Canário"}</span></div>
   </div></div>
 }
-
 function SyllabusView({onNav,onMenu,onHome}){
   const ref=useRef(null);
   useEffect(()=>{if(ref.current){ref.current.innerHTML=marked.parse((LANG==='pt')?SYL_PT:SYL);}},[LANG]);
@@ -1200,7 +943,6 @@ function SyllabusView({onNav,onMenu,onHome}){
     </div>
   </div>
 }
-
 function ExamListView({onMenu,onHome,onSelectGrade,onNav}){
   const EXM=(LANG==='pt')?EXAMS_PT:EXAMS;const kyuGrades=EXM.filter(e=>e.grade.includes("Kyu"));
   const danGrades=EXM.filter(e=>!e.grade.includes("Kyu"));
@@ -1232,7 +974,6 @@ function ExamListView({onMenu,onHome,onSelectGrade,onNav}){
     {onNav&&<NavTile row icon={MI({name:"description",size:25})} name="View Complete WIKF Syllabus" desc="Full grading reference text — every kyu and dan requirement" color="var(--accent-red)" onClick={()=>onNav({type:"syllabus"})} gradClass="tile-grad-gold" className="exam-syllabus-link"/>}
   </PageShell>;
 }
-
 function ExamDetailView({grade,onNav,onMenu,onHome}){
   const ex=(LANG==='pt'?EXAMS_PT:EXAMS).find(e=>e.grade===grade);
   if(!ex) return <PageShell title="Not Found" onMenu={onMenu} onHome={onHome}><p style={{color:"var(--text-muted)"}}>Grade not found.</p></PageShell>;
@@ -1311,16 +1052,6 @@ function ExamDetailView({grade,onNav,onMenu,onHome}){
       {sec.items.map((item,ii)=>renderItem(item,ii,sec.title))}</div>)}
   </PageShell>
 }
-
-const TOPO_SVG='<svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M 0.0,60.0 L 20.0,68.0 L 40.0,75.8 L 60.0,83.0 L 80.0,89.3 L 100.0,94.7 L 120.0,98.7 L 140.0,101.4 L 160.0,102.7 L 180.0,102.5 L 200.0,100.9 L 220.0,98.0 L 240.0,93.9 L 260.0,88.8 L 280.0,82.9 L 300.0,76.5 L 320.0,69.9 L 340.0,63.3 L 360.0,57.0 L 380.0,51.3 L 400.0,46.4 L 420.0,42.5 L 440.0,39.6 L 460.0,38.0 L 480.0,37.6 L 500.0,38.5 L 520.0,40.5 L 540.0,43.5 L 560.0,47.4 L 580.0,51.9 L 600.0,56.9 L 620.0,62.0 L 640.0,67.0 L 660.0,71.6 L 680.0,75.7 L 700.0,78.9 L 720.0,81.2 L 740.0,82.3 L 760.0,82.2 L 780.0,80.8 L 800.0,78.3 L 820.0,74.6 L 840.0,69.9 L 860.0,64.3 L 880.0,58.1 L 900.0,51.6 L 920.0,45.0 L 940.0,38.5 L 960.0,32.5 L 980.0,27.2 L 1000.0,22.8 L 1020.0,19.6 L 1040.0,17.7 L 1060.0,17.2 L 1080.0,18.1 L 1100.0,20.5 L 1120.0,24.3 L 1140.0,29.4 L 1160.0,35.5 L 1180.0,42.5 L 1200.0,50.2 L 1220.0,58.2 L 1240.0,66.3 L 1260.0,74.1 L 1280.0,81.4 L 1300.0,88.0 L 1320.0,93.6 L 1340.0,97.9 L 1360.0,101.0 L 1380.0,102.6 L 1400.0,102.7 L 1420.0,101.4 L 1440.0,98.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,202.3 L 20.0,210.9 L 40.0,217.9 L 60.0,223.1 L 80.0,226.3 L 100.0,227.4 L 120.0,226.3 L 140.0,223.1 L 160.0,217.9 L 180.0,210.9 L 200.0,202.4 L 220.0,192.7 L 240.0,182.0 L 260.0,170.8 L 280.0,159.5 L 300.0,148.5 L 320.0,138.1 L 340.0,128.7 L 360.0,120.6 L 380.0,114.0 L 400.0,109.2 L 420.0,106.3 L 440.0,105.3 L 460.0,106.1 L 480.0,108.8 L 500.0,113.1 L 520.0,118.8 L 540.0,125.6 L 560.0,133.3 L 580.0,141.3 L 600.0,149.5 L 620.0,157.4 L 640.0,164.7 L 660.0,171.1 L 680.0,176.2 L 700.0,179.9 L 720.0,182.0 L 740.0,182.5 L 760.0,181.2 L 780.0,178.2 L 800.0,173.8 L 820.0,167.9 L 840.0,161.0 L 860.0,153.2 L 880.0,144.9 L 900.0,136.5 L 920.0,128.4 L 940.0,120.8 L 960.0,114.2 L 980.0,108.8 L 1000.0,104.9 L 1020.0,102.8 L 1040.0,102.5 L 1060.0,104.1 L 1080.0,107.7 L 1100.0,113.1 L 1120.0,120.3 L 1140.0,129.0 L 1160.0,138.9 L 1180.0,149.7 L 1200.0,161.0 L 1220.0,172.5 L 1240.0,183.8 L 1260.0,194.4 L 1280.0,204.1 L 1300.0,212.4 L 1320.0,219.0 L 1340.0,223.9 L 1360.0,226.7 L 1380.0,227.3 L 1400.0,225.8 L 1420.0,222.3 L 1440.0,216.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,305.6 L 20.0,306.8 L 40.0,306.6 L 60.0,305.0 L 80.0,302.0 L 100.0,297.6 L 120.0,292.0 L 140.0,285.3 L 160.0,277.7 L 180.0,269.3 L 200.0,260.5 L 220.0,251.5 L 240.0,242.4 L 260.0,233.6 L 280.0,225.3 L 300.0,217.8 L 320.0,211.1 L 340.0,205.5 L 360.0,201.2 L 380.0,198.2 L 400.0,196.6 L 420.0,196.4 L 440.0,197.6 L 460.0,200.1 L 480.0,203.8 L 500.0,208.6 L 520.0,214.3 L 540.0,220.8 L 560.0,227.7 L 580.0,234.9 L 600.0,242.1 L 620.0,249.2 L 640.0,255.8 L 660.0,261.8 L 680.0,267.0 L 700.0,271.2 L 720.0,274.4 L 740.0,276.4 L 760.0,277.2 L 780.0,276.8 L 800.0,275.3 L 820.0,272.6 L 840.0,269.1 L 860.0,264.6 L 880.0,259.6 L 900.0,254.1 L 920.0,248.4 L 940.0,242.6 L 960.0,237.1 L 980.0,232.0 L 1000.0,227.5 L 1020.0,223.8 L 1040.0,221.1 L 1060.0,219.5 L 1080.0,219.0 L 1100.0,219.8 L 1120.0,221.8 L 1140.0,225.0 L 1160.0,229.3 L 1180.0,234.7 L 1200.0,240.9 L 1220.0,247.7 L 1240.0,255.1 L 1260.0,262.7 L 1280.0,270.4 L 1300.0,277.9 L 1320.0,284.9 L 1340.0,291.3 L 1360.0,296.8 L 1380.0,301.2 L 1400.0,304.5 L 1420.0,306.4 L 1440.0,306.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,364.8 L 20.0,363.1 L 40.0,360.9 L 60.0,358.3 L 80.0,355.3 L 100.0,352.0 L 120.0,348.4 L 140.0,344.7 L 160.0,340.9 L 180.0,337.1 L 200.0,333.5 L 220.0,330.0 L 240.0,326.8 L 260.0,323.9 L 280.0,321.5 L 300.0,319.5 L 320.0,318.0 L 340.0,317.1 L 360.0,316.8 L 380.0,317.1 L 400.0,317.9 L 420.0,319.2 L 440.0,321.1 L 460.0,323.5 L 480.0,326.2 L 500.0,329.3 L 520.0,332.6 L 540.0,336.1 L 560.0,339.7 L 580.0,343.3 L 600.0,346.8 L 620.0,350.1 L 640.0,353.2 L 660.0,356.0 L 680.0,358.4 L 700.0,360.3 L 720.0,361.8 L 740.0,362.8 L 760.0,363.3 L 780.0,363.2 L 800.0,362.7 L 820.0,361.7 L 840.0,360.3 L 860.0,358.5 L 880.0,356.4 L 900.0,354.1 L 920.0,351.6 L 940.0,349.0 L 960.0,346.4 L 980.0,343.9 L 1000.0,341.6 L 1020.0,339.4 L 1040.0,337.6 L 1060.0,336.1 L 1080.0,335.0 L 1100.0,334.3 L 1120.0,334.1 L 1140.0,334.3 L 1160.0,335.0 L 1180.0,336.1 L 1200.0,337.7 L 1220.0,339.6 L 1240.0,341.9 L 1260.0,344.3 L 1280.0,347.0 L 1300.0,349.8 L 1320.0,352.6 L 1340.0,355.3 L 1360.0,357.9 L 1380.0,360.3 L 1400.0,362.4 L 1420.0,364.2 L 1440.0,365.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,445.0 L 20.0,442.6 L 40.0,440.0 L 60.0,437.3 L 80.0,434.5 L 100.0,431.8 L 120.0,429.1 L 140.0,426.6 L 160.0,424.3 L 180.0,422.2 L 200.0,420.5 L 220.0,419.2 L 240.0,418.3 L 260.0,417.8 L 280.0,417.8 L 300.0,418.3 L 320.0,419.2 L 340.0,420.6 L 360.0,422.3 L 380.0,424.5 L 400.0,427.0 L 420.0,429.7 L 440.0,432.7 L 460.0,435.8 L 480.0,439.0 L 500.0,442.1 L 520.0,445.2 L 540.0,448.1 L 560.0,450.8 L 580.0,453.3 L 600.0,455.4 L 620.0,457.1 L 640.0,458.4 L 660.0,459.3 L 680.0,459.8 L 700.0,459.8 L 720.0,459.3 L 740.0,458.4 L 760.0,457.2 L 780.0,455.6 L 800.0,453.7 L 820.0,451.6 L 840.0,449.2 L 860.0,446.8 L 880.0,444.4 L 900.0,441.9 L 920.0,439.6 L 940.0,437.4 L 960.0,435.4 L 980.0,433.7 L 1000.0,432.3 L 1020.0,431.2 L 1040.0,430.5 L 1060.0,430.2 L 1080.0,430.2 L 1100.0,430.7 L 1120.0,431.5 L 1140.0,432.6 L 1160.0,434.0 L 1180.0,435.7 L 1200.0,437.5 L 1220.0,439.5 L 1240.0,441.5 L 1260.0,443.5 L 1280.0,445.5 L 1300.0,447.3 L 1320.0,449.0 L 1340.0,450.4 L 1360.0,451.5 L 1380.0,452.2 L 1400.0,452.6 L 1420.0,452.6 L 1440.0,452.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,525.0 L 20.0,519.2 L 40.0,513.5 L 60.0,508.2 L 80.0,503.4 L 100.0,499.4 L 120.0,496.2 L 140.0,494.0 L 160.0,492.9 L 180.0,493.0 L 200.0,494.3 L 220.0,496.7 L 240.0,500.3 L 260.0,505.0 L 280.0,510.6 L 300.0,517.0 L 320.0,524.0 L 340.0,531.5 L 360.0,539.2 L 380.0,547.0 L 400.0,554.5 L 420.0,561.7 L 440.0,568.2 L 460.0,574.0 L 480.0,578.8 L 500.0,582.6 L 520.0,585.1 L 540.0,586.5 L 560.0,586.5 L 580.0,585.3 L 600.0,582.9 L 620.0,579.3 L 640.0,574.7 L 660.0,569.3 L 680.0,563.1 L 700.0,556.4 L 720.0,549.4 L 740.0,542.2 L 760.0,535.2 L 780.0,528.5 L 800.0,522.3 L 820.0,516.7 L 840.0,512.0 L 860.0,508.2 L 880.0,505.4 L 900.0,503.8 L 920.0,503.2 L 940.0,503.8 L 960.0,505.3 L 980.0,507.9 L 1000.0,511.3 L 1020.0,515.3 L 1040.0,520.0 L 1060.0,524.9 L 1080.0,530.1 L 1100.0,535.2 L 1120.0,540.1 L 1140.0,544.6 L 1160.0,548.5 L 1180.0,551.7 L 1200.0,554.0 L 1220.0,555.4 L 1240.0,555.8 L 1260.0,555.2 L 1280.0,553.6 L 1300.0,551.0 L 1320.0,547.5 L 1340.0,543.2 L 1360.0,538.2 L 1380.0,532.8 L 1400.0,527.1 L 1420.0,521.2 L 1440.0,515.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,603.9 L 20.0,597.7 L 40.0,592.7 L 60.0,589.1 L 80.0,587.3 L 100.0,587.2 L 120.0,589.0 L 140.0,592.7 L 160.0,598.1 L 180.0,605.2 L 200.0,613.7 L 220.0,623.3 L 240.0,633.6 L 260.0,644.4 L 280.0,655.3 L 300.0,665.8 L 320.0,675.5 L 340.0,684.1 L 360.0,691.3 L 380.0,696.8 L 400.0,700.3 L 420.0,701.7 L 440.0,701.0 L 460.0,698.2 L 480.0,693.2 L 500.0,686.4 L 520.0,677.8 L 540.0,667.9 L 560.0,656.8 L 580.0,645.1 L 600.0,633.1 L 620.0,621.2 L 640.0,609.8 L 660.0,599.2 L 680.0,589.9 L 700.0,582.1 L 720.0,576.1 L 740.0,572.0 L 760.0,569.9 L 780.0,569.9 L 800.0,571.9 L 820.0,575.7 L 840.0,581.2 L 860.0,588.1 L 880.0,596.0 L 900.0,604.8 L 920.0,613.9 L 940.0,623.0 L 960.0,631.7 L 980.0,639.7 L 1000.0,646.7 L 1020.0,652.4 L 1040.0,656.5 L 1060.0,659.0 L 1080.0,659.8 L 1100.0,658.7 L 1120.0,656.0 L 1140.0,651.8 L 1160.0,646.3 L 1180.0,639.6 L 1200.0,632.2 L 1220.0,624.4 L 1240.0,616.5 L 1260.0,609.0 L 1280.0,602.1 L 1300.0,596.2 L 1320.0,591.5 L 1340.0,588.4 L 1360.0,587.1 L 1380.0,587.5 L 1400.0,589.9 L 1420.0,594.0 L 1440.0,600.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,704.8 L 20.0,702.7 L 40.0,702.1 L 60.0,702.9 L 80.0,705.1 L 100.0,708.6 L 120.0,713.4 L 140.0,719.2 L 160.0,725.8 L 180.0,732.9 L 200.0,740.1 L 220.0,747.3 L 240.0,754.0 L 260.0,760.0 L 280.0,764.9 L 300.0,768.6 L 320.0,770.8 L 340.0,771.4 L 360.0,770.3 L 380.0,767.6 L 400.0,763.2 L 420.0,757.4 L 440.0,750.3 L 460.0,742.1 L 480.0,733.2 L 500.0,723.8 L 520.0,714.3 L 540.0,705.1 L 560.0,696.5 L 580.0,688.8 L 600.0,682.2 L 620.0,677.1 L 640.0,673.5 L 660.0,671.7 L 680.0,671.6 L 700.0,673.2 L 720.0,676.5 L 740.0,681.3 L 760.0,687.4 L 780.0,694.6 L 800.0,702.5 L 820.0,710.8 L 840.0,719.2 L 860.0,727.3 L 880.0,734.9 L 900.0,741.7 L 920.0,747.4 L 940.0,751.8 L 960.0,754.7 L 980.0,756.2 L 1000.0,756.1 L 1020.0,754.6 L 1040.0,751.7 L 1060.0,747.6 L 1080.0,742.7 L 1100.0,737.0 L 1120.0,730.9 L 1140.0,724.8 L 1160.0,718.9 L 1180.0,713.5 L 1200.0,708.9 L 1220.0,705.4 L 1240.0,703.1 L 1260.0,702.1 L 1280.0,702.6 L 1300.0,704.5 L 1320.0,707.7 L 1340.0,712.2 L 1360.0,717.8 L 1380.0,724.2 L 1400.0,731.2 L 1420.0,738.5 L 1440.0,745.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,810.4 L 20.0,810.7 L 40.0,811.6 L 60.0,813.1 L 80.0,815.0 L 100.0,817.2 L 120.0,819.7 L 140.0,822.4 L 160.0,825.0 L 180.0,827.6 L 200.0,830.0 L 220.0,832.1 L 240.0,833.7 L 260.0,834.8 L 280.0,835.4 L 300.0,835.3 L 320.0,834.6 L 340.0,833.2 L 360.0,831.3 L 380.0,828.8 L 400.0,825.9 L 420.0,822.6 L 440.0,819.0 L 460.0,815.3 L 480.0,811.6 L 500.0,808.0 L 520.0,804.7 L 540.0,801.8 L 560.0,799.3 L 580.0,797.4 L 600.0,796.2 L 620.0,795.7 L 640.0,795.8 L 660.0,796.8 L 680.0,798.4 L 700.0,800.6 L 720.0,803.4 L 740.0,806.7 L 760.0,810.3 L 780.0,814.2 L 800.0,818.2 L 820.0,822.1 L 840.0,825.9 L 860.0,829.4 L 880.0,832.5 L 900.0,835.1 L 920.0,837.1 L 940.0,838.5 L 960.0,839.2 L 980.0,839.3 L 1000.0,838.7 L 1020.0,837.4 L 1040.0,835.7 L 1060.0,833.4 L 1080.0,830.8 L 1100.0,828.0 L 1120.0,825.0 L 1140.0,822.1 L 1160.0,819.3 L 1180.0,816.7 L 1200.0,814.4 L 1220.0,812.6 L 1240.0,811.3 L 1260.0,810.6 L 1280.0,810.4 L 1300.0,810.8 L 1320.0,811.8 L 1340.0,813.2 L 1360.0,815.2 L 1380.0,817.4 L 1400.0,819.9 L 1420.0,822.6 L 1440.0,825.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,156.3 L 20.0,154.4 L 40.0,152.0 L 60.0,148.9 L 80.0,145.3 L 100.0,141.3 L 120.0,136.8 L 140.0,132.0 L 160.0,126.9 L 180.0,121.6 L 200.0,116.2 L 220.0,110.8 L 240.0,105.5 L 260.0,100.3 L 280.0,95.4 L 300.0,90.8 L 320.0,86.6 L 340.0,82.8 L 360.0,79.6 L 380.0,77.0 L 400.0,75.0 L 420.0,73.7 L 440.0,73.0 L 460.0,73.0 L 480.0,73.7 L 500.0,75.1 L 520.0,77.1 L 540.0,79.7 L 560.0,82.8 L 580.0,86.4 L 600.0,90.4 L 620.0,94.8 L 640.0,99.5 L 660.0,104.4 L 680.0,109.3 L 700.0,114.3 L 720.0,119.2 L 740.0,123.9 L 760.0,128.5 L 780.0,132.7 L 800.0,136.5 L 820.0,139.9 L 840.0,142.9 L 860.0,145.3 L 880.0,147.1 L 900.0,148.3 L 920.0,149.0 L 940.0,149.0 L 960.0,148.5 L 980.0,147.4 L 1000.0,145.8 L 1020.0,143.8 L 1040.0,141.3 L 1060.0,138.4 L 1080.0,135.2 L 1100.0,131.9 L 1120.0,128.3 L 1140.0,124.7 L 1160.0,121.1 L 1180.0,117.6 L 1200.0,114.3 L 1220.0,111.2 L 1240.0,108.5 L 1260.0,106.1 L 1280.0,104.1 L 1300.0,102.6 L 1320.0,101.6 L 1340.0,101.1 L 1360.0,101.2 L 1380.0,101.8 L 1400.0,103.0 L 1420.0,104.7 L 1440.0,106.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,249.8 L 20.0,247.2 L 40.0,244.4 L 60.0,241.4 L 80.0,238.3 L 100.0,235.1 L 120.0,231.9 L 140.0,228.6 L 160.0,225.5 L 180.0,222.4 L 200.0,219.6 L 220.0,217.0 L 240.0,214.6 L 260.0,212.5 L 280.0,210.8 L 300.0,209.5 L 320.0,208.5 L 340.0,208.0 L 360.0,207.8 L 380.0,208.2 L 400.0,208.9 L 420.0,210.1 L 440.0,211.6 L 460.0,213.6 L 480.0,215.9 L 500.0,218.5 L 520.0,221.4 L 540.0,224.6 L 560.0,227.9 L 580.0,231.4 L 600.0,235.0 L 620.0,238.6 L 640.0,242.2 L 660.0,245.7 L 680.0,249.1 L 700.0,252.3 L 720.0,255.3 L 740.0,258.0 L 760.0,260.4 L 780.0,262.5 L 800.0,264.2 L 820.0,265.6 L 840.0,266.5 L 860.0,267.0 L 880.0,267.2 L 900.0,266.9 L 920.0,266.2 L 940.0,265.2 L 960.0,263.8 L 980.0,262.1 L 1000.0,260.1 L 1020.0,257.9 L 1040.0,255.5 L 1060.0,252.9 L 1080.0,250.2 L 1100.0,247.5 L 1120.0,244.7 L 1140.0,242.0 L 1160.0,239.4 L 1180.0,237.0 L 1200.0,234.7 L 1220.0,232.6 L 1240.0,230.9 L 1260.0,229.3 L 1280.0,228.2 L 1300.0,227.3 L 1320.0,226.8 L 1340.0,226.6 L 1360.0,226.8 L 1380.0,227.3 L 1400.0,228.1 L 1420.0,229.3 L 1440.0,230.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,358.0 L 20.0,356.9 L 40.0,355.8 L 60.0,354.7 L 80.0,353.6 L 100.0,352.6 L 120.0,351.7 L 140.0,350.8 L 160.0,350.0 L 180.0,349.3 L 200.0,348.8 L 220.0,348.3 L 240.0,348.0 L 260.0,347.9 L 280.0,347.9 L 300.0,348.0 L 320.0,348.3 L 340.0,348.7 L 360.0,349.3 L 380.0,350.0 L 400.0,350.8 L 420.0,351.8 L 440.0,352.8 L 460.0,354.0 L 480.0,355.3 L 500.0,356.6 L 520.0,358.0 L 540.0,359.4 L 560.0,360.8 L 580.0,362.3 L 600.0,363.7 L 620.0,365.1 L 640.0,366.4 L 660.0,367.7 L 680.0,368.9 L 700.0,370.0 L 720.0,371.0 L 740.0,371.9 L 760.0,372.6 L 780.0,373.2 L 800.0,373.7 L 820.0,374.0 L 840.0,374.1 L 860.0,374.1 L 880.0,373.9 L 900.0,373.6 L 920.0,373.1 L 940.0,372.5 L 960.0,371.8 L 980.0,371.0 L 1000.0,370.0 L 1020.0,369.0 L 1040.0,367.8 L 1060.0,366.6 L 1080.0,365.4 L 1100.0,364.1 L 1120.0,362.8 L 1140.0,361.6 L 1160.0,360.3 L 1180.0,359.1 L 1200.0,357.9 L 1220.0,356.8 L 1240.0,355.8 L 1260.0,354.9 L 1280.0,354.0 L 1300.0,353.3 L 1320.0,352.8 L 1340.0,352.3 L 1360.0,352.0 L 1380.0,351.8 L 1400.0,351.7 L 1420.0,351.8 L 1440.0,352.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,473.3 L 20.0,472.3 L 40.0,471.3 L 60.0,470.5 L 80.0,469.7 L 100.0,469.1 L 120.0,468.6 L 140.0,468.2 L 160.0,468.0 L 180.0,467.9 L 200.0,467.9 L 220.0,468.2 L 240.0,468.5 L 260.0,469.1 L 280.0,469.7 L 300.0,470.6 L 320.0,471.5 L 340.0,472.6 L 360.0,473.8 L 380.0,475.1 L 400.0,476.5 L 420.0,478.0 L 440.0,479.5 L 460.0,481.1 L 480.0,482.7 L 500.0,484.4 L 520.0,486.0 L 540.0,487.6 L 560.0,489.1 L 580.0,490.6 L 600.0,492.1 L 620.0,493.4 L 640.0,494.6 L 660.0,495.7 L 680.0,496.7 L 700.0,497.5 L 720.0,498.2 L 740.0,498.7 L 760.0,499.1 L 780.0,499.2 L 800.0,499.2 L 820.0,499.1 L 840.0,498.7 L 860.0,498.2 L 880.0,497.5 L 900.0,496.6 L 920.0,495.6 L 940.0,494.5 L 960.0,493.2 L 980.0,491.8 L 1000.0,490.3 L 1020.0,488.7 L 1040.0,487.1 L 1060.0,485.4 L 1080.0,483.7 L 1100.0,481.9 L 1120.0,480.2 L 1140.0,478.4 L 1160.0,476.7 L 1180.0,475.1 L 1200.0,473.5 L 1220.0,472.1 L 1240.0,470.7 L 1260.0,469.4 L 1280.0,468.3 L 1300.0,467.3 L 1320.0,466.5 L 1340.0,465.8 L 1360.0,465.3 L 1380.0,464.9 L 1400.0,464.7 L 1420.0,464.6 L 1440.0,464.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,585.1 L 20.0,584.0 L 40.0,583.2 L 60.0,582.6 L 80.0,582.4 L 100.0,582.4 L 120.0,582.8 L 140.0,583.4 L 160.0,584.3 L 180.0,585.6 L 200.0,587.0 L 220.0,588.8 L 240.0,590.8 L 260.0,593.0 L 280.0,595.4 L 300.0,598.0 L 320.0,600.7 L 340.0,603.5 L 360.0,606.4 L 380.0,609.3 L 400.0,612.2 L 420.0,615.1 L 440.0,617.9 L 460.0,620.6 L 480.0,623.2 L 500.0,625.6 L 520.0,627.8 L 540.0,629.7 L 560.0,631.4 L 580.0,632.8 L 600.0,633.9 L 620.0,634.7 L 640.0,635.2 L 660.0,635.3 L 680.0,635.0 L 700.0,634.4 L 720.0,633.5 L 740.0,632.2 L 760.0,630.6 L 780.0,628.6 L 800.0,626.4 L 820.0,623.8 L 840.0,621.0 L 860.0,618.0 L 880.0,614.8 L 900.0,611.4 L 920.0,607.8 L 940.0,604.2 L 960.0,600.5 L 980.0,596.8 L 1000.0,593.1 L 1020.0,589.5 L 1040.0,585.9 L 1060.0,582.5 L 1080.0,579.2 L 1100.0,576.1 L 1120.0,573.3 L 1140.0,570.7 L 1160.0,568.3 L 1180.0,566.3 L 1200.0,564.6 L 1220.0,563.3 L 1240.0,562.3 L 1260.0,561.6 L 1280.0,561.3 L 1300.0,561.4 L 1320.0,561.9 L 1340.0,562.7 L 1360.0,563.8 L 1380.0,565.2 L 1400.0,567.0 L 1420.0,569.0 L 1440.0,571.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,702.1 L 20.0,702.1 L 40.0,702.6 L 60.0,703.4 L 80.0,704.6 L 100.0,706.2 L 120.0,708.1 L 140.0,710.4 L 160.0,712.9 L 180.0,715.6 L 200.0,718.5 L 220.0,721.5 L 240.0,724.6 L 260.0,727.8 L 280.0,730.9 L 300.0,734.0 L 320.0,737.0 L 340.0,739.7 L 360.0,742.3 L 380.0,744.6 L 400.0,746.6 L 420.0,748.3 L 440.0,749.6 L 460.0,750.5 L 480.0,751.0 L 500.0,751.0 L 520.0,750.6 L 540.0,749.7 L 560.0,748.4 L 580.0,746.7 L 600.0,744.5 L 620.0,741.9 L 640.0,739.0 L 660.0,735.7 L 680.0,732.1 L 700.0,728.3 L 720.0,724.2 L 740.0,720.0 L 760.0,715.7 L 780.0,711.3 L 800.0,707.0 L 820.0,702.7 L 840.0,698.5 L 860.0,694.4 L 880.0,690.6 L 900.0,687.1 L 920.0,683.9 L 940.0,681.1 L 960.0,678.6 L 980.0,676.6 L 1000.0,675.1 L 1020.0,674.0 L 1040.0,673.4 L 1060.0,673.3 L 1080.0,673.8 L 1100.0,674.7 L 1120.0,676.2 L 1140.0,678.1 L 1160.0,680.5 L 1180.0,683.2 L 1200.0,686.4 L 1220.0,689.9 L 1240.0,693.8 L 1260.0,697.8 L 1280.0,702.1 L 1300.0,706.5 L 1320.0,711.0 L 1340.0,715.6 L 1360.0,720.1 L 1380.0,724.5 L 1400.0,728.8 L 1420.0,733.0 L 1440.0,736.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M 0.0,826.9 L 20.0,828.0 L 40.0,829.3 L 60.0,830.8 L 80.0,832.5 L 100.0,834.3 L 120.0,836.3 L 140.0,838.3 L 160.0,840.4 L 180.0,842.4 L 200.0,844.4 L 220.0,846.2 L 240.0,848.0 L 260.0,849.5 L 280.0,850.8 L 300.0,851.9 L 320.0,852.7 L 340.0,853.2 L 360.0,853.5 L 380.0,853.4 L 400.0,853.0 L 420.0,852.2 L 440.0,851.2 L 460.0,849.9 L 480.0,848.3 L 500.0,846.4 L 520.0,844.3 L 540.0,842.1 L 560.0,839.7 L 580.0,837.2 L 600.0,834.6 L 620.0,832.0 L 640.0,829.4 L 660.0,826.8 L 680.0,824.4 L 700.0,822.2 L 720.0,820.1 L 740.0,818.3 L 760.0,816.7 L 780.0,815.5 L 800.0,814.6 L 820.0,814.0 L 840.0,813.7 L 860.0,813.9 L 880.0,814.4 L 900.0,815.3 L 920.0,816.5 L 940.0,818.1 L 960.0,820.1 L 980.0,822.3 L 1000.0,824.8 L 1020.0,827.5 L 1040.0,830.4 L 1060.0,833.4 L 1080.0,836.6 L 1100.0,839.8 L 1120.0,843.1 L 1140.0,846.3 L 1160.0,849.4 L 1180.0,852.3 L 1200.0,855.1 L 1220.0,857.7 L 1240.0,860.0 L 1260.0,862.1 L 1280.0,863.8 L 1300.0,865.2 L 1320.0,866.2 L 1340.0,866.9 L 1360.0,867.2 L 1380.0,867.1 L 1400.0,866.6 L 1420.0,865.8 L 1440.0,864.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="180.0" cy="102.5" r="2.3" fill="currentColor" stroke="none"/><circle cx="540.0" cy="43.5" r="2.3" fill="currentColor" stroke="none"/><circle cx="900.0" cy="51.6" r="2.3" fill="currentColor" stroke="none"/><circle cx="1260.0" cy="74.1" r="2.3" fill="currentColor" stroke="none"/><circle cx="180.0" cy="269.3" r="2.3" fill="currentColor" stroke="none"/><circle cx="540.0" cy="220.8" r="2.3" fill="currentColor" stroke="none"/><circle cx="900.0" cy="254.1" r="2.3" fill="currentColor" stroke="none"/><circle cx="1260.0" cy="262.7" r="2.3" fill="currentColor" stroke="none"/><circle cx="180.0" cy="422.2" r="2.3" fill="currentColor" stroke="none"/><circle cx="540.0" cy="448.1" r="2.3" fill="currentColor" stroke="none"/><circle cx="900.0" cy="441.9" r="2.3" fill="currentColor" stroke="none"/><circle cx="1260.0" cy="443.5" r="2.3" fill="currentColor" stroke="none"/><circle cx="180.0" cy="605.2" r="2.3" fill="currentColor" stroke="none"/><circle cx="540.0" cy="667.9" r="2.3" fill="currentColor" stroke="none"/><circle cx="900.0" cy="604.8" r="2.3" fill="currentColor" stroke="none"/><circle cx="1260.0" cy="609.0" r="2.3" fill="currentColor" stroke="none"/><circle cx="180.0" cy="827.6" r="2.3" fill="currentColor" stroke="none"/><circle cx="540.0" cy="801.8" r="2.3" fill="currentColor" stroke="none"/><circle cx="900.0" cy="835.1" r="2.3" fill="currentColor" stroke="none"/><circle cx="1260.0" cy="810.6" r="2.3" fill="currentColor" stroke="none"/><circle cx="180.0" cy="121.6" r="2.3" fill="currentColor" stroke="none"/><circle cx="540.0" cy="79.7" r="2.3" fill="currentColor" stroke="none"/><circle cx="900.0" cy="148.3" r="2.3" fill="currentColor" stroke="none"/><circle cx="1260.0" cy="106.1" r="2.3" fill="currentColor" stroke="none"/><circle cx="180.0" cy="349.3" r="2.3" fill="currentColor" stroke="none"/><circle cx="540.0" cy="359.4" r="2.3" fill="currentColor" stroke="none"/><circle cx="900.0" cy="373.6" r="2.3" fill="currentColor" stroke="none"/><circle cx="1260.0" cy="354.9" r="2.3" fill="currentColor" stroke="none"/><circle cx="180.0" cy="585.6" r="2.3" fill="currentColor" stroke="none"/><circle cx="540.0" cy="629.7" r="2.3" fill="currentColor" stroke="none"/><circle cx="900.0" cy="611.4" r="2.3" fill="currentColor" stroke="none"/><circle cx="1260.0" cy="561.6" r="2.3" fill="currentColor" stroke="none"/><circle cx="180.0" cy="842.4" r="2.3" fill="currentColor" stroke="none"/><circle cx="540.0" cy="842.1" r="2.3" fill="currentColor" stroke="none"/><circle cx="900.0" cy="815.3" r="2.3" fill="currentColor" stroke="none"/><circle cx="1260.0" cy="862.1" r="2.3" fill="currentColor" stroke="none"/></svg>';
-function BackLink(){return <button className="backlink" onClick={()=>{if(window.history.length>1){window.history.back();}}}>{"← "}{t('back')}</button>;}
-function BackgroundFX(){
-  return <div className="bgfx" aria-hidden="true">
-    <div className="bgfx-topo" dangerouslySetInnerHTML={{__html:TOPO_SVG}}/>
-    <div className="bgfx-topo2" dangerouslySetInnerHTML={{__html:TOPO_SVG}}/>
-  </div>;
-}
-
 function WkfRulesView({onNav,onMenu,onHome}){
   const card={width:"100%",background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px solid rgba(255,255,255,0.04)",borderRadius:14,padding:"var(--sp-5)",cursor:"pointer",textAlign:"left",display:"flex",flexDirection:"column",gap:"0.25rem"};
   return <PageShell title={tL("WKF Competition Rules")} subtitle={tL("Kumite — Version 2026.01")} accent="var(--accent-aqua)" onMenu={onMenu} onHome={onHome}>
@@ -1349,7 +1080,6 @@ function WkfRulesView({onNav,onMenu,onHome}){
     </div>
   </PageShell>;
 }
-
 function WkfRuleDetailView({id,onNav,onMenu,onHome}){
   if(id==="terminology"){
     return <PageShell title={tL("Referee Terminology")} subtitle={tL("Appendix 1 — the language of the tatami")} accent="var(--accent-gold)" onMenu={onMenu} onHome={onHome}>
@@ -1389,7 +1119,6 @@ function WkfRuleDetailView({id,onNav,onMenu,onHome}){
     </div>
   </PageShell>;
 }
-
 function WkfGesturesView({onMenu,onHome}){
   return <PageShell title={tL("Referee Signals")} subtitle={tL("Appendix 2 — gestures & flag signals (2026.01)")} accent="var(--accent-purple)" onMenu={onMenu} onHome={onHome}>
     <p style={{color:"var(--text-muted)",fontSize:"var(--text-base)",lineHeight:1.7,margin:"0.4rem 0 0.6rem"}}>{tL("The hand gestures and flag signals a referee uses on the tatami, as illustrated in the WKF rule book. Multi-part signals are shown as numbered steps.")}</p>
@@ -1408,74 +1137,6 @@ function WkfGesturesView({onMenu,onHome}){
     </div>
   </PageShell>;
 }
-
-/* --- Hash routing (v46) --- */
-function encSeg(s){try{return encodeURIComponent(s==null?"":String(s)).replace(/%20/g,"+");}catch(e){return "";}}
-function decSeg(s){try{return decodeURIComponent(String(s).replace(/\+/g,"%20"));}catch(e){return s;}}
-function viewToHash(v){
-  if(!v||!v.type) return "#/";
-  switch(v.type){
-    case "home": return "#/";
-    case "category": return "#/category/"+encSeg(v.name);
-    case "search": return "#/search/"+encSeg(v.query||"");
-    case "syllabus": return "#/syllabus";
-    case "exams": return "#/exams";
-    case "exam": return "#/exam/"+encSeg(v.grade);
-    case "kata": return "#/kata";
-    case "kataDetail": return "#/kata/"+encSeg(v.id);
-    case "kihon": return "#/kihon";
-    case "kihonSection": return "#/kihon/"+encSeg(v.id);
-    case "kumiteForms": return "#/kumite-forms";
-    case "kumiteFormDetail": return "#/kumite-forms/"+encSeg(v.groupKey)+"/"+encSeg(v.id);
-    case "weapons": return "#/weapons";
-    case "weaponDetail": return "#/weapons/"+encSeg(v.weaponGroup)+"/"+encSeg(v.id);
-    case "history": return "#/history";
-    case "historyDetail": return "#/history/"+encSeg(v.id);
-    case "principles": return "#/principles";
-    case "principleDetail": return "#/principles/"+encSeg(v.id);
-    case "glossary": return "#/glossary";
-    case "credits": return "#/credits";
-    case "strengthMobility": return "#/strength-mobility";
-    case "sportKumite": return "#/sport-kumite";
-    case "sportKumiteSessions": return "#/sport-kumite/sessions";
-    case "kumiteDrills": return "#/sport-kumite/drills";
-    case "strengthLibrary": return "#/strength-mobility/strength";
-    case "mobilityLibrary": return "#/strength-mobility/mobility";
-    case "warmupLibrary": return "#/strength-mobility/warmup";
-    case "wkfRules": return "#/wkf-rules";
-    case "wkfRuleDetail": return "#/wkf-rules/"+encSeg(v.id);
-    case "wkfGestures": return "#/wkf-gestures";
-    default: return "#/";
-  }
-}
-function hashToView(hash){
-  var h=(hash||"").replace(/^#/,"").replace(/^\//,"");
-  if(!h) return {type:"home"};
-  var parts=h.split("/").map(decSeg);
-  var p0=parts[0], p1=parts[1], p2=parts[2];
-  switch(p0){
-    case "category": return p1!==undefined?{type:"category",name:p1}:{type:"home"};
-    case "search": return {type:"search",query:p1!==undefined?p1:""};
-    case "syllabus": return {type:"syllabus"};
-    case "exams": return {type:"exams"};
-    case "exam": return p1!==undefined?{type:"exam",grade:p1}:{type:"exams"};
-    case "kata": return p1!==undefined?{type:"kataDetail",id:p1}:{type:"kata"};
-    case "kihon": return p1!==undefined?{type:"kihonSection",id:p1}:{type:"kihon"};
-    case "kumite-forms": return (p1!==undefined&&p2!==undefined)?{type:"kumiteFormDetail",groupKey:p1,id:p2}:{type:"kumiteForms"};
-    case "weapons": return (p1!==undefined&&p2!==undefined)?{type:"weaponDetail",weaponGroup:p1,id:p2}:{type:"weapons"};
-    case "history": return p1!==undefined?{type:"historyDetail",id:p1}:{type:"history"};
-    case "principles": return p1!==undefined?{type:"principleDetail",id:p1}:{type:"principles"};
-    case "glossary": return {type:"glossary"};
-    case "credits": return {type:"credits"};
-    case "library": return {type:"strengthMobility"};
-    case "sport-kumite": return p1==="sessions"?{type:"sportKumiteSessions"}:(p1==="drills"?{type:"kumiteDrills"}:{type:"sportKumite"});
-    case "strength-mobility": return p1==="strength"?{type:"strengthLibrary"}:(p1==="mobility"?{type:"mobilityLibrary"}:(p1==="warmup"?{type:"warmupLibrary"}:{type:"strengthMobility"}));
-    case "wkf-rules": return p1!==undefined?{type:"wkfRuleDetail",id:p1}:{type:"wkfRules"};
-    case "wkf-gestures": return {type:"wkfGestures"};
-    default: return {type:"home"};
-  }
-}
-
 function App(){
   const [view,setView]=useState(()=>hashToView(window.location.hash));const [drawer,setDrawer]=useState(false);const [,setLangTick]=useState(0);
   const vt=useCallback((fn)=>{if(!document.startViewTransition||window.matchMedia('(prefers-reduced-motion: reduce)').matches){fn();return;}document.documentElement.classList.add('vt');let t;try{t=document.startViewTransition(()=>{ReactDOM.flushSync(fn);});}catch(e){document.documentElement.classList.remove('vt');fn();return;}t.finished.finally(()=>document.documentElement.classList.remove('vt'));},[]);const go=useCallback((v)=>{vt(()=>{setView(v);window.history.pushState(null,"",viewToHash(v));window.scrollTo(0,0);});},[vt]);
@@ -1522,5 +1183,4 @@ function App(){
     </div>
   </>
 }
-
 ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
