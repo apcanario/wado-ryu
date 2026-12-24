@@ -52,14 +52,20 @@
     for (const el of document.querySelectorAll('#root *')) { const own = [...el.childNodes].filter(n => n.nodeType === 3 && n.data.trim()); if (!own.length || !el.getClientRects().length) continue;
       const s = getComputedStyle(el); let shown = 1, bar = false; for (let x = el; x; x = x.parentElement) { const c = getComputedStyle(x); shown *= +c.opacity; bar ||= /sticky|fixed/.test(c.position); } if (bar || /, 0\)$/.test(s.webkitTextFillColor)) continue;
       const f = rgba(s.color), words = own.map(n => n.data.trim()).join('|'); out.push({ words: words.slice(0, 40), color: s.color, f: [...f.slice(0, 3), f[3] * shown], least: least(s, words), boxes: own.flatMap(n => { const r = document.createRange(); r.selectNodeContents(n); return [...r.getClientRects()].map(b => [b.x + scrollX, b.y + scrollY, b.width, b.height]); }) }); }
-    const st = document.createElement('style'); st.textContent = '#root *{color:transparent!important;-webkit-text-fill-color:transparent!important;transition:none!important}'; document.head.append(st); return out; }
+    out.push(...fields().filter(f => !f.over)); hide(); return out; }
+  const hide = () => { const st = document.createElement('style'); st.textContent = '#root *,#root *::placeholder{color:transparent!important;-webkit-text-fill-color:transparent!important;transition:none!important;caret-color:transparent!important}'; document.head.append(st); };
+  /** The words in the fields: they are no text of the page, so nothing else here sees them. What a person typed, or the words that wait there, and where they stand. over: the field is in the bar or in the drawer. */
+  function fields() { const g = document.createElement('canvas').getContext('2d');
+    return [...document.querySelectorAll('#root input, #root textarea')].filter(el => el.getClientRects().length && (el.value || el.placeholder)).map(el => { const s = getComputedStyle(el), q = el.value ? s : getComputedStyle(el, '::placeholder'), r = el.getBoundingClientRect(), n = p => parseFloat(s[p]), size = n('fontSize'), left = n('borderLeftWidth') + n('paddingLeft'), f = rgba(q.color);
+      g.font = `${s.fontWeight} ${s.fontSize} ${s.fontFamily}`; const words = el.value || el.placeholder; let over = false; for (let x = el; x; x = x.parentElement) over ||= /sticky|fixed/.test(getComputedStyle(x).position);
+      return { words, color: q.color, f: [...f.slice(0, 3), f[3] * q.opacity], least: 4.5, over, waits: !el.value, boxes: [[r.x + left + scrollX, r.y + (r.height - size) / 2 + scrollY, Math.min(g.measureText(words).width, r.width - left - n('borderRightWidth') - n('paddingRight')), size]] }; }); }
   /** The texts that are hard to read on the pixels of that picture. One text counts by the worst tenth of what is behind it: one thin line of the background is no ground. */
   async function behind(png, texts) {
     const im = await createImageBitmap(await (await fetch(`data:image/png;base64,${png}`)).blob()), c = new OffscreenCanvas(im.width, im.height).getContext('2d', { willReadFrequently: true }), k = im.width / document.documentElement.clientWidth, out = []; c.drawImage(im, 0, 0); let n = 0;
     for (const t of texts) { let worst = [99]; for (const b of t.boxes) { const [x, y, w, h] = [Math.floor(b[0] * k), Math.floor(b[1] * k), Math.ceil(b[2] * k), Math.ceil(b[3] * k)]; if (w < 1 || h < 1 || x < 0 || x + w > im.width || y + h > im.height) continue;
         const d = c.getImageData(x, y, w, h).data, all = []; for (let i = 0; i < d.length; i += 28) { const g = [d[i], d[i + 1], d[i + 2]]; all.push([against(t.f, g), g]); } all.sort((p, q) => p[0] - q[0]); const m = all[Math.floor(all.length / 10)]; if (m[0] < worst[0]) worst = m; }
-      if (worst[0] < 99) n++; if (worst[0] < t.least) out.push(`${worst[0].toFixed(2)}:1 "${t.words}" ${t.color} on ${worst[1]}`); }
-    return { n, hard: [...new Set(out)] }; }
+      if (worst[0] < 99) n++; t.r = worst[0]; if (worst[0] < t.least) out.push(`${worst[0].toFixed(2)}:1 "${t.words}" ${t.color} on ${worst[1]}`); }
+    return { n, hard: [...new Set(out)], each: texts.map(t => t.r) }; }
   /** rows: one for each part. full: with each computed value, for the words of a difference; else the values are one hash. */
   async function look(full = false) {
     props ??= [...getComputedStyle(document.body)].filter(p => !p.startsWith('--')).sort();
@@ -97,5 +103,5 @@
 
   // ---- motion: the words of each transition and animation that runs now ----
   const moves = () => [...new Set(document.getAnimations().map(a => { const e = a.effect, x = e.getTiming(); return `${e.target.id ? '#' + e.target.id : e.target.localName}${e.target.className && typeof e.target.className === 'string' ? '.' + e.target.className.trim().split(/\s+/)[0] : ''}${e.pseudoElement ?? ''} ${a.transitionProperty ?? a.animationName ?? 'other'} ${x.duration}ms${x.delay ? ` after ${x.delay}ms` : ''}${x.iterations === Infinity ? ' for ever' : ''} ${x.easing}${/^-ua-/.test(a.animationName) ? '' : `: ${e.getKeyframes().map(({ offset, computedOffset, easing, composite, ...k }) => `${computedOffset} ${Object.entries(k).sort().map(([p, v]) => `${p} ${v}`).join(', ')}`).join(' > ').slice(0, 300)}`}`; }))].sort();
-  window.__t = { frame, settle, walk, look, letters, behind, controls, find, meets, name, label, moves, calm, hash, empty, words: words2 };
+  window.__t = { frame, settle, walk, look, letters, fields, hide, behind, controls, find, meets, name, label, moves, calm, hash, empty, words: words2 };
 })();

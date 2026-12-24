@@ -62,6 +62,13 @@ export const CASES = {
       const png = (await a.page.screenshot({ fullPage: true, clip: { x: 0, y: 0, width: a.page.viewportSize().width, height: Math.ceil(hero) } })).toString('base64'); grounds.add(png); for (const l of (await a.call('behind', png, texts)).hard) hard.add(l.replace(/^\S+ | on .*/g, '')); }
     return [`${screen}: ${texts.length} text, ${grounds.size > 9 ? 'the clouds move' : 'the clouds stand still'}, hard to read: ${[...hard].join('; ') || 'none'}`]; })))).flat()])),
 
+  // Each field, empty and with words. The words in a field are no text of the page, the ground is a gradient, and three of the four fields come only after a press: so no other case can see them.
+  ...Object.fromEntries([['dark'], ['light'], ['light', 'on a phone that is dark'], ['dark', 'the mode changes while they are open']].map(([mode, more]) => [`contrast: the fields, ${mode}${more ? `, ${more}` : ''}`, async ({ open }) => (await Promise.all([['the drawer', '#/', sel.menu], ['the search', '#/search/k'], ['the glossary', '#/glossary', 'button:has-text("tune")'], ['a category', '#/category/Wado-Ry%C5%AB+Drills', 'button:has-text("tune")']].map(([name, hash, opens]) => inside(open, { low: true, flat: true, saved: mode === 'light' ? { 'wrh-theme': 'light' } : {} }, async a => { const out = [];
+    if (/phone/.test(more)) await a.page.emulateMedia({ colorScheme: 'dark' }); await a.load(hash); if (opens) { await a.page.locator(opens).first().evaluate(e => e.click()); await a.call('settle'); } if (/changes/.test(more)) { await a.page.evaluate(s => document.querySelector(s).click(), sel.mode); await a.call('settle'); }
+    for (const words of ['', 'mae geri']) { await a.page.locator('#root input').fill(words); await a.call('settle'); const f = await a.call('fields'); await a.call('hide'); const png = (await a.page.screenshot()).toString('base64'), { each } = await a.call('behind', png, f); await a.page.evaluate(() => document.head.lastElementChild.remove());
+      out.push(...f.map((x, i) => `${name}: "${x.words}"${x.waits ? ' waits there' : ''}, ${each[i] >= 4.5 ? 'can be read' : `hard to read, ${each[i]?.toFixed(1)}:1`}`)); }
+    return out.length === 2 ? out : [`${name}: ${out.length} fields`]; })))).flat()])),
+
   // ---- the drawer and the search ----
   async 'drawer: open, shut, its links'({ open }) {
     return inside(open, {}, async a => { const out = []; await a.load('#/kihon'); await tap(a, sel.menu); out.push(await drawer(a)); const items = await a.page.evaluate(() => [...document.querySelectorAll('#root [style*="z-index: 1000"] button')].map(b => b.innerText.replace(/\s+/g, ' '))); out.push(`its links: ${items.join(', ')}`);
