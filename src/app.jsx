@@ -3,10 +3,10 @@ import React, { useState, useMemo, useRef, useEffect, useCallback } from 'react'
 import ReactDOM from 'react-dom';
 import { marked } from 'marked';
 import {
-  EX, EX_PT, SYL, SYL_PT, EXAMS, EXAMS_PT, KATA_INTRO, KATA_INTRO_PT, KIHON_SECTIONS, KIHON_SECTIONS_PT, KUMITE_FORMS, KUMITE_FORMS_PT, WEAPONS_DATA,
-  WEAPONS_DATA_PT, HISTORY_PAGES, HISTORY_PAGES_PT, HISTORY_C, HISTORY_C_PT, PRINCIPLES_PAGES, PRINCIPLES_PAGES_PT, PRINCIPLES_C, PRINCIPLES_C_PT,
-  CREDITS_C, CREDITS_C_PT, CREDITS_INTRO, CREDITS_INTRO_PT, CREDITS_LINEAGE, CREDITS_LINEAGE_PT, ACK_INTRO, ACK_INTRO_PT, GLOSSARY, GLOSSARY_PT,
-  WKF_RULES, WKF_RULES_PT, WKF_TERMINOLOGY, WKF_TERMINOLOGY_PT, WKF_CATEGORIES, WKF_CATEGORIES_PT, KATA, WKF_GESTURES, KATA_VIDEOS, KUMITE_VIDEOS,
+  EX, EX_PT, SYL, SYL_PT, EXAMS, EXAMS_PT, KIHON_SECTIONS, KIHON_SECTIONS_PT, KUMITE_FORMS, KUMITE_FORMS_PT, WEAPONS_DATA, WEAPONS_DATA_PT,
+  HISTORY_PAGES, HISTORY_PAGES_PT, HISTORY_C, HISTORY_C_PT, PRINCIPLES_PAGES, PRINCIPLES_PAGES_PT, PRINCIPLES_C, PRINCIPLES_C_PT, CREDITS_C,
+  CREDITS_C_PT, CREDITS_INTRO, CREDITS_INTRO_PT, CREDITS_LINEAGE, CREDITS_LINEAGE_PT, ACK_INTRO, ACK_INTRO_PT, GLOSSARY, GLOSSARY_PT, WKF_RULES,
+  WKF_RULES_PT, WKF_TERMINOLOGY, WKF_TERMINOLOGY_PT, WKF_CATEGORIES, WKF_CATEGORIES_PT, KATA, WKF_GESTURES, KATA_VIDEOS, KUMITE_VIDEOS,
 } from './content/index.js';
 import { KIHON_IMAGES, KATA_IMAGES, KUMITE_IMAGES, HISTORY_IMAGES, CORNERSTONES_IMAGE, WEAPONS_IMAGES, WKF_IMAGES } from './pictures.js';
 import { mono, monoLight } from './parts/fonts.js';
@@ -23,30 +23,13 @@ import { WarmupLibrary } from './screens/WarmupLibrary.jsx';
 import { SportKumiteHub } from './screens/SportKumiteHub.jsx';
 import { SportKumiteSessionsView } from './screens/SportKumiteSessionsView.jsx';
 import { gradeColor } from './parts/grade.js';
+import { KataListView } from './screens/KataListView.jsx';
 import { CM } from './parts/categories.js';
 import { viewToHash, hashToView } from './routes.js';
 
 function LineageConnector({color}){
   var c=color||"var(--accent-orange)";
   return <div style={{height:32,width:1,borderLeft:"1px solid "+c,opacity:0.55,margin:"0 auto"}}/>;
-}
-function KataListView({onNav,onMenu,onHome}){
-  const pinan=KATA.filter(k=>k.series==="Pinan");const adv=KATA.filter(k=>k.series==="Advanced");
-  const renderKata=(list)=>list.map(k=><button key={k.id} className={"nav-tile nav-tile-row tile-grad-gold-red"} onClick={()=>onNav({type:"kataDetail",id:k.id})}>
-    <div style={{position:"relative",zIndex:1,display:"flex",alignItems:"center",gap:"0.8rem",width:"100%"}}>
-      <span className="tile-icon-sm" style={{background:gradeColor(k.grade)+"22",color:gradeColor(k.grade),fontFamily:mono,fontSize:"var(--text-sm)",fontWeight:700}}>{k.num}</span>
-      <div style={{flex:1}}><div style={{fontWeight:700,fontSize:"var(--text-md)",color:"var(--text-primary)"}}>{k.name}</div><div style={{fontSize:"var(--text-sm)",color:monoLight,fontFamily:mono,fontWeight:500}}>{k.jp}</div></div>
-      <div style={{fontSize:"var(--text-sm)",color:gradeColor(k.grade),fontFamily:mono,fontWeight:700,flexShrink:0}}>{glabel(k.grade)}</div>
-    </div>
-  </button>);
-  return <PageShell title={LANG==='pt'?"Biblioteca de Kata":"Kata Library"} subtitle={LANG==='pt'?"Os 15 kata do programa WIKF Wado-Ryū":"All 15 kata of the WIKF Wado-Ryū syllabus"} onMenu={onMenu} onHome={onHome}>
-    {(() => {
-      const intro = (LANG==='pt') ? KATA_INTRO_PT : KATA_INTRO;
-      return <div className="content-card" style={{padding:"var(--sp-5)",marginTop:"var(--sp-3)",marginBottom:"var(--sp-5)"}}>{intro.split("\n\n").map((p,i)=>{if(p.startsWith("## ")) return <h3 key={i} style={{color:"var(--text-primary)",fontSize:"var(--text-lg)",fontWeight:700,marginTop:i===0?"0":"1.2rem",marginBottom:"var(--sp-3)",letterSpacing:"-0.01em"}}>{p.slice(3)}</h3>; return <p key={i} style={{color:"var(--text-secondary)",fontSize:"var(--text-md)",lineHeight:1.7,marginBottom:"0.6rem"}}>{p}</p>;})}</div>;
-    })()}
-    <h3 style={{fontSize:"var(--text-md)",color:"var(--accent-orange)",fontWeight:700,marginBottom:"var(--sp-4)",marginTop:"var(--sp-3)"}}>{LANG==='pt'?'Série Pinan (B\u00e1sica)':'Pinan Series (Basic)'}</h3><div className="lvgrid">{renderKata(pinan)}</div>
-    <h3 style={{fontSize:"var(--text-md)",color:"var(--accent-orange)",fontWeight:700,marginBottom:"var(--sp-4)",marginTop:"1.2rem"}}>{LANG==='pt'?'Kata Avan\u00e7ados':'Advanced Kata'}</h3><div className="lvgrid">{renderKata(adv)}</div>
-  </PageShell>
 }
 function KataDetailView({id,onMenu,onHome}){
   const k=KATA.find(x=>x.id===id);
