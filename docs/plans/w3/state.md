@@ -3,7 +3,7 @@
 For the one who goes on. Newest state of each point; the story is in `docs/CHANGELOG.md`.
 
 - **Merged:** pull requests 22 (pictures, step 3), 23 (content and screens, step 4, six texts), 24 (belt and drill colours, item 11). `main` is `bbd5412`.
-- **The deploy of `bbd5412` failed** two times: GitHub Pages said "try again later", and a re-run can never work (two artifacts in one run). A new run is needed: "Run workflow" on `deploy.yml`, branch `main`. The conductor has this. After it: `node tests/front/front.mjs live files`.
+- The deploy of `bbd5412` failed two times on the side of GitHub (a re-run can never work: two artifacts in one run); a new run at 20:47 UTC was green, and the live files are right.
 - **Done on this branch, no pull request yet:** board items 09 (closed since v75; 897 cards opened, no other screen has the fault) and 10 (a second search). One pull request, the conductor merges, with a merge commit.
 - **Waits for a yes of Pedro:** board item 12 (four weak texts, the white belt in light mode). It comes into the same pull request if the yes is there before it opens. The new line for `[outcome].next` of `portfolio/case.toml`.
 
