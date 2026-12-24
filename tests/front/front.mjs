@@ -73,7 +73,7 @@ function pixels(png) {
 
 // ---- each thing that can be pressed, on each address, in both languages ----
 // A button inside a card that is pressed itself is a tag of a drill: the case "filters: each tag" has them all.
-const TOP = /^(Menu|Home|Switch language \/ Mudar idioma|Toggle light or dark theme)$/, BACK = /^← /;
+const TOP = /^(Menu|Home|Início|Switch language \/ Mudar idioma|Toggle light or dark theme|Mudar entre modo claro e escuro)$/, BACK = /^← /;
 const PRESS = ['pt', 'en'].flatMap(lang => ADDRESSES.filter(a => a.kind !== 'unknown' || a.hash === '#/nope').map(a => ({ lang, ...a })));
 async function press(b, url, jobs) {
   const out = {}, list = jobs.flatMap(j => (j.hash === '#/sport-kumite/drills' ? [0, 1, 2, 3, 4, 5] : [0]).map(share => ({ ...j, share, of: j.hash === '#/sport-kumite/drills' ? 6 : 1 })));
@@ -87,7 +87,7 @@ async function press(b, url, jobs) {
         lines.push(`${all.indexOf(c)}\t${c.label}${over ? ` (${over})` : ''} -> ${now === j.hash ? x : `${now} `}${sha(await a.call('words'))}${st === was ? '' : ` stored ${st}`}`);
         let back = false; if (now === j.hash && !TOP.test(c.label)) { // the same control a second time: a card shuts, a pill lets go
           const there = await a.page.evaluate(at => !!window.__t.find(at), c.at); if (there) { await a.click(c.at); const w = await a.call('words'); back = w === base; lines[lines.length - 1] += back ? ', again: as before' : `, again: ${sha(w)}`; } }
-        if (/^Switch|^Toggle/.test(c.label)) await a.click(c.at); else if (c.label === 'Menu') { await a.page.evaluate(() => document.elementFromPoint(innerWidth - 4, innerHeight / 2).click()); await a.call('settle'); }
+        if (/^Switch|^Toggle|^Mudar/.test(c.label)) await a.click(c.at); else if (c.label === 'Menu') { await a.page.evaluate(() => document.elementFromPoint(innerWidth - 4, innerHeight / 2).click()); await a.call('settle'); }
         if (!back) { await a.go(between(j.hash)); await a.go(j.hash); } }
       const bad = a.said.filter(l => !KNOWN.test(l)); if (bad.length) lines.push(`999\t${[...new Set(bad)].join(' | ')}`);
     } catch (e) { lines.push(`999\tit does not open: ${e.message.split('\n')[0].slice(0, 150)}`); } finally { await a.close(); }

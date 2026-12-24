@@ -123,6 +123,8 @@ export const PLANTS = [
   { name: 'the drawer to try does not hear that the browser shut it', files: page("el.addEventListener('close',hear);el.showModal", 'el.showModal'), cases: ['drawer: the one'] },
   { name: 'the drawer to try is darker', files: page('.sheet::backdrop{background:none}', ''), cases: ['drawer: the one'] },
   { name: 'the drawer to try comes to all', files: page('/[?&]try=drawer(&|$)/.test(window.location.search)&&', ''), press: ['pt #/'] },
+  { name: 'the names of the icons are heard', files: page("'aria-hidden': true,", ''), cases: ['names: what'] },
+  { name: 'the sign over the glossary has lost its name', files: page('aria-label={LANG===\'pt\'?"Pesquisar no glossário":"Search the glossary"}', ''), cases: ['names: what'] },
   { name: 'the sign of a card is out of the way of the keys', files: page('className="foldsign"', 'className="foldsign" tabIndex={-1} disabled'), looks: [D + '#/sport-kumite/drills'], cases: ['cards: a key'] },
   { name: 'the sign of a card keeps its press for itself, so the card stays shut', files: page('className="foldsign"', 'className="foldsign" onClick={e=>e.stopPropagation()}'), cases: ['cards: a key'] },
   { name: 'Space on a row of an exam does nothing', files: page('if(e.key==="Enter"||e.key===" ")', 'if(e.key==="Enter")'), cases: ['exam: a key'] },
