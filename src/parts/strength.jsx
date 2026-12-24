@@ -3,7 +3,7 @@ import React from 'react';
 import { mono } from './fonts.js';
 import { LANG } from '../language.js';
 
-export var SM_LEVELS={foundation:{c:"var(--accent-teal)",l:{en:"Foundation",pt:"Fundação"}},performance:{c:"var(--accent-orange)",l:{en:"Performance",pt:"Desempenho"}},competition:{c:"var(--belt-red)",l:{en:"Competition",pt:"Competição"}}};
+export var SM_LEVELS={foundation:{c:"var(--accent-teal)",l:{en:"Foundation",pt:"Fundação"}},performance:{c:"var(--accent-orange)",l:{en:"Performance",pt:"Desempenho"}},competition:{c:"var(--belt-red-ink)",l:{en:"Competition",pt:"Competição"}}};
 export function smL(s){return (s&&typeof s==='object'&&!Array.isArray(s))?(s[LANG]!==undefined?s[LANG]:s.en):s;}
 function smPillStyle(active,color){return {height:44,padding:"0 14px",fontSize:"var(--text-sm)",borderRadius:18,border:"1px solid "+(active?color:"var(--text-floor)"),background:active?color:"var(--border)",color:active?"var(--bg)":"var(--text-secondary)",fontWeight:active?700:500,whiteSpace:"nowrap",cursor:"pointer",fontFamily:mono,flexShrink:0,display:"inline-flex",alignItems:"center",gap:6,lineHeight:1};}
 export function smPill(key,label,count,active,color,onClick){return <button key={key} onClick={onClick} style={smPillStyle(active,color)}><span>{label}</span>{count!=null&&<span style={{fontSize:"var(--text-sm)",opacity:0.85}}>{count}</span>}</button>;}

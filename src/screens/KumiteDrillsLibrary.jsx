@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { KUMITE_DRILLS } from '../content/index.js';
+import { ink } from '../parts/grade.js';
 import { mono } from '../parts/fonts.js';
 import { MI } from '../parts/icon.jsx';
 import { LANG } from '../language.js';
@@ -38,12 +39,12 @@ export function KumiteDrillsLibrary({onMenu,onHome}){
           <FilterLabel>{LANG==='pt'?"Categoria":"Category"}</FilterLabel>
           <div style={rowStyle}>
             {pill('c-all',allLbl,cnt({cat:'all'}),cat==='all',accent,function(){setCat('all');})}
-            {cats.map(function(c){return pill('c-'+c.id,L(c.name),cnt({cat:c.id}),cat===c.id,c.color,function(){setCat(cat===c.id?'all':c.id);});})}
+            {cats.map(function(c){return pill('c-'+c.id,L(c.name),cnt({cat:c.id}),cat===c.id,ink(c.color),function(){setCat(cat===c.id?'all':c.id);});})}
           </div>
           <FilterLabel>{LANG==='pt'?"Nível":"Level"}</FilterLabel>
           <div style={rowStyle}>
             {pill('l-all',allLbl,cnt({lvl:'all'}),lvl==='all',accent,function(){setLvl('all');})}
-            {Object.keys(levels).map(function(k){return pill('l-'+k,L(levels[k].label),cnt({lvl:k}),lvl===k,levels[k].color,function(){setLvl(lvl===k?'all':k);});})}
+            {Object.keys(levels).map(function(k){return pill('l-'+k,L(levels[k].label),cnt({lvl:k}),lvl===k,ink(levels[k].color),function(){setLvl(lvl===k?'all':k);});})}
           </div>
           <FilterLabel>{LANG==='pt'?"Formato":"Format"}</FilterLabel>
           <div style={rowStyle}>
@@ -54,8 +55,8 @@ export function KumiteDrillsLibrary({onMenu,onHome}){
         </div>
       </div>
       {!fOpen&&activeCount>0&&<div style={{display:"flex",flexWrap:"wrap",gap:"0.4rem",marginTop:"var(--sp-3)"}}>
-        {cat!=='all'&&sumPill('s-cat',L((catMap[cat]||{}).name),(catMap[cat]||{}).color||accent,function(){setCat('all');})}
-        {lvl!=='all'&&sumPill('s-lvl',L(levels[lvl].label),levels[lvl].color,function(){setLvl('all');})}
+        {cat!=='all'&&sumPill('s-cat',L((catMap[cat]||{}).name),ink((catMap[cat]||{}).color)||accent,function(){setCat('all');})}
+        {lvl!=='all'&&sumPill('s-lvl',L(levels[lvl].label),ink(levels[lvl].color),function(){setLvl('all');})}
         {fmt!=='all'&&sumPill('s-fmt',L(formats[fmt].label),"var(--accent-aqua)",function(){setFmt('all');})}
       </div>}
       {tag&&<div style={{display:"flex",alignItems:"center",gap:"0.4rem",marginTop:"0.4rem"}}>
@@ -70,7 +71,7 @@ export function KumiteDrillsLibrary({onMenu,onHome}){
       <div style={{fontSize:"var(--text-sm)",marginTop:"var(--sp-2)"}}>{LANG==='pt'?"Ajusta ou limpa os filtros acima.":"Adjust or clear the filters above."}</div>
     </div>}
     <div className="lib-grid">{drills.map(function(d){
-      var c=catMap[d.category]||{};var col=c.color||accent;
+      var c=catMap[d.category]||{};var col=ink(c.color)||accent;
       var lev=levels[d.level]||{};var fm=formats[d.format]||{};
       var isOpen=open===d.id;
       var dtags=(d.tags&&(d.tags[LANG]||d.tags.en))||[];
@@ -89,7 +90,7 @@ export function KumiteDrillsLibrary({onMenu,onHome}){
           </div>}
           <div style={{display:"flex",flexWrap:"wrap",gap:"0.35rem",marginTop:"var(--sp-3)",alignItems:"center"}}>
             {d.scoring_value&&<span style={{fontFamily:mono,fontSize:"var(--text-xs)",fontWeight:700,color:"var(--accent-gold)",background:"rgba(233,196,106,0.08)",border:"none",borderRadius:4,padding:"2px 6px"}}>{d.scoring_value}</span>}
-            {lev.label&&<span style={{fontFamily:mono,fontSize:"var(--text-xs)",fontWeight:700,color:lev.color,background:lev.color+"15",border:"none",borderRadius:4,padding:"2px 6px"}}>{L(lev.label)}</span>}
+            {lev.label&&<span style={{fontFamily:mono,fontSize:"var(--text-xs)",fontWeight:700,color:ink(lev.color),background:lev.color+"15",border:"none",borderRadius:4,padding:"2px 6px"}}>{L(lev.label)}</span>}
             {fm.label&&<span style={{fontFamily:mono,fontSize:"var(--text-xs)",fontWeight:700,color:"var(--text-secondary)",background:"rgba(255,255,255,0.04)",border:"none",borderRadius:4,padding:"2px 6px"}}>{L(fm.label)}</span>}
           </div>
 </>}>

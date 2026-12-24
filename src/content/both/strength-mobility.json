@@ -50,7 +50,7 @@
     },
     "performance": {
       "label": {"en":"Performance","pt":"Desempenho"},
-      "color": "var(--belt-blue)",
+      "color": "var(--accent-blue)",
       "audience": {
         "en": "Age-group athletes, traditional kata competitors, club-level kumite, 1–3 years training",
         "pt": "Atletas de escalões, competidores de kata tradicional, kumite de clube, 1–3 anos de treino"
@@ -62,7 +62,7 @@
     },
     "competition": {
       "label": {"en":"Competition","pt":"Competição"},
-      "color": "var(--belt-red)",
+      "color": "var(--belt-red-ink)",
       "audience": {
         "en": "Semi-elite and elite kumite athletes, national+ competitors, 3+ years training",
         "pt": "Atletas de kumite semi-elite e elite, competidores nacionais+, 3+ anos de treino"
