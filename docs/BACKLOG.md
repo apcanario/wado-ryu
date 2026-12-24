@@ -37,11 +37,11 @@ Source: docs/PLAN.md, What's Missing. The source PDF has no portrait for either 
 
 Left of item 10. The attribute lang of the page stays en in Portuguese, so a screen reader reads Portuguese with an English voice (WCAG 3.1.1). No control leads to #/category/Sport+Kumite (21 exercises): only the search shows them. The first one can change the face of the Japanese signs in a browser: look before and after.
 
-### 14-two-texts-in-light-mode-are-still-under-wcag-aa · Two texts in light mode are still under WCAG AA (S)
-
-Found 24 December 2026 by the pixel measure of the front proof, both older than it. (1) The back link on the pages of the history and the principles: #876d1f, 4.42. A repair that passes: #7a621d for --accent and --accent-ink of the set light-3 in design/tokens.json. (2) The line under the title of the start page: #4a4a4a, down to 4.10 on a wide screen and 4.16 on a phone while the coloured clouds move. A repair that passes: --text-primary, #1a1a1a (8.06 or more), in src/screens/Home.jsx. Pedro has not said yes yet: ask him before the work begins (docs/NEXT.md, For Pedro).
-
 ## Done
+
+### 14-two-texts-in-light-mode-are-still-under-wcag-aa · Two texts in light mode are still under WCAG AA (S · closed 2026-12-24)
+
+Found 24 December 2026 by the pixel measure of the front proof, both older than it. (1) The back link on the pages of the history and the principles: #876d1f, 4.42. A repair that passes: #7a621d for --accent and --accent-ink of the set light-3 in design/tokens.json. (2) The line under the title of the start page: #4a4a4a, down to 4.10 on a wide screen and 4.16 on a phone while the coloured clouds move. A repair that passes: --text-primary, #1a1a1a (8.06 or more), in src/screens/Home.jsx. Pedro said yes on 24 December 2026.
 
 ### 12-four-texts-and-signs-are-still-under-wcag-aa-and · Four texts and signs are still under WCAG AA, and the white belt is black in light mode (S · closed 2026-12-24)
 

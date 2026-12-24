@@ -3,8 +3,7 @@
 For the one who goes on. Newest state of each point; the story is in `docs/CHANGELOG.md`.
 
 - **Merged and live:** pull requests 22 (pictures, step 3), 23 (content and screens, step 4, six texts), 24 (belt and drill colours, item 11), 25 (items 09 and 10). `main` is `ed75c00`.
-- **Done on this branch:** board item 12, the white belt, seven stronger colours, the line `[outcome].next` of the case. One pull request, the conductor merges, with a merge commit.
-- **Waits for a yes of Pedro:** board item 14, two texts in light mode.
+- **Done on this branch:** board items 12 and 14, the white belt, seven stronger colours, the line `[outcome].next` of the case. One pull request, the conductor merges, with a merge commit.
 
 ## How the proof works here
 - `npm test` is seconds. `npm run front` is 15 minutes on 4 cores. Run it on a copy (`git worktree add`), so that the folder stays free; link `node_modules`, and put the name `node_modules` into `.git/info/exclude`, or `git add -A` takes the link.

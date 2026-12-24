@@ -126,5 +126,5 @@ html[data-accent="gold"] {
 }
 [data-theme="light"][data-accent="gold"], html[data-accent="gold"][data-theme="light"] {
   --accent: #876d1f;
-  --accent-ink: #876d1f;
+  --accent-ink: #7a621d;
 }
