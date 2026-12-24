@@ -298,11 +298,11 @@ en: 30 more controls
 ## one kind, two addresses: what stays open
 as it comes: Shisei — Posicoes, 1066 letters
 the third card open: Shisei — Posicoes, 1205 letters
-the next address: Tsuki — Socos, 1169 letters
+the next address: Tsuki — Socos, 971 letters
 the same, from the list: Tsuki — Socos, 971 letters
 a card of a category open: Kumite Desportivo, 1779 letters
-the other category: Drills de Wado-Ryū, 2491 letters
-a second search: the field says "kick"
+the other category: Drills de Wado-Ryū, 1949 letters
+a second search: the field says "geri"
 ## swipe: from the left edge, and those that do nothing
 edge, 100 px: #/kata
 edge, 75 px: #/kata
@@ -341,6 +341,13 @@ in English: "pé" 0 results
 "kick": 12 results
 the first one open: ← Back | 12 results | Plastron Reaction — Punch/Kick Combinations | Sport Kumite | Reacting to a coach's body-shield cues with combinations: punch, punch+punch, punch+kick, kick+kick. | Leg Speed — Unloaded / Elastic / Weighted | Sport Kumite | Geri Technique — Skill and Control | Sport Kumite | Mawashi Geri Technical Work & Reinforcement with Chair | Sport Kumite | Mawashi and Ura Mawashi (Partners) | Sport Kumite | Geri Leg Circuit | Sport Kumite | Plastron Reaction — Leg and Arm Attacks | Sport Kumite | Karate Rules — What Is Kumite (Olympic Committee) | Sport Kumite | Surikomi Jodan Sokuto — Chair Support Technical Drill | Wado-Ryū Drills | Jodan Mawashigeri — Hoop Chamber Drill | Wado-R
 a link with the word: "kick" 12 results, the cursor is in the field: input
+## search: a second one from the drawer
+the first: #/search/gyaku, the field says "gyaku", 11 results, 0 open
+its first card open: #/search/gyaku, the field says "gyaku", 11 results, 1 open
+the second: #/search/m%C3%A3o, the field says "mão", 9 results, 0 open
+back: #/search/gyaku, the field says "gyaku", 11 results, 0 open
+another word in the page: #/search/gyaku, the field says "ki", 20 results, 0 open
+the word of the address again, from the drawer: #/search/gyaku, the field says "gyaku", 11 results, 0 open
 ## search: glossary and category
 #/glossary: 443 lines, no field: 0
   a field with the cursor: Search Japanese or English...

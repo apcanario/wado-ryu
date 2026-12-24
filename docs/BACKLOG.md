@@ -33,21 +33,25 @@ Source: docs/PLAN.md, Phase TBD: manifest, service worker, icons, offline cache,
 
 Source: docs/PLAN.md, What's Missing. The source PDF has no portrait for either (Phase 4A), so a picture must come from elsewhere.
 
-### 10-a-second-search-from-the-drawer-shows-the-first · A second search from the drawer shows the first one (S)
-
-Found by the front end proof. SearchView keeps its first word (useState(query)), so on a search page a new search from the drawer changes the address and not the list. The same screen keeps an open card by its number from one kihon section or category to the next. And html lang stays "en" in Portuguese; no control leads to #/category/Sport+Kumite (21 exercises).
-
 ### 12-four-texts-and-signs-are-still-under-wcag-aa-and · Four texts and signs are still under WCAG AA, and the white belt is black in light mode (S)
 
 Found 24 December 2026 by the proof, all older than board item 11. (1) The number on the filter button: light text on red in dark (3.31), black on red in light (2.88); the ground colour of the page as its text gives 5.08 and 5.54, as on the chip of a tag. (2) The grey #8a8a96 of the warm-up on the page of the sessions, light mode (3.13); the muted text colour of the page is 4.56. (3) A chosen filter on the page of the Wado-Ryu drills, dark mode: blue on its own tint (4.39). (4) The sign on one button of the syllabus is black in dark mode (1.08). Beside it: in light mode the page of the exams draws the white belt black.
 
 Pedro has not said yes yet: ask him before the work begins (docs/NEXT.md, "For Pedro").
 
+### 13-the-page-says-that-it-is-english-while-it-is-in · The page says that it is English while it is in Portuguese (S)
+
+Left of item 10. The attribute lang of the page stays en in Portuguese, so a screen reader reads Portuguese with an English voice (WCAG 3.1.1). No control leads to #/category/Sport+Kumite (21 exercises): only the search shows them. The first one can change the face of the Japanese signs in a browser: look before and after.
+
 ## Done
 
 ### 11-text-in-belt-and-drill-colours-is-under-wcag-aa · Text in belt and drill colours is under WCAG AA (S · closed 2026-12-24)
 
 Found 24 December 2026, by a measure of one address of each kind as the browser draws it. The pairs of design/tokens.json are all 4.5:1 or more; these texts have a colour that no pair names. Dark: the brown and the blue of the belts (#a0522d 3.47, #457b9d 4.25) as the number of a kata, the blue of a drill level (3.98). Light: the same belt colours, which are the same in both modes (orange #f4a261 1.89, red #ff6b6b 2.55, teal #2a9d8f 3.05, purple #9b5de5 3.79, blue 4.21), the word under the white belt (#dddcd8, 1.26), the arrow of a drill card (3.85), gold on its tint (4.40). Not looked at: a card that is open, a hover, a text on a gradient.
+
+### 10-a-second-search-from-the-drawer-shows-the-first · A second search from the drawer shows the first one (S · closed 2026-12-24)
+
+Found by the front end proof. SearchView keeps its first word (useState(query)), so on a search page a new search from the drawer changes the address and not the list. The same screen keeps an open card by its number from one kihon section or category to the next. And html lang stays "en" in Portuguese; no control leads to #/category/Sport+Kumite (21 exercises).
 
 ### 09-five-cards-of-strength-and-mobility-empty-the-wh · Five cards of Strength and Mobility empty the whole page (S · closed 2026-12-23)
 

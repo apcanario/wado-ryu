@@ -2,6 +2,18 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 24 Dec 2026 · A second search shows its own results (board item 10)
+
+Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
+
+- Done: a second search from the drawer shows its own word and results. So does the word of the address again, after another word was typed in the page. Before, the address changed and nothing else.
+- Done, the same cause: a card that is open in one section of the kihon, or in one category, is no longer open in the next one, and a chosen filter does not stay.
+- The cause: three screens hold something of their own and get an address too (`SearchView`, `CategoryView`, `KihonSectionView`). `src/app.jsx` gives each visit a number, and these screens take it as their key.
+- Found in the proof, and repaired for these cases: a line that is not as in the record was forgiven when the page of the record says the same, so an old fault could never be red. Cases with no measured look do not get that excuse.
+- Board item 09 (a card that empties the page) is closed since v75. The question was if the same cause is in other screens: 897 cards were opened in both languages, none empties the page and none gives an error. One field of the content has two forms, the items of the exams, and its screen shows both.
+- Left of item 10, now board item 13: the page says that it is English while it is in Portuguese; no control leads to one category.
+- No text and no look changed; the record of the looks is as it was. Three new planted faults, each one found.
+
 ## 24 Dec 2026 · Belt and drill colours that can be read (board item 11)
 
 Asked by the conductor session of Pedro's restructure run. Pedro approved the colours from a picture, old beside new ("Handbook colors approved", 24 December 2026). Models: not named here, by a rule of this run.

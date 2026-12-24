@@ -1,5 +1,5 @@
 // The start of the page: which screen an address shows. Each screen is a file of screens/, the content is in content/.
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useRef, useEffect, useCallback } from 'react';
 import ReactDOM from 'react-dom';
 import { useSwipeBack, NavDrawer, BackgroundFX } from './parts/page.jsx';
 import { Home } from './screens/Home.jsx';
@@ -36,6 +36,8 @@ import { viewToHash, hashToView } from './routes.js';
 
 function App(){
   const [view,setView]=useState(()=>hashToView(window.location.hash));const [drawer,setDrawer]=useState(false);const [,setLangTick]=useState(0);
+  // The number of the visit. A screen that keeps an open card or a word gets it as its key: else the next address of the same kind shows them too.
+  const visit=useRef({view:null,n:0});if(visit.current.view!==view) visit.current={view,n:visit.current.n+1};
   const vt=useCallback((fn)=>{if(!document.startViewTransition||window.matchMedia('(prefers-reduced-motion: reduce)').matches){fn();return;}document.documentElement.classList.add('vt');let t;try{t=document.startViewTransition(()=>{ReactDOM.flushSync(fn);});}catch(e){document.documentElement.classList.remove('vt');fn();return;}t.finished.finally(()=>document.documentElement.classList.remove('vt'));},[]);const go=useCallback((v)=>{vt(()=>{setView(v);window.history.pushState(null,"",viewToHash(v));window.scrollTo(0,0);});},[vt]);
   const navTo=useCallback((v)=>{vt(()=>{setView(v);window.history.pushState(null,"",viewToHash(v));window.scrollTo(0,0);});},[vt]);
   const menu=useCallback(()=>setDrawer(true),[]);
@@ -48,15 +50,15 @@ function App(){
     <NavDrawer open={drawer} onClose={()=>setDrawer(false)} onNav={navTo} />
     <div className="view-fade" key={view.type}>
     {view.type==="home"&&<Home onNav={v=>go(v)} onMenu={menu} />}
-    {view.type==="category"&&<CategoryView name={view.name} {...mp} />}
-    {view.type==="search"&&<SearchView query={view.query} {...mp} />}
+    {view.type==="category"&&<CategoryView key={visit.current.n} name={view.name} {...mp} />}
+    {view.type==="search"&&<SearchView key={visit.current.n} query={view.query} {...mp} />}
     {view.type==="syllabus"&&<SyllabusView onNav={v=>go(v)} {...mp} />}
     {view.type==="exams"&&<ExamListView onSelectGrade={g=>go({type:"exam",grade:g})} onNav={v=>go(v)} {...mp} />}
     {view.type==="exam"&&<ExamDetailView grade={view.grade} onNav={v=>go(v)} {...mp} />}
     {view.type==="kata"&&<KataListView onNav={v=>go(v)} {...mp} />}
     {view.type==="kataDetail"&&<KataDetailView id={view.id} {...mp} />}
     {view.type==="kihon"&&<KihonView onNav={v=>go(v)} {...mp} />}
-    {view.type==="kihonSection"&&<KihonSectionView id={view.id} {...mp} />}
+    {view.type==="kihonSection"&&<KihonSectionView key={visit.current.n} id={view.id} {...mp} />}
     {view.type==="kumiteForms"&&<KumiteFormsView onNav={v=>go(v)} {...mp} />}
     {view.type==="kumiteFormDetail"&&<KumiteFormDetailView groupKey={view.groupKey} id={view.id} {...mp} />}
     {view.type==="weapons"&&<WeaponsView onNav={v=>go(v)} {...mp} />}
