@@ -10,7 +10,7 @@ A comprehensive Wado-Ryū karate training reference, built as a single web page 
 
 ## What it is
 
-A bilingual (English / Portuguese) field manual for the AWIKP curriculum and a wider Wado-Ryū knowledge base. It bundles, in one HTML file and its token stylesheet:
+A bilingual (English / Portuguese) field manual for the AWIKP curriculum and a wider Wado-Ryū knowledge base. It bundles, in one page:
 
 - **47 exercises** in two groups (21 Sport Kumite, 26 Wado-Ryū drills). The search of the menu looks in these. The larger libraries are below.
 - **Kata library** — Pinan series and the advanced kata (Naihanchi, Kushanku, Seishan, Chinto, Bassai, Jion, Jitte, Niseishi, Rohai, Wanshu), each with embedded photo sequences and embusen diagrams.
@@ -32,9 +32,9 @@ Everything is bilingual. Switch language at any time with the in-app toggle; all
 AWIKP students and instructors needed one trustworthy reference that pulls together what's normally scattered across PDFs, DVDs, websites, dojo notes, and oral tradition. The goal was a single document that:
 
 1. Respects the lineage and doesn't sanitise the chain of teachers.
-2. Works on any phone, in any dojo, with no install. An open page needs no data connection; a new visit does (see below).
+2. Works on any phone, in any dojo, with no install. After the first visit it opens with no data connection (see below).
 3. Lives in two languages from the start, so Portuguese students aren't reading machine-translated English.
-4. Stays editable and forkable by anyone in the community — no proprietary CMS, no database, no build pipeline.
+4. Stays editable and forkable by anyone in the community — no proprietary CMS, no database, no server.
 
 ---
 
@@ -54,18 +54,20 @@ The handbook was developed iteratively in numbered versions (v7 → v75 today), 
 
 ### Tech, in one breath
 
-- **One HTML file** (11 MB) and **`tokens.css`** beside it — no bundler, no server. A copy of `index.html` alone has no colours or sizes; take both files. They are in `site/`.
-- **Design values** come from [`design/tokens.json`](design/tokens.json). Edit it, run `npm run tokens`, commit both files. `npm test` fails on drift or a missing link, and on any name the page's scripts use and do not define (`npm ci` first); it runs before each deploy.
-- **React 18** via CDN (cdnjs), JSX compiled in-browser by Babel Standalone. Chosen so the file stays human-editable forever, with no toolchain rot.
-- **All images base64-embedded** as JPEGs inside JS data structures (`KATA_IMAGES`, `KUMITE_FORMS`, `WEAPONS_DATA`, etc.) — all of them are there when the page has loaded. With the network cut an open page goes on; a reload fails, and a new tab opens only within the ten minutes that GitHub Pages lets a browser keep the page. The films need the network.
+- **One page, built by [Vite](https://vite.dev)** in a second: `index.html` (with all the CSS), `src/app.jsx` (the screens) and `src/data.js` (the content) go to `dist/`. No server, no backend.
+- **Design values** come from [`design/tokens.json`](design/tokens.json). Edit it, run `npm run tokens`, commit it with `src/tokens.css`. `npm test` builds the site and fails on drift, on a name that a script uses and does not define or import, and on an icon that is not in the icon face (`npm ci` first); it runs before each deploy.
+- **React 18.2.0** and **marked 12.0.1** from npm, in the one script of the page. Until 24 December 2026 they came from cdnjs, and Babel compiled the page on each visit, on the phone.
+- **Faces** are files of the site: DM Sans and Space Mono (SIL Open Font License 1.1), and Material Symbols Rounded (Apache License 2.0) with only the icons of `src/fonts/icons.txt`. A new icon: put its name in that list, get the face again from Google Fonts with `icon_names=` and the list, put it in `src/fonts/` and `tests/front/outside/`. `npm test` fails while the list and `src/` differ.
+- **Works with no network** after the first visit: a service worker (`tools/sw.js`) keeps the page and its files. It asks the network first for the page, so a new version comes at the next visit. The films need the network. To take the worker away: [`docs/plans/w2/way-back.md`](docs/plans/w2/way-back.md).
+- **All images base64-embedded** as JPEGs inside JS data structures (`KATA_IMAGES`, `KUMITE_FORMS`, `WEAPONS_DATA`, etc.) — all of them are there when the page has loaded.
 - **Hash-based router** with browser back-button support, swipe-from-edge back gesture, and `popstate` plumbing so every navigation path is reversible.
 - **Bilingual at runtime** — a single `LANG` flag toggles between English and Portuguese; every component reads `EX_PT`, `LABELS_PT`, `_PT`-suffixed data when active.
 - **Brutalist dark design** — rounded cards, animated contour-line background, AWIKP bird logo, DM Sans + Space Mono. Mobile-first, 44px minimum touch targets.
-- **Hosted on GitHub Pages** straight from `main` — `index.html` and `tokens.css` in `site/` are the app, and that folder is all that is deployed.
+- **Hosted on GitHub Pages** — a merge to `main` builds `dist/`, and that folder is all that is deployed.
 
 ### How edits actually work
 
-Because the file is enormous and full of base64 blobs, editors never read the full HTML into context. Every change is a targeted, scripted string search/replace against named anchors (e.g. find `const KUMITE_FORMS = ` → splice in new entry → bump version footer). The workflow rules are written down in [`docs/WAY_OF_WORKING.md`](docs/WAY_OF_WORKING.md) and [`CLAUDE.md`](CLAUDE.md).
+Because `src/data.js` is 10 MB and full of base64 blobs, editors never read it in full. Every change is a targeted, scripted string search/replace against named anchors (e.g. find `const KUMITE_FORMS = ` → splice in new entry → bump version footer). The workflow rules are written down in [`docs/WAY_OF_WORKING.md`](docs/WAY_OF_WORKING.md) and [`CLAUDE.md`](CLAUDE.md).
 
 ---
 
@@ -73,15 +75,20 @@ Because the file is enormous and full of base64 blobs, editors never read the fu
 
 ```
 .
-├── site/                      The app. GitHub Pages serves this folder and nothing else.
-│   ├── index.html             The deliverable
-│   └── tokens.css             Its design values, built from design/tokens.json
+├── index.html                 The page: its head, all the CSS, the bar on top
+├── src/
+│   ├── app.jsx                The screens
+│   ├── data.js                The content, with the pictures as text (10 MB: never read it in full)
+│   ├── tokens.css             The design values, built from design/tokens.json
+│   └── fonts/                 The faces, their style sheets, the list of the icons
+├── tools/sw.js                The worker that keeps the page for a visit with no network (way-back.js takes it away)
+├── vite.config.mjs            The build: dist/, the one folder that GitHub Pages serves (not in git)
 │
 ├── CLAUDE.md                  Build instructions for AI-assisted editing
 ├── README.md                  You are here
 ├── .gitignore
 │
-├── data/                      JSON libraries as they were imported; index.html holds newer texts (only the warm-up file is equal)
+├── data/                      JSON libraries as they were imported; src/data.js holds newer texts (only the warm-up file is equal)
 │   ├── karate-warmup.json                          RAMP warmup framework
 │   ├── kumite-drills-library-bilingual.json        Sport kumite drills (v1)
 │   ├── kumite-drills-library-v1.2-bilingual.json   Sport kumite drills (v1.2, 88 drills)
@@ -101,7 +108,7 @@ Because the file is enormous and full of base64 blobs, editors never read the fu
 │   ├── WKF_2026_Kumite_Competition_Rules.pdf
 │   └── logo_peito_-_pa_ssaro.svg                    AWIKP bird logo
 │
-├── images/                    Extracted source photos (55 of the 72 are in index.html, byte for byte)
+├── images/                    Extracted source photos (55 of the 72 are in the page, byte for byte)
 │   ├── kata/                  Pinan + advanced kata diagrams
 │   ├── kumite/                Sanbon, Ohyo, Kihon Kumite sequences
 │   └── weapons/               Tanto Dori, Idori, Tachi Dori, Nage-Waza
@@ -113,28 +120,23 @@ Because the file is enormous and full of base64 blobs, editors never read the fu
     └── misc/                  Old diagrams, trackers, duplicate assets
 ```
 
-The active deliverable is `site/index.html`. Everything else exists either to source content into it (`data/`, `sources/`, `images/`) or to preserve the project's history and reasoning (`docs/`, `archive/`).
+The app is `index.html` and `src/`. Everything else exists either to source content into it (`data/`, `sources/`, `images/`) or to preserve the project's history and reasoning (`docs/`, `archive/`).
 
 ---
 
 ## Running it locally
 
-There is no build step. Either:
+Node 22 or newer. Once: `npm ci`. Then:
 
 ```bash
-# Option 1 — open directly
-open site/index.html         # macOS
-xdg-open site/index.html     # Linux
-start site/index.html        # Windows
+npm run dev                  # the page while you change it, on http://localhost:5173
+npm run build                # dist/, as the deploy sends it
+npm run preview              # serves dist/ on http://localhost:4173, with the worker
+npm test                     # the build and the fast checks, some seconds
+npm run front                # the proof that the page looks and acts the same, minutes
 ```
 
-```bash
-# Option 2 — serve over HTTP (recommended; some browsers restrict file:// fetches)
-python3 -m http.server 8000 --directory site
-# then visit http://localhost:8000
-```
-
-That's it. The page loads React + Babel from a CDN on each visit (a browser keeps them), so opening it needs a network.
+`npm run dev` has no worker. `dist/index.html` does not open from the disk: a browser takes scripts of this kind from a server only.
 
 ---
 

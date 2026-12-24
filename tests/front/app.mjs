@@ -1,14 +1,14 @@
 // The site and the outside hosts of the page, served on this machine, and a browser that can reach nothing else. For the tests alone.
-// The page asks cdnjs for four scripts and Google for three faces. Here they come from the lock file (the same versions) and from
-// outside/ (the faces of Google as they were on 2026-12-23; of the icon face only the icons in outside/icons.txt). `front.mjs live` asks the real hosts.
+// The page of the record (v75) asks cdnjs for four scripts and Google for three faces. Here they come from the lock file (the same versions) and from
+// outside/ (the faces of Google as they were on 2026-12-23; of the icon face only the icons in outside/icons.txt).
 import { createServer } from 'node:http';
 import { createServer as secure } from 'node:https';
 import { execFileSync } from 'node:child_process';
 import { createHash, X509Certificate } from 'node:crypto';
-import { existsSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { availableParallelism, tmpdir } from 'node:os';
-import { dirname, extname, join, resolve, sep } from 'node:path';
+import { dirname, extname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright-core';
 
@@ -17,21 +17,45 @@ const need = createRequire(import.meta.url), PAGE = readFileSync(join(HERE, 'pag
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp' };
 const PATH = '/wado-ryu/', AT = /^(\/old)?\/wado-ryu\//; // the site is not at the root of its host
 
-// ---- the site. from: a folder, or 'git:<commit>'; the app is in its site/, and in a commit from before 2026-12-24 (or a folder that is the upload itself) at its top. plant: { file: text => text }, a change that is not on the disk; null: the file is not there ----
-export async function serve(from = ROOT, plant = {}) {
-  const kept = new Map(), commit = from.startsWith('git:') && from.slice(4), root = !commit && existsSync(join(from, 'site/index.html')) ? resolve(from, 'site') : resolve(from);
-  const top = commit && execFileSync('git', ['ls-tree', '--name-only', commit, 'site/index.html'], { cwd: ROOT }).length ? 'site/' : '';
-  const read = file => { if (!kept.has(file)) { let body; if (plant[file] === null) throw new Error('planted: not there');
-    if (commit) body = execFileSync('git', ['show', `${commit}:${top}${file}`], { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 28 });
-    else { const path = resolve(root, file); if (!path.startsWith(root + sep)) throw new Error('outside'); body = readFileSync(path); }
-    if (plant[file]) { const text = body.toString(), next = plant[file](text); if (next === text) throw new Error(`the plant in ${file} changes nothing`); body = Buffer.from(next); }
-    kept.set(file, body); } return kept.get(file); };
-  for (const file of Object.keys(plant)) if (plant[file]) read(file); // a plant that fits no text fails at once
-  const server = createServer((q, r) => { const path = decodeURIComponent(new URL(q.url, 'http://x').pathname), file = AT.test(path) ? path.replace(AT, '') || 'index.html' : null;
-    try { if (file === null) throw 0; const body = read(file); r.writeHead(200, { 'content-type': TYPES[extname(file)] ?? 'application/octet-stream', 'cache-control': path.startsWith('/old') ? 'max-age=0' : 'max-age=600' }); r.end(body); } // GitHub Pages says 600 seconds; under /old they are over
-    catch { r.writeHead(path === '/favicon.ico' ? 204 : 404); r.end(); } });
+// ---- the site ----
+// from: this repo or a commit of it (the site is built from its index.html and src/), a commit from before the build (site/, or the top), or a folder that is the upload itself.
+// plant: { file: text => text }, a change that is not on the disk. 'page': index.html, src/data.js and src/app.jsx as one text. '/name': a file of the built site,
+// without the letters that the build puts in its name; null: it is not there.
+const PARTS = ['index.html', 'src/data.js', 'src/app.jsx'], plain = f => f.replace(/-[\w-]{8}(\.\w+)$/, '$1');
+const git = (...a) => execFileSync('git', a, { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 28 });
+const change = (what, text, how) => { const next = how(text); if (next === text) throw new Error(`the plant in ${what} changes nothing`); return next; };
+/** The site as a list: { file: bytes }. */
+export function site(from = ROOT, plant = {}) {
+  const commit = from.startsWith('git:') && from.slice(4), in_ = f => (commit ? git('ls-tree', '--name-only', commit, f).length : existsSync(join(from, f))), out = new Map();
+  const dir = mkdtempSync(join(tmpdir(), 'site-')), take = d => { for (const f of readdirSync(d, { recursive: true, withFileTypes: true })) if (f.isFile()) { const p = join(f.parentPath, f.name); out.set(relative(d, p).split(sep).join('/'), readFileSync(p)); } };
+  try {
+    if (in_('vite.config.mjs')) {
+      const WANT = ['index.html', 'src', 'tools', 'vite.config.mjs', 'package.json'];
+      if (commit) execFileSync('tar', ['-x', '-C', dir], { input: git('archive', commit, ...WANT) }); else for (const f of WANT) cpSync(join(from, f), join(dir, f), { recursive: true });
+      for (const [f, how] of Object.entries(plant)) { if (f[0] === '/') continue; const list = f === 'page' ? PARTS : [f], now = change(f, list.map(x => readFileSync(join(dir, x), 'utf8')).join('\0'), how).split('\0'); list.forEach((x, i) => writeFileSync(join(dir, x), now[i])); }
+      symlinkSync(join(ROOT, 'node_modules'), join(dir, 'node_modules'));
+      execFileSync(process.execPath, [join(ROOT, 'node_modules/vite/bin/vite.js'), 'build', '--logLevel', 'error'], { cwd: dir, stdio: ['ignore', 'pipe', 'pipe'] }); take(join(dir, 'dist'));
+    } else if (commit) { const top = in_('site/index.html') ? 'site/' : ''; for (const f of ['index.html', 'tokens.css']) out.set(f, git('show', `${commit}:${top}${f}`)); }
+    else take(resolve(from));
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+  for (const [f, how] of Object.entries(plant)) if (f[0] === '/') { const list = [...out.keys()].filter(x => plain(x) === f.slice(1)); if (!list.length) throw new Error(`the plant finds no file ${f}`);
+    for (const x of list) if (how) out.set(x, Buffer.from(change(f, out.get(x).toString(), how))); else out.delete(x); }
+  return out;
+}
+/** A server with one site at /wado-ryu/. `now`: the files; a case can put others in their place while a tab is open. `rule`: file => 'cut' (no answer), 'gone' (404), a text that comes in place of the file, { status }, { half: 'cut' or 'stop' } (half of the file, then an end or nothing more), 'never' (no answer and no end), or milliseconds to wait. */
+export async function serve(from = ROOT, plant = {}) { return host(site(from, plant)); }
+export async function host(files) {
+  const s = { now: files, rule: () => undefined, log: [] };
+  const server = createServer(async (q, r) => { const path = decodeURIComponent(new URL(q.url, 'http://x').pathname), file = AT.test(path) ? path.replace(AT, '') || 'index.html' : null, rule = s.rule(file), body = rule === 'gone' ? undefined : typeof rule === 'string' ? Buffer.from(rule) : s.now.get(file);
+    if (rule === 'cut') { r.destroy(); return; } if (rule === 'never') return; if (rule?.status) { r.writeHead(rule.status); r.end(); return; } if (typeof rule === 'number') await new Promise(d => setTimeout(d, rule));
+    if (!body) { r.writeHead(path === '/favicon.ico' ? 204 : 404); r.end(); return; }
+    const etag = `"${createHash('sha256').update(body).digest('hex').slice(0, 16)}"`, head = { 'content-type': typeof rule === 'string' ? 'text/html' : TYPES[extname(file)] ?? 'application/octet-stream', etag, 'content-length': body.length, 'cache-control': path.startsWith('/old') ? 'max-age=0' : 'max-age=600' }; // GitHub Pages says 600 seconds; under /old they are over
+    const same = q.headers['if-none-match'] === etag; s.log.push({ file, bytes: same ? 0 : body.length, status: same ? 304 : 200 }); if (same) delete head['content-length']; r.writeHead(same ? 304 : 200, head); if (rule?.half && !same) { r.write(body.subarray(0, body.length / 2), () => { if (rule.half === 'cut') setTimeout(() => r.destroy(), 100); }); return; } r.end(same ? undefined : body); });
   await new Promise(done => server.listen(0, '127.0.0.1', done));
-  return { url: `http://127.0.0.1:${server.address().port}${PATH}`, close: () => { server.closeAllConnections(); server.close(); } };
+  const port = server.address().port;
+  return Object.assign(s, { url: `http://127.0.0.1:${port}${PATH}`, close: () => { server.closeAllConnections(); server.close(); },
+    // a request can come in while the server closes: without `again` it would never end, and close() with it
+    cut: () => new Promise(done => { const again = setInterval(() => server.closeAllConnections(), 50); server.close(() => { clearInterval(again); done(); }); server.closeAllConnections(); }), back: () => new Promise(done => server.listen(port, '127.0.0.1', done)) });
 }
 
 // ---- the outside hosts: what they answer, with their own cache times ----

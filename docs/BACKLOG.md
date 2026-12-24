@@ -3,10 +3,6 @@
 
 ## Ready
 
-### 01-version-the-tokens-css-link-in-index-html · Version the tokens.css link in index.html (S)
-
-The link has no version, so an old cached `tokens.css` can meet a new page. Add `?v=`. `tests/page.test.mjs` (the `LINK` pattern, line 9) must allow it. An `index.html` change: archive the old version first (AGENTS.md rule 4).
-
 ### 02-tests-see-custom-properties-set-inline · Tests see custom properties set inline (S)
 
 `tests/page.test.mjs` reads only `<style>` blocks. A custom property that an inline `style` attribute or `style.setProperty` sets passes unseen.
@@ -31,7 +27,7 @@ Source: docs/PLAN.md, What's Pending (Phase 13): homepage Wado-Ryū Syllabus and
 
 ### 07-pwa-and-android-app · PWA and Android app
 
-Source: docs/PLAN.md, Phase TBD: manifest, service worker, icons, offline cache, TWA wrapper. The service worker list must hold `tokens.css`. portfolio/case.toml names the offline layer as next if the project reopens.
+Source: docs/PLAN.md, Phase TBD: manifest, service worker, icons, offline cache, TWA wrapper. The worker and the offline copy are done (24 Dec 2026, `tools/sw.js`); the build makes its list. Left: manifest, icons, TWA wrapper. portfolio/case.toml names the offline layer as next if the project reopens.
 
 ### 08-portraits-for-wikf-and-goncalves-awikp-history-p · Portraits for WIKF and Gonçalves/AWIKP history pages
 
@@ -46,3 +42,7 @@ Found by the front end proof. SearchView keeps its first word (useState(query)),
 ### 09-five-cards-of-strength-and-mobility-empty-the-wh · Five cards of Strength and Mobility empty the whole page (S · closed 2026-12-23)
 
 Found by the front end proof (step 0 of the refactor), on the live page. `contraindications` is a list in STRENGTH_MOBILITY; `smL(e.contraindications)` (index.html lines 3471 and 3568) gives React a list of objects, React stops and the page stays empty until a reload. Five cards, both languages: two in Strength, three in Mobility, exactly those with a warning about injuries.
+
+### 01-version-the-tokens-css-link-in-index-html · Version the tokens.css link in index.html (S · closed 2026-12-24)
+
+The link has no version, so an old cached `tokens.css` can meet a new page. Add `?v=`. `tests/page.test.mjs` (the `LINK` pattern, line 9) must allow it. An `index.html` change: archive the old version first (AGENTS.md rule 4).

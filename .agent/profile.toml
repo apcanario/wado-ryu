@@ -4,7 +4,7 @@ skills = []                      # no doc of this repo names a skill
 modules = []                     # no doc of this repo lists one
 
 [commands]
-check = "npm test"               # after `npm ci`: page links tokens.css; tokens.css is design/tokens.json; no undefined name
+check = "npm test"               # after `npm ci`: builds dist/ and checks names, icons, tokens.css, the files of the deploy
 gate = "python3 .agent/gate.py run --base origin/main"
 full = ""                        # no full run exists
 
@@ -22,5 +22,5 @@ code_lines = 0                   # empty: no source; 0 = no budget
 # What drift/ of the toolkit may not call a difference.
 [on_purpose]
 nightly = "npm test takes 2 s and is every check: the gate runs all of it"
-"deploy:md" = "the upload is the whole folder, so Markdown files such as README.md are public addresses"
+"deploy:md" = "a change of README.md starts a deploy of the same files; no harm"
 release = "no version file and no android/: a site without versions"

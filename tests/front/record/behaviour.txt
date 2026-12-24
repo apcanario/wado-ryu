@@ -1122,38 +1122,146 @@ moves: nothing
 not there yet: 0
 ## network: each file that is asked for
 at the start: the page
-at the start: https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.9/babel.min.js
-at the start: https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.1/marked.min.js
-at the start: https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js
-at the start: https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js
-at the start: https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;0,800&family=Space+Mono:wght@400;700&display=swap
-at the start: https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap
-at the start: https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2
-at the start: https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2
-at the start: https://fonts.gstatic.com/s/materialsymbolsrounded/v392/sykg-zNym6YjUruM-QrEh7-nyTnjDwKNJ_190Fjzag.woff2
-at the start: https://fonts.gstatic.com/s/spacemono/v17/i7dMIFZifjKcF5UAWdDRaPpZUFWaHg.woff2
-at the start: https://fonts.gstatic.com/s/spacemono/v17/i7dMIFZifjKcF5UAWdDRaPpZUFuaHjyV.woff2
-at the start: https://fonts.gstatic.com/s/spacemono/v17/i7dPIFZifjKcF5UAWdDRYE98RWq7.woff2
-at the start: https://fonts.gstatic.com/s/spacemono/v17/i7dPIFZifjKcF5UAWdDRYEF8RQ.woff2
-at the start: tokens.css
+at the start: assets/i7dMIFZifjKcF5UAWdDRaPpZUFWaHg.woff2
+at the start: assets/i7dMIFZifjKcF5UAWdDRaPpZUFuaHjyV.woff2
+at the start: assets/i7dPIFZifjKcF5UAWdDRYE98RWq7.woff2
+at the start: assets/i7dPIFZifjKcF5UAWdDRYEF8RQ.woff2
+at the start: assets/index.js
+at the start: assets/material-symbols-rounded.woff2
+at the start: assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2
+at the start: assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2
 later: https://www.youtube.com/embed/KfdAQnWqHtk
 later: https://www.youtube.com/embed/Q435vgXtmi8
 later: https://www.youtube.com/embed/Rs1qhnZ1jjA
 not answered: none
-in the page: 0 caches, 0 workers, manifest none, cookies none, session 0, stored 0
+in the page: 1 caches, 1 workers, manifest none, cookies none, session 0, stored 0
 ## network cut: what is left
 cut while the page is open: 149 of 149 addresses say the same, with their pictures
 its films: 2 frames, they do not load
-a reload while the network is cut: ERR_INTERNET_DISCONNECTED, no page
+a reload while the network is cut: the page, 2
 a new tab within ten minutes, the network cut: it opens, 15 tiles, with its faces
-  then a reload: ERR_INTERNET_DISCONNECTED
-a new tab after ten minutes, the network cut: ERR_INTERNET_DISCONNECTED, no page
-  then a reload: ERR_INTERNET_DISCONNECTED
+  then a reload: it opens
+a new tab after ten minutes, the network cut: it opens, 15 tiles, with its faces
+  then a reload: it opens
 a person who was never here, the network cut: ERR_INTERNET_DISCONNECTED
 ## network: an outside host that does not answer
-/react/: an empty page, 0 parts of the syllabus; error Cannot read properties of undefined (reading '__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED') error React is not defined
-/react-dom/: an empty page, 0 parts of the syllabus; error ReactDOM is not defined
-babel-standalone: an empty page, 0 parts of the syllabus; no error
-marked: the page draws, 0 parts of the syllabus; no error
+/react/: the page draws, 207 parts of the syllabus; no error
+/react-dom/: the page draws, 207 parts of the syllabus; no error
+babel-standalone: the page draws, 207 parts of the syllabus; no error
+marked: the page draws, 207 parts of the syllabus; no error
 fonts.googleapis.com: the page draws, 207 parts of the syllabus; no error
 gstatic: the page draws, 207 parts of the syllabus; no error
+## faces: each icon of the list is one sign
+43 icons, drawn as a name: none
+one that is not in the face is drawn as its name
+## offline: each address after a reload
+pt dark: a worker; all of its addresses open and look as with the network
+pt light: a worker; all of its addresses open and look as with the network
+en dark: a worker; all of its addresses open and look as with the network
+en light: a worker; all of its addresses open and look as with the network
+## offline: what is asked for, and how often
+a worker
+11 files with the page
+the first visit: assets/i7dMIFZifjKcF5UAWdDRaPpZUFWaHg.woff2 200, assets/i7dMIFZifjKcF5UAWdDRaPpZUFqaHjyV.woff2 200, assets/i7dMIFZifjKcF5UAWdDRaPpZUFuaHjyV.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYE58RWq7.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYE98RWq7.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYEF8RQ.woff2 200, assets/index.js 200, assets/material-symbols-rounded.woff2 200, assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2 200, assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2 200, index.html 200 2 times
+the second visit: index.html 304
+the third: index.html 304
+a second version: assets/index.js 200, index.html 200 2 times
+## offline: a second version, with a tab open
+two tabs: version 1, page file 1
+the first tab opens the page again: version 2, page file 2
+  the stores: 11 files with the page + 11 files with the page
+the other tab goes on: version 1, page file 1
+  its faces: 0 did not come
+the network cut, the first tab: version 2, page file 2
+the other tab: version 2, page file 2
+a third version, the stores: 11 files with the page + 11 files with the page
+the first version comes back: version 1, page file 1
+  the network cut: version 1, page file 1
+  the stores: 11 files with the page + 11 files with the page
+## offline: the network goes away while a new version comes
+the new page file comes, then nothing more: version 1, page file 1
+  the stores: 11 files with the page
+all but the script came, then a cut: version 1, page file 1
+the page of a hotel in place of each file: no page of ours
+  then a cut: version 1, page file 1
+the new worker with the old page file, its script is gone from the site: version 1, page file 1, 1 script
+  then a cut: version 1, page file 1
+the network is good again: version 2, page file 2
+  then a cut: version 2, page file 2
+## offline: the first visit is cut in the middle
+the script does not come: an empty page, tries again for ever: no
+  the network cut: an empty page
+the next visit: version 1, page file 1, a worker
+  the network cut: version 1, page file 1
+one face does not come: version 1, page file 1, a worker, 10 files with the page
+  the network cut: version 1, page file 1
+  the next visit: 11 files with the page
+## offline: a phone with a full store
+full at the first visit: version 1, page file 1, no worker comes, errors none
+  the network cut: version 1, page file 1
+  room again: a worker
+no room for the second version: version 2, page file 2, errors none
+  the stores: 11 files with the page
+  the network cut: version 1, page file 1
+## offline: a browser with no worker
+has none: version 1, page file 1, errors none
+  a second version, a reload: version 2, page file 2
+says no: version 1, page file 1, errors none
+  a second version, a reload: version 2, page file 2
+stops at the question: version 1, page file 1, errors none
+  a second version, a reload: version 2, page file 2
+## offline: the way back
+with the worker: a worker, the new site
+a revert alone: the old site, 1 workers
+  then a cut: the new site
+the way back: the old site
+  the store of another site stays: true
+  what is left: 0 workers, stores none
+the other tab: the old site
+a second visit: the old site, 0 workers, stores none
+  the network cut, a reload: ERR_INTERNET_DISCONNECTED
+the new site again: version 2, page file 2, a worker
+## offline: a bad network, with a whole version in the store
+the new page comes, its script is cut, visit 1: version 1, page file 1, soon
+the new page comes, its script is cut, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the new page comes, its script is 404, visit 1: version 1, page file 1, soon
+the new page comes, its script is 404, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the new page comes, its script breaks off, visit 1: version 1, page file 1, soon
+the new page comes, its script breaks off, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the new page comes, its script stands still, visit 1: version 1, page file 1, after a wait
+the new page comes, its script stands still, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the page breaks off, visit 1: version 1, page file 1, soon
+the page breaks off, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the page stands still, visit 1: version 1, page file 1, soon
+the page stands still, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the page never comes, visit 1: version 1, page file 1, soon
+the page never comes, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the site says 429, visit 1: version 1, page file 1, soon
+the site says 429, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the site says 403, visit 1: version 1, page file 1, soon
+the site says 403, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+the site says 503, visit 1: version 1, page file 1, soon
+the site says 503, visit 2: version 1, page file 1, soon
+  the network is good again: version 2, page file 2
+## offline: a face that never ends
+the first visit: a worker, 10 files with the page
+  the network cut: version 1, page file 1
+the way back while it hangs: the worker is gone
+## offline: a version that was taken back
+the first, the second, the first again, a third with no script, a cut: version 1, page file 1
+  the stores: 11 files with the page + 9 files without the page
+## offline: another site takes all stores away
+the next visit: version 1, page file 1
+  the network cut: version 1, page file 1, 11 files with the page
+## offline: the way back, while a script stands still
+the second version, half of its script: version 1, page file 1
+the way back: the worker is gone, stores none

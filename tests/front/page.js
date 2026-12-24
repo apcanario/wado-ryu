@@ -46,6 +46,7 @@
       if (el.localName === 'img') { const p = await picture(el); pictures.push(p); more += ` picture=${p}`; if (!el.complete || !el.naturalWidth || p.startsWith('no bytes')) broken.push(`${key} ${el.alt}`); }
       if (el.localName === 'iframe') more += ` src=${el.src}`;
       if ('value' in el && el.localName === 'input') more += ` value=${el.value}`;
+      if (s.fontFamily.includes('Material Symbols') && Math.max(r.width, el.scrollWidth) > 1.5 * parseFloat(s.fontSize)) broken.push(`${key}: the icon ${own} is drawn as its name`);
       if (own) text.push(own); for (const a of ['alt', 'title', 'placeholder', 'aria-label']) if (el.getAttribute(a)) text.push(`[${el.getAttribute(a)}]`);
       rows.push([key, el.localName, more, own, `${round(r.x)} ${round(r.y)} ${round(r.width)} ${round(r.height)}${el.scrollWidth > el.clientWidth + 1 && s.overflowX !== 'visible' ? ` wide ${el.scrollWidth} at ${el.scrollLeft}` : ''}`, style(s)]);
       for (const p of PSEUDO) { if (p === '::marker' ? s.display !== 'list-item' : p === '::placeholder' ? el.localName !== 'input' : false) continue;

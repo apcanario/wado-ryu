@@ -2,6 +2,28 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 24 Dec 2026 · The page is built, and opens with no network (step 2 of the refactor, row W2)
+
+Asked by the conductor session of Pedro's restructure run. Pedro said yes to the build step in `deploy.yml` on 24 December 2026. Models: not named here, by a rule of this run; one fresh reader tried to break the update path.
+
+- Done: Vite 8.4.5 builds `index.html`, `src/app.jsx` and `src/data.js` to `dist/`. No line of the content or of the screens changed; they got imports and exports. The CSS stays in the page, in its order. React 18.2.0 and marked 12.0.1 come from npm; Babel is gone from the page.
+- Done: the faces are files of the site, with the style sheets of Google as they were. The icon face holds 43 icons (77 kB, 5.4 MB before). No request leaves the site but the films.
+- Done: `tools/sw.js`, a worker that keeps the page and its files. The page comes from the network first. A version takes over only when its store can open the page, and each file is checked against its hash.
+- Done: the way back, `tools/way-back.js` with `docs/plans/w2/way-back.md`. Its commands ran on a clone with a merge; its effect is a case of the proof.
+- Done: `deploy.yml` builds the site and sends `dist`. `tokens.css` stays at its address for one more version.
+- Done: tests for a name that is not imported, a `typeof X` that is false by accident, the list of the icons, the bytes of the faces, the `-webkit-` lines, the files of `dist/`, the list of the worker. The proof has 14 new cases (`tests/front/offline.mjs`, and `faces`) and 24 new planted faults; one old plant broke the syntax in place of a word, and is repaired.
+- Found by the proof: a reload in the middle of a page stayed at its place with the build; with v75 it goes to the top. The old behaviour is kept, by one line in the head.
+- Found by the fresh reader, and repaired, each with a case: an empty page when the new page came and its script did not; a page that never answers held the visit; a face that never ends held the worker and the way back; a version that was taken back could come again; a full phone kept half a version; the answers 403 and 429 came in place of the page; a store that fails emptied the page; a page or a script that broke off or stood still in the middle gave an empty page.
+- Found by the gate in the first run of this pull request, and repaired: a download that stood still in the worker held the same script for the page, also when the network was good again; and the page tried again one time only, not one time for each visit.
+- Found: the new cases of the proof were unsteady while 8 of them ran at one time, and one run of the gate hung. They run after the others now, three at a time, and a case with no end in five minutes is red with its name. Eight rounds after that: equal. The step that hung is not proved.
+- The secret scan of `gate` takes two names of referee gestures in `src/app.jsx` for keys, because their line is in a new file. One line in `.gitleaksignore` names that finding, on Pedro's yes. `.agent/gate.toml` knows `src/` and the build file; two lines of `.agent/profile.toml` say what is true now.
+- Not repaired: another site on the same host can delete the stores; the next visit with a network fills them again.
+- Record: 960 looks, 2,070 presses and 24 of the 27 old cases have the same lines. Three cases of the network have new lines, by plan; the pull request has each one.
+- Decided: the version stays v75, because no text of the site changes. No copy goes to `archive/html-versions/`; rule 4 of `AGENTS.md` says now that git holds the versions. The worker waits 4 seconds for the page when it has a stored one.
+- Rejected: the worker of the template (network first for each file, one failure stops all, and it deletes the stores `shell-` of other sites on the same host); CSS as a file of its own (Vite changes its order); a smaller CSS (it can drop `-webkit-` lines).
+- Measured (gzip): the first visit is 7.7 MB, 13.7 MB before. A second visit asks for the page and gets the answer "not changed".
+- Not changed: `archive/`, `sources/`, `images/`, `data/`, the branch `archive-2026-12-23`, `portfolio/case.toml` and `case.md`.
+
 ## 24 Dec 2026 · The deploy sends the app only (step 1 of the refactor, row W1)
 
 Asked by the conductor session of Pedro's restructure run; Pedro said yes to a deploy of the site folder only. Models: not named here, by a rule of this run.

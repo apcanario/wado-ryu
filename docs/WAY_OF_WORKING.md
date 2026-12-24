@@ -2,6 +2,8 @@
 
 This document contains the operational patterns for editing the karate handbook HTML. Read `CLAUDE.md` first for the project overview and rules.
 
+**Since 24 December 2026 the page is built.** Where this document says `index.html` for a text, an exercise or a picture, the place is `src/data.js` (the content) or `src/app.jsx` (the screens); `index.html` holds the head and the CSS. The copy in `archive/html-versions/` is no longer made: git holds each version. After an edit: `npm test`, then `npm run front`.
+
 ---
 
 ## Script Structure Template
@@ -28,8 +30,7 @@ import re
 # ──────────────────────────────────────────────
 CURRENT_VERSION = 64  # the version currently in index.html
 NEW_VERSION = 65
-INDEX_HTML = 'site/index.html'
-ARCHIVE_HTML = f'archive/html-versions/karate-handbook-v{CURRENT_VERSION}.html'
+INDEX_HTML = 'src/data.js'  # or src/app.jsx, or index.html for the CSS
 SCRIPT_PATH = os.path.abspath(__file__)
 
 # List of temporary files this script creates (for cleanup)
@@ -183,34 +184,15 @@ def replace_between_markers(html_content, start_marker, end_marker, new_content)
 
 ### Pattern 4: Version Bump
 
-The deliverable is always `site/index.html`. Before any edits, snapshot the current `site/index.html` to `archive/html-versions/karate-handbook-v{current}.html`. Then edit `site/index.html` in place and bump the footer string.
+The footer says the version, in `src/app.jsx` six times. No copy goes to the archive: git holds each version (AGENTS.md, rule 4).
 
 ```python
-import os
-import shutil
-
-def archive_and_bump(current_version, new_version):
-    archive_path = f'archive/html-versions/karate-handbook-v{current_version}.html'
-
-    # 1. Snapshot current index.html into the archive (idempotent — overwrites
-    #    if the archive entry already exists, which is fine when contents match).
-    os.makedirs('archive/html-versions', exist_ok=True)
-    shutil.copy2('site/index.html', archive_path)
-    print(f"  ✓ Archived index.html → {archive_path}")
-
-    # 2. Edit index.html in place: bump every footer occurrence.
-    with open('site/index.html', 'r', encoding='utf-8') as f:
+def bump(current_version, new_version):
+    with open('src/app.jsx', 'r', encoding='utf-8') as f:
         content = f.read()
-
-    content = content.replace(
-        f'Wado-Ryū Handbook v{current_version}',
-        f'Wado-Ryū Handbook v{new_version}'
-    )
-
-    with open('site/index.html', 'w', encoding='utf-8') as f:
+    content = content.replace(f'Wado-Ryū Handbook v{current_version}', f'Wado-Ryū Handbook v{new_version}')
+    with open('src/app.jsx', 'w', encoding='utf-8') as f:
         f.write(content)
-
-    print(f"  ✓ index.html now at v{new_version}")
 ```
 
 ---
@@ -307,8 +289,8 @@ Before running any script, verify:
 
 After every script completes:
 
-1. ☐ `site/index.html` has the new content + bumped version footer
-2. ☐ `archive/html-versions/karate-handbook-v{previous}.html` exists (the snapshot of what `index.html` was before the bump)
+1. ☐ `src/` has the new content + bumped version footer
+2. ☐ `npm test` and `npm run front` ran: the only differences are the ones you wanted
 3. ☐ No `.py` scripts remain
 4. ☐ No `page-*`, `temp_*`, `tmp_*` files remain
 5. ☐ No `__pycache__/` directory
@@ -318,7 +300,7 @@ After every script completes:
 
 Close of a row: write docs/NEXT.md.
 
-Design values: change `design/tokens.json`, run `npm run tokens`, commit it with `site/tokens.css`. `npm ci` once, then `npm test` before a push: it also fails on a name the page uses and does not define.
+Design values: change `design/tokens.json`, run `npm run tokens`, commit it with `src/tokens.css`. `npm ci` once, then `npm test` before a push: it also fails on a name the page uses and does not define.
 
 ---
 
@@ -327,9 +309,8 @@ Design values: change `design/tokens.json`, run `npm run tokens`, commit it with
 If a script fails partway through:
 
 - Temp files are still cleaned up (the `finally` block in the template handles this)
-- The archive copy (`archive/html-versions/karate-handbook-v{previous}.html`) is the rollback point — restore by copying it back over `site/index.html`
+- The last commit is the rollback point — `git restore index.html src/`
 - Fix the issue and re-run. The script should be idempotent where possible.
-- If `site/index.html` was partially written, `cp archive/html-versions/karate-handbook-v{previous}.html site/index.html` to roll back, then re-run.
 
 ---
 
@@ -394,4 +375,4 @@ content = content.replace(
     f'Wado-Ryū Handbook v{new}'
 )
 ```
-(Always edit `site/index.html` in place after archiving — see Pattern 4 above.)
+(See Pattern 4 above.)
