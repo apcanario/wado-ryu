@@ -29,6 +29,13 @@ A fresh reader looked at it before the pull request. Repaired after that:
 
 Not tested: a long press on a real phone (the browser of the tests has no menu for it), Safari, Firefox, a person with a screen reader.
 
+## 25 Dec 2026 · Three colour names in one group
+
+Models: not named here, by a rule of this run.
+
+- `design/tokens.json`: `belt-white`, `belt-red-ink` and `neutral-gray` stood in "primitive" in the dark set and in "semantic" in the light set. The token tools of the toolkit refuse that, so the portfolio lost its page of this design system. They stand in "primitive" in both now.
+- No colour changes: `src/tokens.css` has the same blocks, names and values, three lines stand higher. A new test finds a name in two groups; it is red on the old file.
+
 ## 25 Dec 2026 · The part `cases` of the check in two halves (board item 17)
 
 Pedro said yes to these lines. Models: not named here, by a rule of this run.

@@ -59,6 +59,14 @@ Tried in a copy: `gate.py split` gives seven machines in place of six, each half
 
 The lines are in `.agent/gate.toml` since 25 December 2026, on Pedro's yes. A change of that file alone starts no test, so the minutes on GitHub are not measured yet: read them in the next pull request that changes the site.
 
+Measured on GitHub, pull request 38 (row W7), the first with the two halves and with two more cases; seconds of each part, set-up and all:
+
+| Run | cases-page | press-pt | press-en | wide and live | cases-net | first and unit | again | the whole check |
+|---|---|---|---|---|---|---|---|---|
+| 857cefa | 199 | 180 | 168 | 151 | 146 | 70 | 68 | 238 |
+
+One of three under 5 minutes.
+
 ### 18-the-word-back-does-nothing-in-a-new-tab · The word Back does nothing in a new tab (S)
 
 Found 25 December 2026 by the fresh reader of row W7. The word Back does nothing when the tab has no page before it (BackLink in src/parts/page.jsx looks at history.length). A link in a message always had this; since the tiles are links, each tile that is opened in a new tab has it too. First idea: go to the list that the page belongs to, or to the start. It changes what a person meets, so Pedro decides.

@@ -35,3 +35,11 @@ First idea: the same cases as two parts, the worker and the pictures in one, all
 Tried in a copy: `gate.py split` gives seven machines in place of six, each half on its own. The slowest part is then press-en (121 to 201 s) or a half.
 
 The lines are in `.agent/gate.toml` since 25 December 2026, on Pedro's yes. A change of that file alone starts no test, so the minutes on GitHub are not measured yet: read them in the next pull request that changes the site.
+
+Measured on GitHub, pull request 38 (row W7), the first with the two halves and with two more cases; seconds of each part, set-up and all:
+
+| Run | cases-page | press-pt | press-en | wide and live | cases-net | first and unit | again | the whole check |
+|---|---|---|---|---|---|---|---|---|
+| 857cefa | 199 | 180 | 168 | 151 | 146 | 70 | 68 | 238 |
+
+One of three under 5 minutes.
