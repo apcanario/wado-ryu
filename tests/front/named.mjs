@@ -25,11 +25,12 @@ try {
   await pool(jobs, 4, async ([[screen, lang, mode], some]) => { const how = { screen, low: true, flat: true, saved: { 'wrh-lang': lang, 'wrh-theme': mode } }, two = await Promise.all([open(b, old.url, how), open(b, fresh.url, how)]);
     const both = f => Promise.all(two.map(f)); await both(a => a.load());
     for (const hash of some) { await both(async a => { await a.go(/^#\/exam/.test(hash) ? '#/kata/nope' : '#/exam/nope'); await a.go(hash); await a.call('walk'); });
-      // at rest, then with the filter, the first two cards and the drawer open
+      // at rest, then with the filter, the first two cards and the drawer open; then a tap beside the drawer shuts it
       for (const step of ['at rest', 'opened', 'the drawer']) {
-        if (step !== 'at rest') await both(async a => { await a.page.evaluate(s => { const click = e => e?.click(); if (s === 'opened') { click([...document.querySelectorAll('#root button')].find(e => e.innerText.startsWith('tune'))); [...document.querySelectorAll('.lib-grid > div, .lvgrid > div')].slice(0, 2).forEach(e => click(e.firstElementChild)); } else click(document.querySelector('[aria-label="Menu"]')); }, step); await a.call('settle'); });
+        if (step !== 'at rest') await both(async a => { await a.page.evaluate(s => { const click = e => e?.click(); if (s === 'opened') { click([...document.querySelectorAll('#root button')].find(e => e.innerText.startsWith('tune'))); [...document.querySelectorAll('.lib-grid > div, .lvgrid > div')].slice(0, 2).forEach(e => click(e.firstElementChild)); } else click(document.querySelector('button[aria-label="Menu"]')); }, step); await a.call('settle'); });
         const [x, y] = await both(a => a.call('look', true)), at = `${screen} ${lang} ${mode} ${hash}, ${step}`; looks++;
-        for (const l of compare(x, y)) { const n = names.find(([, r]) => r.test(l)); add(n ? count : other, n ? n[0] : l.slice(0, 200), at); } } }
+        for (const l of compare(x, y)) { const n = names.find(([, r]) => r.test(l)); add(n ? count : other, n ? n[0] : l.slice(0, 200), at); } }
+      await both(async a => { await a.page.evaluate(() => document.elementFromPoint(innerWidth - 4, innerHeight / 2).click()); await a.call('settle'); }); }
     await both(a => a.close()); });
 } finally { old.close(); fresh.close(); await b.close(); }
 console.log(`${looks} looks of ${list.length} addresses, ${commit} beside this folder`);

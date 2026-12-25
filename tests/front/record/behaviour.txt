@@ -442,7 +442,19 @@ a category: "mae geri", can be read
 ## lines: none is nearly black in light mode
 many lines, nearly black: none
 ## drawer: open, shut, its links
-open, 319.796875 wide at 0, field ""
+open, 319.796875 wide at 0, field "", on a dialog
+its links: home Início, sports_mma Kumite Desportivo, fitness_center Força e Mobilidade, description Programa WIKF Completo, school Programa de Exames
+Escape: shut
+a tap beside it: shut #/kihon
+home Início -> #/ "MANUAL DE WADO-RYŪ", shut
+sports_mma Kumite Desportivo -> #/sport-kumite "", shut
+fitness_center Força e Mobilidade -> #/strength-mobility "", shut
+description Programa WIKF Completo -> #/syllabus "Programa WIKF", shut
+school Programa de Exames -> #/exams "Programa de Exames", shut
+its head -> #/, shut
+a swipe over it: #/, open, 319.796875 wide at 0, field ""
+## drawer: a browser with no modal dialog
+open, 319.796875 wide at 0, field "", on a div
 its links: home Início, sports_mma Kumite Desportivo, fitness_center Força e Mobilidade, description Programa WIKF Completo, school Programa de Exames
 Escape: open, 319.796875 wide at 0, field ""
 a tap beside it: shut #/kihon
@@ -453,7 +465,7 @@ description Programa WIKF Completo -> #/syllabus "Programa WIKF", shut
 school Programa de Exames -> #/exams "Programa de Exames", shut
 its head -> #/, shut
 a swipe over it: #/, open, 319.796875 wide at 0, field ""
-## drawer: the one to try
+## drawer: its picture and its keys
 p390 light: the same picture
 p390 dark: the same picture
 t768 light: the same picture
@@ -1234,8 +1246,8 @@ dark: when the body begins, the page says dark
 #/exam/8th+Kyu: Menu (solid 2px rgb(255, 77, 107)) > Início (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Mudar entre modo claro e escuro (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > Junzuki › Soco avancado com passo — mao e pe do mesmo lado avancam jun (solid 2px rgb(255, 77, 107)) > Gyakuzuki › Soco invertido — a mao de tras soca a partir de uma posica (solid 2px rgb(255, 77, 107)) > Maegeri › Pontape frontal seco — a base dos dedos golpeia a frente com (solid 2px rgb(255, 77, 107)) > Surikomi Maegeri › Pontape frontal deslizante — entrada em deslize fec (solid 2px rgb(255, 77, 107))
 #/search/kick: the page > Menu (solid 2px rgb(63, 184, 168)) > Início (solid 2px rgb(63, 184, 168)) > Switch language / Mudar idioma (solid 2px rgb(63, 184, 168)) > Mudar entre modo claro e escuro (solid 2px rgb(63, 184, 168)) > ← Voltar (solid 2px rgb(63, 184, 168)) > Pesquisar… (solid 2px rgb(63, 184, 168)) > the page > Menu (solid 2px rgb(63, 184, 168))
 Enter: #/exams "Programa de Exames" at 0, 15 in the history, focus on the page
-Tab, Space: open, 320 wide at 0, field "", focus on Menu (solid 2px rgb(255, 77, 107))
-Tab in the drawer: Início (solid 2px rgb(255, 77, 107))
+Tab, Space: open, 320 wide at 0, field "", focus on MANUAL DE WADO-RYŪ Manual interativo de Karate para atletas e treinado (none 3px rgb(240, 238, 235))
+Tab in the drawer: Pesquisar exercícios… (solid 2px rgb(255, 77, 107))
 PageDown: down #/history/otsuka
 End: 528 #/history/otsuka
 Home: 0 #/history/otsuka
