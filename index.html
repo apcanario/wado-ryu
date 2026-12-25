@@ -20,6 +20,8 @@ html,body{overscroll-behavior-x:none}html{font-size:112.5%}
 input::placeholder { color: var(--text-muted); opacity: 1; }
 /* Three lines that keep a colour of dark mode in their style: the edge of the filter button, the edge of the small words for muscles, the line in an open card */
 [data-theme="light"] .line-edge { border-color: var(--border-active) !important; }
+[data-theme="light"] .line-fade { background: linear-gradient(90deg, var(--border-active), transparent) !important; }
+[data-theme="light"] .line-open { border-image: linear-gradient(90deg, transparent, var(--border-active), transparent) 1 !important; }
 [data-theme="light"] .line-in { border-top-color: var(--border) !important; }
 [data-theme="light"] h1[style*="linear-gradient(135deg"] {
   background: linear-gradient(135deg, var(--text-primary), #3a3a3a) !important;
@@ -258,6 +260,7 @@ html.vt .view-fade{animation:none;}
 
 /* === Phase 14R: focus visibility === */
 a:focus-visible,button:focus-visible,[role="button"]:focus-visible{outline:2px solid var(--accent-ink);outline-offset:2px;border-radius:4px;}
+input:focus-visible{outline:2px solid var(--accent-ink);outline-offset:2px;}
 </style>
 <script>try{var _t=localStorage.getItem('wrh-theme');if(_t==='light'||_t==='dark')document.documentElement.setAttribute('data-theme',_t);}catch(e){}</script>
 <style>

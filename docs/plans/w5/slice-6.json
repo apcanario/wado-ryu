@@ -1,0 +1,8 @@
+{
+  "an icon is quiet": "^span \\+aria-hidden=true$",
+  "names in the language of the page": "^(button|div) [+-]aria-label=(Pesquisar no glossário|Search the glossary|Filtrar os exercícios|Filter the exercises|Grupos de palavras|Groups of words|Grupos de exercícios|Groups of exercises|Mudar entre modo claro e escuro|Toggle light or dark theme|Início|Home|Retirar filtro: .+|Remove filter: .+|Retirar etiqueta: .+|Remove tag: .+)$",
+  "a row with a name is a group": "^div \\+role=group$",
+  "the waiting words in Portuguese": "^input [+-]placeholder=(Pesquisar em japonês ou português…|Search Japanese or English\\.\\.\\.|Filtrar…|Filter\\.\\.\\.)$",
+  "the ring of a field that a person is in": "^input outline-(style: none -> solid|width: \\S+ -> 2px|offset: 0px -> 2px|color: .+ -> rgb\\(.+\\))$",
+  "the fading lines, light": "^(span background-image|div (-webkit-border-image|border-image-source)): linear-gradient\\(90deg, .*rgb\\(42, 42, 50\\).* -> linear-gradient\\(90deg, .*rgb\\(212, 208, 200\\).*$"
+}
