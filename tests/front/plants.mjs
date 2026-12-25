@@ -118,6 +118,7 @@ export const PLANTS = [
   { name: 'a pill says the other thing', files: page('"aria-pressed":!!active', '"aria-pressed":!active'), looks: [D + '#/glossary'], cases: ['library: the keys'] },
   { name: 'one card says that it is open while it is shut', files: page('onClick={()=>setExpanded(isOpen?null:i)} aria-expanded={isOpen}', 'onClick={()=>setExpanded(isOpen?null:i)} aria-expanded={isOpen||i===0}'), looks: [D + '#/kihon/stances'], cases: ['states: what'] },
   { name: 'a tag does not say that it is on', files: page('aria-pressed={tag===t}', 'aria-pressed={false}'), cases: ['states: what'] },
+  { name: 'the corner of an open session card is too red for its small texts', files: page('  background: linear-gradient(160deg, var(--accent-red-faint) 0%, var(--surface-bg) 40%, #f5f3ee 100%) !important;', '  background: linear-gradient(160deg, rgba(196,18,48,0.12) 0%, var(--surface-bg) 40%, #f5f3ee 100%) !important;'), cases: ['contrast: light, d1440'] },
   { name: 'the sign of a card is out of the way of the keys', files: page('className="foldsign"', 'className="foldsign" tabIndex={-1} disabled'), looks: [D + '#/sport-kumite/drills'], cases: ['cards: a key'] },
   { name: 'a card opens and shuts at one press', files: page('className="foldsign"', 'className="foldsign" onClick={e=>e.currentTarget.parentElement.click()}'), cases: ['cards: a key'] },
   { name: 'Space on a row of an exam does nothing', files: page('if(e.key==="Enter"||e.key===" ")', 'if(e.key==="Enter")'), cases: ['exam: a key'] },
