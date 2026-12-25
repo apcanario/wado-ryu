@@ -1,5 +1,7 @@
 # Plan: the handbook on the shared parts (row W5)
 
+**Done, 25 December 2026**, all six slices, with every point of part 6. The drawer is live for all; Pedro tried it on his phone first. How each step went is in `docs/CHANGELOG.md`. Left for later: board items 16 (tiles as links) and 17 (the time of the check), the films (part 3), and the six notes for the toolkit (`toolkit.md`).
+
 24 December 2026. The library is `ui/lib` of apcanario/toolkit. Only its **behaviour** comes in: keys, focus, what a screen reader hears. Its looks stay out, and `look/` is never taken.
 Counted in the built page, Portuguese, dark, phone: the 149 real addresses of `tests/front/addresses.txt`, each page at rest. A fresh reader attacked the first version and changed it in nine places (part 7).
 

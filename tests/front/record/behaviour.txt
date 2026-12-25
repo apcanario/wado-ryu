@@ -1219,7 +1219,22 @@ en #/strength-mobility/mobility Modified Cross-Body Stretch + Band Shoulder Disl
 en #/strength-mobility/mobility Eccentric Calf Drop (Step Edge): CONTRAINDICATIONS: Acute Achilles tendon rupture or partial tear / Active inflammation where eccentric load increases pain beyond 5/10 VAS
 en #/strength-mobility/mobility: 30 cards, 3 with a warning
 ## language and mode: what is kept
-it stops: locator.scrollIntoViewIfNeeded: Timeout 30000ms exceeded.
+a new person: MANUAL DE WADO-RYŪ; stored nothing; mode none, ground rgb(10, 13, 14), lang=en; its buttons say PT (Português (toque para English)) light_mode ()
+the language: WADO-RYŪ HANDBOOK; stored wrh-lang=en; mode none, ground rgb(10, 13, 14), lang=en; its buttons say EN (English (tap for Português)) light_mode ()
+then a tile: Kihon Reference; stored wrh-lang=en; mode none, ground rgb(10, 13, 14), lang=en; its buttons say EN (English (tap for Português)) light_mode ()
+back: WADO-RYŪ HANDBOOK; stored wrh-lang=en; mode none, ground rgb(10, 13, 14), lang=en; its buttons say EN (English (tap for Português)) light_mode ()
+the mode: WADO-RYŪ HANDBOOK; stored wrh-lang=en wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
+a link of the drawer: Exam Syllabus; stored wrh-lang=en wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
+a reload: Exam Syllabus; stored wrh-lang=en wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
+a deep link: 8th Kyu; stored wrh-lang=en wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
+the language: 8.º Kyu; stored wrh-lang=pt wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say PT (Português (toque para English)) dark_mode ()
+the mode: 8.º Kyu; stored wrh-lang=pt wrh-theme=dark; mode dark, ground rgb(10, 13, 14), lang=en; its buttons say PT (Português (toque para English)) light_mode ()
+stored before: {"wrh-lang":"fr","wrh-theme":"pink"}: MANUAL DE WADO-RYŪ; stored wrh-lang=fr wrh-theme=pink; mode none, ground rgb(10, 13, 14), lang=en; its buttons say PT (Português (toque para English)) light_mode ()
+stored before: {"wrh-lang":"en"}: WADO-RYŪ HANDBOOK; stored wrh-lang=en; mode none, ground rgb(10, 13, 14), lang=en; its buttons say EN (English (tap for Português)) light_mode ()
+stored before: {"wrh-theme":"light"}: MANUAL DE WADO-RYŪ; stored wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say PT (Português (toque para English)) dark_mode ()
+the storage is blocked, both pressed: WADO-RYŪ HANDBOOK; stored blocked; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
+  no error
+a second tab stays in its language: Biblioteca de Kata PT
 ## mode: before the first thing is drawn
 light: when the body begins, the page says light
 dark: when the body begins, the page says dark

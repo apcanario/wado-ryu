@@ -2,6 +2,18 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 25 Dec 2026 · The new drawer is the drawer of all (row W5, the last step)
+
+Asked by the conductor session of Pedro's restructure run. The plan: `docs/plans/w5/README.md`. Models: not named here, by a rule of this run.
+
+- Pedro tried it on his phone at `?try=drawer` and said "Yes, all good, advance" on 25 December 2026. The switch is gone.
+- Escape and the back button of Android close the drawer, Tab stays in it, the focus comes back to Menu, and the page behind is quiet for a screen reader. The picture is the same.
+- A browser with no modal dialog keeps the drawer of before. A case takes the dialog away from the browser and runs all that the old drawer did.
+- Repaired, a fault of the trial: after a search with the Enter key the drawer could open again by itself. It shut while the key was still down, the focus went back to Menu, and the rest of the same press met Menu. An old case found it when the switch went; the new case ran with less motion, where it does not happen.
+- Five planted faults.
+- The record of the proof is made again: no look at rest, no text and no picture changed; the open drawer did, in the 64 presses of Menu. Two old cases say what the drawer does now with Escape and Tab.
+- Not tested: a person with a screen reader, a real phone, Safari, Firefox.
+
 ## 25 Dec 2026 · Row W5, slice 6: names for a screen reader, the ring of the fields, two fading lines
 
 Asked by the conductor session of Pedro's restructure run. The plan: `docs/plans/w5/README.md`. Models: not named here, by a rule of this run.
