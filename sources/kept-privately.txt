@@ -1,0 +1,9 @@
+Three files of others that were in this folder until 25 December 2026 and are now kept privately.
+Pedro's answer of that day to "Do other people's karate PDFs stay in your public code?": "Move them to a private place".
+The site, the build and the tests read none of them. A person who needs one asks Pedro, and checks it with sha256sum.
+tools/archive_check.mjs reads this list: a file of the list may be gone, and no other.
+Columns, with a tab between them: sha256, bytes, path that it had, what it is; who made it; edition
+
+72403b8e25dc8268ce9cc63e42af19b171ac3c14690f58caf7e103cb2cf99393	7258536	sources/WIKFhandboek.PDF	The handbook of WIKF Belgium in Dutch, 221 pages; Stan Weckx; edition of 27 December 2020
+7aa92edaeb3cf90943a066849149076884c58dbe966a67ef76722489286f39ea	24921693	sources/WIKFhandboek__1_-english-translation.PDF	The same handbook, 221 pages, put into English by Google Translate; file of 21 May 2026
+90dc31eee455ef949aa42e79d6687c5556a45f76566b7222369bde2724e6a855	4703234	sources/WKF_2026_Kumite_Competition_Rules.pdf	Kumite Competition Rules, 60 pages; World Karate Federation; version 2026.01, valid from 1 January 2026, text of 13 April 2026

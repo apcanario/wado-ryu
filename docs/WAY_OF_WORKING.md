@@ -1,5 +1,7 @@
 # WAY_OF_WORKING.md — Surgical Edit Patterns & Cleanup
 
+> The source PDFs are not in this repo. They are kept privately; `sources/kept-privately.txt` has the edition and the sha256 of each one. Ask Pedro for the file.
+
 This document contains the operational patterns for editing the karate handbook HTML. Read `CLAUDE.md` first for the project overview and rules.
 
 **Since 24 December 2026 the page is built.** Where this document says `index.html` for a text, an exercise or a picture, the place is a file of `src/content/` (the content) or of `src/screens/` (the screens); `index.html` holds the head and the CSS. The copy in `archive/html-versions/` is no longer made: git holds each version. After an edit: `npm test`, then `npm run front`.
@@ -260,7 +262,7 @@ def extract_section(full_text, start_keyword, end_keyword):
 Before running any script, verify:
 
 1. ☐ Latest HTML version exists in working directory
-2. ☐ Both source PDFs present
+2. ☐ The source PDFs that the task needs are present (kept privately; ask Pedro), outside the repo, and their sha256 is the one in `sources/kept-privately.txt`
 3. ☐ `poppler-utils` installed (`which pdftoppm`)
 4. ☐ `Pillow` installed (`python3 -c "from PIL import Image"`)
 5. ☐ No leftover temp files from a previous failed run

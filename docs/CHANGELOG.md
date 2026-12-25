@@ -2,6 +2,18 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 25 Dec 2026 · The three PDFs of others are kept privately (row WADO-PDF)
+
+Asked by the conductor session of Pedro's restructure run. Pedro's answer to "Do other people's karate PDFs stay in your public code?": "Move them to a private place". Models: not named here, by a rule of this run.
+
+- Done: the handbook of WIKF Belgium, its English translation and the WKF kumite rules are out of `sources/` (36.9 MB). They were copied to a private place first; the conductor compared each sha256 after the copy.
+- `sources/kept-privately.txt` says what each file is, its maker, its edition and its sha256. `AGENTS.md`, `README.md`, `docs/PLAN.md`, `docs/PROMPTS.md` and `docs/WAY_OF_WORKING.md` point to it.
+- `tools/archive_check.mjs` names the three as moved and stays SAFE. It takes a file as moved only when the sha256 of the list is the one of the file on the archive branch; any other lost file is still NOT SAFE.
+- The site did not change: `dist/` has the same bytes before and after. The version stays v75.
+- **What git still holds:** the history of `main`, the branch `archive-2026-12-23` and the old work branches keep all three files, so they can still be downloaded from this public repo. No history was changed.
+- Not moved, two questions for Pedro: the 72 pictures of `images/` (board item 19), and two old pages with the exercises of another coach (board item 20).
+- The site still shows pictures and some text from these sources, with credits.
+
 ## 25 Dec 2026 · Back leads to the start page when no page of the handbook is before it (row WADO-BACK, board item 18)
 
 Asked by the conductor session of Pedro's restructure run. Pedro's answer to item 18: "home". Models: not named here, by a rule of this run.

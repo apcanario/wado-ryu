@@ -64,7 +64,7 @@ tools/sw.js, tools/way-back.js              # The worker for a visit with no net
 CLAUDE.md                                   # This file
 design/                                     # tokens.json (the one source of CSS custom properties) and its report
 tools/tokens.mjs, tests/, package.json      # Token build and check, undefined-name check; `npm ci`, then `npm test`
-tests/front/, tools/archive_check.mjs       # The proof of the page (`npm run front`) with its record; is archive/ the same as on the branch archive-2026-12-23
+tests/front/, tools/archive_check.mjs       # The proof of the page (`npm run front`) with its record; are archive/ and sources/ the same as on the branch archive-2026-12-23
 package-lock.json                           # The development packages of the tests
 README.md                                   # Repo homepage
 backlog/                                    # The queue, one file per item (docs/BACKLOG.md is made from it)
@@ -81,10 +81,8 @@ docs/                                       # Plans, prompts, blueprints
   start-here.html                           # Build tracker
   karate-app-blueprint-v3.html              # Sport Kumite drill/session data source
 
-sources/                                    # Source materials — never modified
-  WIKFhandboek.PDF                          # Source PDF (images)
-  WIKFhandboek__1_-english-translation.PDF  # Source text
-  WKF_2026_Kumite_Competition_Rules.pdf     # WKF 2026 rules for Phase 7
+sources/                                    # Source materials — never modified. The three PDFs of others are not here: they are kept privately
+  kept-privately.txt                        # What each of the three is, its edition and its sha256. Never put one back: the repo is public
   logo_peito_-_pa_ssaro.svg                 # AWIKP bird logo (black body + #FF1943 red)
 
 images/                                     # Extracted source images (55 of the 72 are in the page)
@@ -110,16 +108,18 @@ archive/                                    # Historical / legacy files
 
 | File | Use For | Images? |
 |------|---------|---------|
-| `sources/WIKFhandboek.PDF` | Rasterize with `pdftoppm` for image extraction | ✅ Yes — the ONLY image source |
-| `sources/WIKFhandboek__1_-english-translation.PDF` | Read for technique descriptions and text | ❌ No — plain text despite .PDF extension. NEVER rasterize |
+| `sources/WIKFhandboek.PDF` | Rasterize with `pdftoppm` for image extraction | ✅ Yes — the ONLY image source. Kept privately |
+| `sources/WIKFhandboek__1_-english-translation.PDF` | Read for technique descriptions and text | ❌ No — plain text despite .PDF extension. NEVER rasterize. Kept privately |
 | `design/tokens.json` | Every CSS custom property. Edit here, then `npm run tokens` and commit `src/tokens.css` with it | N/A |
 | `index.html`, `src/` | The page. Surgical edits only. Prior versions: git, and `archive/html-versions/` up to v73 | N/A |
 | `src/pictures/`, `src/pictures.js` | Each picture of the page as a file, and its width and height | ✅ Yes, as the page shows them |
 | `sources/logo_peito_-_pa_ssaro.svg` | Inline SVG logo. Bird fill switches by theme; red circle #FF1943 constant | N/A |
 | `docs/karate-app-blueprint-v3.html` | Sport Kumite drills (30) and sessions (3) data source | N/A |
-| `sources/WKF_2026_Kumite_Competition_Rules.pdf` | WKF 2026 kumite rules — gesture illustrations pp.50-55 | ✅ Images |
+| `sources/WKF_2026_Kumite_Competition_Rules.pdf` | WKF 2026 kumite rules — gesture illustrations pp.50-55 | ✅ Images. Kept privately |
 
 ## Content Authority
+
+The three PDFs below are not in this repo. They are kept privately; `sources/kept-privately.txt` says what each one is, its edition and its sha256. A task that needs one stops and asks Pedro for it. Never commit one.
 
 - **Primary source**: The existing content of the page (`src/content/`, and the labels in `src/screens/`)
 - **History source of truth**: AWIKP website (wadoryu-portugal.com). WIKF founded 1989 (not 1991).
@@ -146,6 +146,7 @@ archive/                                    # Historical / legacy files
 
 - `poppler-utils` (provides `pdftoppm`)
 - Python 3 with `Pillow` (`pip install Pillow`)
+- For work with a source PDF: the file itself, from Pedro (`sources/kept-privately.txt`)
 - `npm ci`; `index.html` and `src/` (always the latest version)
 
 ## How Phases Work

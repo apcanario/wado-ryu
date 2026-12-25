@@ -35,6 +35,14 @@ Left of item 10. The attribute lang of the page stays en in Portuguese, so a scr
 
 The first half is done: the attribute lang is pt or en, as the page is shown, and the Japanese signs have the same pixels before and after. Left: a control that leads to #/category/Sport+Kumite. That is new on the page, so Pedro decides where it stands and what it says.
 
+### 19-do-the-pictures-of-images-leave-the-public-repo · Do the pictures of images/ leave the public repo (S)
+
+Question for Pedro: do the 72 pictures of images/ also go to a private place? They are the work of others: 63 from the handbook of WIKF Belgium (nine of them old photos of throws from Funakoshi's Karate-do Kyohan) and 9 kata posters of wadokarate.hu. The site does not read this folder. But 55 of them are byte for byte pictures that the site shows with credits, from src/pictures/. So the move cleans the folder; it does not take the pictures off the site. His answer of 25 December 2026 was about the PDFs only. tests/front/map.mjs reads the folder and must then say that it is gone.
+
+### 20-do-two-old-pages-with-the-exercises-of-another-c · Do two old pages with the exercises of another coach stay public (S)
+
+Question for Pedro: do these two files stay in the public repo? archive/html-versions/prototypes/coach-pedro-miguel-compendium.html and archive/html-versions/prototypes/exercise-compendium.html hold the exercises of the website of another coach. The second one says that they were reproduced with the owner's consent, for personal study. Rule 4 of AGENTS.md says never delete from archive/html-versions/, so they leave only when Pedro says so by name.
+
 ## Done
 
 ### 18-the-word-back-does-nothing-in-a-new-tab · The word Back does nothing in a new tab (S · closed 2026-12-25)

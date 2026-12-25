@@ -1,5 +1,7 @@
 # PROMPTS.md — Phase 7
 
+> The source PDFs are not in this repo. They are kept privately; `sources/kept-privately.txt` has the edition and the sha256 of each one. Ask Pedro for the file.
+
 > Phases 0–6 DONE. Phase 7 starts from the latest version after Phase 6.
 
 ---

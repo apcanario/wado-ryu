@@ -1,5 +1,7 @@
 # Karate Handbook — Build Plan
 
+> The source PDFs are not in this repo. They are kept privately; `sources/kept-privately.txt` has the edition and the sha256 of each one. Ask Pedro for the file.
+
 > Open work is in `backlog/` since 22 Dec 2026. This file is the record of the phases; nothing below was removed.
 
 > **Version mapping note:** Two interludes have shifted phase→version targets. The
