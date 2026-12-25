@@ -2,7 +2,7 @@
 id: 16-tiles-that-lead-to-an-address-are-buttons-and-no
 type: code
 size: M
-state: inbox
+state: done
 blocked_by: []
 touches:
 needs_pedro:
@@ -10,6 +10,7 @@ place:
 model:
 done_when: a tile that leads to an address is a link with that address, and the front proof is green
 claim:
+closed: 2026-12-25
 ---
 
 # Tiles that lead to an address are buttons and no links

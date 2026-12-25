@@ -99,7 +99,7 @@ const NONE = {};
 // Those that take longest begin first, or the end waits for one of them.
 const LONG = /^(network cut|offline: each|pictures|contrast: \w+, |sessions|filters: (each tag|sport))/, WAITS = /(a bad network|never ends|stands still|goes away|hang$)/;
 // The worker plays no part in these: they look at colours, names, keys and filters. All others have it but "pictures: the place", so each reload, link and way back goes through it.
-const ALONE = /^(contrast|lines|sessions|filters|library|names|states|cards|exam|mouse|drawer: its picture)/;
+const ALONE = /^(contrast|lines|sessions|filters|library|names|states|cards|exam|mouse|tiles|drawer: its picture)/;
 async function feel(b, url, names, from, plant = NONE, half) { const list = Object.keys(CASES).filter(n => !names || names.some(o => n.startsWith(o))).filter(n => !half || half(n));
   const limit = (work, clock) => Promise.race([work, new Promise((_, no) => { clock = setTimeout(() => no(new Error('no end in 5 minutes')), 300000); })]).finally(() => clearTimeout(clock)); // a case that hangs is red, with its name
   const took = [], one = async n => { const t = Date.now(); try { return await tell(n); } finally { took.push([Math.round((Date.now() - t) / 1000), n]); } }, tell = async n => { try { return `## ${n}\n${(await limit(CASES[n]({ b, url, from, plant, ADDRESSES, KINDS, open: (how, at = url) => open(b, at, { worker: !ALONE.test(n), ...how }) }))).join('\n')}`; } catch (e) { return `## ${n}\nit stops: ${e.message.split('\n')[0].slice(0, 200)}`; } };

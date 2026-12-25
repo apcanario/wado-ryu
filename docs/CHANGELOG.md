@@ -2,6 +2,35 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 25 Dec 2026 · Tiles are links, the page says its language, the tests see inline properties (row W7, board items 02, 16 and a part of 13)
+
+Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
+
+**Item 02.** `npm test` read the custom properties of `<style>` blocks alone. Now it reads each script, style sheet and text of the page too: a style of a part, `setProperty`, `registerProperty`, `cssText`, a `style` attribute, a name that is put together. 22 forms are in the test. Four faults planted in the real files, one at a time: `npm test` was green with each before, and is red with each now. No such property was in the page.
+
+**Item 16.** The 153 tiles and buttons in the page that lead to another address are links with that address (`src/parts/link.jsx`).
+- What a person can do now: open one in a new tab or window (middle button, Ctrl, Cmd or Shift and a click), and get the menu of the browser for a link. A screen reader says link.
+- What stays: a plain click, a finger and Enter change the view in the page, with one step in the history, and back goes on as before.
+- **One thing is different on a keyboard:** Space opens a button, but no link. On a tile it moves the page down now, as on each link of the web. Enter opens it.
+- The look: 1,920 looks of all 160 addresses beside the old page, value by value (`tests/front/named.mjs`, list in `docs/plans/w7/named.json`). Five kinds of difference, each with a name, and none is a place, a size, a colour or a word.
+- Not links, on purpose: the rows of the exams (165; as links their text could not be marked), the bar on top, the word Back and the drawer. The item counted the 153 without them.
+- Two new cases. One presses each of the 153 and compares the place with the address of the link. One opens new tabs, the menu, and goes back. The browser of the tests loses about 1 of 20 new tabs, also on an empty page with one plain link (7 of 144), so the case makes a click again when the page let it through.
+
+**Item 13, its first half.** The page says `lang="pt"` or `lang="en"`, as it is shown: from the first drawing, and with each change of the language. Looked at before and after, as the item asks, with a Japanese face on the machine: six pages with Japanese signs, the same pixels. Left: a control that leads to the 21 exercises of `#/category/Sport+Kumite`. That is a new control, so it is not done here.
+
+The record of the proof is made again. Eleven new planted faults; 155 of 155 found.
+
+The check on GitHub with the two halves, three runs in a row: the slowest part 199, 218 and 176 s, the whole check 238, 258 and 225 s. That is what board item 17 asked for (under 5 minutes, three times), with no old case and no planted fault taken away, so it is closed.
+
+A fresh reader looked at it before the pull request. Repaired after that:
+- A hand that slid 6 px while it clicked dragged the link away, and nothing opened. A link of ours cannot be dragged now, so such a click opens the tile as before. A case and a planted fault hold it.
+- One rule of the light mode was written in a way (`:is()`) that an older browser drops as a whole: cards would be black there. It is plain now.
+- Five more forms of a custom property, and three false alarms.
+- With the forced colours of a system (high contrast) the words of a tile have the colour that the system gives to links. Seen, and left: it is right for a link.
+- Not done, a new board item (18): the word Back does nothing in a tab that begins at an address. It was so for each link in a message; now a tile in a new tab meets it too.
+
+Not tested: a long press on a real phone (the browser of the tests has no menu for it), Safari, Firefox, a person with a screen reader.
+
 ## 25 Dec 2026 · Three colour names in one group
 
 Models: not named here, by a rule of this run.

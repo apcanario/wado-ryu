@@ -2,7 +2,7 @@
 id: 02-tests-see-custom-properties-set-inline
 type: code
 size: S
-state: ready
+state: done
 blocked_by: []
 touches:
 needs_pedro:
@@ -10,6 +10,7 @@ place:
 model:
 done_when: a planted inline style property and a planted setProperty each make npm test fail
 claim:
+closed: 2026-12-25
 ---
 
 # Tests see custom properties set inline

@@ -10,7 +10,7 @@ const read = (file) => readFileSync(new URL(`../${file}`, import.meta.url), "utf
 const page = ["index.html", ...Object.keys(source())].map(read).join("\0");
 
 test("each planted fault fits its place", () => {
-  assert.ok(PLANTS.length >= 144, "planted faults are gone");
+  assert.ok(PLANTS.length >= 155, "planted faults are gone");
   const lost = [];
   // '/name' is a file of the built site: the proof looks for it itself
   for (const plant of PLANTS) for (const [file, how] of Object.entries(plant.files ?? {})) if (file[0] !== "/") {

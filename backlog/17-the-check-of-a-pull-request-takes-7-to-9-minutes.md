@@ -2,7 +2,7 @@
 id: 17-the-check-of-a-pull-request-takes-7-to-9-minutes
 type: code
 size: S
-state: inbox
+state: done
 blocked_by: []
 touches:
 needs_pedro:
@@ -10,6 +10,7 @@ place:
 model:
 done_when: the slowest part of the check of a pull request is under 5 minutes on GitHub, three times in a row, with the same cases and planted faults
 claim:
+closed: 2026-12-25
 ---
 
 # The check of a pull request takes 7 to 9 minutes, and the limit is 5
@@ -35,3 +36,13 @@ First idea: the same cases as two parts, the worker and the pictures in one, all
 Tried in a copy: `gate.py split` gives seven machines in place of six, each half on its own. The slowest part is then press-en (121 to 201 s) or a half.
 
 The lines are in `.agent/gate.toml` since 25 December 2026, on Pedro's yes. A change of that file alone starts no test, so the minutes on GitHub are not measured yet: read them in the next pull request that changes the site.
+
+Measured on GitHub, pull request 38 (row W7), the first with the two halves and with two more cases; seconds of each part, set-up and all:
+
+| Run | cases-page | press-pt | press-en | wide and live | cases-net | first and unit | again | the whole check |
+|---|---|---|---|---|---|---|---|---|
+| 857cefa | 199 | 180 | 168 | 151 | 146 | 70 | 68 | 238 |
+| 82191d6 | 218 | 135 | 193 | 176 | 124 | 73 | 69 | 258 |
+| ab75420 | 176 | 115 | 140 | 166 | 135 | 70 | 75 | 225 |
+
+Three in a row: the slowest part 199, 218 and 176 s. No old case and no planted fault was taken away; two cases and eleven faults came. Done.

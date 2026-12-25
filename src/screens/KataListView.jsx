@@ -4,16 +4,17 @@ import { mono, monoLight } from '../parts/fonts.js';
 import { glabel, LANG } from '../language.js';
 import { PageShell } from '../parts/page.jsx';
 import { gradeColor } from '../parts/grade.js';
+import { Go } from '../parts/link.jsx';
 
 export function KataListView({onNav,onMenu,onHome}){
   const pinan=KATA.filter(k=>k.series==="Pinan");const adv=KATA.filter(k=>k.series==="Advanced");
-  const renderKata=(list)=>list.map(k=><button key={k.id} className={"nav-tile nav-tile-row tile-grad-gold-red"} onClick={()=>onNav({type:"kataDetail",id:k.id})}>
+  const renderKata=(list)=>list.map(k=><Go key={k.id} className={"nav-tile nav-tile-row tile-grad-gold-red"} to={{type:"kataDetail",id:k.id}} onNav={onNav}>
     <div style={{position:"relative",zIndex:1,display:"flex",alignItems:"center",gap:"0.8rem",width:"100%"}}>
       <span className="tile-icon-sm" style={{background:gradeColor(k.grade)+"22",color:gradeColor(k.grade),fontFamily:mono,fontSize:"var(--text-sm)",fontWeight:700}}>{k.num}</span>
       <div style={{flex:1}}><div style={{fontWeight:700,fontSize:"var(--text-md)",color:"var(--text-primary)"}}>{k.name}</div><div style={{fontSize:"var(--text-sm)",color:monoLight,fontFamily:mono,fontWeight:500}}>{k.jp}</div></div>
       <div style={{fontSize:"var(--text-sm)",color:gradeColor(k.grade),fontFamily:mono,fontWeight:700,flexShrink:0}}>{glabel(k.grade)}</div>
     </div>
-  </button>);
+  </Go>);
   return <PageShell title={LANG==='pt'?"Biblioteca de Kata":"Kata Library"} subtitle={LANG==='pt'?"Os 15 kata do programa WIKF Wado-Ryū":"All 15 kata of the WIKF Wado-Ryū syllabus"} onMenu={onMenu} onHome={onHome}>
     {(() => {
       const intro = (LANG==='pt') ? KATA_INTRO_PT : KATA_INTRO;

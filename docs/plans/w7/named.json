@@ -1,0 +1,8 @@
+{
+  "a tile that leads on is a link": "^button tag: button -> a$",
+  "with its address": "^a \\+href=#/[a-z][^ ]*$",
+  "it cannot be dragged away": "^a (\\+draggable=false|-webkit-user-drag: auto -> none)$",
+  "a browser draws no button round it, and none was seen": "^a appearance: auto -> none$",
+  "the page says that it is in Portuguese": "^html (-lang=en|\\+lang=pt)$",
+  "and so does each part of it": "^\\S+ -webkit-locale: \"en\" -> \"pt\"$"
+}
