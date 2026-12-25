@@ -1,0 +1,23 @@
+---
+id: 17-the-check-of-a-pull-request-takes-7-to-9-minutes
+type: code
+size: S
+state: inbox
+blocked_by: []
+touches:
+needs_pedro:
+place:
+model:
+done_when: the slowest part of the check of a pull request is under 5 minutes on GitHub, three times in a row, with the same cases and planted faults
+claim:
+---
+
+# The check of a pull request takes 7 to 9 minutes, and the limit is 5
+
+Pedro's limit for each app is 5 minutes (25 December 2026). It begins after the next train of the toolkit; until then do not make it longer.
+
+Measured on GitHub, pull requests 26 to 30, seconds for each part, set-up and all: cases 355 to 455; wide and live 160 to 208; press-en 138 to 194; press-pt 119 to 148; again 65 to 90; first and unit 53 to 72. So one part alone is over the limit, and the whole check takes as long as it does.
+
+What is known about cases (tests/front/cases.mjs, offline.mjs, feel() in front.mjs): there are 64. Those of the worker and the pictures wait for real seconds, so they come last, three at a time. The case keys runs alone, about 25 s, because the browser loses the scroll of a key with other pages beside it (docs/CHANGELOG.md, 25 December 2026).
+
+First idea: the same cases as two parts, the worker and the pictures in one, all others in the other. The list of parts is in .agent/gate.toml, a guarded file, so the change needs the label. Not measured yet: the seconds of each case; measure that first. Do not take a case away and do not shorten a wait that waits for the page.

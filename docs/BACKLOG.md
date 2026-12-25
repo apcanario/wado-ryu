@@ -41,6 +41,16 @@ Left of item 10. The attribute lang of the page stays en in Portuguese, so a scr
 
 Found 24 December 2026 with the plan of row W5 (docs/plans/w5/README.md, part 3). The 153 tiles and buttons that lead to another address are buttons. As links they would open in a new tab, a screen reader would say link, and a long press on a phone would show the menu of the browser. A person can feel that, so Pedro decides first.
 
+### 17-the-check-of-a-pull-request-takes-7-to-9-minutes · The check of a pull request takes 7 to 9 minutes, and the limit is 5 (S)
+
+Pedro's limit for each app is 5 minutes (25 December 2026). It begins after the next train of the toolkit; until then do not make it longer.
+
+Measured on GitHub, pull requests 26 to 30, seconds for each part, set-up and all: cases 355 to 455; wide and live 160 to 208; press-en 138 to 194; press-pt 119 to 148; again 65 to 90; first and unit 53 to 72. So one part alone is over the limit, and the whole check takes as long as it does.
+
+What is known about cases (tests/front/cases.mjs, offline.mjs, feel() in front.mjs): there are 64. Those of the worker and the pictures wait for real seconds, so they come last, three at a time. The case keys runs alone, about 25 s, because the browser loses the scroll of a key with other pages beside it (docs/CHANGELOG.md, 25 December 2026).
+
+First idea: the same cases as two parts, the worker and the pictures in one, all others in the other. The list of parts is in .agent/gate.toml, a guarded file, so the change needs the label. Not measured yet: the seconds of each case; measure that first. Do not take a case away and do not shorten a wait that waits for the page.
+
 ## Done
 
 ### 15-two-leftovers-of-dark-mode-grey-words-in-the-fie · Two leftovers of dark mode: grey words in the fields, and dark lines in light mode (S · closed 2026-12-24)
