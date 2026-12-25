@@ -97,7 +97,7 @@ async function press(b, url, jobs) {
 const NONE = {};
 // Those that take longest begin first, or the end waits for one of them.
 const LONG = /^(network cut|offline: each|pictures|contrast: \w+, |sessions|filters: (each tag|sport))/, WAITS = /(a bad network|never ends|stands still|goes away|hang$)/;
-// The worker plays no part in these: they look at colours, names, keys and filters. All others have it, so each reload, link and way back goes through it.
+// The worker plays no part in these: they look at colours, names, keys and filters. All others have it but "pictures: the place", so each reload, link and way back goes through it.
 const ALONE = /^(contrast|lines|sessions|filters|library|names|states|cards|exam|mouse|drawer: its picture)/;
 async function feel(b, url, names, from, plant = NONE) { const list = Object.keys(CASES).filter(n => !names || names.some(o => n.startsWith(o)));
   const limit = (work, clock) => Promise.race([work, new Promise((_, no) => { clock = setTimeout(() => no(new Error('no end in 5 minutes')), 300000); })]).finally(() => clearTimeout(clock)); // a case that hangs is red, with its name
@@ -185,7 +185,7 @@ else { const b = await browser(); try {
     s.close(); bad = n; console.log(`${n} differences`);
   } else if (command === 'plant') {
     let n = 0;
-    for (const x of PLANTS.filter(p => wanted(p.name))) { const own = x.broken ? await browser({ broken: x.broken, many: 2 }) : b, found = await check(own, ROOT, x.files ?? {}, { list: PARTS.filter(p => (x.looks && LOOKS[p]?.some(j => x.looks.includes(id(j)))) || (/^press/.test(p) ? x.press : x[p])), pick: { looks: x.looks ?? [], press: x.press ?? [], cases: x.cases ?? [] }, quiet: true });
+    for (const x of PLANTS.filter(p => wanted(p.name))) { const own = x.broken ? await browser({ broken: x.broken, many: 2 }) : b, found = await check(own, ROOT, { ...x.files }, /* a new object: site() lets go of its sites with it */ { list: PARTS.filter(p => (x.looks && LOOKS[p]?.some(j => x.looks.includes(id(j)))) || (/^press/.test(p) ? x.press : x[p])), pick: { looks: x.looks ?? [], press: x.press ?? [], cases: x.cases ?? [] }, quiet: true });
       if (x.broken) await own.close(); if (found.length) { n++; console.log(`found: ${x.name}\n${found[0].split('\n').slice(0, 3).join('\n').slice(0, 420)}`); } else fail(`NOT FOUND: ${x.name}`); }
     console.log(`${n} of ${n + bad} planted faults found; ${secs()} s`); if (!n) bad = 1;
   } else if (command === 'check') { await check(b, from ?? ROOT, {}); console.log(`${bad ? `DIFFERENT: ${bad}` : 'EQUAL'} (${parts}); ${secs()} s; Chromium ${b.version()}`); }

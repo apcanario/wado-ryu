@@ -46,6 +46,8 @@ export const PLANTS = [
   { name: 'the first card stays open when the second opens', files: page('var isOpen=open===d.id;', 'var isOpen=open===d.id||(open&&d===KUMITE_DRILLS.drills[1]);'), cases: ['filters: a tag'] },
   { name: 'the search begins at one letter', files: page("if(!q||q.length<2) return [];const ql", "if(!q||q.length<1) return [];const ql"), cases: ['search: from the drawer'] },
   { name: 'the search sees large letters as other letters', files: page('const ql=q.toLowerCase();const r=[];', 'const ql=q;const r=[];'), cases: ['search: from the drawer'] },
+  { name: 'a card that empties the page: contrast must not go on with nothing to measure', files: page('{isOpen&&<div style={{padding:"0 0.9rem 0.8rem"', '{isOpen&&null.x&&<div style={{padding:"0 0.9rem 0.8rem"'), cases: ['contrast: dark, p390'] },
+  { name: 'a card that empties the page: the same for the lines', files: page('{isOpen&&<div style={{padding:"0 0.9rem 0.8rem"', '{isOpen&&null.x&&<div style={{padding:"0 0.9rem 0.8rem"'), cases: ['lines: none'] },
   { name: 'a list where the card expects one text empties the page', files: page('Array.isArray(body)?', 'false?'), cases: ['cards with a warning'] },
   { name: 'a second search shows the first one', files: page('<SearchView key={visit.current.n} query=', '<SearchView query='), cases: ['search: a second'] },
   { name: 'the word of the address again shows another word', files: page('<SearchView key={visit.current.n} query=', '<SearchView key={view.query} query='), cases: ['search: a second'] },

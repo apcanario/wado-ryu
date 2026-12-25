@@ -2,7 +2,7 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
-## 25 Dec 2026 · The check of a pull request in less time (row W6, board item 17)
+## 25 Dec 2026 · The check of a pull request under 5 minutes, and a lighter first visit (row W6, board item 17)
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
 
@@ -10,7 +10,17 @@ Asked by the conductor session of Pedro's restructure run. Models: not named her
 - A long case runs in shares, side by side. The longest begin first.
 - The cases of contrast and lines go through all addresses with one page, as the looks do, and not with a new visitor for each address.
 - A picture for a measurement is packed for speed; its pixels are the same. 9,846 texts measured in the old way and in the new one: all but two have the same contrast to the last digit, those two differ by 0.1 at most and are over 5:1.
-- Cases that look at colours, names, keys and filters run in a browser with no worker, so nothing fetches 167 pictures beside them. All others have it.
+- Cases that look at colours, names, keys and filters run in a browser with no worker, so nothing fetches 167 pictures beside them. All others have it, but "pictures: the place", which never had.
+- In the case that opens each address with the network cut, the page for a comparison has no worker: each of its files comes from the network, so a wrong byte in the store can not be on both sides. It is one page for each pair of language and mode, where it was one for each address.
+- The cases that wait for the worker run six at a time and not three: they wait, the machine does not work. No wait and no limit is shorter.
+- A fresh reader found one thing that this had made weaker: a press that empties a shared page left nothing to measure on the addresses after it, and the case said "none". Now it stops with the address. Two new planted faults.
+- Tried and left: fewer cases at one time (249 s against 235 s).
+
+**A lighter first visit.** Measured with `tests/front`'s browser on a line of 1.6 Mbit/s with 150 ms, processor four times slower, seven visits, two rounds, before and after in turns.
+- The icon face held the outlines of each form and weight, and the page asks for one. DM Sans held the weights under 400, and the page asks for none. `tools/faces.py` takes those out: 132.6 kB become 51.3 kB. The start page goes from 662 to 567 kB in all; the signs are there after 3.1 s in place of 3.8 s, all letters after 3.3 s in place of 3.8 s. On the library of drills: 662 to 581 kB, signs after 3.5 s in place of 4.05 s. The first words come at the same time as before (2.6 s and 3.0 s).
+- Not one pixel is another one: the looks are equal to the old record, and 2,527 outlines are the same numbers. Two ways to do it were not exact and are left: the instancer of fontTools rounds what it keeps (113 looks with 1 to 74 other pixels), and a box that is calculated again moves a letter (33 looks).
+- Tried and left: a preload of the faces. All is there 0.5 s earlier, and the first words come 0.7 s later.
+- What is largest now: the script, 416 kB packed, with both languages in it. One language alone would save about 120 kB; that is a step of its own (`docs/plans/2026-12-23-refactor.md`, trap 4).
 
 ## 25 Dec 2026 · The new drawer is the drawer of all (row W5, the last step)
 
