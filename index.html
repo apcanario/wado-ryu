@@ -70,6 +70,8 @@ body{background:var(--bg);color:var(--text-primary);font-family:'DM Sans',system
 .lib-filter-panel{overflow:hidden;max-height:0;transition:max-height .2s ease}
 .lib-filter-panel.open{max-height:680px}
 input, button, select, textarea { font-family: 'DM Sans', sans-serif; }
+/* The dialog round the drawer (src/parts/sheet.jsx): all that a browser draws on a dialog is taken away */
+.sheet[open]{position:fixed;inset:0;display:flex;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:none;color:inherit;overflow:visible}.sheet::backdrop{background:none}.sheet>[tabindex]{outline:none}
 /* The sign of a card that folds is a button that looks as the sign did */
 .foldsign{appearance:none;background:none;border:0;padding:0;margin:0;font:inherit;letter-spacing:inherit;text-align:inherit;cursor:inherit;user-select:inherit}
 

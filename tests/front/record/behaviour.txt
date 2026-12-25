@@ -453,6 +453,21 @@ description Programa WIKF Completo -> #/syllabus "Programa WIKF", shut
 school Programa de Exames -> #/exams "Programa de Exames", shut
 its head -> #/, shut
 a swipe over it: #/, open, 319.796875 wide at 0, field ""
+## drawer: the one to try
+p390 light: the same picture
+p390 dark: the same picture
+t768 light: the same picture
+d1440 dark: the same picture
+its name: Menu
+a tap on Menu: open, focus on the panel, #/kihon
+Tab: Pesquisar exercícios… > home Início > sports_mma Kumite Desportivo > fitness_center Força e Mobilidade > description Programa WIKF Completo > school Programa de Exames > Pesquisar exercícios…; back: school Programa de Exames
+Escape: shut, focus on Menu, #/kihon
+a tap beside it: shut, focus on Menu, #/kihon
+its field: "kick"
+a search: shut, focus on Pesquisar…, #/search/kick
+the browser shuts it by itself: shut, focus on Menu, #/search/kick
+Menu again: open, focus on the panel, #/search/kick
+a link in it: shut, focus on the page, #/sport-kumite
 ## search: from the drawer, and in the page
 one letter: #/, open, 319.796875 wide at 0, field "k"
 "  mão ": #/search/m%C3%A3o, 9 results, shut

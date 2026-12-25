@@ -4,6 +4,7 @@ import { mono, monoLight } from './fonts.js';
 import { MI } from './icon.jsx';
 import { LANG, tL, t, setLang } from '../language.js';
 import { TOPO_SVG } from './art.js';
+import { HAS_SHEET, Sheet } from './sheet.jsx';
 
 /* ─── Swipe-back hook ─── */
 export function useSwipeBack(onBack,enabled){
@@ -45,9 +46,9 @@ export function NavDrawer({open,onClose,onNav}){
   const go=(v)=>{onNav(v);onClose();};
   const [q,setQ]=useState("");
   if(!open) return null;
-  return <div style={{position:"fixed",inset:0,zIndex:1000,display:"flex"}} onClick={onClose}>
+  const inside=<>
     <div style={{position:"absolute",inset:0,background:"rgba(0,0,0,0.7)",backdropFilter:"blur(4px)"}} />
-    <div onClick={e=>e.stopPropagation()} style={{
+    <div onClick={e=>e.stopPropagation()} tabIndex={HAS_SHEET?-1:undefined} style={{
       position:"relative",width:"82%",maxWidth:320,height:"100%",background:"var(--bg-glass)",backdropFilter:"blur(16px)",WebkitBackdropFilter:"blur(16px)",
       borderRight:"var(--surface-border)",overflowY:"auto",WebkitOverflowScrolling:"touch",
       animation:"slideIn 0.2s ease-out"
@@ -70,7 +71,8 @@ export function NavDrawer({open,onClose,onNav}){
         <button onClick={()=>go({type:"exams"})} style={navBtn()}>{MI({name:"school",size:22})}<span>{tL('Exam Syllabus')}</span></button>
       </div>
     </div>
-  </div>
+  </>;
+  return HAS_SHEET?<Sheet label="Menu" onClose={onClose}>{inside}</Sheet>:<div style={{position:"fixed",inset:0,zIndex:1000,display:"flex"}} onClick={onClose}>{inside}</div>;
 }
 function navBtn(){return{width:"100%",background:"transparent",border:"none",borderRadius:14,padding:"0.55rem var(--sp-3)",cursor:"pointer",textAlign:"left",display:"flex",alignItems:"center",gap:"0.6rem",fontSize:"var(--text-md)",color:"var(--text-secondary)",fontFamily:"'DM Sans',sans-serif"}}
 function navSec(c){return{fontFamily:mono,fontSize:"var(--text-xs)",color:c,fontWeight:700,textTransform:"uppercase",letterSpacing:"0.05em",padding:"0.8rem var(--sp-3) var(--sp-2)"}}
