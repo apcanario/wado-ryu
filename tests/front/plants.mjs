@@ -120,7 +120,7 @@ export const PLANTS = [
   { name: 'a tag does not say that it is on', files: page('aria-pressed={tag===t}', 'aria-pressed={false}'), cases: ['states: what'] },
   { name: 'the corner of an open session card is too red for its small texts', files: page('  background: linear-gradient(160deg, var(--accent-red-faint) 0%, var(--surface-bg) 40%, #f5f3ee 100%) !important;', '  background: linear-gradient(160deg, rgba(196,18,48,0.12) 0%, var(--surface-bg) 40%, #f5f3ee 100%) !important;'), cases: ['contrast: light, d1440'] },
   { name: 'the sign of a card is out of the way of the keys', files: page('className="foldsign"', 'className="foldsign" tabIndex={-1} disabled'), looks: [D + '#/sport-kumite/drills'], cases: ['cards: a key'] },
-  { name: 'a card opens and shuts at one press', files: page('className="foldsign"', 'className="foldsign" onClick={e=>e.currentTarget.parentElement.click()}'), cases: ['cards: a key'] },
+  { name: 'the sign of a card keeps its press for itself, so the card stays shut', files: page('className="foldsign"', 'className="foldsign" onClick={e=>e.stopPropagation()}'), cases: ['cards: a key'] },
   { name: 'Space on a row of an exam does nothing', files: page('if(e.key==="Enter"||e.key===" ")', 'if(e.key==="Enter")'), cases: ['exam: a key'] },
   { name: 'a row has lost the words over it', files: first('<FilterLabel id="filter-1">', '<FilterLabel>'), cases: ['library: the keys'] },
   // ---- contrast (2026-12-24) ----
