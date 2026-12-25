@@ -20,7 +20,7 @@ Asked by the conductor session of Pedro's restructure run. Models: not named her
 
 The record of the proof is made again. Eleven new planted faults; 155 of 155 found.
 
-The check on GitHub with the two halves, two runs: the slowest part 199 and 218 s, the whole check 238 and 258 s (board item 17).
+The check on GitHub with the two halves, three runs in a row: the slowest part 199, 218 and 176 s, the whole check 238, 258 and 225 s. That is what board item 17 asked for (under 5 minutes, three times), with no old case and no planted fault taken away, so it is closed.
 
 A fresh reader looked at it before the pull request. Repaired after that:
 - A hand that slid 6 px while it clicked dragged the link away, and nothing opened. A link of ours cannot be dragged now, so such a click opens the tile as before. A case and a planted fault hold it.

@@ -35,7 +35,13 @@ Left of item 10. The attribute lang of the page stays en in Portuguese, so a scr
 
 The first half is done: the attribute lang is pt or en, as the page is shown, and the Japanese signs have the same pixels before and after. Left: a control that leads to #/category/Sport+Kumite. That is new on the page, so Pedro decides where it stands and what it says.
 
-### 17-the-check-of-a-pull-request-takes-7-to-9-minutes · The check of a pull request takes 7 to 9 minutes, and the limit is 5 (S)
+### 18-the-word-back-does-nothing-in-a-new-tab · The word Back does nothing in a new tab (S)
+
+Found 25 December 2026 by the fresh reader of row W7. The word Back does nothing when the tab has no page before it (BackLink in src/parts/page.jsx looks at history.length). A link in a message always had this; since the tiles are links, each tile that is opened in a new tab has it too. First idea: go to the list that the page belongs to, or to the start. It changes what a person meets, so Pedro decides.
+
+## Done
+
+### 17-the-check-of-a-pull-request-takes-7-to-9-minutes · The check of a pull request takes 7 to 9 minutes, and the limit is 5 (S · closed 2026-12-25)
 
 Pedro's limit for each app is 5 minutes (25 December 2026). It begins after the next train of the toolkit; until then do not make it longer.
 
@@ -65,14 +71,9 @@ Measured on GitHub, pull request 38 (row W7), the first with the two halves and 
 |---|---|---|---|---|---|---|---|---|
 | 857cefa | 199 | 180 | 168 | 151 | 146 | 70 | 68 | 238 |
 | 82191d6 | 218 | 135 | 193 | 176 | 124 | 73 | 69 | 258 |
+| ab75420 | 176 | 115 | 140 | 166 | 135 | 70 | 75 | 225 |
 
-Two of three under 5 minutes.
-
-### 18-the-word-back-does-nothing-in-a-new-tab · The word Back does nothing in a new tab (S)
-
-Found 25 December 2026 by the fresh reader of row W7. The word Back does nothing when the tab has no page before it (BackLink in src/parts/page.jsx looks at history.length). A link in a message always had this; since the tiles are links, each tile that is opened in a new tab has it too. First idea: go to the list that the page belongs to, or to the start. It changes what a person meets, so Pedro decides.
-
-## Done
+Three in a row: the slowest part 199, 218 and 176 s. No old case and no planted fault was taken away; two cases and eleven faults came. Done.
 
 ### 16-tiles-that-lead-to-an-address-are-buttons-and-no · Tiles that lead to an address are buttons and no links (M · closed 2026-12-25)
 
