@@ -50,6 +50,7 @@ index.html                                  # The page: its head, all the CSS in
 src/
   app.jsx                                   # The start: which screen an address shows
   routes.js, language.js                    # The addresses; LANG, and setLang, the one place that writes it
+  back.js                                   # Where Back leads: the page of the handbook before this one, else the start page. Each pushState gives BEFORE
   screens/<Name>.jsx                        # The 30 screens, one file each
   parts/                                    # What the screens share: page.jsx (bar, drawer, frame), link.jsx (each tile or button that leads to an address: use Go, no button), library.jsx (filters, cards), ...
   lib/                                      # Keys and focus from ui/lib of apcanario/toolkit, by copy, with lock.json. Never edit; `python3 <toolkit>/ui/take.py --into src/lib` takes it again
@@ -252,7 +253,7 @@ Text-only phases (4C, 5) use a single prompt.
 - Slide-in left drawer
 - Swipe-from-left-edge = browser back (`useSwipeBack` hook)
 - No in-app back button
-- Browser/hardware back button works (v15): `go`/`navTo`/`home` call `window.history.pushState`; a `popstate` listener fires in-app `back()`; swipe calls `window.history.back()` so all back paths flow through `popstate`
+- Back (`src/back.js`): the word Back and the swipe go one page of the handbook back; with none before it (a new tab, a link, a bookmark) they go to `#/`. The back button of the browser is the browser's own; `hashchange` shows the page. A new `pushState` must give `BEFORE`, or Back goes to the start page from there
 
 ### Three-Tier Home
 1. **Main Training** (red) — Sport Kumite, Wado-Ryu Drills + WIKF Syllabus + Exam Syllabus
