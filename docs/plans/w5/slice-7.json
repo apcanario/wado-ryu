@@ -1,0 +1,6 @@
+{
+  "the drawer is a dialog": "^(div tag: div -> dialog|dialog \\+(aria-label=Menu|data-controlled=|data-part=sheet|open=))$",
+  "what a browser makes of an open dialog, and nobody sees": "^(dialog (overlay: none -> auto|unicode-bidi: isolate -> normal|z-index: 1000 -> auto)|\\S+ user-select: auto -> text)$",
+  "the panel takes the focus": "^div \\+tabindex=-1$",
+  "the field behind the open drawer has no ring: the focus is in the drawer": "^input outline-(style: solid -> none|width: 2px -> 3px|offset: 2px -> 0px|color: rgb\\(.+\\) -> rgb\\((26, 26, 26|240, 238, 235)\\))$"
+}
