@@ -361,6 +361,24 @@ the glossary: "Search Japanese or English..." waits there, can be read
 the glossary: "mae geri", can be read
 a category: "Filter..." waits there, can be read
 a category: "mae geri", can be read
+## contrast: the fields, dark, a wide screen, English
+the drawer: "Search exercises…" waits there, can be read
+the drawer: "mae geri", can be read
+the search: "Search…" waits there, can be read
+the search: "mae geri", can be read
+the glossary: "Search Japanese or English..." waits there, can be read
+the glossary: "mae geri", can be read
+a category: "Filter..." waits there, can be read
+a category: "mae geri", can be read
+## contrast: the fields, light, a wide screen, English
+the drawer: "Search exercises…" waits there, can be read
+the drawer: "mae geri", can be read
+the search: "Search…" waits there, can be read
+the search: "mae geri", can be read
+the glossary: "Search Japanese or English..." waits there, can be read
+the glossary: "mae geri", can be read
+a category: "Filter..." waits there, can be read
+a category: "mae geri", can be read
 ## lines: none is nearly black in light mode
 many lines, nearly black: none
 ## drawer: open, shut, its links
@@ -617,7 +635,7 @@ one pill, shut: 0 high, beside it: tune Filters 1 ⌄ LEVEL All 30 Foundation 10
 the pill taken away: 30 cards
 clear all: 30 cards
 ## library: the keys of a row of pills
-#/sport-kumite/drills: tune Filters ⌄ (shut), Tab: Kizami-Zuki
+#/sport-kumite/drills: tune Filters ⌄ (shut), Tab: Kizami-Zuki (off)
 #/sport-kumite/drills: Enter: tune Filters ⌄ (open), Tab: All 88 (on)
 #/sport-kumite/drills: group "CATEGORY", 6 pills, on: All 88; group "LEVEL", 4 pills, on: All 88; group "FORMAT", 3 pills, on: All 88
 #/sport-kumite/drills: ArrowRight: Attack (Sen) 21 (off), ArrowDown: Defence (Uke) 15 (off), End: Positional & Strategic (Ma-ai) 18 (off), ArrowRight: All 88 (on), ArrowLeft: Positional & Strategic (Ma-ai) 18 (off), Home: All 88 (on), ArrowRight: Attack (Sen) 21 (off), Enter: Attack (Sen) 21 (on)
@@ -643,6 +661,13 @@ clear all: 30 cards
 #/category/Wado-Ry%C5%AB+Drills: ArrowRight: Kihon Tsuki & Keri (off), ArrowDown: Taisabaki & Principles (off), End: Weapons Defence (off), ArrowRight: All (on), ArrowLeft: Weapons Defence (off), Home: All (on), ArrowRight: Kihon Tsuki & Keri (off), Enter: Kihon Tsuki & Keri (on)
 #/category/Wado-Ry%C5%AB+Drills: the page stays; no role "", 8 pills, on: Kihon Tsuki & Keri
 #/category/Wado-Ry%C5%AB+Drills: Space: Kihon Tsuki & Keri (on); no role "", 8 pills, on: Kihon Tsuki & Keri
+## states: what folds and what is on
+#/kihon/stances button[aria-expanded]: open false, 1115 letters, 0 fields; pressed: open true, 1218 letters, 0 fields; the second: open false and open true; again: open false, 1115 letters, 0 fields; 0 say nothing
+#/category/Wado-Ry%C5%AB+Drills .lvgrid button: open false, 1734 letters, 0 fields; pressed: open true, 2263 letters, 0 fields; the second: open false and open true; again: open false, 1734 letters, 0 fields; 0 say nothing
+#/category/Wado-Ry%C5%AB+Drills button:has-text("tune"): open false, 1734 letters, 0 fields; pressed: open true, 1734 letters, 1 fields; again: open false, 1734 letters, 0 fields; 0 say nothing
+#/glossary button:has-text("tune"): open false, 8009 letters, 0 fields; pressed: open true, 8009 letters, 1 fields; again: open false, 8009 letters, 0 fields; 0 say nothing
+#/search/geri .content-card button: open false, 508 letters, 1 fields; pressed: open true, 987 letters, 1 fields; the second: open false and open true; again: open false, 508 letters, 1 fields; 0 say nothing
+#/sport-kumite/drills .lib-grid button: on false, 14982 letters, 0 fields; pressed: on true, 992 letters, 0 fields; again: on false, 14982 letters, 0 fields; 0 say nothing
 ## library: it does not start
 it starts: cards 88,21,88, an arrow moves the focus, 0 errors
 it does not start: cards 88,21,88, an arrow does nothing to the focus, 0 errors
@@ -1065,7 +1090,7 @@ Double Kick: 1, the page fcc7c70b238f8fa6, 33bcbd54ebf4b91f
 a tap on the second: 88 cards, 1 open
 then the fourth: 88 cards, 1 open
 the fourth again: 88 cards, 0 open
-tag Kizami-Zuki: 3 cards, 0 open, looks like 76329cf4615c9e3e
+tag Kizami-Zuki: 3 cards, 0 open, looks like 537670d4baa06c68
 the tag in Portuguese: 3 cards, 0 open
 the tag away: 88 cards, 0 open
 ## cards with a warning: each one opens and says it
