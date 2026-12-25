@@ -63,6 +63,8 @@ First idea: the same cases as two parts, the worker and the pictures in one, all
 
 Tried in a copy: `gate.py split` gives seven machines in place of six, each half on its own. The slowest part is then press-en (121 to 201 s) or a half.
 
+The lines are in `.agent/gate.toml` since 25 December 2026, on Pedro's yes. A change of that file alone starts no test, so the minutes on GitHub are not measured yet: read them in the next pull request that changes the site.
+
 ## Done
 
 ### 15-two-leftovers-of-dark-mode-grey-words-in-the-fie · Two leftovers of dark mode: grey words in the fields, and dark lines in light mode (S · closed 2026-12-24)

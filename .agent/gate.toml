@@ -1,5 +1,5 @@
 # Gate config. Format: toolkit gate/README.md. First version by toolkit `template/adopt.py`, from the tracked files.
-# Two steps: commands.check of the profile, and the front end proof (`npm run front`, tests/front/front.mjs) in seven parts.
+# Two steps: commands.check of the profile, and the front end proof (`npm run front`, tests/front/front.mjs) in eight parts.
 # A docs-only change runs nothing; a change of each other file runs all of it.
 [gate]
 docs = ["**/*.md", "docs/**", "portfolio/**", "backlog/**", "marketing/**", ".agent/**", ".agents/**", ".claude/**", "scripts/guard/**", ".copier-answers.yml", ".gitignore", "archive/**", "data/**", "images/**", "sources/**"]
@@ -14,11 +14,11 @@ full = "npm test"
 slow = []
 
 # first: each address opened alone. again: the same in the other language and mode. wide: a tablet and a desk. press: each control.
-# cases: what a person does. live: the real cdnjs, Google and YouTube.
+# cases-page and cases-net: what a person does, the second half with the network and the worker. live: the real cdnjs, Google and YouTube.
 [smoke]
 command = "node tests/front/front.mjs"
 parts_env = "GATE_PART"
-parts = ["first", "again", "wide", "press-pt", "press-en", "cases", "live"]
+parts = ["first", "again", "wide", "press-pt", "press-en", "cases-page", "cases-net", "live"]
 
 [split.seconds]
 unit = 10
@@ -27,7 +27,8 @@ again = 130
 wide = 60
 press-pt = 150
 press-en = 150
-cases = 150
+cases-page = 170
+cases-net = 130
 live = 60
 
 [seed]
