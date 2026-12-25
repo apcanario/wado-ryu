@@ -2,6 +2,15 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 25 Dec 2026 · A short waiting word on a wide screen
+
+Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
+
+- Corrected: the entry about the search fields of 24 December says "4.5 or more". It was measured on a phone. On a wide screen the short word "Filter..." of a category stood at 4.45 on the pink corner of the light field.
+- Done: that corner has the paler red of the page (`--accent-red-faint`, 8 % in place of 12 %), in the four fields and in light mode alone. The lowest value is 4.75 now, measured on three screens in both languages.
+- Done: the cases `contrast: the fields` look at a wide screen too, in English.
+- Found, not changed, because one sees it: in light mode 4 to 9 small texts of an open session card stand at 4.40 to 4.48 on the same corner. Of 3,935 texts on 12 pages with things open, only those. Pedro is asked: `docs/plans/w5/2026-12-25-corner-of-the-cards.png`.
+
 ## 24 Dec 2026 · Two leftovers of dark mode (board item 15)
 
 Asked by the conductor session of Pedro's restructure run. Pedro said yes to both points on 24 December 2026. Models: not named here, by a rule of this run.
