@@ -29,3 +29,4 @@ Not published.
 - 2026-12-24: a fresh reader took one of three library parts out of the plan and showed that the plan's one risk was made by the plan itself.
 - 2026-12-24: the new look into the search fields found four more weak texts at once, in dark mode, and a search for the same cause found three nearly black lines in light mode. Pedro said yes to both repairs the same evening.
 - 2026-12-25: "4.5 or more" in the repair of the evening before was measured on a phone. On a wide screen one word stood at 4.45, and the proof found it when it opened that field there for the first time. The same look found eight small texts of open cards that nobody had measured.
+- 2026-12-25: a key reaches the 222 cards and the 165 rows of the exams now. Three old test cases had said "the first button of a card" and meant a tag; a new record taken without reading it would have lost some 400 lines of what they hold.

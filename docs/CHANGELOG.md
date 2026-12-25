@@ -2,6 +2,19 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 25 Dec 2026 · Row W5, slices 3 and 4: a key reaches the cards and the rows of the exams
+
+Asked by the conductor session of Pedro's restructure run. The plan: `docs/plans/w5/README.md`. Models: not named here, by a rule of this run.
+
+- Done: the 222 cards that fold can be reached with Tab and opened with Enter and Space, and so can the 165 rows of the exams that lead on. No key reached any of them until today.
+- The sign ⌄ of a card is a native button that looks as the sign did (`src/parts/fold.jsx`), named by the title of its card. It has no click of its own: the card keeps its tap. A row stays a `div` with the role of a button, so that its text can still be marked.
+- Pedro said yes on 24 December 2026 to the ring round the sign and round a row, in the colour of the page, with the Tab key alone.
+- Done, light mode: the pink corner of all cards has the paler red (`--accent-red-faint`, 8 % in place of 12 %). Small texts of an open session card stood at 4.40 to 4.48. Pedro said yes on 25 December 2026, from a picture.
+- Decided: no `details`. As one the card was black in light mode, and a tap on the open text of a session drill no longer closed it.
+- Two new cases, four planted faults. Three old cases pressed "the first button of a card" for a tag; that is the sign now, so they ask for a button that can be on or off. Their lines are as before.
+- The record of the proof is made again: 155 of 960 looks changed, by those attributes and the paler corner. No text and no picture; the box of the injuries has its own words a second time, as the name of its button.
+- Not tested: a person with a screen reader, a real phone, Safari, Firefox.
+
 ## 25 Dec 2026 · Row W5, slice 2: what folds says if it is open, a tag says if it is on
 
 Asked by the conductor session of Pedro's restructure run. The plan: `docs/plans/w5/README.md`. Models: not named here, by a rule of this run.
