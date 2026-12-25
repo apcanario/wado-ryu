@@ -34,6 +34,7 @@ import { WkfRuleDetailView } from './screens/WkfRuleDetailView.jsx';
 import { WkfGesturesView } from './screens/WkfGesturesView.jsx';
 import { viewToHash, hashToView } from './routes.js';
 import './lib/choice.js';
+import './lib/sheet.js';
 import { mount } from './lib/core.js';
 
 function App(){
