@@ -2,6 +2,15 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 25 Dec 2026 · The list of the files of others that go to a private place (row WADO-PDF, step 1)
+
+Asked by the conductor session of Pedro's restructure run. Pedro's answer to "Do other people's karate PDFs stay in your public code?": "Move them to a private place". Models: not named here, by a rule of this run.
+
+- Done: `sources/kept-privately.txt` lists 75 files (the three PDFs of `sources/` and the 72 pictures of `images/`) with sha256, size, maker and edition. The site needs none of them.
+- **No file is removed yet.** That comes after the conductor confirms the copy of each hash.
+- Not in the list, a decision for Pedro: the two compendiums in `archive/html-versions/prototypes/`, made from the website of another coach. The answer speaks of PDFs, and rule 4 says never delete from that folder.
+- Not checked: 52 of the 72 pictures were not looked at; their maker comes from the file name and the credits page.
+
 ## 25 Dec 2026 · Back leads to the start page when no page of the handbook is before it (row WADO-BACK, board item 18)
 
 Asked by the conductor session of Pedro's restructure run. Pedro's answer to item 18: "home". Models: not named here, by a rule of this run.
