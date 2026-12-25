@@ -1,0 +1,4 @@
+{
+  "a button that folds says if it is open": "^button \\+aria-expanded=(true|false)$",
+  "a tag says if it is on": "^button \\+aria-pressed=(true|false)$"
+}

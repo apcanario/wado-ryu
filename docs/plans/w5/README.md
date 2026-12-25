@@ -15,7 +15,7 @@ The library has a part for some of these, and it would add nothing: in an app th
 | Piece | How many | Repair | What changes for a person |
 |---|---|---|---|
 | Closed filter panel | 3 | `inert` while it is closed | Keys: today Tab goes through 46 pills that nobody sees. After: past them |
-| Buttons that fold: kihon 145, a category 47, filters 3, "see all drills" 1, the sign of the search 2, each search result | 198 and the results | `aria-expanded` | Screen reader: open or closed |
+| Buttons that fold: kihon 145, a category 47, filters 3, the sign of the search 2, each search result. Not "see all drills": its words change, and they say it | 197 and the results | `aria-expanded` | Screen reader: open or closed |
 | Tags in the head of a drill card | 434 | `aria-pressed` | Screen reader: which tag is on |
 | **Cards that fold, a `div` with a click**: drills 88, strength 39, mobility 30 and its box of injuries, warm-up 29, sessions 5 and their 30 drills | 222 | The sign ⌄ is a native button with `aria-expanded`, named by the title of the card. The `div` and its tap stay | **Keys: they can be opened at all; today they cannot.** Eye: the ring of the buttons, with Tab alone. Finger: nothing |
 | **Rows of an exam that lead on, a `div` with a click** | 165 | `role="button"`, `tabindex`, Enter and Space. The `div` stays, so its text can still be marked | **Keys: they can be reached; today they cannot.** Eye: the ring, with Tab alone |

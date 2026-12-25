@@ -12,7 +12,7 @@ export function GlossaryView({onMenu,onHome}){
   const ql=q.trim().toLowerCase();
   const groups=useMemo(()=>GL.filter(g=>cat==="All"||g.cat===cat).map(g=>({cat:g.cat,terms:g.terms.filter(t=>!ql||t.jp.toLowerCase().includes(ql)||t.en.toLowerCase().includes(ql))})).filter(g=>g.terms.length>0),[ql,cat,LANG]);
   const total=groups.reduce((n,g)=>n+g.terms.length,0);
-  const searchBtn=<button onClick={()=>setShowSearch(!showSearch)} style={{background:"none",border:"none",color:showSearch?"var(--accent-orange)":"var(--text-muted)",cursor:"pointer",fontSize:"var(--text-lg)",padding:"0.2rem",minWidth:44,minHeight:44,display:"flex",alignItems:"center",justifyContent:"center"}}>{MI({name:"tune",size:20})}</button>;
+  const searchBtn=<button onClick={()=>setShowSearch(!showSearch)} aria-expanded={showSearch} style={{background:"none",border:"none",color:showSearch?"var(--accent-orange)":"var(--text-muted)",cursor:"pointer",fontSize:"var(--text-lg)",padding:"0.2rem",minWidth:44,minHeight:44,display:"flex",alignItems:"center",justifyContent:"center"}}>{MI({name:"tune",size:20})}</button>;
   return <div><TopBar onMenu={onMenu} onHome={onHome} right={searchBtn} />
     <div className="responsive-container" style={{paddingTop:0,paddingBottom:"var(--sp-7)"}}>
     <div style={{padding:"var(--sp-5) 0 0.6rem",display:"flex",alignItems:"center",gap:"var(--sp-3)"}}><span style={{fontSize:"var(--text-xl)"}}>{MI({name:"translate",size:25})}</span><h2 style={{fontSize:"var(--text-xl)",fontWeight:700,color:"var(--accent-orange)"}}>Japanese Glossary</h2><span style={{fontFamily:mono,fontWeight:500,fontSize:"var(--text-sm)",color:monoLight}}>{total}</span></div><BackLink/>

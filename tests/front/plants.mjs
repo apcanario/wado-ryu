@@ -116,6 +116,8 @@ export const PLANTS = [
   { name: 'the library does not start', files: page('try{mount(document);}catch(e){}', ''), cases: ['library: the keys', 'library: it does not start'] },
   { name: 'the closed panel is not out of the way of the keys', files: first('inert={fOpen?undefined:""}', 'inert={!fOpen}'), cases: ['library: the keys'] },
   { name: 'a pill says the other thing', files: page('"aria-pressed":!!active', '"aria-pressed":!active'), looks: [D + '#/glossary'], cases: ['library: the keys'] },
+  { name: 'one card says that it is open while it is shut', files: page('onClick={()=>setExpanded(isOpen?null:i)} aria-expanded={isOpen}', 'onClick={()=>setExpanded(isOpen?null:i)} aria-expanded={isOpen||i===0}'), looks: [D + '#/kihon/stances'], cases: ['states: what'] },
+  { name: 'a tag does not say that it is on', files: page('aria-pressed={tag===t}', 'aria-pressed={false}'), cases: ['states: what'] },
   { name: 'a row has lost the words over it', files: first('<FilterLabel id="filter-1">', '<FilterLabel>'), cases: ['library: the keys'] },
   // ---- contrast (2026-12-24) ----
   { name: 'the words under the belts are hard to read in light', files: page('[data-theme="light"] .beltbar-lbl{color:var(--text-secondary)}', ''), looks: [L + '#/exams'] },
