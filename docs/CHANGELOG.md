@@ -2,6 +2,16 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 25 Dec 2026 · The check of a pull request in less time (row W6, board item 17)
+
+Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
+
+- The same 69 cases, the same record, less work for the machine. Each version of the site is built one time in a run; the cases built it again and again, and each build stopped all else.
+- A long case runs in shares, side by side. The longest begin first.
+- The cases of contrast and lines go through all addresses with one page, as the looks do, and not with a new visitor for each address.
+- A picture for a measurement is packed for speed; its pixels are the same. 9,846 texts measured in the old way and in the new one: all but two have the same contrast to the last digit, those two differ by 0.1 at most and are over 5:1.
+- Cases that look at colours, names, keys and filters run in a browser with no worker, so nothing fetches 167 pictures beside them. All others have it.
+
 ## 25 Dec 2026 · The new drawer is the drawer of all (row W5, the last step)
 
 Asked by the conductor session of Pedro's restructure run. The plan: `docs/plans/w5/README.md`. Models: not named here, by a rule of this run.

@@ -12,7 +12,7 @@ import { execFileSync } from 'node:child_process';
 import { availableParallelism } from 'node:os';
 import { join } from 'node:path';
 import { gunzipSync, gzipSync, inflateSync } from 'node:zlib';
-import { browser, HERE, open, pool, ROOT, serve } from './app.mjs';
+import { between, browser, HERE, open, pool, ROOT, serve } from './app.mjs';
 import { CASES } from './cases.mjs';
 import { PLANTS } from './plants.mjs';
 import { live } from './live.mjs';
@@ -38,8 +38,6 @@ const saved = j => ({ ...(j.lang !== 'pt' && { 'wrh-lang': j.lang }), ...(j.mode
 const chunks = (l, n) => Array.from({ length: Math.ceil(l.length / n) }, (_, i) => l.slice(i * n, i * n + n));
 const groups = (jobs, n) => { const by = new Map(); for (const j of jobs) { const k = [j.screen, j.lang, j.mode, !!j.fresh].join(); by.set(k, [...(by.get(k) ?? []), j]); } return [...by.values()].flatMap(g => chunks(g, g[0].fresh ? 6 : n)); };
 
-// A small page of another kind goes before each address: the page keeps the cards of one kind from one item to the next (what is open, what has come), so without it a look hangs on the address before.
-const between = hash => (/^#\/exam/.test(hash) ? '#/kata/nope' : '#/exam/nope');
 /** Each job in its state: { id: { look, text, pictures, broken, shot } } */
 async function see(b, url, jobs, full = false) {
   const out = {}; let done = 0; const t = Date.now();
@@ -96,13 +94,18 @@ async function press(b, url, jobs) {
 }
 
 // ---- the cases: what a person does (cases.mjs) ----
-async function feel(b, url, names, from, plant = {}) { const list = Object.keys(CASES).filter(n => !names || names.some(o => n.startsWith(o)));
+const NONE = {};
+// Those that take longest begin first, or the end waits for one of them.
+const LONG = /^(network cut|offline: each|pictures|contrast: \w+, |sessions|filters: (each tag|sport))/, WAITS = /(a bad network|never ends|stands still|goes away|hang$)/;
+// The worker plays no part in these: they look at colours, names, keys and filters. All others have it, so each reload, link and way back goes through it.
+const ALONE = /^(contrast|lines|sessions|filters|library|names|states|cards|exam|mouse|drawer: its picture)/;
+async function feel(b, url, names, from, plant = NONE) { const list = Object.keys(CASES).filter(n => !names || names.some(o => n.startsWith(o)));
   const limit = (work, clock) => Promise.race([work, new Promise((_, no) => { clock = setTimeout(() => no(new Error('no end in 5 minutes')), 300000); })]).finally(() => clearTimeout(clock)); // a case that hangs is red, with its name
-  const one = async n => { try { return `## ${n}\n${(await limit(CASES[n]({ b, url, from, plant, ADDRESSES, KINDS, open: (how, at = url) => open(b, at, how) }))).join('\n')}`; } catch (e) { return `## ${n}\nit stops: ${e.message.split('\n')[0].slice(0, 200)}`; } };
-  // The cases of the worker wait for real seconds, so a busy machine makes them unsteady: they come after the others, a few at a time.
+  const took = [], one = async n => { const t = Date.now(); try { return await tell(n); } finally { took.push([Math.round((Date.now() - t) / 1000), n]); } }, tell = async n => { try { return `## ${n}\n${(await limit(CASES[n]({ b, url, from, plant, ADDRESSES, KINDS, open: (how, at = url) => open(b, at, { worker: !ALONE.test(n), ...how }) }))).join('\n')}`; } catch (e) { return `## ${n}\nit stops: ${e.message.split('\n')[0].slice(0, 200)}`; } };
+  // The cases of the worker wait for real seconds, so a busy machine makes them unsteady: they come after the others, six at a time, which is no work for the machine (they wait). The one that opens each address waits for nothing: it goes with the others.
   // The keys that scroll go alone: with other pages beside it this browser can lose the scroll of a key for good, also on an empty page (1 of 4 with ten pages, 0 of 28 alone on a busy machine; 25 December 2026).
-  const own = list.filter(n => /^(offline|pictures)/.test(n)), alone = list.filter(n => /^keys/.test(n)), rest = list.filter(n => !own.includes(n) && !alone.includes(n)), said = [...await pool(rest, WORKERS, one), ...await pool(alone, 1, one), ...await pool(own, 3, one)], got = list.map(n => said[[...rest, ...alone, ...own].indexOf(n)]);
-  return got.join('\n') + '\n'; }
+  const own = list.filter(n => /^offline/.test(n) && !/each address/.test(n)).sort((x, y) => WAITS.test(y) - WAITS.test(x)), alone = list.filter(n => /^keys/.test(n)), rest = list.filter(n => !own.includes(n) && !alone.includes(n)).sort((x, y) => LONG.test(y) - LONG.test(x)), said = [...await pool(rest, WORKERS, one), ...await pool(alone, 1, one), ...await pool(own, 6, one)], got = list.map(n => said[[...rest, ...alone, ...own].indexOf(n)]);
+  if (process.env.GITHUB_ACTIONS || process.env.FRONT_SECONDS) console.log(took.sort((x, y) => y[0] - x[0]).map(([s, n]) => `  ${s} s ${n}`).join('\n')); return got.join('\n') + '\n'; }
 
 // ---- the words of a difference ----
 const cut = v => { const t = String(v).replace(/\s+/g, ' '); return t.length > 90 ? t.slice(0, 87) + '...' : t; };
