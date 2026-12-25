@@ -1,0 +1,11 @@
+// A tile or a button that leads to an address is a link with that address: a middle click, a long press and "open in a new tab" are then the browser's own,
+// and a screen reader says link. A plain click stays with the page: the same change of view, the same one step in the history, as when it was a button.
+import React from 'react';
+import { viewToHash } from '../routes.js';
+
+/** to: the view that it leads to (routes.js). All else goes to the link as it is. */
+export function Go({to,onNav,className,children,...rest}){
+  // with a key of the keyboard held (Ctrl, Cmd, Shift, Alt) a click is an order to the browser: a new tab, a new window, a download
+  const click=e=>{if(e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey) return;e.preventDefault();onNav(to);};
+  return <a {...rest} className={"go"+(className?" "+className:"")} href={viewToHash(to)} onClick={click}>{children}</a>;
+}

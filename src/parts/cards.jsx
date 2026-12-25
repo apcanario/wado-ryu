@@ -1,5 +1,6 @@
 import React from 'react';
 import { mono } from './fonts.js';
+import { Go } from './link.jsx';
 
 export function ContentHero({title,subtitle,stats,accent}){
   var c=accent||"var(--accent-red)";
@@ -10,7 +11,7 @@ export function ContentHero({title,subtitle,stats,accent}){
     <div className="hero-divider" style={{height:"1px",background:"linear-gradient(90deg,transparent,"+c+",transparent)",margin:"var(--sp-6) auto 0",maxWidth:"60%"}}/>
   </div>;
 }
-export function ContentTile({icon,title,subtitle,body,color,onClick,gradClass,big,fullWidth}){
+export function ContentTile({icon,title,subtitle,body,color,to,onNav,gradClass,big,fullWidth}){
   var c=color||"var(--accent-red)";
   var inner=<div style={{position:"relative",zIndex:1,display:"flex",flexDirection:"column",gap:"var(--sp-3)",width:"100%"}}>
     {(icon||title)&&<div className="tile-header">
@@ -24,8 +25,8 @@ export function ContentTile({icon,title,subtitle,body,color,onClick,gradClass,bi
   </div>;
   var cls="nav-tile "+(big?"nav-tile-big ":"")+(gradClass||"tile-grad-red");
   var wrap=fullWidth?{width:"100%",maxWidth:"100%"}:null;
-  return onClick
-    ? <button className={cls} onClick={onClick} style={wrap}>{inner}</button>
+  return to
+    ? <Go className={cls} to={to} onNav={onNav} style={wrap}>{inner}</Go>
     : <div className={cls} style={Object.assign({cursor:"default",textAlign:"left"},wrap||{})}>{inner}</div>;
 }
 export function SectionTile({heading,markdownBody,accent}){

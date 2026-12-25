@@ -36,7 +36,7 @@ export const PLANTS = [
   { name: 'one address opens the wrong page', files: page('case "glossary": return {type:"glossary"};', 'case "glossary": return {type:"credits"};'), looks: [D + '#/glossary'] },
   { name: 'a name with a blank is not found', files: page('decodeURIComponent(String(s).replace(/\\+/g,"%20"))', 'decodeURIComponent(String(s))'), looks: [D + '#/exam/8th+Kyu'] },
   { name: 'an unknown address gives an empty page', files: page('default: return {type:"home"};\n', 'default: return {type:p0};\n'), looks: [D + '#/nope'] },
-  { name: 'one tile leads to another page', files: page('onClick={()=>onNav({type:"warmupLibrary"})}', 'onClick={()=>onNav({type:"mobilityLibrary"})}'), press: ['pt #/strength-mobility'] },
+  { name: 'one tile leads to another page', files: page('to={{type:"warmupLibrary"}}', 'to={{type:"mobilityLibrary"}}'), press: ['pt #/strength-mobility'] },
   // ---- what is pressed ----
   { name: 'one word in an open card', files: { 'src/content/both/strength-mobility.json': t => t.replace(/("readiness_criteria": \{\s*"en": ")/, '$1X') }, press: ['en #/strength-mobility/strength'] },
   { name: 'a clear layer lies over the page', files: page('<BackgroundFX/>\n', '<BackgroundFX/><div style={{position:"fixed",inset:"300px 0 0 0",zIndex:95}}/>\n'), press: ['pt #/weapons'] },
@@ -79,7 +79,7 @@ export const PLANTS = [
   { name: 'a short swipe goes back', files: page('if(dx>70&&dy<dx*1.5)', 'if(dx>50&&dy<dx*1.5)'), cases: ['swipe'] },
   { name: 'a swipe that begins in the middle goes back', files: page('if(t.clientX<30)', 'if(t.clientX<60)'), cases: ['swipe'] },
   { name: 'the ring of the keyboard is gone', files: page('outline:2px solid var(--accent-ink);outline-offset:2px;border-radius:4px;', 'outline:none;'), cases: ['keys'] },
-  { name: 'a card is not a button for a key', files: page('<button key={k.id} className={"nav-tile nav-tile-row tile-grad-gold-red"} onClick', '<button tabIndex={-1} key={k.id} className={"nav-tile nav-tile-row tile-grad-gold-red"} onClick'), cases: ['keys'] },
+  { name: 'a tile is out of the way of the keys', files: page('<Go key={k.id} className={"nav-tile nav-tile-row tile-grad-gold-red"}', '<Go tabIndex={-1} key={k.id} className={"nav-tile nav-tile-row tile-grad-gold-red"}'), cases: ['keys'] },
   { name: 'a tile does not rise under the mouse', files: page('.nav-tile:hover,.content-card:hover,.expand-card:hover{transform:translateY(-3px);', '.nav-tile:hover,.content-card:hover,.expand-card:hover{transform:none;'), cases: ['mouse'] },
   // ---- motion, network, start ----
   { name: 'the film between two views is slower', files: page('::view-transition-new(root){animation:vtIn .26s ease both;}', '::view-transition-new(root){animation:vtIn .36s ease both;}'), cases: ['motion: what moves'] },
@@ -134,6 +134,17 @@ export const PLANTS = [
   { name: 'the sign of a card keeps its press for itself, so the card stays shut', files: page('className="foldsign"', 'className="foldsign" onClick={e=>e.stopPropagation()}'), cases: ['cards: a key'] },
   { name: 'Space on a row of an exam does nothing', files: page('if(e.key==="Enter"||e.key===" ")', 'if(e.key==="Enter")'), cases: ['exam: a key'] },
   { name: 'a row has lost the words over it', files: first('<FilterLabel id="filter-1">', '<FilterLabel>'), cases: ['library: the keys'] },
+  // ---- tiles are links, and the language that the page says (2026-12-25) ----
+  { name: 'a tile is a button again', files: { 'src/parts/link.jsx': t => t.replace('<a {...rest}', '<button {...rest}').replace('</a>', '</button>') }, looks: [D + '#/kata'], cases: ['tiles: a new tab'] },
+  { name: 'the address of a tile is not the one that it leads to', files: page('href={viewToHash(to)} onClick={click}', 'href={viewToHash(to.id==="chinto"?{type:"kata"}:to)} onClick={click}'), cases: ['tiles: each one'] },
+  { name: 'a click with Ctrl stays in the same tab', files: page('e.ctrlKey||', ''), cases: ['tiles: a new tab'] },
+  { name: 'a click with Shift stays in the same window', files: page('e.shiftKey||', ''), cases: ['tiles: a new tab'] },
+  { name: 'a click on a tile goes two steps in the history', files: page('e.preventDefault();onNav(to);};\n  return <a', 'onNav(to);};\n  return <a'), cases: ['tiles: a new tab', 'history'] },
+  { name: 'the menu of the browser is forbidden', files: page('href={viewToHash(to)} onClick={click}', 'href={viewToHash(to)} onContextMenu={e=>e.preventDefault()} onClick={click}'), cases: ['tiles: a new tab'] },
+  { name: 'a tile has the line of a link', files: page('text-decoration:none;display:inline-block}', 'display:inline-block}'), looks: [D + '#/wkf-rules'] },
+  { name: 'a tile with no class is dark in light mode', files: page(':is(button,a)[style*=', 'button[style*='), looks: [L + '#/wkf-rules'] },
+  { name: 'the page says English while it is in Portuguese', files: { 'src/language.js': t => t.replace('\nsay();\n', '\n'), 'index.html': t => t.replace('<html lang="pt">', '<html lang="en">') }, looks: [D + '#/'], cases: ['language and mode'] },
+  { name: 'the page does not say that the language changed', files: page('LANG=l;say();', 'LANG=l;'), cases: ['language and mode'] },
   // ---- contrast (2026-12-24) ----
   { name: 'the words under the belts are hard to read in light', files: page('[data-theme="light"] .beltbar-lbl{color:var(--text-secondary)}', ''), looks: [L + '#/exams'] },
   { name: 'the level of a drill has the raw colour of its data', files: page('color:ink(lev.color),', 'color:lev.color,'), looks: [L + '#/sport-kumite/drills'] },

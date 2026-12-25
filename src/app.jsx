@@ -56,7 +56,7 @@ function App(){
     {view.type==="category"&&<CategoryView key={visit.current.n} name={view.name} {...mp} />}
     {view.type==="search"&&<SearchView key={visit.current.n} query={view.query} {...mp} />}
     {view.type==="syllabus"&&<SyllabusView onNav={v=>go(v)} {...mp} />}
-    {view.type==="exams"&&<ExamListView onSelectGrade={g=>go({type:"exam",grade:g})} onNav={v=>go(v)} {...mp} />}
+    {view.type==="exams"&&<ExamListView onNav={v=>go(v)} {...mp} />}
     {view.type==="exam"&&<ExamDetailView grade={view.grade} onNav={v=>go(v)} {...mp} />}
     {view.type==="kata"&&<KataListView onNav={v=>go(v)} {...mp} />}
     {view.type==="kataDetail"&&<KataDetailView id={view.id} {...mp} />}

@@ -3,6 +3,7 @@ import { WKF_RULES, WKF_RULES_PT, WKF_TERMINOLOGY, WKF_TERMINOLOGY_PT, WKF_CATEG
 import { mono, monoLight } from '../parts/fonts.js';
 import { LANG, tL } from '../language.js';
 import { PageShell } from '../parts/page.jsx';
+import { Go } from '../parts/link.jsx';
 
 export function WkfRuleDetailView({id,onNav,onMenu,onHome}){
   if(id==="terminology"){
@@ -11,7 +12,7 @@ export function WkfRuleDetailView({id,onNav,onMenu,onHome}){
         <div style={{fontWeight:700,fontSize:"var(--text-md)",color:"var(--accent-gold)",fontFamily:mono}}>{t.cmd}</div>
         <p style={{fontSize:"var(--text-base)",color:"var(--text-secondary)",lineHeight:1.6,marginTop:"0.25rem"}}>{t.desc}</p>
       </div>)}</div>
-      <button onClick={()=>onNav({type:"glossary"})} style={{width:"100%",marginTop:"0.8rem",background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px dashed var(--border-active)",borderRadius:14,padding:"var(--sp-5)",cursor:"pointer",textAlign:"left",color:"var(--text-secondary)",fontSize:"var(--text-base)",fontFamily:"'DM Sans',sans-serif"}}>See the full <strong style={{color:"var(--accent-orange)"}}>Japanese Glossary</strong> for stances, techniques and more &rarr;</button>
+      <Go to={{type:"glossary"}} onNav={onNav} style={{width:"100%",marginTop:"0.8rem",background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px dashed var(--border-active)",borderRadius:14,padding:"var(--sp-5)",cursor:"pointer",textAlign:"left",color:"var(--text-secondary)",fontSize:"var(--text-base)",fontFamily:"'DM Sans',sans-serif"}}>See the full <strong style={{color:"var(--accent-orange)"}}>Japanese Glossary</strong> for stances, techniques and more &rarr;</Go>
     </PageShell>;
   }
   if(id==="categories"){

@@ -13,12 +13,12 @@ function LineageConnector({color}){
 export function HistoryView({onNav,onMenu,onHome}){
   var pages=(LANG==='pt'?HISTORY_PAGES_PT:HISTORY_PAGES);
   var find=function(id){return pages.find(function(h){return h.id===id;});};
-  var nav=function(id){return function(){onNav({type:"historyDetail",id:id});};};
+  var to=function(id){return {type:"historyDetail",id:id};};
   var origins=find("karate-origins"),japan=find("karate-schools-japan"),otsuka=find("otsuka"),suzuki=find("suzuki"),wikf=find("wikf"),joaquim=find("joaquim"),awikp=find("awikp");
   var storyLbl=LANG==='pt'?"AS DUAS HIST\u00d3RIAS":"THE TWO HISTORIES";
   var lineageLbl=LANG==='pt'?"LINHAGEM":"LINEAGE";
   var wicksNote=LANG==='pt'?"\u21B3 Jon Wicks foi nomeado Instrutor-Chefe Mundial em 2009.":"\u21B3 Appointed Jon Wicks as World Chief Instructor in 2009.";
-  var tileLineage=function(p,color,grad){return <ContentTile icon={MI({name:p.icon,size:25})} title={p.name} subtitle={p.dates} body={p.desc} color={color} gradClass={grad} onClick={nav(p.id)}/>;};
+  var tileLineage=function(p,color,grad){return <ContentTile icon={MI({name:p.icon,size:25})} title={p.name} subtitle={p.dates} body={p.desc} color={color} gradClass={grad} to={to(p.id)} onNav={onNav}/>;};
   return <PageShell accent="var(--accent-orange)" onMenu={onMenu} onHome={onHome}>
     <ContentHero
       title={LANG==='pt'?"Hist\u00f3ria e Linhagem":"History & Lineage"}
@@ -28,8 +28,8 @@ export function HistoryView({onNav,onMenu,onHome}){
     />
     <SecLabel>{storyLbl}</SecLabel>
     <div className="home-2" style={{marginBottom:"var(--sp-6)"}}>
-      <ContentTile icon={MI({name:origins.icon,size:25})} title={origins.name} subtitle={origins.dates} body={origins.desc} color="var(--accent-gold)" gradClass="tile-grad-gold-red" onClick={nav("karate-origins")} big/>
-      <ContentTile icon={MI({name:japan.icon,size:25})} title={japan.name} subtitle={japan.dates} body={japan.desc} color="var(--accent-aqua)" gradClass="tile-grad-aqua-gold" onClick={nav("karate-schools-japan")} big/>
+      <ContentTile icon={MI({name:origins.icon,size:25})} title={origins.name} subtitle={origins.dates} body={origins.desc} color="var(--accent-gold)" gradClass="tile-grad-gold-red" to={to("karate-origins")} onNav={onNav} big/>
+      <ContentTile icon={MI({name:japan.icon,size:25})} title={japan.name} subtitle={japan.dates} body={japan.desc} color="var(--accent-aqua)" gradClass="tile-grad-aqua-gold" to={to("karate-schools-japan")} onNav={onNav} big/>
     </div>
     <SecLabel>{lineageLbl}</SecLabel>
     <div style={{maxWidth:720,margin:"0 auto"}}>
@@ -43,7 +43,7 @@ export function HistoryView({onNav,onMenu,onHome}){
           body={<><div>{suzuki.desc}</div><div style={{color:"var(--accent-teal)",fontFamily:mono,fontSize:"var(--text-sm)",fontWeight:500,marginTop:"0.4rem"}}>{wicksNote}</div></>}
           color="var(--accent-orange)"
           gradClass="tile-grad-gold-aqua"
-          onClick={nav("suzuki")}
+          to={to("suzuki")} onNav={onNav}
         />
       </div>
       <LineageConnector/>

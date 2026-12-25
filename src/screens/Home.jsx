@@ -21,35 +21,35 @@ export function Home({onNav,onMenu}){
       <div className="hero-divider" style={{height:"1px",background:"linear-gradient(90deg,transparent,var(--accent-red),transparent)",margin:"0 auto",maxWidth:"60%",marginBottom:"var(--sp-6)"}}/>
 
       <SecLabel>{t('reference')}</SecLabel>
-      <div style={{marginBottom:"var(--sp-5)"}}><NavTile icon={MI({name:"school",size:30})} name="Exam Syllabus" desc="Kyu & Dan grading requirements — AWIKP / WIKF" color="var(--accent-gold)" onClick={()=>onNav({type:"exams"})} big gradClass="tile-grad-gold"/></div>
+      <div style={{marginBottom:"var(--sp-5)"}}><NavTile icon={MI({name:"school",size:30})} name="Exam Syllabus" desc="Kyu & Dan grading requirements — AWIKP / WIKF" color="var(--accent-gold)" to={{type:"exams"}} onNav={onNav} big gradClass="tile-grad-gold"/></div>
       <div className="home-2" style={{marginBottom:"var(--sp-5)"}}>
-        <NavTile icon={MI({name:"account_balance",size:25})} name="History" desc="Ōtsuka · Suzuki · WIKF · AWIKP" color="var(--accent-gold)" onClick={()=>onNav({type:"history"})} gradClass="tile-grad-gold-aqua"/>
-        <NavTile icon={MI({name:"contrast",size:25})} name="Principles" desc="Dojo Kun · San Mi-Ittai · Shu Ha Ri" color="var(--accent-gold)" onClick={()=>onNav({type:"principles"})} gradClass="tile-grad-aqua-gold"/>
+        <NavTile icon={MI({name:"account_balance",size:25})} name="History" desc="Ōtsuka · Suzuki · WIKF · AWIKP" color="var(--accent-gold)" to={{type:"history"}} onNav={onNav} gradClass="tile-grad-gold-aqua"/>
+        <NavTile icon={MI({name:"contrast",size:25})} name="Principles" desc="Dojo Kun · San Mi-Ittai · Shu Ha Ri" color="var(--accent-gold)" to={{type:"principles"}} onNav={onNav} gradClass="tile-grad-aqua-gold"/>
       </div>
 
       <SecLabel>{LANG==='pt'?'SYLLABUS WADO-RY\u016a':'WADO-RY\u016a SYLLABUS'}</SecLabel>
       <div style={{display:"grid",gridTemplateColumns:"repeat(2,1fr)",gap:"var(--sp-4)",marginBottom:"var(--sp-5)"}}>
-        <NavTile icon={MI({name:"sports_martial_arts",size:25})} name="Kihon" desc={LANG==='pt'?"Posições, golpes, pontapés, defesas":"Stances, strikes, kicks, blocks"} color="var(--accent-orange)" onClick={()=>onNav({type:"kihon"})} gradClass="tile-grad-gold-red"/>
-        <NavTile icon={MI({name:"dry_cleaning",size:25})} name="Kata" desc={LANG==='pt'?"Os 15 kata do programa":"All 15 kata of the syllabus"} color="var(--accent-orange)" onClick={()=>onNav({type:"kata"})} gradClass="tile-grad-red-gold"/>
-        <NavTile icon={MI({name:"sports_martial_arts",size:25})} name={LANG==='pt'?"Formas de Kumite":"Kumite Forms"} desc="Sanbon · Ohyo 1–8 · Kihon Kumite 1–10" color="var(--accent-orange)" onClick={()=>onNav({type:"kumiteForms"})} gradClass="tile-grad-gold"/>
-        <NavTile icon={MI({name:"swords",size:25})} name={LANG==='pt'?"Armas e Defesa":"Weapons & Defence"} desc="Tanto Dori · Idori · Tachi Dori · Nage-Waza" color="var(--accent-purple)" onClick={()=>onNav({type:"weapons"})} gradClass="tile-grad-aqua-red"/>
+        <NavTile icon={MI({name:"sports_martial_arts",size:25})} name="Kihon" desc={LANG==='pt'?"Posições, golpes, pontapés, defesas":"Stances, strikes, kicks, blocks"} color="var(--accent-orange)" to={{type:"kihon"}} onNav={onNav} gradClass="tile-grad-gold-red"/>
+        <NavTile icon={MI({name:"dry_cleaning",size:25})} name="Kata" desc={LANG==='pt'?"Os 15 kata do programa":"All 15 kata of the syllabus"} color="var(--accent-orange)" to={{type:"kata"}} onNav={onNav} gradClass="tile-grad-red-gold"/>
+        <NavTile icon={MI({name:"sports_martial_arts",size:25})} name={LANG==='pt'?"Formas de Kumite":"Kumite Forms"} desc="Sanbon · Ohyo 1–8 · Kihon Kumite 1–10" color="var(--accent-orange)" to={{type:"kumiteForms"}} onNav={onNav} gradClass="tile-grad-gold"/>
+        <NavTile icon={MI({name:"swords",size:25})} name={LANG==='pt'?"Armas e Defesa":"Weapons & Defence"} desc="Tanto Dori · Idori · Tachi Dori · Nage-Waza" color="var(--accent-purple)" to={{type:"weapons"}} onNav={onNav} gradClass="tile-grad-aqua-red"/>
       </div>
 
       <div className="home-2" style={{marginBottom:"var(--sp-5)"}}>
         <div style={{display:"flex",flexDirection:"column"}}>
           <SecLabel>{t('competition')}</SecLabel>
-          <NavTile icon={MI({name:"sports_mma",size:30})} name={LANG==='pt'?"KUMITE DESPORTIVO":"SPORT KUMITE"} desc={LANG==='pt'?"Treino de competição WKF · exercícios, sessões e regras":"WKF competition training · drills, sessions & rules"} color="var(--accent-red)" onClick={()=>onNav({type:"sportKumite"})} gradClass="tile-grad-red-aqua"/>
+          <NavTile icon={MI({name:"sports_mma",size:30})} name={LANG==='pt'?"KUMITE DESPORTIVO":"SPORT KUMITE"} desc={LANG==='pt'?"Treino de competição WKF · exercícios, sessões e regras":"WKF competition training · drills, sessions & rules"} color="var(--accent-red)" to={{type:"sportKumite"}} onNav={onNav} gradClass="tile-grad-red-aqua"/>
         </div>
         <div style={{display:"flex",flexDirection:"column"}}>
           <SecLabel style={{color:"var(--accent-teal)"}}>{LANG==='pt'?'CONDICIONAMENTO F\u00cdSICO':'PHYSICAL CONDITIONING'}</SecLabel>
-          <NavTile icon={MI({name:"fitness_center",size:30})} name={LANG==='pt'?"Força & Mobilidade":"Strength & Mobility"} desc={LANG==='pt'?"Força · Mobilidade · Exercícios específicos · Aquecimento":"Strength · Mobility · Karate drills · Warm-up"} color="var(--accent-teal)" onClick={()=>onNav({type:"strengthMobility"})} gradClass="tile-grad-aqua-gold"/>
+          <NavTile icon={MI({name:"fitness_center",size:30})} name={LANG==='pt'?"Força & Mobilidade":"Strength & Mobility"} desc={LANG==='pt'?"Força · Mobilidade · Exercícios específicos · Aquecimento":"Strength · Mobility · Karate drills · Warm-up"} color="var(--accent-teal)" to={{type:"strengthMobility"}} onNav={onNav} gradClass="tile-grad-aqua-gold"/>
         </div>
       </div>
 
       <SecLabel>{t('supporting')}</SecLabel>
       <div className="home-2" style={{marginBottom:"var(--sp-5)"}}>
-        <NavTile icon={MI({name:"translate",size:25})} name="Glossary" desc="202 Japanese terms" color="var(--accent-teal)" onClick={()=>onNav({type:"glossary"})} gradClass="tile-grad-aqua"/>
-        <NavTile icon={MI({name:"library_books",size:25})} name="Credits" desc="Sources & acknowledgements" color="var(--text-dim)" onClick={()=>onNav({type:"credits"})} gradClass="tile-grad-red"/>
+        <NavTile icon={MI({name:"translate",size:25})} name="Glossary" desc="202 Japanese terms" color="var(--accent-teal)" to={{type:"glossary"}} onNav={onNav} gradClass="tile-grad-aqua"/>
+        <NavTile icon={MI({name:"library_books",size:25})} name="Credits" desc="Sources & acknowledgements" color="var(--text-dim)" to={{type:"credits"}} onNav={onNav} gradClass="tile-grad-red"/>
       </div>
       
 

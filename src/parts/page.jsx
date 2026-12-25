@@ -5,6 +5,7 @@ import { MI } from './icon.jsx';
 import { LANG, tL, t, setLang } from '../language.js';
 import { TOPO_SVG } from './art.js';
 import { HAS_SHEET, Sheet } from './sheet.jsx';
+import { Go } from './link.jsx';
 
 /* ─── Swipe-back hook ─── */
 export function useSwipeBack(onBack,enabled){
@@ -105,9 +106,9 @@ export function PageShell({title,subtitle,accent,onMenu,onHome,children}){
     </div>
   </div>
 }
-export function NavTile({icon,name,desc,color,onClick,big,className,gradClass,badge,row}){
+export function NavTile({icon,name,desc,color,to,onNav,big,className,gradClass,badge,row}){
   var c=color||"var(--accent-red)";
-  return <button className={"nav-tile "+(big?"nav-tile-big ":"")+(row?"nav-tile-row ":"")+(gradClass||"tile-grad-red")+" "+(className||"")} onClick={onClick}>
+  return <Go className={"nav-tile "+(big?"nav-tile-big ":"")+(row?"nav-tile-row ":"")+(gradClass||"tile-grad-red")+" "+(className||"")} to={to} onNav={onNav}>
     {big&&<div className="bgfx-topo tile-topo" style={{zIndex:0}} dangerouslySetInnerHTML={{__html:TOPO_SVG}}/>}
     <div style={{position:"relative",zIndex:1,display:"flex",flexDirection:row?"row":"column",gap:row?"0.8rem":"0.4rem"}}>
       <div className="tile-header">
@@ -117,7 +118,7 @@ export function NavTile({icon,name,desc,color,onClick,big,className,gradClass,ba
       </div>
       {desc&&<span style={{fontSize:"var(--text-base)",color:"var(--text-secondary)",lineHeight:1.5}}>{tL(desc)}</span>}
     </div>
-  </button>;
+  </Go>;
 }
 export function SecLabel({children}){
   return <div className="home-seclabel" style={{fontFamily:mono,fontSize:"var(--text-xs)",color:monoLight,fontWeight:700,letterSpacing:"0.08em",textTransform:"uppercase",alignItems:"center",gap:"var(--sp-3)",margin:"2.5rem 0 var(--sp-5)"}}><span>{children}</span><span className="line-fade" style={{flex:1,height:1,background:"linear-gradient(90deg, #2a2a32, transparent)"}}/></div>;
