@@ -234,66 +234,66 @@ old: #/wkf-rules
 unknown: no word Back
 ## sessions: the 30 drills under them
 pt: 60 more controls
-001 Kizami-tsuki — Entrada Deslizante Ofensivo 8–10 min ▼: 848 letters more, a7d81ed710021aae e451624342b4be19, again: as before
-▼: 848 letters more, a7d81ed710021aae e451624342b4be19, again: as before
-002 Gyaku-tsuki — Linha de Potência Ofensivo 10 min ▼: 735 letters more, 914fa32111bd905e e3e3da8f1406debd, again: as before
-▼: 735 letters more, 914fa32111bd905e e3e3da8f1406debd, again: as before
-003 Kizami → Gyaku — Soco Duplo Ofensivo 8 min ▼: 804 letters more, da23522d18191496 445f23a4b824d5f9, again: as before
-▼: 804 letters more, da23522d18191496 445f23a4b824d5f9, again: as before
-004 Gyaku-tsuki → Mawashi-geri Chudan Ofensivo 10 min ▼: 802 letters more, 67b791aaa82a9b7f a41a2de78005d50a, again: as before
-▼: 802 letters more, 67b791aaa82a9b7f a41a2de78005d50a, again: as before
-005 Kizami → Mawashi-geri Jodan da Perna da Frente Ofensivo 10 min ▼: 844 letters more, 14b4bf8262560790 870d4082f9f3b676, again: as before
-▼: 844 letters more, 14b4bf8262560790 870d4082f9f3b676, again: as before
-006 Finta Mae-geri → Mawashi-geri Jodan Ofensivo 10 min ▼: 821 letters more, c578403f2dffce23 706833f1246dd342, again: as before
-▼: 821 letters more, c578403f2dffce23 706833f1246dd342, again: as before
-007 Gyaku-tsuki em Avanço Longo Ofensivo 10 min ▼: 827 letters more, f9b82f058f15a6c3 501806791ba32cc6, again: as before
-▼: 827 letters more, f9b82f058f15a6c3 501806791ba32cc6, again: as before
-008 Troca de Passo Mae-geri → Kizami-tsuki Ofensivo 8 min ▼: 743 letters more, 1461dc2cc8e302a4 6df39a2d256aa7ce, again: as before
-▼: 743 letters more, 1461dc2cc8e302a4 6df39a2d256aa7ce, again: as before
-009 Deslize Gyaku → Saída Mawashi-geri Jodan Ofensivo 8 min ▼: 769 letters more, ff82448c7eb398d7 db5759b829d1aeee, again: as before
-▼: 769 letters more, ff82448c7eb398d7 db5759b829d1aeee, again: as before
-010 Mawashi-geri de Recuo com Empurrão Transição 8 min ▼: 752 letters more, 20fd1d30bcb53c31 059ef03504cca5e0, again: as before
-▼: 752 letters more, 20fd1d30bcb53c31 059ef03504cca5e0, again: as before
-011 Contra-ataque Nagashi-uke → Gyaku-tsuki Contra-ataque 12 min ▼: 911 letters more, 776999f89180eb3f d5d5aae4f6165a9a, again: as before
-▼: 911 letters more, 776999f89180eb3f d5d5aae4f6165a9a, again: as before
-012 Interceção Tai-sabaki vs Mawashi Jodan Contra-ataque 10 min ▼: 860 letters more, 608d52ad4b6b5d8b b64da5739654fa0e, again: as before
-▼: 860 letters more, 608d52ad4b6b5d8b b64da5739654fa0e, again: as before
-013 Contra-ataque Mawashi-geri com Recuo Contra-ataque 10 min ▼: 889 letters more, e09137c85c794c84 a3d3e3a73d20f0df, again: as before
-▼: 889 letters more, e09137c85c794c84 a3d3e3a73d20f0df, again: as before
-014 Bloqueio em Triângulo → Gyaku-tsuki Angulado Contra-ataque 10 min : 842 letters more, b590ea881cb1263c 8c8b53ed5b226777, again: as before
-▼: 842 letters more, b590ea881cb1263c 8c8b53ed5b226777, again: as before
-015 Contra-ataque Uraken-uchi com Esquiva Contra-ataque 10 min ▼: 891 letters more, 14c7c8112467d499 b4908c023dee3b5d, again: as before
-▼: 891 letters more, 14c7c8112467d499 b4908c023dee3b5d, again: as before
-016 Fluxo Contra-Contra (Kaeshi) Contra-ataque 12 min ▼: 751 letters more, 3835aec39b99d0cc 27bf7f1145fdedea, again: as before
-▼: 751 letters more, 3835aec39b99d0cc 27bf7f1145fdedea, again: as before
-017 Reação de Gyaku-tsuki à Luva Reativo 16 min ▼: 777 letters more, c010a4f25316a97a 0fe37a9dc7142a0e, again: as before
-▼: 777 letters more, c010a4f25316a97a 0fe37a9dc7142a0e, again: as before
-018 Exercício de Decisão Multi-Luva Reativo 10 min ▼: 772 letters more, 4f8ffeea0bfae9aa 1680ca78a0603b5b, again: as before
-▼: 772 letters more, 4f8ffeea0bfae9aa 1680ca78a0603b5b, again: as before
-019 Exercício de Reação à Queda da Bola Reativo 8 min ▼: 711 letters more, efa2a70a56636003 e4939db1d1b209f2, again: as before
-▼: 711 letters more, efa2a70a56636003 e4939db1d1b209f2, again: as before
-020 Exercício de Footwork em Espelho Defensivo 9 min ▼: 839 letters more, b5a0a21e88a9c636 8f0629358bbe65d4, again: as before
-▼: 839 letters more, b5a0a21e88a9c636 8f0629358bbe65d4, again: as before
-021 Técnica Chamada — Fogo Rápido Reativo 10 min ▼: 703 letters more, 783567fc1826fb5f b0f196e173c3f0e3, again: as before
-▼: 703 letters more, 783567fc1826fb5f b0f196e173c3f0e3, again: as before
-022 Precisão em Luva de Foco em Movimento Ofensivo 12 min ▼: 833 letters more, fd401815c72654d2 06889d8405706100, again: as before
-▼: 833 letters more, fd401815c72654d2 06889d8405706100, again: as before
-023 Kabe Kumite (Combate à Parede) Defensivo 12 min ▼: 765 letters more, 0b02cc99cb7dc706 392d2d965b90afd7, again: as before
-▼: 765 letters more, 0b02cc99cb7dc706 392d2d965b90afd7, again: as before
-024 Exercício em U (Pressão de Corte de Ângulo) Posicional 8 min ▼: 783 letters more, 8ee95e97c7f273e8 31e696e62e2afd1f, again: as before
-▼: 783 letters more, 8ee95e97c7f273e8 31e696e62e2afd1f, again: as before
-025 Exercício de Footwork em Pulsação Posicional 8 min ▼: 668 letters more, 58c2c3104a743180 f2baa44f31bad3ab, again: as before
-▼: 668 letters more, 58c2c3104a743180 f2baa44f31bad3ab, again: as before
-026 Exercício do Cinto em Círculo Posicional 12 min ▼: 628 letters more, 534d1573000a6218 6cda01f36f36d4bf, again: as before
-▼: 628 letters more, 534d1573000a6218 6cda01f36f36d4bf, again: as before
-027 Happo Kumite (8 Direções) Reativo 15 min ▼: 760 letters more, 4e83a81e78a23cf7 6c7f92a1cd3cd121, again: as before
-▼: 760 letters more, 4e83a81e78a23cf7 6c7f92a1cd3cd121, again: as before
-028 Exercício de Fuga do Canto Posicional 12 min ▼: 675 letters more, e33b2356a03b42de c14d2322a89df6a8, again: as before
-▼: 675 letters more, e33b2356a03b42de c14d2322a89df6a8, again: as before
-029 Exercício em Linha de Jiyu Kumite Transição 15 min ▼: 696 letters more, 44a4d21aa74a8df4 6fef026d030a58a4, again: as before
-▼: 696 letters more, 44a4d21aa74a8df4 6fef026d030a58a4, again: as before
-030 Aquecimento Dinâmico com Banda Elástica Aquecimento 12 min ▼: 695 letters more, 4811aad31c7e9406 250dc85eebaa80a7, again: as before
-▼: 695 letters more, 4811aad31c7e9406 250dc85eebaa80a7, again: as before
+001 Kizami-tsuki — Entrada Deslizante Ofensivo 8–10 min ▼: 848 letters more, a7d81ed710021aae 7ad65ea054cc3843, again: as before
+▼: 848 letters more, a7d81ed710021aae 7ad65ea054cc3843, again: as before
+002 Gyaku-tsuki — Linha de Potência Ofensivo 10 min ▼: 735 letters more, 914fa32111bd905e ab74dcbfc9236058, again: as before
+▼: 735 letters more, 914fa32111bd905e ab74dcbfc9236058, again: as before
+003 Kizami → Gyaku — Soco Duplo Ofensivo 8 min ▼: 804 letters more, da23522d18191496 28bdde5f843cb59f, again: as before
+▼: 804 letters more, da23522d18191496 28bdde5f843cb59f, again: as before
+004 Gyaku-tsuki → Mawashi-geri Chudan Ofensivo 10 min ▼: 802 letters more, 67b791aaa82a9b7f e4cf4dcd83775d58, again: as before
+▼: 802 letters more, 67b791aaa82a9b7f e4cf4dcd83775d58, again: as before
+005 Kizami → Mawashi-geri Jodan da Perna da Frente Ofensivo 10 min ▼: 844 letters more, 14b4bf8262560790 e9c7f87abe48b976, again: as before
+▼: 844 letters more, 14b4bf8262560790 e9c7f87abe48b976, again: as before
+006 Finta Mae-geri → Mawashi-geri Jodan Ofensivo 10 min ▼: 821 letters more, c578403f2dffce23 927ef5813f205751, again: as before
+▼: 821 letters more, c578403f2dffce23 927ef5813f205751, again: as before
+007 Gyaku-tsuki em Avanço Longo Ofensivo 10 min ▼: 827 letters more, f9b82f058f15a6c3 01523c3844fcab73, again: as before
+▼: 827 letters more, f9b82f058f15a6c3 01523c3844fcab73, again: as before
+008 Troca de Passo Mae-geri → Kizami-tsuki Ofensivo 8 min ▼: 743 letters more, 1461dc2cc8e302a4 5d61d4ae17c1e55d, again: as before
+▼: 743 letters more, 1461dc2cc8e302a4 5d61d4ae17c1e55d, again: as before
+009 Deslize Gyaku → Saída Mawashi-geri Jodan Ofensivo 8 min ▼: 769 letters more, ff82448c7eb398d7 815f9d28565e180b, again: as before
+▼: 769 letters more, ff82448c7eb398d7 815f9d28565e180b, again: as before
+010 Mawashi-geri de Recuo com Empurrão Transição 8 min ▼: 752 letters more, 20fd1d30bcb53c31 5aad83aee58fadde, again: as before
+▼: 752 letters more, 20fd1d30bcb53c31 5aad83aee58fadde, again: as before
+011 Contra-ataque Nagashi-uke → Gyaku-tsuki Contra-ataque 12 min ▼: 911 letters more, 776999f89180eb3f 1f278a9769e3b8f8, again: as before
+▼: 911 letters more, 776999f89180eb3f 1f278a9769e3b8f8, again: as before
+012 Interceção Tai-sabaki vs Mawashi Jodan Contra-ataque 10 min ▼: 860 letters more, 608d52ad4b6b5d8b 2aa49a6a2e616004, again: as before
+▼: 860 letters more, 608d52ad4b6b5d8b 2aa49a6a2e616004, again: as before
+013 Contra-ataque Mawashi-geri com Recuo Contra-ataque 10 min ▼: 889 letters more, e09137c85c794c84 25c56ffc4b6e741e, again: as before
+▼: 889 letters more, e09137c85c794c84 25c56ffc4b6e741e, again: as before
+014 Bloqueio em Triângulo → Gyaku-tsuki Angulado Contra-ataque 10 min : 842 letters more, b590ea881cb1263c 0c60b992d7e808d7, again: as before
+▼: 842 letters more, b590ea881cb1263c 0c60b992d7e808d7, again: as before
+015 Contra-ataque Uraken-uchi com Esquiva Contra-ataque 10 min ▼: 891 letters more, 14c7c8112467d499 dc3af9e2b6e3446c, again: as before
+▼: 891 letters more, 14c7c8112467d499 dc3af9e2b6e3446c, again: as before
+016 Fluxo Contra-Contra (Kaeshi) Contra-ataque 12 min ▼: 751 letters more, 3835aec39b99d0cc fcec565e7be52931, again: as before
+▼: 751 letters more, 3835aec39b99d0cc fcec565e7be52931, again: as before
+017 Reação de Gyaku-tsuki à Luva Reativo 16 min ▼: 777 letters more, c010a4f25316a97a cd43e1c9b3912293, again: as before
+▼: 777 letters more, c010a4f25316a97a cd43e1c9b3912293, again: as before
+018 Exercício de Decisão Multi-Luva Reativo 10 min ▼: 772 letters more, 4f8ffeea0bfae9aa 554cdc50fa31e34e, again: as before
+▼: 772 letters more, 4f8ffeea0bfae9aa 554cdc50fa31e34e, again: as before
+019 Exercício de Reação à Queda da Bola Reativo 8 min ▼: 711 letters more, efa2a70a56636003 ebd0b3bb80a9f0be, again: as before
+▼: 711 letters more, efa2a70a56636003 ebd0b3bb80a9f0be, again: as before
+020 Exercício de Footwork em Espelho Defensivo 9 min ▼: 839 letters more, b5a0a21e88a9c636 43889cbeeff5f406, again: as before
+▼: 839 letters more, b5a0a21e88a9c636 43889cbeeff5f406, again: as before
+021 Técnica Chamada — Fogo Rápido Reativo 10 min ▼: 703 letters more, 783567fc1826fb5f 9899cd7737e1a034, again: as before
+▼: 703 letters more, 783567fc1826fb5f 9899cd7737e1a034, again: as before
+022 Precisão em Luva de Foco em Movimento Ofensivo 12 min ▼: 833 letters more, fd401815c72654d2 c79b548d75afafbd, again: as before
+▼: 833 letters more, fd401815c72654d2 c79b548d75afafbd, again: as before
+023 Kabe Kumite (Combate à Parede) Defensivo 12 min ▼: 765 letters more, 0b02cc99cb7dc706 a56a8eca4c16b19c, again: as before
+▼: 765 letters more, 0b02cc99cb7dc706 a56a8eca4c16b19c, again: as before
+024 Exercício em U (Pressão de Corte de Ângulo) Posicional 8 min ▼: 783 letters more, 8ee95e97c7f273e8 e9e8405ada5be1ac, again: as before
+▼: 783 letters more, 8ee95e97c7f273e8 e9e8405ada5be1ac, again: as before
+025 Exercício de Footwork em Pulsação Posicional 8 min ▼: 668 letters more, 58c2c3104a743180 8af3fa7e89ec293f, again: as before
+▼: 668 letters more, 58c2c3104a743180 8af3fa7e89ec293f, again: as before
+026 Exercício do Cinto em Círculo Posicional 12 min ▼: 628 letters more, 534d1573000a6218 490bcea94611ad01, again: as before
+▼: 628 letters more, 534d1573000a6218 490bcea94611ad01, again: as before
+027 Happo Kumite (8 Direções) Reativo 15 min ▼: 760 letters more, 4e83a81e78a23cf7 fb885b42412ff36f, again: as before
+▼: 760 letters more, 4e83a81e78a23cf7 fb885b42412ff36f, again: as before
+028 Exercício de Fuga do Canto Posicional 12 min ▼: 675 letters more, e33b2356a03b42de 82a4bcf6406359ae, again: as before
+▼: 675 letters more, e33b2356a03b42de 82a4bcf6406359ae, again: as before
+029 Exercício em Linha de Jiyu Kumite Transição 15 min ▼: 696 letters more, 44a4d21aa74a8df4 e40bea40fd06f77d, again: as before
+▼: 696 letters more, 44a4d21aa74a8df4 e40bea40fd06f77d, again: as before
+030 Aquecimento Dinâmico com Banda Elástica Aquecimento 12 min ▼: 695 letters more, 4811aad31c7e9406 5bc92c9b52dbfe9a, again: as before
+▼: 695 letters more, 4811aad31c7e9406 5bc92c9b52dbfe9a, again: as before
 en: 60 more controls
 001 Kizami-tsuki Slide Entry Offensive 8–10 min ▼: 774 letters more, a2fe2cd9a26f762f 288dfd7d416e6e20, again: as before
 ▼: 774 letters more, a2fe2cd9a26f762f 288dfd7d416e6e20, again: as before
@@ -1219,7 +1219,7 @@ en #/strength-mobility/mobility Modified Cross-Body Stretch + Band Shoulder Disl
 en #/strength-mobility/mobility Eccentric Calf Drop (Step Edge): CONTRAINDICATIONS: Acute Achilles tendon rupture or partial tear / Active inflammation where eccentric load increases pain beyond 5/10 VAS
 en #/strength-mobility/mobility: 30 cards, 3 with a warning
 ## language and mode: what is kept
-a new person: MANUAL DE WADO-RYŪ; stored nothing; mode none, ground rgb(10, 13, 14), lang=en; its buttons say PT (Português (toque para English)) light_mode ()
+a new person: MANUAL DE WADO-RYŪ; stored nothing; mode none, ground rgb(10, 13, 14), lang=pt; its buttons say PT (Português (toque para English)) light_mode ()
 the language: WADO-RYŪ HANDBOOK; stored wrh-lang=en; mode none, ground rgb(10, 13, 14), lang=en; its buttons say EN (English (tap for Português)) light_mode ()
 then a tile: Kihon Reference; stored wrh-lang=en; mode none, ground rgb(10, 13, 14), lang=en; its buttons say EN (English (tap for Português)) light_mode ()
 back: WADO-RYŪ HANDBOOK; stored wrh-lang=en; mode none, ground rgb(10, 13, 14), lang=en; its buttons say EN (English (tap for Português)) light_mode ()
@@ -1227,17 +1227,67 @@ the mode: WADO-RYŪ HANDBOOK; stored wrh-lang=en wrh-theme=light; mode light, gr
 a link of the drawer: Exam Syllabus; stored wrh-lang=en wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
 a reload: Exam Syllabus; stored wrh-lang=en wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
 a deep link: 8th Kyu; stored wrh-lang=en wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
-the language: 8.º Kyu; stored wrh-lang=pt wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say PT (Português (toque para English)) dark_mode ()
-the mode: 8.º Kyu; stored wrh-lang=pt wrh-theme=dark; mode dark, ground rgb(10, 13, 14), lang=en; its buttons say PT (Português (toque para English)) light_mode ()
-stored before: {"wrh-lang":"fr","wrh-theme":"pink"}: MANUAL DE WADO-RYŪ; stored wrh-lang=fr wrh-theme=pink; mode none, ground rgb(10, 13, 14), lang=en; its buttons say PT (Português (toque para English)) light_mode ()
+the language: 8.º Kyu; stored wrh-lang=pt wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=pt; its buttons say PT (Português (toque para English)) dark_mode ()
+the mode: 8.º Kyu; stored wrh-lang=pt wrh-theme=dark; mode dark, ground rgb(10, 13, 14), lang=pt; its buttons say PT (Português (toque para English)) light_mode ()
+stored before: {"wrh-lang":"fr","wrh-theme":"pink"}: MANUAL DE WADO-RYŪ; stored wrh-lang=fr wrh-theme=pink; mode none, ground rgb(10, 13, 14), lang=pt; its buttons say PT (Português (toque para English)) light_mode ()
 stored before: {"wrh-lang":"en"}: WADO-RYŪ HANDBOOK; stored wrh-lang=en; mode none, ground rgb(10, 13, 14), lang=en; its buttons say EN (English (tap for Português)) light_mode ()
-stored before: {"wrh-theme":"light"}: MANUAL DE WADO-RYŪ; stored wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=en; its buttons say PT (Português (toque para English)) dark_mode ()
+stored before: {"wrh-theme":"light"}: MANUAL DE WADO-RYŪ; stored wrh-theme=light; mode light, ground rgb(247, 245, 240), lang=pt; its buttons say PT (Português (toque para English)) dark_mode ()
 the storage is blocked, both pressed: WADO-RYŪ HANDBOOK; stored blocked; mode light, ground rgb(247, 245, 240), lang=en; its buttons say EN (English (tap for Português)) dark_mode ()
   no error
 a second tab stays in its language: Biblioteca de Kata PT
 ## mode: before the first thing is drawn
 light: when the body begins, the page says light
 dark: when the body begins, the page says dark
+## tiles: each one is a link with the address that it leads to
+#/: 11 links, wrong: none
+#/exams: 14 links, wrong: none
+#/syllabus: 6 links, wrong: none
+#/kata: 15 links, wrong: none
+#/kihon: 10 links, wrong: none
+#/kumite-forms: 30 links, wrong: none
+#/weapons: 29 links, wrong: none
+#/history: 7 links, wrong: none
+#/principles: 11 links, wrong: none
+#/sport-kumite: 4 links, wrong: none
+#/strength-mobility: 4 links, wrong: none
+#/wkf-rules: 11 links, wrong: none
+#/library: 4 links, wrong: none
+#/nope: 11 links, wrong: none
+#/wkf-rules/terminology: 1 links, wrong: none
+## tiles: a new tab, the menu, a key, a finger, and back
+#/ Princípios, the middle button: another tab at #/principles, this one #/ "MANUAL DE WADO-RYŪ" at 63, 2 in the history, the same page
+#/ Princípios, Ctrl and a click: another tab at #/principles, this one #/ "MANUAL DE WADO-RYŪ" at 63, 2 in the history, the same page
+#/ Princípios, Shift and a click: another tab at #/principles, this one #/ "MANUAL DE WADO-RYŪ" at 63, 2 in the history, the same page
+#/ Princípios, the right button: the menu for #/principles, #/
+#/ Princípios, a click: #/principles "" at 0, 3 in the history, the same page
+#/ Princípios, back: #/ "MANUAL DE WADO-RYŪ" at 0, 3 in the history, the same page
+#/ Princípios, Enter: #/principles "" at 0, 3 in the history, the same page
+#/ Princípios, Space is no key of a link: #/
+#/ Princípios, a click that slides 8 px: #/principles
+#/ Princípios, a finger: #/principles "" at 0, 3 in the history, the same page
+#/ Princípios, back: #/ "MANUAL DE WADO-RYŪ" at 0, 3 in the history, the same page
+#/history Joaquim, the middle button: another tab at #/history/joaquim, this one #/history "" at 965, 2 in the history, the same page
+#/history Joaquim, Ctrl and a click: another tab at #/history/joaquim, this one #/history "" at 965, 2 in the history, the same page
+#/history Joaquim, Shift and a click: another tab at #/history/joaquim, this one #/history "" at 965, 2 in the history, the same page
+#/history Joaquim, the right button: the menu for #/history/joaquim, #/history
+#/history Joaquim, a click: #/history/joaquim "" at 0, 3 in the history, the same page
+#/history Joaquim, back: #/history "" at 0, 3 in the history, the same page
+#/history Joaquim, Enter: #/history/joaquim "" at 0, 3 in the history, the same page
+#/history Joaquim, Space is no key of a link: #/history
+#/history Joaquim, a click that slides 8 px: #/history/joaquim
+#/history Joaquim, a finger: #/history/joaquim "" at 0, 3 in the history, the same page
+#/history Joaquim, back: #/history "" at 0, 3 in the history, the same page
+#/wkf-rules Glossary, the middle button: another tab at #/glossary, this one #/wkf-rules "Regras de Competição WKF" at 0, 2 in the history, the same page
+#/wkf-rules Glossary, Ctrl and a click: another tab at #/glossary, this one #/wkf-rules "Regras de Competição WKF" at 0, 2 in the history, the same page
+#/wkf-rules Glossary, Shift and a click: another tab at #/glossary, this one #/wkf-rules "Regras de Competição WKF" at 0, 2 in the history, the same page
+#/wkf-rules Glossary, the right button: the menu for #/glossary, #/wkf-rules
+#/wkf-rules Glossary, a click: #/glossary "Japanese Glossary" at 0, 3 in the history, the same page
+#/wkf-rules Glossary, back: #/wkf-rules "Regras de Competição WKF" at 0, 3 in the history, the same page
+#/wkf-rules Glossary, Enter: #/glossary "Japanese Glossary" at 0, 3 in the history, the same page
+#/wkf-rules Glossary, Space is no key of a link: #/wkf-rules
+#/wkf-rules Glossary, a click that slides 8 px: #/glossary
+#/wkf-rules Glossary, a finger: #/glossary "Japanese Glossary" at 0, 3 in the history, the same page
+#/wkf-rules Glossary, back: #/wkf-rules "Regras de Competição WKF" at 0, 3 in the history, the same page
 ## keys: the way of Tab, Enter, Space
 #/: Menu (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Mudar entre modo claro e escuro (solid 2px rgb(255, 77, 107)) > school Programa de Exames Requisitos de graduação Kyu e Dan — AWIKP /  (solid 2px rgb(255, 77, 107)) > account_balance História Ōtsuka · Suzuki · WIKF · AWIKP (solid 2px rgb(255, 77, 107)) > contrast Princípios Dojo Kun · San Mi-Ittai · Shu Ha Ri (solid 2px rgb(255, 77, 107)) > sports_martial_arts Kihon Posições, golpes, pontapés, defesas (solid 2px rgb(255, 77, 107)) > dry_cleaning Kata Os 15 kata do programa (solid 2px rgb(255, 77, 107)) > sports_martial_arts Formas de Kumite Sanbon · Ohyo 1–8 · Kihon Kumite  (solid 2px rgb(255, 77, 107))
 #/kata: Menu (solid 2px rgb(255, 77, 107)) > Início (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Mudar entre modo claro e escuro (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > 1 Pinan Nidan 平安二段 7.º Kyu (solid 2px rgb(255, 77, 107)) > 2 Pinan Shodan 平安初段 6.º Kyu (solid 2px rgb(255, 77, 107)) > 3 Pinan Sandan 平安三段 6.º Kyu (solid 2px rgb(255, 77, 107)) > 4 Pinan Yondan 平安四段 5.º Kyu (solid 2px rgb(255, 77, 107))
@@ -1289,16 +1339,16 @@ for ever, on the start page:
   div.hero::after hero-blob2 28000ms for ever linear: 0 transform translate(20%, 14%) scale(1.1) > 0.33 transform translate(-14%, -10%) scale(0.95) > 0.66 transform translate(16%, -20%) scale(1.2) > 1 transform translate(20%, 14%) scale(1.1)
   div.hero::before hero-blob1 22000ms for ever linear: 0 transform translate(-14%, -10%) scale(1) > 0.33 transform translate(20%, 14%) scale(1.2) > 0.66 transform translate(-8%, 24%) scale(0.95) > 1 transform translate(-14%, -10%) scale(1)
 to #/kata:
-  button.nav-tile fadeSlideUp 280ms after 100ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
-  button.nav-tile fadeSlideUp 280ms after 120ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
-  button.nav-tile fadeSlideUp 280ms after 140ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
-  button.nav-tile fadeSlideUp 280ms after 160ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
-  button.nav-tile fadeSlideUp 280ms after 180ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
-  button.nav-tile fadeSlideUp 280ms after 200ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
-  button.nav-tile fadeSlideUp 280ms after 20ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
-  button.nav-tile fadeSlideUp 280ms after 40ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
-  button.nav-tile fadeSlideUp 280ms after 60ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
-  button.nav-tile fadeSlideUp 280ms after 80ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
+  a.go fadeSlideUp 280ms after 100ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
+  a.go fadeSlideUp 280ms after 120ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
+  a.go fadeSlideUp 280ms after 140ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
+  a.go fadeSlideUp 280ms after 160ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
+  a.go fadeSlideUp 280ms after 180ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
+  a.go fadeSlideUp 280ms after 200ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
+  a.go fadeSlideUp 280ms after 20ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
+  a.go fadeSlideUp 280ms after 40ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
+  a.go fadeSlideUp 280ms after 60ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
+  a.go fadeSlideUp 280ms after 80ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
   div.bgfx-topo topoDrift 18000ms for ever linear: 0 transform translate(-1.8%, -1.2%) rotate(-0.7deg) scale(1.03) > 1 transform translate(1.8%, 1.6%) rotate(0.7deg) scale(1.07)
   html.fonts-loaded::view-transition-group(root) -ua-view-transition-group-anim-root 250ms linear
   html.fonts-loaded::view-transition-new(root) vtIn 260ms linear: 0 opacity 0, transform translateY(-6px) > 1 opacity 1, transform none
@@ -1310,8 +1360,8 @@ to #/kata/chinto:
   html.fonts-loaded::view-transition-old(root) vtOut 180ms linear: 0 opacity 1, transform none > 1 opacity 0, transform translateY(6px)
 to #/history:
   #wrh-scrollbar background-color 400ms ease: 0 backgroundColor rgb(255, 25, 67) > 1 backgroundColor rgb(233, 196, 106)
-  button.nav-tile fadeSlideUp 280ms after 20ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
-  button.nav-tile fadeSlideUp 280ms after 40ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
+  a.go fadeSlideUp 280ms after 20ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
+  a.go fadeSlideUp 280ms after 40ms linear: 0 opacity 0, transform translateY(12px) > 1 opacity 1, transform translateY(0px)
   div.bgfx-topo topoDrift 18000ms for ever linear: 0 transform translate(-1.8%, -1.2%) rotate(-0.7deg) scale(1.03) > 1 transform translate(1.8%, 1.6%) rotate(0.7deg) scale(1.07)
   div.subpage-hero::before kanjiIn 900ms linear: 0 opacity 0, transform translateY(-46%) > 1 opacity 0.07, transform translateY(-50%)
   h1 titleFlow 9000ms for ever linear: 0 backgroundPositionX 0%, backgroundPositionY 50% > 0.5 backgroundPositionX 100%, backgroundPositionY 50% > 1 backgroundPositionX 0%, backgroundPositionY 50%
