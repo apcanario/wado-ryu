@@ -2,7 +2,7 @@
 id: 18-the-word-back-does-nothing-in-a-new-tab
 type: code
 size: S
-state: inbox
+state: done
 blocked_by: []
 touches:
 needs_pedro:
@@ -10,6 +10,7 @@ place:
 model:
 done_when: in a tab that begins at an address, the word Back leads to a page of the handbook
 claim:
+closed: 2026-12-25
 ---
 
 # The word Back does nothing in a new tab

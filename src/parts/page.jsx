@@ -6,6 +6,7 @@ import { LANG, tL, t, setLang } from '../language.js';
 import { TOPO_SVG } from './art.js';
 import { HAS_SHEET, Sheet } from './sheet.jsx';
 import { Go } from './link.jsx';
+import { goBack } from '../back.js';
 
 /* ─── Swipe-back hook ─── */
 export function useSwipeBack(onBack,enabled){
@@ -123,7 +124,7 @@ export function NavTile({icon,name,desc,color,to,onNav,big,className,gradClass,b
 export function SecLabel({children}){
   return <div className="home-seclabel" style={{fontFamily:mono,fontSize:"var(--text-xs)",color:monoLight,fontWeight:700,letterSpacing:"0.08em",textTransform:"uppercase",alignItems:"center",gap:"var(--sp-3)",margin:"2.5rem 0 var(--sp-5)"}}><span>{children}</span><span className="line-fade" style={{flex:1,height:1,background:"linear-gradient(90deg, #2a2a32, transparent)"}}/></div>;
 }
-export function BackLink(){return <button className="backlink" onClick={()=>{if(window.history.length>1){window.history.back();}}}>{"← "}{t('back')}</button>;}
+export function BackLink(){return <button className="backlink" onClick={goBack}>{"← "}{t('back')}</button>;}
 export function BackgroundFX(){
   return <div className="bgfx" aria-hidden="true">
     <div className="bgfx-topo" dangerouslySetInnerHTML={{__html:TOPO_SVG}}/>

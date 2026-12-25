@@ -2,6 +2,21 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 25 Dec 2026 · Back leads to the start page when no page of the handbook is before it (row WADO-BACK, board item 18)
+
+Asked by the conductor session of Pedro's restructure run. Pedro's answer to item 18: "home". Models: not named here, by a rule of this run.
+
+- In a tab that begins at an address (a new tab, a link, a bookmark) the word Back leads to the start page, in the language of the page. The swipe from the left edge does the same; it goes through the same code now (`src/back.js`). These two are the only Back controls of the page.
+- With a page of the handbook before it, Back is as it was, also after a reload.
+- **One thing more is different:** a person who comes from another site in the same tab went back to that site with the word Back. Now it leads to the start page, because no page of the handbook is before it. The back button of the browser still goes to the other site.
+- How: each step in the history says if a page of the handbook is before it. Rejected: `history.length`, which counts pages of other sites too.
+- The way to the start page is one more step in the history, so the back button of the browser returns to the page.
+- Proof: a new case in Portuguese and English (a new tab, a swipe, a reload, another site before it, a tile, a typed address) and four planted faults. The case was red with the old code. These four, and two old ones beside them, were found; the other planted faults were not run again. The looks of all addresses are equal to the record. In the record only the new case and the commit are new.
+- One old planted fault named the line that changed; its text follows.
+- No text and no look of the handbook changed, so the version stays v75.
+
+Not tested: a real phone, Safari, Firefox.
+
 ## 25 Dec 2026 · Tiles are links, the page says its language, the tests see inline properties (row W7, board items 02, 16 and a part of 13)
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
