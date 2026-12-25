@@ -43,6 +43,7 @@ export function useSwipeBack(onBack,enabled){
 }
 /* ─── NavDrawer ─── */
 export function NavDrawer({open,onClose,onNav}){
+  // preventDefault in the field: the drawer shuts while the key is still down, the focus goes back to Menu, and the rest of the same press would open it again
   const go=(v)=>{onNav(v);onClose();};
   const [q,setQ]=useState("");
   if(!open) return null;
@@ -62,7 +63,7 @@ export function NavDrawer({open,onClose,onNav}){
         </div>
       </div>
       <div style={{padding:"0.8rem 0.6rem"}}>
-        <input value={q} onChange={e=>setQ(e.target.value)} onKeyDown={e=>{if(e.key==="Enter"&&q.trim().length>=2)go({type:"search",query:q.trim()})}} placeholder={t('searchExercises')} style={{width:"100%",background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px solid var(--border-active)",borderRadius:14,padding:"0.6rem 0.8rem",color:"var(--text-primary)",fontSize:"var(--text-md)",fontFamily:"'DM Sans',sans-serif",marginBottom:"0.6rem"}}/>
+        <input value={q} onChange={e=>setQ(e.target.value)} onKeyDown={e=>{if(e.key==="Enter"&&q.trim().length>=2){e.preventDefault();go({type:"search",query:q.trim()});}}} placeholder={t('searchExercises')} style={{width:"100%",background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px solid var(--border-active)",borderRadius:14,padding:"0.6rem 0.8rem",color:"var(--text-primary)",fontSize:"var(--text-md)",fontFamily:"'DM Sans',sans-serif",marginBottom:"0.6rem"}}/>
         <div style={navSec("var(--accent-red)")}>{LANG==='pt'?'Navegar':'Navigate'}</div>
         <button onClick={()=>go({type:"home"})} style={navBtn()}>{MI({name:"home",size:22})}<span>{LANG==='pt'?'Início':'Home'}</span></button>
         <button onClick={()=>go({type:"sportKumite"})} style={navBtn()}>{MI({name:"sports_mma",size:22})}<span>{tL("Sport Kumite")}</span></button>
