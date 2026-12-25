@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { SK_DRILLS, SK_DRILLS_PT, SK_RI, SK_RI_PT, KUMITE_SESSIONS } from '../content/index.js';
 import { mono, monoLight } from '../parts/fonts.js';
+import { FoldSign } from '../parts/fold.jsx';
 import { LANG, tL } from '../language.js';
 import { PageShell } from '../parts/page.jsx';
 import { ExpandableCard } from '../parts/library.jsx';
@@ -22,10 +23,10 @@ function SKDrillCard({d,open,toggle}){
   return <div onClick={toggle} style={{background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px solid rgba(255,255,255,0.04)",borderRadius:14,padding:"var(--sp-5)",marginBottom:"0.6rem",cursor:"pointer"}}>
     <div style={{display:"flex",alignItems:"center",gap:"var(--sp-3)",flexWrap:"wrap"}}>
       <span style={{fontFamily:mono,fontSize:"var(--text-xs)",fontWeight:700,color:c}}>{d.id}</span>
-      <span style={{fontWeight:700,fontSize:"var(--text-base)",color:"var(--text-primary)"}}>{d.name}</span>
+      <span id={"fold-"+d.id} style={{fontWeight:700,fontSize:"var(--text-base)",color:"var(--text-primary)"}}>{d.name}</span>
       <SKTag color={c}>{(LANG==='pt'?SK_TL_PT:SK_TL)[d.type]}</SKTag>
       <span style={{marginLeft:"auto",fontFamily:mono,fontWeight:500,fontSize:"var(--text-xs)",color:monoLight}}>{d.duration}</span>
-      <span style={{fontSize:"var(--text-xs)",color:"var(--text-muted)",transform:open?"rotate(180deg)":"rotate(0)",transition:"transform 0.2s"}}>{"▼"}</span>
+      <FoldSign open={open} title={"fold-"+d.id} sign="▼" style={{fontSize:"var(--text-xs)",transform:open?"rotate(180deg)":"rotate(0)",transition:"transform 0.2s"}}/>
     </div>
     {open&&<div style={{marginTop:"0.7rem",paddingTop:"0.7rem",borderTop:"var(--surface-border)"}}>
       <p style={{fontSize:"var(--text-base)",lineHeight:1.6,marginBottom:"0.7rem",color:"var(--text-secondary)"}}>{d.desc}</p>
@@ -71,8 +72,8 @@ export function SportKumiteSessionsView({onNav,onMenu,onHome}){
     {sessions.map(function(s){var isOpen=openId===s.id;return <ExpandableCard key={s.id} accentColor={s.color} isExpanded={isOpen} onToggle={function(){setOpenId(isOpen?null:s.id);}} header={<>
       <div style={{display:"flex",alignItems:"center",gap:"var(--sp-3)",marginBottom:"0.4rem"}}>
         <div style={{width:4,height:24,background:s.color,flexShrink:0}}></div>
-        <h3 style={{color:s.color,margin:0,fontSize:"var(--text-md)",fontWeight:700,flex:1}}>{s.title}</h3>
-        <span style={{fontSize:"var(--text-lg)",color:"var(--text-muted)",transform:isOpen?"rotate(180deg)":"none",transition:"transform .2s ease",flexShrink:0}}>⌄</span>
+        <h3 id={"fold-"+s.id} style={{color:s.color,margin:0,fontSize:"var(--text-md)",fontWeight:700,flex:1}}>{s.title}</h3>
+        <FoldSign open={isOpen} title={"fold-"+s.id} style={{flexShrink:0}}/>
       </div>
       <div style={{display:"flex",gap:"0.35rem",flexWrap:"wrap",paddingLeft:"0.6rem"}}>
         {pk.map(function(k){return s.params[k]?<span key={k} style={{fontFamily:mono,fontSize:"var(--text-xs)",fontWeight:500,padding:"var(--sp-1) 0.45rem",borderRadius:14,background:"rgba(255,255,255,0.04)",color:"var(--text-muted)"}}>{s.params[k]}</span>:null;})}

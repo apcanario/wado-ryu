@@ -56,7 +56,9 @@ export function ExamDetailView({grade,onNav,onMenu,onHome}){
   // One uniform row — whole-row tap + › chevron, matching Ohyo/Kihon everywhere.
   const renderRow=(key,label,target,desc)=>{
     const clickable=!!(target&&onNav);
-    return <div key={key} onClick={clickable?()=>onNav(target):undefined} style={{background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px solid rgba(255,255,255,0.04)",borderRadius:14,padding:"var(--sp-5)",marginBottom:"0.45rem",cursor:clickable?"pointer":"default"}}>
+    // a row that leads on is reached by a key too. It stays a div, so that its text can still be marked
+    const press=clickable?{role:"button",tabIndex:0,onClick:()=>onNav(target),onKeyDown:e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();onNav(target);}}}:null;
+    return <div key={key} {...press} style={{background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",border:"1px solid rgba(255,255,255,0.04)",borderRadius:14,padding:"var(--sp-5)",marginBottom:"0.45rem",cursor:clickable?"pointer":"default"}}>
       <div style={{fontWeight:700,fontSize:"var(--text-base)",color:"var(--text-primary)",display:"flex",alignItems:"center",gap:"0.4rem"}}>
         <span>{label}</span>
         {target&&<span style={{fontSize:"var(--text-sm)",color:ex.color}}>{"›"}</span>}
