@@ -12,10 +12,10 @@
 html,body{overscroll-behavior-x:none}html{font-size:112.5%}
 [data-theme="light"] button[style*="linear-gradient(160deg"],
 [data-theme="light"] div[style*="linear-gradient(160deg"] {
-  background: linear-gradient(160deg, rgba(196,18,48,0.12) 0%, var(--surface-bg) 40%, #f5f3ee 100%) !important;
+  background: linear-gradient(160deg, var(--accent-red-faint) 0%, var(--surface-bg) 40%, #f5f3ee 100%) !important;
   border-color: rgba(0,0,0,0.10) !important;
 }
-/* A field has the ground of a card in light mode too, a little paler in its corner, where the waiting words stand (4.45 before, 4.75 now), and keeps its own edge. Without this it is black with black words. */
+/* A field has the ground of a card in light mode too, and keeps its own edge. A stronger red in the corner than this one takes small texts under 4.5. Without this it is black with black words. */
 [data-theme="light"] input[style*="linear-gradient(160deg"] { background: linear-gradient(160deg, var(--accent-red-faint) 0%, var(--surface-bg) 40%, #f5f3ee 100%) !important; }
 input::placeholder { color: var(--text-muted); opacity: 1; }
 /* Three lines that keep a colour of dark mode in their style: the edge of the filter button, the edge of the small words for muscles, the line in an open card */
@@ -70,6 +70,8 @@ body{background:var(--bg);color:var(--text-primary);font-family:'DM Sans',system
 .lib-filter-panel{overflow:hidden;max-height:0;transition:max-height .2s ease}
 .lib-filter-panel.open{max-height:680px}
 input, button, select, textarea { font-family: 'DM Sans', sans-serif; }
+/* The sign of a card that folds is a button that looks as the sign did */
+.foldsign{appearance:none;background:none;border:0;padding:0;margin:0;font:inherit;letter-spacing:inherit;text-align:inherit;cursor:inherit;user-select:inherit}
 
 /* === v69: Portuguese translations for Suzuki 1967 content (history, principles, kihon kyusho/junbi, kata intro, prologue) === */
 /* === v58: Tile & Card Class System === */

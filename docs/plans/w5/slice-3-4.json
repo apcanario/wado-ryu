@@ -1,0 +1,6 @@
+{
+  "the sign of a card is a button": "^(span tag: span -> button|button \\+(type=button|aria-expanded=(true|false)|aria-labelledby=fold-\\S+|aria-label=(Zonas de Risco de Lesão|Injury Hotspots)))$",
+  "a title has an id": "^(div|h3|span) \\+id=fold-\\S+$",
+  "a row of an exam says that it is a button": "^div \\+(role=button|tabindex=0)$",
+  "the paler corner of a card, light": "^(div|button) background-image: linear-gradient\\(160deg, rgba\\(196, 18, 48, 0\\.12\\) 0%, rgb\\(250, 250, 248\\) 40%, rgb\\(245, 243, 238\\) 100%\\) -> linear-gradient\\(160deg, rgba\\(196, 18, 48, 0\\.08\\) 0%, rgb\\(250, 250, 248\\) 40%, rgb\\(245, 243, 238\\) 100%\\)$"
+}

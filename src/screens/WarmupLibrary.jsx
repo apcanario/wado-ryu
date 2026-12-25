@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { WARMUP_DATA } from '../content/index.js';
 import { mono } from '../parts/fonts.js';
+import { FoldSign } from '../parts/fold.jsx';
 import { LANG } from '../language.js';
 import { PageShell } from '../parts/page.jsx';
 import { smL, smSec, smPara, smList, smNote } from '../parts/strength.jsx';
@@ -40,10 +41,10 @@ export function WarmupLibrary({onMenu,onHome}){
               return <div key={o.id} className="content-card" style={{padding:"var(--sp-4) 0.85rem",boxShadow:"0 2px 12px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.02)"}}>
                 <div onClick={function(){setOpen(isOpen?null:o.id);}} style={{cursor:"pointer",display:"flex",justifyContent:"space-between",alignItems:"flex-start",gap:"0.6rem"}}>
                   <div style={{flex:1,minWidth:0}}>
-                    <div style={{fontWeight:700,fontSize:"var(--text-base)",color:"var(--text-primary)",lineHeight:1.3}}>{smL(o.name)}</div>
+                    <div id={"fold-"+o.id} style={{fontWeight:700,fontSize:"var(--text-base)",color:"var(--text-primary)",lineHeight:1.3}}>{smL(o.name)}</div>
                     {S.duration&&<div style={{fontFamily:mono,fontSize:"var(--text-sm)",color:"var(--text-muted)",marginTop:"0.2rem"}}>{smL(S.duration)}</div>}
                   </div>
-                  <span style={{fontSize:"var(--text-lg)",color:"var(--text-muted)",transform:isOpen?"rotate(180deg)":"none",transition:"transform .2s ease",flexShrink:0}}>⌄</span>
+                  <FoldSign open={isOpen} title={"fold-"+o.id} style={{flexShrink:0}}/>
                 </div>
                 {isOpen&&<div className="line-in" style={{marginTop:"0.7rem",paddingTop:"0.7rem",borderTop:"1px solid #1e1e24"}}>
                   {o.description&&smSec(LANG==='pt'?"DESCRIÇÃO":"DESCRIPTION",col,smPara(smL(o.description)))}
