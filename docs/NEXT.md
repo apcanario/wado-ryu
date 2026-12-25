@@ -10,3 +10,4 @@ Where: C-cloud | Model: any
 Paste:
   Read AGENTS.md and docs/NEXT.md. Run `npm ci`. Do board item 02, one pull request.
 Notes:
+- 25 Dec 2026: three names of `design/tokens.json` moved to one group (changelog); the portfolio takes them with its next snapshot.

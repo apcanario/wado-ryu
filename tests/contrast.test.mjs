@@ -45,3 +45,12 @@ test("each pair that a style of the page names is in the list", () => {
   assert.ok(found.length >= 3, `only ${found.length} pairs found: the search is broken`);
   assert.deepEqual(found.filter((p) => !list.includes(p) && !/-faint$/.test(p)), [], "put these in the pairs of design/tokens.json");
 });
+
+// The token tools of the toolkit refuse a name that stands in two tiers, and a site that reads this file then loses its page of it (25 December 2026).
+test("a token name stands in one tier, the same in every set", () => {
+  const tiers = {};
+  for (const set of Object.values(JSON.parse(read("design/tokens.json")).sets)) {
+    for (const [tier, tokens] of Object.entries(set)) for (const name of Object.keys(tokens)) (tiers[name] ??= new Set()).add(tier);
+  }
+  assert.deepEqual(Object.keys(tiers).filter((name) => tiers[name].size > 1), []);
+});
