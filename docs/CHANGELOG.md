@@ -2,6 +2,13 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 25 Dec 2026 · The part `cases` of the check in two halves (board item 17)
+
+Pedro said yes to these lines. Models: not named here, by a rule of this run.
+
+- `.agent/gate.toml`: `cases-page` and `cases-net` in place of `cases`, with their seconds. The same 69 cases, each in one half.
+- Not measured on GitHub yet: a change of this file alone starts no test. The next pull request that changes the site shows the minutes; item 17 stays open until three are under 5.
+
 ## 25 Dec 2026 · The check of a pull request in less time, and a lighter first visit (row W6, board item 17)
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
