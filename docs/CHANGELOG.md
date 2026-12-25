@@ -11,6 +11,7 @@ Asked by the conductor session of Pedro's restructure run. The plan: `docs/plans
 - A browser with no modal dialog keeps the drawer of before. A case takes the dialog away from the browser and runs all that the old drawer did.
 - Repaired, a fault of the trial: after a search with the Enter key the drawer could open again by itself. It shut while the key was still down, the focus went back to Menu, and the rest of the same press met Menu. An old case found it when the switch went; the new case ran with less motion, where it does not happen.
 - Five planted faults.
+- Repaired in the proof: a case that stopped in the same way on the page of the record was forgiven, so a browser that died was green. It is red now.
 - The record of the proof is made again: no look at rest, no text and no picture changed; the open drawer did, in the 64 presses of Menu. Two old cases say what the drawer does now with Escape and Tab.
 - Not tested: a person with a screen reader, a real phone, Safari, Firefox.
 
