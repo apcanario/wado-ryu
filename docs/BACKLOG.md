@@ -51,6 +51,18 @@ What is known about cases (tests/front/cases.mjs, offline.mjs, feel() in front.m
 
 First idea: the same cases as two parts, the worker and the pictures in one, all others in the other. The list of parts is in .agent/gate.toml, a guarded file, so the change needs the label. Not measured yet: the seconds of each case; measure that first. Do not take a case away and do not shorten a wait that waits for the page.
 
+#### State on 25 December 2026 (row W6)
+
+`cases` on GitHub takes 248, 321, 283 and 351 s now, in four runs (425 before). On a slow machine there it is still over the limit. The halves `cases-page` and `cases-net` exist in `tests/front/front.mjs` and take 124 and 125 s on a quiet machine. What is left is the guarded file `.agent/gate.toml`, with the label `guard-change`:
+
+    [smoke]
+    parts = ["first", "again", "wide", "press-pt", "press-en", "cases-page", "cases-net", "live"]
+    [split.seconds]   # in place of the line cases = 150
+    cases-page = 170
+    cases-net = 130
+
+Tried in a copy: `gate.py split` gives seven machines in place of six, each half on its own. The slowest part is then press-en (121 to 201 s) or a half.
+
 ## Done
 
 ### 15-two-leftovers-of-dark-mode-grey-words-in-the-fie · Two leftovers of dark mode: grey words in the fields, and dark lines in light mode (S · closed 2026-12-24)

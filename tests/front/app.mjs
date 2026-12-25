@@ -25,8 +25,10 @@ const PATH = '/wado-ryu/', AT = /^(\/old)?\/wado-ryu\//; // the site is not at t
 const parts = dir => ['index.html', ...Object.keys(source(dir))], plain = f => f.replace(/-[\w-]{8}(\.\w+)$/, '$1');
 const git = (...a) => execFileSync('git', a, { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 28 });
 const change = (what, text, how) => { const next = how(text); if (next === text) throw new Error(`the plant in ${what} changes nothing`); return next; };
-/** The site as a list: { file: bytes }. */
-export function site(from = ROOT, plant = {}) {
+/** The site as a list: { file: bytes }. A build takes a second and stops everything else here meanwhile, so each site is built one time in a run: the same place and the same plant give the same bytes. The list is a new one each time; its bytes are not to be changed. */
+export function site(from = ROOT, plant = NONE) { const had = builds.get(plant) ?? new Map(); builds.set(plant, had); if (!had.has(from)) had.set(from, make(from, plant)); return new Map(had.get(from)); }
+const NONE = {}, builds = new WeakMap();
+function make(from, plant) {
   const commit = from.startsWith('git:') && from.slice(4), in_ = f => (commit ? git('ls-tree', '--name-only', commit, f).length : existsSync(join(from, f))), out = new Map();
   const dir = mkdtempSync(join(tmpdir(), 'site-')), take = d => { for (const f of readdirSync(d, { recursive: true, withFileTypes: true })) if (f.isFile()) { const p = join(f.parentPath, f.name); out.set(relative(d, p).split(sep).join('/'), readFileSync(p)); } };
   try {
@@ -43,12 +45,12 @@ export function site(from = ROOT, plant = {}) {
     for (const x of list) if (how) { const text = x.endsWith('.jpg') ? 'latin1' : 'utf8'; out.set(x, Buffer.from(change(f, out.get(x).toString(text), how), text)); } else out.delete(x); }
   return out;
 }
-/** A server with one site at /wado-ryu/. `now`: the files; a case can put others in their place while a tab is open. `rule`: file => 'cut' (no answer), 'gone' (404), a text that comes in place of the file, { status }, { half: 'cut' or 'stop' } (half of the file, then an end or nothing more), 'never' (no answer and no end), or milliseconds to wait. */
-export async function serve(from = ROOT, plant = {}) { return host(site(from, plant)); }
+/** A server with one site at /wado-ryu/. `now`: the files; a case can put others in their place while a tab is open. `rule`: file => 'cut' (no answer), 'gone' (404), a text that comes in place of the file, { status }, { half: 'cut' or 'stop' } (half of the file, then an end or nothing more), 'never' (no answer and no end), milliseconds to wait, or { until }: a promise, the answer waits for it. */
+export async function serve(from = ROOT, plant = NONE) { return host(site(from, plant)); }
 export async function host(files) {
   const s = { now: files, rule: () => undefined, log: [] };
   const server = createServer(async (q, r) => { const path = decodeURIComponent(new URL(q.url, 'http://x').pathname), file = AT.test(path) ? path.replace(AT, '') || 'index.html' : null, rule = s.rule(file), body = rule === 'gone' ? undefined : typeof rule === 'string' ? Buffer.from(rule) : s.now.get(file);
-    if (rule === 'cut') { r.destroy(); return; } if (rule === 'never') return; if (rule?.status) { r.writeHead(rule.status); r.end(); return; } if (typeof rule === 'number') await new Promise(d => setTimeout(d, rule));
+    if (rule === 'cut') { r.destroy(); return; } if (rule === 'never') return; if (rule?.status) { r.writeHead(rule.status); r.end(); return; } if (typeof rule === 'number') await new Promise(d => setTimeout(d, rule)); if (rule?.until) await rule.until;
     if (!body) { r.writeHead(path === '/favicon.ico' ? 204 : 404); r.end(); return; }
     const etag = `"${createHash('sha256').update(body).digest('hex').slice(0, 16)}"`, head = { 'content-type': typeof rule === 'string' ? 'text/html' : TYPES[extname(file)] ?? 'application/octet-stream', etag, 'content-length': body.length, 'cache-control': path.startsWith('/old') ? 'max-age=0' : 'max-age=600' }; // GitHub Pages says 600 seconds; under /old they are over
     const same = q.headers['if-none-match'] === etag; s.log.push({ file, bytes: same ? 0 : body.length, status: same ? 304 : 200 }); if (same) delete head['content-length']; r.writeHead(same ? 304 : 200, head); if (rule?.half && !same) { r.write(body.subarray(0, body.length / 2), () => { if (rule.half === 'cut') setTimeout(() => r.destroy(), 100); }); return; } r.end(same ? undefined : body); });
@@ -107,8 +109,8 @@ export async function browser({ live = false, broken = [], slow = {}, many = 8 }
 const phone = (width, height) => ({ viewport: { width, height }, isMobile: true, hasTouch: true });
 export const SCREENS = { p390: phone(390, 844), w580: phone(580, 900), t768: phone(768, 1024), w1000: { viewport: { width: 1000, height: 800 } }, d1440: { viewport: { width: 1440, height: 900 } } };
 
-/** One person with one browser: a screen, a language, a mode. A new page has an empty storage but for `saved`. */
-export async function open(b, url, { screen = 'p390', saved = {}, low = false, flat = false, blocked = false, held = true, lasting = false } = {}) {
+/** One person with one browser: a screen, a language, a mode. worker: false is a browser that has none (then nothing fetches the 167 pictures beside the page). A new page has an empty storage but for `saved`. */
+export async function open(b, url, { screen = 'p390', saved = {}, low = false, flat = false, blocked = false, held = true, lasting = false, worker = true } = {}) {
   const context = await b[lasting ? 'lasting' : 'newContext']({ ...SCREENS[screen], reducedMotion: low ? 'reduce' : 'no-preference', locale: 'en-GB', timezoneId: 'UTC' }), page = await context.newPage(), cdp = await context.newCDPSession(page);
   const said = [], asked = [], failed = [];
   page.on('pageerror', e => said.push(`error ${e.message.split('\n')[0]}`));
@@ -122,6 +124,7 @@ export async function open(b, url, { screen = 'p390', saved = {}, low = false, f
     else try { if (!sessionStorage.getItem('__t')) { sessionStorage.setItem('__t', '1'); for (const [k, v] of Object.entries(saved)) localStorage.setItem(k, v); } } catch { /* a frame of another host */ }
     if (flat) delete Document.prototype.startViewTransition; // the change of a view, without its film: faster, the same end
   }, { saved, flat, blocked });
+  if (!worker) await context.addInitScript(() => { delete Navigator.prototype.serviceWorker; });
   await context.addInitScript(PAGE);
   // A page that draws no more frames gives no answer and no error: then this says so, and the run goes on.
   const soon = (work, what) => { let clock; return Promise.race([work, new Promise((_, no) => { clock = setTimeout(() => no(new Error(`no answer in 60 s: ${what}`)), 60000); })]).finally(() => clearTimeout(clock)); };
@@ -133,10 +136,14 @@ export async function open(b, url, { screen = 'p390', saved = {}, low = false, f
     go: async hash => { await soon(page.evaluate(h => new Promise(done => { if (location.hash === h) return done(); addEventListener('hashchange', done, { once: true }); location.hash = h; }), hash), `go to ${hash}`); await call('settle'); },
     click: async at => { await page.evaluate(at => window.__t.find(at).click(), at); await call('settle'); },
     where: () => page.evaluate(() => location.hash),
+    /** A picture as base64, of the top `height` of the page or of what the screen shows: the same pixels as page.screenshot(), packed for speed and not for size. */
+    picture: async height => (await soon(cdp.send('Page.captureScreenshot', { format: 'png', optimizeForSpeed: true, ...(height && { captureBeyondViewport: true, clip: { x: 0, y: 0, width: page.viewportSize().width, height, scale: 1 } }) }), 'a picture')).data,
     stored: () => page.evaluate(() => { try { return Object.entries(localStorage).map(([k, v]) => `${k}=${v}`).sort().join(' ') || 'nothing'; } catch { return 'blocked'; } }),
     close: () => context.close().catch(() => {}) };
   return app;
 }
+// A small page of another kind goes before each address: the page keeps the cards of one kind from one item to the next (what is open, what has come), so without it a look hangs on the address before.
+export const between = hash => (/^#\/exam/.test(hash) ? '#/kata/nope' : '#/exam/nope');
 export async function pool(jobs, n, work) { // n at a time; the order of the results is that of the jobs
   const out = []; let i = 0;
   await Promise.all(Array.from({ length: Math.min(n, jobs.length) }, async () => { while (i < jobs.length) { const k = i++; out[k] = await work(jobs[k]); } }));

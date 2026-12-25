@@ -2,6 +2,7 @@
 // The icon face holds only the icons of src/fonts/icons.txt. The name of an icon is text: one that is not in the face is drawn as its name.
 // So the list must be the names in src/, also those that come from data. That the face really has each of them: the case "faces" of tests/front/.
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import ts from "typescript";
@@ -9,6 +10,13 @@ import { source } from "./source.mjs";
 
 const read = (file, how = "utf8") => readFileSync(new URL(`../${file}`, import.meta.url), how);
 const list = read("src/fonts/icons.txt").split("\n").filter(Boolean);
+/** The faces from which tools/faces.py takes the outlines that the page never asks for: [the file of Google, ours]. */
+const CUT = {
+  "material-symbols-rounded.woff2": ["5a998b26d298195b72abd6f99de4c52f834076f0417ecc844625300aa103f8fd", "34fa6e825389948d47765f95ba74b608c680a045f7691bea8f39c8e87e0a3351"],
+  "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2": ["9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543", "5fd74625ad044cf0e648e3c3c0e740c1532479e3c3e2abfc0eae88da3df64b11"],
+  "rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2": ["a5d38fe99f930275684999b462c7123faa063d9e44e73b4b241723d884aa0f49", "9abcd565ad320048d62f3c4ae383551ffaa7e136c627fa90c0d57e9f2ac7cbac"],
+};
+const sha = (file) => createHash("sha256").update(read(file, null)).digest("hex");
 const strings = (node) => ts.isStringLiteral(node) ? [node.text] : ts.isConditionalExpression(node) ? [strings(node.whenTrue), strings(node.whenFalse)].map((s) => s ?? [null]).flat() : [null];
 
 /** The icons that the sources name: MI({name:"x"}), icon:"x", icon="x", and the second word of each row of CM. unknown: a name that comes from another place. */
@@ -48,7 +56,7 @@ test("a new icon in the screens or in the data is found", () => {
   }
 });
 
-test("the faces and their style sheets are those of Google, but for the address", () => {
+test("the faces and their style sheets are those of Google, but for the address and the cut", () => {
   const theirs = readdirSync(new URL("front/outside/", import.meta.url)), ours = readdirSync(new URL("../src/fonts/", import.meta.url));
   assert.deepEqual(ours.sort(), theirs.sort());
   for (const f of theirs) if (f.endsWith(".css")) {
@@ -56,5 +64,13 @@ test("the faces and their style sheets are those of Google, but for the address"
     const at = (css) => [...css.matchAll(/url\(([^)]*)\)/g)].map((m) => m[1].split("/").at(-1));
     if (f === "text.css") assert.deepEqual(at(read(`src/fonts/${f}`)), at(read(`tests/front/outside/${f}`)));
     for (const [, url] of read(`src/fonts/${f}`).matchAll(/url\(([^)]*)\)/g)) assert.ok(url.startsWith("./") && existsSync(new URL(url, new URL("../src/fonts/", import.meta.url))), `${f}: ${url}`);
-  } else assert.ok(read(`src/fonts/${f}`, null).equals(read(`tests/front/outside/${f}`, null)), f);
+  } else if (CUT[f]) assert.deepEqual([sha(`tests/front/outside/${f}`), sha(`src/fonts/${f}`)], CUT[f], `${f}: not what tools/faces.py makes of the file of Google`);
+  else assert.ok(read(`src/fonts/${f}`, null).equals(read(`tests/front/outside/${f}`, null)), f);
+});
+
+test("the page asks the cut faces for nothing that was cut away", () => {
+  const settings = Object.values({ ...source(), page: read("index.html") }).flatMap((t) => t.match(/font-?variation-?settings[^;}]*/gi) ?? []);
+  assert.deepEqual([...new Set(settings)], ["font-variation-settings:'FILL' 0,'wght' 300,'GRAD' 0,'opsz' 24"]);
+  const weights = [...read("src/fonts/text.css").matchAll(/font-family: 'DM Sans';\s*font-style: normal;\s*font-weight: ([^;]+);/g)].map((m) => Number(m[1]));
+  assert.ok(weights.length && weights.every((w) => w >= 400 && w <= 1000), `the weights of DM Sans: ${weights}`);
 });

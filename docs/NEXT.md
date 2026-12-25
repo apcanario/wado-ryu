@@ -1,11 +1,11 @@
-Row W5, the handbook on the shared parts: DONE
+Row W6, the check of a pull request in less time and a lighter first visit: DONE but for one guarded line
 Ran in: C-cloud (model not named, by a rule of this run)
-Did: the keys of the filter rows and the drawer from the library (`src/lib`, by copy with a lock); a key reaches the 222 cards and the 165 rows of the exams; states and names for a screen reader; the ring of the fields.
-Evidence: docs/CHANGELOG.md, 24 and 25 Dec 2026; docs/plans/w5/slice-*.json with `node tests/front/named.mjs <commit> <list>`; tests/front/record/behaviour.txt.
-Not verified: a hover, letters filled with a gradient, a real phone, Safari, Firefox. One look at a phone: light mode, open the drawer, type a word. And the older one: open the site, wait one minute, flight mode, reload, open three kata.
-Rulings: pressed buttons and no radios; no tap goes through the library; `disclosure` stays out.
-For Pedro: (1) Say yes or no, by name, to `archive/html-versions/` leaving `main` (docs/plans/2026-12-23-refactor.md, part 3). (2) From row WADO-CASE: the check "A phone, in my hand" says more than the record shows.
-NEXT: board item 17, the check of a pull request under 5 minutes (after the next train of the toolkit); before that board item 02
+Did: `cases` on GitHub from 425 s to 248, 321, 283 and 351 s, the same cases and planted faults; the two halves `cases-page` and `cases-net`; three faces from 133 to 51 kB with the same pixels (`tools/faces.py`).
+Evidence: docs/CHANGELOG.md, 25 Dec 2026; the record of tests/front/ is not changed; 144 of 144 planted faults found.
+Not verified: a real phone, Safari, Firefox. One look at a phone: light mode, open the drawer, type a word. And the older one: open the site, wait one minute, flight mode, reload, open three kata.
+Rulings: no preload of the faces (the first words would come later); no cut of a face that rounds a number.
+For Pedro: (1) The two lines of `.agent/gate.toml` in board item 17 (label `guard-change`). (2) Say yes or no, by name, to `archive/html-versions/` leaving `main` (docs/plans/2026-12-23-refactor.md, part 3). (3) From row WADO-CASE: the check "A phone, in my hand" says more than the record shows.
+NEXT: the split of board item 17 when the label is given; then board item 02
 Where: C-cloud | Model: any
 Paste:
   Read AGENTS.md and docs/NEXT.md. Run `npm ci`. Do board item 02, one pull request.
