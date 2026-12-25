@@ -58,6 +58,7 @@ src/
   tokens.css                                # Built from design/tokens.json by `npm run tokens`; never edit by hand
   fonts/                                    # The faces, the two style sheets, icons.txt (the icons that the icon face holds)
 vite.config.mjs                             # The build: dist/ (not in git), all that the deploy sends (tests/deploy.test.mjs has the list)
+tools/faces.py                              # Takes the outlines that the page never asks for out of three faces: tests/front/outside/ -> src/fonts/
 tools/sw.js, tools/way-back.js              # The worker for a visit with no network, and the one that takes it away
 CLAUDE.md                                   # This file
 design/                                     # tokens.json (the one source of CSS custom properties) and its report
