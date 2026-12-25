@@ -2,10 +2,13 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
-## 25 Dec 2026 · The check of a pull request under 5 minutes, and a lighter first visit (row W6, board item 17)
+## 25 Dec 2026 · The check of a pull request in less time, and a lighter first visit (row W6, board item 17)
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
 
+- The part `cases` on GitHub, set-up and all: 425 s before (355 to 455 over some days); now 248, 321 and 283 s, one run after the other. The machines there differ by a third. So the limit of 5 minutes is met on most of them and not on all: item 17 stays open. On one quiet machine here: 343 s before, 248 s now.
+- What closes it is a split in two halves, 124 and 125 s here: two lines in `.agent/gate.toml`, a guarded file. They are in item 17, tried in a copy, not applied.
+- 142 of 142 planted faults found, and two new ones.
 - The same 69 cases, the same record, less work for the machine. Each version of the site is built one time in a run; the cases built it again and again, and each build stopped all else.
 - A long case runs in shares, side by side. The longest begin first.
 - The cases of contrast and lines go through all addresses with one page, as the looks do, and not with a new visitor for each address.
@@ -15,7 +18,7 @@ Asked by the conductor session of Pedro's restructure run. Models: not named her
 - The cases that wait for the worker run six at a time and not three: they wait, the machine does not work. No wait and no limit is shorter.
 - A fresh reader found one thing that this had made weaker: a press that empties a shared page left nothing to measure on the addresses after it, and the case said "none". Now it stops with the address. Two new planted faults.
 - The second run on GitHub was red, and right: the case of the picture that a person waits for had half a second of room between its fixed waits. The server holds that picture now until the case lets it go. And a line that four shares wrote, each with another past, is written by one.
-- The cases can run as two halves, `cases-page` (46) and `cases-net` (23): `tests/front/front.mjs` knows the names. The gate does not use them yet: its list is in a guarded file.
+- The cases can run as two halves, `cases-page` (46) and `cases-net` (23): `tests/front/front.mjs` knows the names. The gate does not use them yet.
 - Tried and left: fewer cases at one time (249 s against 235 s).
 
 **A lighter first visit.** Measured with `tests/front`'s browser on a line of 1.6 Mbit/s with 150 ms, processor four times slower, seven visits, two rounds, before and after in turns.
