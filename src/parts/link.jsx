@@ -7,5 +7,6 @@ import { viewToHash } from '../routes.js';
 export function Go({to,onNav,className,children,...rest}){
   // with a key of the keyboard held (Ctrl, Cmd, Shift, Alt) a click is an order to the browser: a new tab, a new window, a download
   const click=e=>{if(e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey) return;e.preventDefault();onNav(to);};
-  return <a {...rest} className={"go"+(className?" "+className:"")} href={viewToHash(to)} onClick={click}>{children}</a>;
+  // a hand that slides some pixels while it clicks would drag the link away, and no click would come: a button never did that
+  return <a draggable={false} {...rest} className={"go"+(className?" "+className:"")} href={viewToHash(to)} onClick={click}>{children}</a>;
 }

@@ -51,7 +51,7 @@ src/
   app.jsx                                   # The start: which screen an address shows
   routes.js, language.js                    # The addresses; LANG, and setLang, the one place that writes it
   screens/<Name>.jsx                        # The 30 screens, one file each
-  parts/                                    # What the screens share: page.jsx (bar, drawer, frame), library.jsx (filters, cards), ...
+  parts/                                    # What the screens share: page.jsx (bar, drawer, frame), link.jsx (each tile or button that leads to an address: use Go, no button), library.jsx (filters, cards), ...
   lib/                                      # Keys and focus from ui/lib of apcanario/toolkit, by copy, with lock.json. Never edit; `python3 <toolkit>/ui/take.py --into src/lib` takes it again
   content/en, content/pt, content/both      # The content, one file for each part; both/: entries that hold the two languages, or none. index.js gives them their names
   pictures.js, pictures/<group>/<key>.jpg   # The 167 pictures, and the size of each one; a new picture needs both (tests/pictures.test.mjs)

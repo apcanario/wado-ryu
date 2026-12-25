@@ -135,14 +135,15 @@ export const PLANTS = [
   { name: 'Space on a row of an exam does nothing', files: page('if(e.key==="Enter"||e.key===" ")', 'if(e.key==="Enter")'), cases: ['exam: a key'] },
   { name: 'a row has lost the words over it', files: first('<FilterLabel id="filter-1">', '<FilterLabel>'), cases: ['library: the keys'] },
   // ---- tiles are links, and the language that the page says (2026-12-25) ----
-  { name: 'a tile is a button again', files: { 'src/parts/link.jsx': t => t.replace('<a {...rest}', '<button {...rest}').replace('</a>', '</button>') }, looks: [D + '#/kata'], cases: ['tiles: a new tab'] },
+  { name: 'a tile is a button again', files: { 'src/parts/link.jsx': t => t.replace('<a draggable={false} {...rest}', '<button {...rest}').replace('</a>', '</button>') }, looks: [D + '#/kata'], cases: ['tiles: a new tab'] },
   { name: 'the address of a tile is not the one that it leads to', files: page('href={viewToHash(to)} onClick={click}', 'href={viewToHash(to.id==="chinto"?{type:"kata"}:to)} onClick={click}'), cases: ['tiles: each one'] },
   { name: 'a click with Ctrl stays in the same tab', files: page('e.ctrlKey||', ''), cases: ['tiles: a new tab'] },
   { name: 'a click with Shift stays in the same window', files: page('e.shiftKey||', ''), cases: ['tiles: a new tab'] },
-  { name: 'a click on a tile goes two steps in the history', files: page('e.preventDefault();onNav(to);};\n  return <a', 'onNav(to);};\n  return <a'), cases: ['tiles: a new tab', 'history'] },
+  { name: 'a click on a tile goes two steps in the history', files: page('e.preventDefault();onNav(to);', 'onNav(to);'), cases: ['tiles: a new tab', 'history'] },
   { name: 'the menu of the browser is forbidden', files: page('href={viewToHash(to)} onClick={click}', 'href={viewToHash(to)} onContextMenu={e=>e.preventDefault()} onClick={click}'), cases: ['tiles: a new tab'] },
+  { name: 'a hand that slides while it clicks drags the tile away', files: page('<a draggable={false} {...rest}', '<a {...rest}'), cases: ['tiles: a new tab'] },
   { name: 'a tile has the line of a link', files: page('text-decoration:none;display:inline-block}', 'display:inline-block}'), looks: [D + '#/wkf-rules'] },
-  { name: 'a tile with no class is dark in light mode', files: page(':is(button,a)[style*=', 'button[style*='), looks: [L + '#/wkf-rules'] },
+  { name: 'a tile with no class is dark in light mode', files: page('[data-theme="light"] a[style*="linear-gradient(160deg"],\n', ''), looks: [L + '#/wkf-rules'] },
   { name: 'the page says English while it is in Portuguese', files: { 'src/language.js': t => t.replace('\nsay();\n', '\n'), 'index.html': t => t.replace('<html lang="pt">', '<html lang="en">') }, looks: [D + '#/'], cases: ['language and mode'] },
   { name: 'the page does not say that the language changed', files: page('LANG=l;say();', 'LANG=l;'), cases: ['language and mode'] },
   // ---- contrast (2026-12-24) ----

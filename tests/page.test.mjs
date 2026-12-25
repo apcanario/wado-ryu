@@ -20,19 +20,21 @@ test("the first styles of the page begin with src/tokens.css", () => {
   assert.match(source[0].trimStart(), /^(@import "[^"]+";\n)*@import "\.\/src\/tokens\.css";\n/);
 });
 
-const DECLARED = /(?<=[{;]\s*)--[\w-]+(?=\s*:)/g;
+const DECLARED = /(?<=[{;}]\s*)--[\w-]+(?=\s*:)|(?<=@property\s+)--[\w-]+/g;
 const inCss = (css) => css.replace(/\/\*[\s\S]*?\*\//g, "").match(DECLARED) ?? [];
-/** In text that is no script: `style="--x: 1px"` of a tag, and `"--x": "1px"` of data that a screen could put in a style. */
-const inText = (text) => [...text.matchAll(/(?<![\w(-])(--\w[\w-]*)["']?\s*:/g)].map((m) => m[1]);
+/** In text that is no script: `style="--x: 1px"` of a tag, `"--x": "1px"` of data that a screen could put in a style, and a script in an attribute (onclick). */
+const inText = (text) => [...bare(text).matchAll(/(?<![\w(-])(--\w[\w-]*)["']?\s*:|setProperty\(\s*["'`]?(--[\w-]*)|@property\s+(--[\w-]+)/g)].map((m) => m[1] ?? m[2] ?? m[3]);
 /** In a script: each string that is the name of a custom property (the key of a style, setProperty, registerProperty, a name in a constant) or that declares one
- *  (cssText, setAttribute, a <style>). A name that is put together counts by its beginning, `--`. var(--x) reads and is free; so are the two calls that only read or take away. */
+ *  (cssText, setAttribute, a <style>). A name that is put together counts by its beginning, `--`. var(--x) reads and is free; so is what stands in the two calls that only read or take away.
+ *  A name in a constant counts also when it is only read later: write it in the call. */
 const READS = new Set(["getPropertyValue", "removeProperty"]);
 function inScript(code) {
   const out = [];
   (function visit(node) {
-    const call = node.parent && ts.isCallExpression(node.parent) && node.parent.expression.name?.text;
+    let up = node.parent; while (up && !ts.isCallExpression(up) && !ts.isFunctionLike(up)) up = up.parent;
+    const call = up && ts.isCallExpression(up) && up.expression.name?.text;
     if (typeof node.text === "string" && node.kind >= ts.SyntaxKind.FirstLiteralToken && node.kind <= ts.SyntaxKind.LastTemplateToken && !READS.has(call)) {
-      out.push(...[...node.text.matchAll(/(?<![\w(-])(--\w[\w-]*(?=["']?\s*:)|--[\w-]*$)/g)].map((m) => m[1]));
+      out.push(...[...node.text.matchAll(/(?<![\w(-])(--\w[\w-]*(?=["']?\s*:)|--[\w-]*$|(?<=@property\s+)--[\w-]+)/g)].map((m) => m[1]));
     }
     ts.forEachChild(node, visit);
   })(ts.createSourceFile("x.jsx", code, ts.ScriptTarget.ESNext, true, ts.ScriptKind.JSX));
@@ -63,9 +65,11 @@ test("a custom property that is set inline is found, and one that is only read i
     "cssText": ["a.js", 'e.style.cssText="color:red;--x:1px"'], "setAttribute": ["a.js", "e.setAttribute('style','--x: 1px')"], "a style sheet in a screen": ["a.jsx", "<style>{`.a{--x:1px}`}</style>"], "markup as text": ["a.js", `e.innerHTML='<i style="--x:1px">'`], "registerProperty": ["a.js", "CSS.registerProperty({name:'--x',inherits:true})"],
     "a style attribute of index.html": ["i.html", '<div id="root" style="color:red;--x:1px"></div>'], "a style block": ["i.html", "<style>.a{--x:1px}</style>"], "a script of index.html": ["i.html", "<script>b.style.setProperty('--x',1)</script>"],
     "a text of the content": ["a.txt", '<p style="--x:1px">a</p>'], "a value of the content": ["a.json", '{"style":{"--x":"1px"}}'], "a style sheet": ["a.css", ".a{color:red;--x:1px}"],
+    "after a rule in a rule": ["a.css", ".a{.b{color:red}--x:1px}"], "@property": ["a.css", '@property --x{syntax:"*";inherits:true;initial-value:1px}'], "@property in a screen": ["a.jsx", "<style>{`@property --x{inherits:true}`}</style>"],
+    "a script in an attribute": ["i.html", `<body onload="this.style.setProperty('--x',1)">`], "a script in an attribute of a text": ["a.txt", `<i onclick="this.style.setProperty('--x',1)">a</i>`],
   };
   for (const [what, [name, text]] of Object.entries(PLANTED)) assert.equal(sets({ [name]: text }).length, 1, `${what}: ${text}`);
-  const FREE = { "a.jsx": '<i style={{color:"var(--x)",border:"1px solid var(--x)",n:a--,m:"a -- b: c"}}/>', "b.js": 'getComputedStyle(e).getPropertyValue("--x");e.style.removeProperty("--x")', "c.txt": "| a |\n| ---: |\n<i style=\"color:var(--x)\">", "d.css": "/* {--x:1} */.a{color:var(--x)}" };
+  const FREE = { "a.jsx": '<i style={{color:"var(--x)",border:"1px solid var(--x)",n:a--,m:"a -- b: c"}}/>', "b.js": 'getComputedStyle(e).getPropertyValue("--x");e.style.removeProperty("--x");s.getPropertyValue(l?"--a":"--b");s.getPropertyValue("--"+n);s.getPropertyValue(`--${n}`)', "c.txt": "<!-- --x: 1 -->| a |\n| ---: |\n<i style=\"color:var(--x)\">", "d.css": "/* {--x:1} */.a{color:var(--x)}" };
   assert.deepEqual(sets(FREE), []);
 });
 

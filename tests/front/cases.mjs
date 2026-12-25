@@ -198,7 +198,9 @@ export const CASES = {
         await tab('the middle button', { button: 'middle' }); await tab('Ctrl and a click', { modifiers: ['Control'] }); await tab('Shift and a click', { modifiers: ['Shift'] });
         await tile.click({ button: 'right' }); await a.call('settle'); say(`the right button: the menu for ${await a.page.evaluate(() => window.__menu ?? 'NOTHING')}, ${await a.where()}`); await a.page.keyboard.press('Escape');
         await tile.click(); await a.call('settle'); say(`a click: ${await there(a)}, ${await same(a)}`); await step(a, 'back'); say(`back: ${await there(a)}, ${await same(a)}`);
-        await tile.focus(); await a.page.keyboard.press('Enter'); await a.call('settle'); say(`Enter: ${await there(a)}, ${await same(a)}`); });
+        await tile.focus(); await a.page.keyboard.press('Enter'); await a.call('settle'); say(`Enter: ${await there(a)}, ${await same(a)}`);
+        await step(a, 'back'); await tile.focus(); const from = await place(a); await a.page.keyboard.press('Space'); await rest(a, from, false); say(`Space is no key of a link: ${await a.where()}`);
+        await a.load(hash); await tile.scrollIntoViewIfNeeded(); await a.call('settle'); const r = await tile.boundingBox(), x = r.x + r.width / 2, y = r.y + r.height / 2; await a.page.mouse.move(x, y); await a.page.mouse.down(); await a.page.mouse.move(x + 8, y + 3, { steps: 4 }); await a.page.mouse.up(); await a.call('settle'); say(`a click that slides 8 px: ${await a.where()}`); });
       await inside(open, {}, async a => { await a.load(hash); await mark(a); await tap(a, button(a, text)); say(`a finger: ${await there(a)}, ${await same(a)}`); await step(a, 'back'); say(`back: ${await there(a)}, ${await same(a)}`); }); return out; }))).flat(); },
 
   // ---- keys and a mouse ----
