@@ -108,9 +108,7 @@ The two largest libraries in `src/content/both/` have 240 and 290 kB, so editors
 │   └── karate-app-blueprint-v3.html
 │
 ├── sources/                   Primary source materials — never modified
-│   ├── WIKFhandboek.PDF                              Image source (WIKF Belgium Handbook)
-│   ├── WIKFhandboek__1_-english-translation.PDF     Text source
-│   ├── WKF_2026_Kumite_Competition_Rules.pdf
+│   ├── kept-privately.txt                           The three PDFs of others, kept privately: what each is, edition, sha256
 │   └── logo_peito_-_pa_ssaro.svg                    AWIKP bird logo
 │
 ├── images/                    Extracted source photos (55 of the 72 are in the page, byte for byte)
