@@ -2,6 +2,18 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 25 Dec 2026 · Row W5, slice 6: names for a screen reader, the ring of the fields, two fading lines
+
+Asked by the conductor session of Pedro's restructure run. The plan: `docs/plans/w5/README.md`. Models: not named here, by a rule of this run.
+
+- Pedro said yes to all of it on 24 December 2026, to the words one by one (`docs/plans/w5/README.md`, part 6).
+- Done, seen: a search field has the ring of the buttons while a person is in it, also after a tap. In Portuguese the glossary says "Pesquisar em japonês ou português…" and a category "Filtrar…"; both were English. In light mode two lines that fade out are no longer dark.
+- Done, heard: names in the language of the page for the signs that open those two fields, for the two rows of pills with no words over them, for each small ✕, for the button of the mode, and "Início" for the name of the site. The names of the icons are quiet.
+- A new case reads the browser's own tree of names on one address of each kind, in both languages: no icon by its name, no control with no name. Four planted faults.
+- Found and closed: slice 3 had taken the place of one planted fault away, so it tested nothing. It fits again, and `tests/plants.test.mjs` looks in 0.3 seconds if each of the 141 fits.
+- The record of the proof is made again: all 960 looks changed, because each page has icons that are quiet now. In the texts only the words of the plan changed. No picture changed.
+- Not tested: a person with a screen reader, a real phone, Safari, Firefox.
+
 ## 25 Dec 2026 · Row W5, slice 5: a new drawer to try, switched off for all
 
 Asked by the conductor session of Pedro's restructure run. The plan: `docs/plans/w5/README.md`. Models: not named here, by a rule of this run.

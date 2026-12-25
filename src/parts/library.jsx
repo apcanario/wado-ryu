@@ -25,7 +25,7 @@ export function FilterToggle({activeCount,isOpen,onClick,accent}){
   return <button className="line-edge" onClick={onClick} aria-expanded={!!isOpen} style={{height:44,padding:"0 16px",display:"inline-flex",alignItems:"center",gap:8,background:"var(--border)",border:"1px solid #2a2a32",borderRadius:20,color:"var(--text-primary)",fontFamily:mono,fontSize:"var(--text-base)",fontWeight:700,cursor:"pointer"}}><span style={{fontSize:"var(--text-base)"}}>{MI({name:"tune",size:20})}</span><span>{LANG==='pt'?"Filtros":"Filters"}</span>{activeCount>0&&<span style={{background:accent,color:"var(--bg)",borderRadius:10,minWidth:18,height:18,padding:"0 5px",fontSize:"var(--text-sm)",fontWeight:700,display:"inline-flex",alignItems:"center",justifyContent:"center"}}>{activeCount}</span>}<span style={{fontSize:"var(--text-base)",color:"var(--text-muted)",transform:isOpen?"rotate(180deg)":"none",transition:"transform .2s ease"}}>⌄</span></button>;
 }
 export function FilterSummaryPill({label,color,onClear}){
-  return <span style={{minHeight:32,display:"inline-flex",alignItems:"center",gap:6,background:"var(--border)",borderRadius:6,padding:"0 6px",fontSize:"var(--text-sm)",fontFamily:mono,color:"var(--text-secondary)",whiteSpace:"nowrap"}}><span>{label}</span><button onClick={onClear} style={{background:"none",border:"none",color:"var(--text-muted)",cursor:"pointer",fontSize:"var(--text-sm)",lineHeight:1,padding:"0 2px"}}>✕</button></span>;
+  return <span style={{minHeight:32,display:"inline-flex",alignItems:"center",gap:6,background:"var(--border)",borderRadius:6,padding:"0 6px",fontSize:"var(--text-sm)",fontFamily:mono,color:"var(--text-secondary)",whiteSpace:"nowrap"}}><span>{label}</span><button onClick={onClear} aria-label={(LANG==='pt'?"Retirar filtro: ":"Remove filter: ")+label} style={{background:"none",border:"none",color:"var(--text-muted)",cursor:"pointer",fontSize:"var(--text-sm)",lineHeight:1,padding:"0 2px"}}>✕</button></span>;
 }
 export function ClearAllBtn({onClick,color}){
   return <div style={{textAlign:"right",marginTop:"0.4rem"}}><button onClick={onClick} style={{background:"none",border:"none",color:color,fontFamily:mono,fontSize:"var(--text-sm)",cursor:"pointer",textDecoration:"underline",padding:0}}>{LANG==='pt'?"Limpar tudo":"Clear all"}</button></div>;
@@ -33,6 +33,6 @@ export function ClearAllBtn({onClick,color}){
 export function ExpandableCard({accentColor,isExpanded,onToggle,header,children}){
   return <div style={{background:"linear-gradient(160deg, rgba(255,25,67,0.03) 0%, #131316 40%, var(--code-bg) 100%)",borderRadius:14,border:"1px solid rgba(255,255,255,0.04)",boxShadow:"0 2px 12px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.02)",padding:"0.85rem 0.9rem"}}>
     <div onClick={onToggle} style={{cursor:"pointer"}}>{header}</div>
-    {isExpanded&&<div style={{marginTop:"var(--sp-4)",paddingTop:"var(--sp-4)",borderTop:"1px solid transparent",borderImage:"linear-gradient(90deg, transparent, #2a2a32, transparent) 1"}}>{children}</div>}
+    {isExpanded&&<div className="line-open" style={{marginTop:"var(--sp-4)",paddingTop:"var(--sp-4)",borderTop:"1px solid transparent",borderImage:"linear-gradient(90deg, transparent, #2a2a32, transparent) 1"}}>{children}</div>}
   </div>;
 }
