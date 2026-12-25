@@ -12,6 +12,7 @@ Asked by the conductor session of Pedro's restructure run. The plan: `docs/plans
 - A new case presses one control of each kind and compares what is said with what the page does. Two planted faults.
 - The record of the proof is made again: 106 of 960 looks changed, by those attributes, and the search page in light mode by its paler corner. No text and no picture.
 - Not tested: a person with a screen reader, a real phone, Safari, Firefox.
+- Repaired in the proof: the case `keys` was red one time on the machine of GitHub, with nothing wrong in the page. With other pages beside it the browser of the tests can lose the scroll of a key for good: an empty page does it too, in 1 run of 4 with ten pages at a time. Alone it did it in 0 of 28 runs on a busy machine. The case runs alone now, and it waits until the page has moved and stands still, not for 400 ms. What it expects is the same.
 
 ## 25 Dec 2026 · A short waiting word on a wide screen
 

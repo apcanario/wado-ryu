@@ -100,7 +100,8 @@ async function feel(b, url, names, from, plant = {}) { const list = Object.keys(
   const limit = (work, clock) => Promise.race([work, new Promise((_, no) => { clock = setTimeout(() => no(new Error('no end in 5 minutes')), 300000); })]).finally(() => clearTimeout(clock)); // a case that hangs is red, with its name
   const one = async n => { try { return `## ${n}\n${(await limit(CASES[n]({ b, url, from, plant, ADDRESSES, KINDS, open: (how, at = url) => open(b, at, how) }))).join('\n')}`; } catch (e) { return `## ${n}\nit stops: ${e.message.split('\n')[0].slice(0, 200)}`; } };
   // The cases of the worker wait for real seconds, so a busy machine makes them unsteady: they come after the others, a few at a time.
-  const own = list.filter(n => /^(offline|pictures)/.test(n)), rest = list.filter(n => !own.includes(n)), said = [...await pool(rest, WORKERS, one), ...await pool(own, 3, one)], got = list.map(n => said[[...rest, ...own].indexOf(n)]);
+  // The keys that scroll go alone: with other pages beside it this browser can lose the scroll of a key for good, also on an empty page (1 of 4 with ten pages, 0 of 28 alone on a busy machine; 25 December 2026).
+  const own = list.filter(n => /^(offline|pictures)/.test(n)), alone = list.filter(n => /^keys/.test(n)), rest = list.filter(n => !own.includes(n) && !alone.includes(n)), said = [...await pool(rest, WORKERS, one), ...await pool(alone, 1, one), ...await pool(own, 3, one)], got = list.map(n => said[[...rest, ...alone, ...own].indexOf(n)]);
   return got.join('\n') + '\n'; }
 
 // ---- the words of a difference ----
