@@ -18,7 +18,9 @@ Asked by the conductor session of Pedro's restructure run. Models: not named her
 
 **Item 13, its first half.** The page says `lang="pt"` or `lang="en"`, as it is shown: from the first drawing, and with each change of the language. Looked at before and after, as the item asks, with a Japanese face on the machine: six pages with Japanese signs, the same pixels. Left: a control that leads to the 21 exercises of `#/category/Sport+Kumite`. That is a new control, so it is not done here.
 
-The record of the proof is made again. Eleven new planted faults.
+The record of the proof is made again. Eleven new planted faults; 155 of 155 found.
+
+The check on GitHub with the two halves, two runs: the slowest part 199 and 218 s, the whole check 238 and 258 s (board item 17).
 
 A fresh reader looked at it before the pull request. Repaired after that:
 - A hand that slid 6 px while it clicked dragged the link away, and nothing opened. A link of ours cannot be dragged now, so such a click opens the tile as before. A case and a planted fault hold it.

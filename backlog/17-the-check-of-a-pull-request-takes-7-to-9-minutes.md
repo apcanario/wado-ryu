@@ -41,5 +41,6 @@ Measured on GitHub, pull request 38 (row W7), the first with the two halves and 
 | Run | cases-page | press-pt | press-en | wide and live | cases-net | first and unit | again | the whole check |
 |---|---|---|---|---|---|---|---|---|
 | 857cefa | 199 | 180 | 168 | 151 | 146 | 70 | 68 | 238 |
+| 82191d6 | 218 | 135 | 193 | 176 | 124 | 73 | 69 | 258 |
 
-One of three under 5 minutes.
+Two of three under 5 minutes.
