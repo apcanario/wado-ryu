@@ -53,7 +53,7 @@ First idea: the same cases as two parts, the worker and the pictures in one, all
 
 #### State on 25 December 2026 (row W6)
 
-`cases` on GitHub takes 248, 321 and 283 s now (425 before). The slow machines there are still over the limit. The halves `cases-page` and `cases-net` exist in `tests/front/front.mjs` and take 124 and 125 s on a quiet machine. What is left is the guarded file `.agent/gate.toml`, with the label `guard-change`:
+`cases` on GitHub takes 248, 321, 283 and 351 s now, in four runs (425 before). On a slow machine there it is still over the limit. The halves `cases-page` and `cases-net` exist in `tests/front/front.mjs` and take 124 and 125 s on a quiet machine. What is left is the guarded file `.agent/gate.toml`, with the label `guard-change`:
 
     [smoke]
     parts = ["first", "again", "wide", "press-pt", "press-en", "cases-page", "cases-net", "live"]

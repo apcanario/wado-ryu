@@ -6,7 +6,7 @@ Every session and every change to this repo, newest first: date, what was done, 
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
 
-- The part `cases` on GitHub, set-up and all: 425 s before (355 to 455 over some days); now 248, 321 and 283 s, one run after the other. The machines there differ by a third. So the limit of 5 minutes is met on most of them and not on all: item 17 stays open. On one quiet machine here: 343 s before, 248 s now.
+- The part `cases` on GitHub, set-up and all: 425 s before (355 to 455 over some days); now 248, 321, 283 and 351 s in four runs. The machines there differ by a third and more. So the limit of 5 minutes is met in two of four: item 17 stays open. On one quiet machine here: 343 s before, 248 s now.
 - What closes it is a split in two halves, 124 and 125 s here: two lines in `.agent/gate.toml`, a guarded file. They are in item 17, tried in a copy, not applied.
 - 142 of 142 planted faults found, and two new ones.
 - The same 69 cases, the same record, less work for the machine. Each version of the site is built one time in a run; the cases built it again and again, and each build stopped all else.

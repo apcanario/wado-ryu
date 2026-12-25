@@ -1,6 +1,6 @@
 Row W6, the check of a pull request in less time and a lighter first visit: DONE but for one guarded line
 Ran in: C-cloud (model not named, by a rule of this run)
-Did: `cases` on GitHub from 425 s to 248, 321 and 283 s, the same cases and planted faults; the two halves `cases-page` and `cases-net`; three faces from 133 to 51 kB with the same pixels (`tools/faces.py`).
+Did: `cases` on GitHub from 425 s to 248, 321, 283 and 351 s, the same cases and planted faults; the two halves `cases-page` and `cases-net`; three faces from 133 to 51 kB with the same pixels (`tools/faces.py`).
 Evidence: docs/CHANGELOG.md, 25 Dec 2026; the record of tests/front/ is not changed; 144 of 144 planted faults found.
 Not verified: a real phone, Safari, Firefox. One look at a phone: light mode, open the drawer, type a word. And the older one: open the site, wait one minute, flight mode, reload, open three kata.
 Rulings: no preload of the faces (the first words would come later); no cut of a face that rounds a number.
