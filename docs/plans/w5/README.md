@@ -44,7 +44,7 @@ The library has a part for some of these, and it would add nothing: in an app th
 | 2 | `aria-expanded` on the other buttons that fold, `aria-pressed` on the tags | attributes | no |
 | 3 | The sign ⌄ of the 222 cards is a button | `span` to `button`; the ring with Tab | **A** |
 | 4 | The 165 rows of the exams | attributes; the ring with Tab | **A** |
-| 5 | The drawer on `sheet`; its head is a button | `div` to `dialog`; keys, focus, back button | **B, C, G** |
+| 5 | The drawer on `sheet`, first at the address `?try=drawer` alone, until Pedro has tried it on his phone | `div` to `dialog`; keys, focus, back button | **B, C, G** |
 | 6 | Names for fields, signs and rows; the ring of the fields | words, and one look | **D, E, F** |
 
 **The proof.** The record is one hash for each look, so one new attribute makes it red. `tests/front/named.mjs` comes with slice 1: it draws the old commit and the new one, compares value by value, and each difference that is not in a short list of the slice is red. Only then the record is made again. New cases press the keys and read the states; planted faults take them away.
@@ -54,8 +54,8 @@ The library has a part for some of these, and it would add nothing: in an app th
 **Why `data-many` for the pills.** In the three libraries a tap on the pill that is on lets go of it. A radio cannot do that. Pressed buttons are what the page has, so what a screen reader says is true. The glossary and the category have no such second tap; they get the same kind, so all pills are heard alike. The two rows with no words over them (glossary, category) get no name before D.
 
 ## 6. The list for Pedro
-Nothing of this is done before his yes.
-- **A.** What one reaches with the Tab key has the ring that each button has, in the colour of the page (red, teal or gold): round the sign ⌄ of a card, and round a whole exam row. A finger never sees it. Picture: `2026-12-24-ring-point-a.png`.
+Nothing of this is done before his yes. **Pedro said yes to all of it, A to G, on 24 December 2026.** He tries the drawer on his phone before it comes to all.
+- **A.** What one reaches with the Tab key has the ring that each button has, in the colour of the page (red, teal or gold): round the sign ⌄ of a card, and round a whole exam row. A finger never sees it. Picture: `2026-12-24-ring-point-a.png`; it shows one ring in the wrong colour, the one of the card in dark mode (blue, and the page has teal). `2026-12-24-ring-point-a-true-colours.png` is right.
 - **B.** The drawer has the name "Menu" for a screen reader, the word that its button has.
 - **C.** On Android the back button closes an open drawer and stays on the page.
 - **D.** Words, each one a proposal. The first two are seen, the others are only heard.
@@ -74,7 +74,7 @@ Nothing of this is done before his yes.
 | The name of the site on top | Home | stays | Início |
 
 - **E.** The names of the icons are heard today ("home Início", "tune Filtros"). They would be quiet.
-- **F.** A field shows no ring when a person is in it. A ring there is seen by all, also after a tap. Picture: with slice 6.
+- **F.** A field shows no ring when a person is in it. A ring there is seen by all, also after a tap. Picture: `2026-12-24-ring-point-f.png`.
 - **G.** The thin red line of the scroll lies over the open drawer today. It would lie under it.
 
 ## 7. What the fresh reader changed

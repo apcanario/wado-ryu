@@ -56,7 +56,7 @@ export function MobilityLibrary({onMenu,onHome}){
         <span style={{fontSize:"var(--text-lg)",color:"var(--text-muted)",transform:hsOpen?"rotate(180deg)":"none",transition:"transform .2s ease"}}>⌄</span>
       </div>
       {hsOpen&&<div style={{padding:"0 0.9rem 0.85rem"}}>
-        {hotspots.map(function(h,i){return <div key={i} style={{paddingTop:"0.7rem",marginTop:"0.7rem",borderTop:"1px solid #1e1e24"}}>
+        {hotspots.map(function(h,i){return <div key={i} className="line-in" style={{paddingTop:"0.7rem",marginTop:"0.7rem",borderTop:"1px solid #1e1e24"}}>
           <div style={{fontWeight:700,fontSize:"var(--text-base)",color:"var(--text-primary)",marginBottom:"0.25rem"}}>{smL(h.zone)}</div>
           {h.prevalence&&smSec(LANG==='pt'?"PREVALÊNCIA":"PREVALENCE","var(--accent-gold)",smPara(smL(h.prevalence)))}
           {h.mechanism&&smSec(LANG==='pt'?"MECANISMO":"MECHANISM","var(--accent-gold)",smPara(smL(h.mechanism)))}

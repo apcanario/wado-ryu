@@ -45,7 +45,7 @@ export function WarmupLibrary({onMenu,onHome}){
                   </div>
                   <span style={{fontSize:"var(--text-lg)",color:"var(--text-muted)",transform:isOpen?"rotate(180deg)":"none",transition:"transform .2s ease",flexShrink:0}}>⌄</span>
                 </div>
-                {isOpen&&<div style={{marginTop:"0.7rem",paddingTop:"0.7rem",borderTop:"1px solid #1e1e24"}}>
+                {isOpen&&<div className="line-in" style={{marginTop:"0.7rem",paddingTop:"0.7rem",borderTop:"1px solid #1e1e24"}}>
                   {o.description&&smSec(LANG==='pt'?"DESCRIÇÃO":"DESCRIPTION",col,smPara(smL(o.description)))}
                   {cues&&cues.length>0&&smSec(LANG==='pt'?"INDICAÇÕES TÉCNICAS":"COACHING CUES",col,smList(cues))}
                   {ageNote&&smNote(LANG==='pt'?"NOTA DE IDADE":"AGE NOTE","var(--accent-aqua)","rgba(0,212,232,0.06)","rgba(0,212,232,0.25)",ageNote)}
