@@ -2,6 +2,17 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 25 Dec 2026 · Row W5, slice 2: what folds says if it is open, a tag says if it is on
+
+Asked by the conductor session of Pedro's restructure run. The plan: `docs/plans/w5/README.md`. Models: not named here, by a rule of this run.
+
+- Done: `aria-expanded` on the buttons that fold: 145 techniques of the kihon, 47 exercises of a category, each result of a search, the sign of the search in the glossary and in a category. `aria-pressed` on the 434 tags of the drills. A screen reader hears it; nothing else changes.
+- Decided: native attributes. The part `disclosure` of the library would only pass the tap on.
+- Decided: "see all drills" gets no such word, because its text changes and says it.
+- A new case presses one control of each kind and compares what is said with what the page does. Two planted faults.
+- The record of the proof is made again: 106 of 960 looks changed, by those attributes, and the search page in light mode by its paler corner. No text and no picture.
+- Not tested: a person with a screen reader, a real phone, Safari, Firefox.
+
 ## 25 Dec 2026 · A short waiting word on a wide screen
 
 Asked by the conductor session of Pedro's restructure run. Models: not named here, by a rule of this run.
@@ -9,7 +20,7 @@ Asked by the conductor session of Pedro's restructure run. Models: not named her
 - Corrected: the entry about the search fields of 24 December says "4.5 or more". It was measured on a phone. On a wide screen the short word "Filter..." of a category stood at 4.45 on the pink corner of the light field.
 - Done: that corner has the paler red of the page (`--accent-red-faint`, 8 % in place of 12 %), in the four fields and in light mode alone. The lowest value is 4.75 now, measured on three screens in both languages.
 - Done: the cases `contrast: the fields` look at a wide screen too, in English.
-- Found, not changed, because one sees it: in light mode 4 to 9 small texts of an open session card stand at 4.40 to 4.48 on the same corner. Of 3,935 texts on 12 pages with things open, only those. Pedro is asked: `docs/plans/w5/2026-12-25-corner-of-the-cards.png`.
+- Found, not changed, because one sees it: in light mode 4 to 9 small texts of an open session card stand at 4.40 to 4.48 on the same corner. Of 3,935 texts on 12 pages with things open, only those. Pedro said yes to the same paler corner for all cards (`docs/plans/w5/2026-12-25-corner-of-the-cards.png`); it comes with the next slice.
 
 ## 24 Dec 2026 · Two leftovers of dark mode (board item 15)
 

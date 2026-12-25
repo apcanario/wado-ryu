@@ -47,6 +47,8 @@ The library has a part for some of these, and it would add nothing: in an app th
 | 5 | The drawer on `sheet`, first at the address `?try=drawer` alone, until Pedro has tried it on his phone | `div` to `dialog`; keys, focus, back button | **B, C, G** |
 | 6 | Names for fields, signs and rows; the ring of the fields | words, and one look | **D, E, F** |
 
+Slices 3 and 4 go out in one pull request: one yes, one set of cases.
+
 **The proof.** The record is one hash for each look, so one new attribute makes it red. `tests/front/named.mjs` comes with slice 1: it draws the old commit and the new one, compares value by value, and each difference that is not in a short list of the slice is red. Only then the record is made again. New cases press the keys and read the states; planted faults take them away.
 
 **Traps, from the reader.** `inert={true}` does nothing in React 18: write `inert=""`. In a `dialog` the browser gives the focus to the first field, and a phone opens its keyboard: the dialog itself takes it, with the attribute `autofocus`. `::backdrop` adds 10 % black: transparent. React must not draw `open`; `showModal()` and `close()` in a layout effect. A second Escape cannot be refused, so the app hears `close`. `:modal` is younger than `dialog`: with one of the two missing, the drawer of today stays. Three cases look for `div` in the drawer and in the lists.
