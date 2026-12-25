@@ -232,6 +232,33 @@ credits: #/wkf-rules
 search: #/wkf-rules
 old: #/wkf-rules
 unknown: no word Back
+## back: a tab that begins at an address
+pt, a new tab: #/kata/chinto "Chintō" at 0, 1 in the history, lang=pt
+pt, the word Back: #/ "MANUAL DE WADO-RYŪ" at 0, 2 in the history, lang=pt
+pt, back of the browser: #/kata/chinto "Chintō" at 0, 2 in the history, lang=pt
+pt, the word Back again: #/ "MANUAL DE WADO-RYŪ" at 0, 2 in the history, lang=pt
+pt, a new tab, a swipe: #/ "MANUAL DE WADO-RYŪ" at 0, 2 in the history, lang=pt
+pt, a new tab, a reload, the word Back: #/ "MANUAL DE WADO-RYŪ" at 0, 2 in the history, lang=pt
+pt, a page of another site before it, the word Back: #/ "MANUAL DE WADO-RYŪ" at 0, 3 in the history, lang=pt
+pt, the same, a swipe: #/ "MANUAL DE WADO-RYŪ" at 0, 6 in the history, lang=pt
+pt, a tile: #/kata/kushanku "Kūshankū" at 0, 9 in the history, lang=pt
+pt, a reload, the word Back: #/kata "Biblioteca de Kata" at 0, 9 in the history, lang=pt
+pt, and again, now with no page before it: #/ "MANUAL DE WADO-RYŪ" at 0, 9 in the history, lang=pt
+pt, another address typed, the word Back: #/kata "Biblioteca de Kata" at 0, 12 in the history, lang=pt
+pt, a tile, a swipe: #/kata "Biblioteca de Kata" at 0, 12 in the history, lang=pt
+en, a new tab: #/kata/chinto "Chintō" at 0, 1 in the history, lang=en
+en, the word Back: #/ "WADO-RYŪ HANDBOOK" at 0, 2 in the history, lang=en
+en, back of the browser: #/kata/chinto "Chintō" at 0, 2 in the history, lang=en
+en, the word Back again: #/ "WADO-RYŪ HANDBOOK" at 0, 2 in the history, lang=en
+en, a new tab, a swipe: #/ "WADO-RYŪ HANDBOOK" at 0, 2 in the history, lang=en
+en, a new tab, a reload, the word Back: #/ "WADO-RYŪ HANDBOOK" at 0, 2 in the history, lang=en
+en, a page of another site before it, the word Back: #/ "WADO-RYŪ HANDBOOK" at 0, 3 in the history, lang=en
+en, the same, a swipe: #/ "WADO-RYŪ HANDBOOK" at 0, 6 in the history, lang=en
+en, a tile: #/kata/kushanku "Kūshankū" at 0, 9 in the history, lang=en
+en, a reload, the word Back: #/kata "Kata Library" at 0, 9 in the history, lang=en
+en, and again, now with no page before it: #/ "WADO-RYŪ HANDBOOK" at 0, 9 in the history, lang=en
+en, another address typed, the word Back: #/kata "Kata Library" at 0, 12 in the history, lang=en
+en, a tile, a swipe: #/kata "Kata Library" at 0, 12 in the history, lang=en
 ## sessions: the 30 drills under them
 pt: 60 more controls
 001 Kizami-tsuki — Entrada Deslizante Ofensivo 8–10 min ▼: 848 letters more, a7d81ed710021aae 7ad65ea054cc3843, again: as before
