@@ -2,6 +2,18 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 25 Dec 2026 · Row W5, slice 5: a new drawer to try, switched off for all
+
+Asked by the conductor session of Pedro's restructure run. The plan: `docs/plans/w5/README.md`. Models: not named here, by a rule of this run.
+
+- Done: the drawer on the part `sheet` of the library, on a native `dialog`. Escape and the back button of Android close it, Tab stays in it, the focus comes back to Menu, the page behind is quiet for a screen reader, and it has the name "Menu". It draws the same picture, but for the line of the scroll, which lies under it.
+- It comes only at the address `?try=drawer`. Pedro said yes to its points B, C and G on 24 December 2026, and he tries it on his phone before he decides about all.
+- Decided: a browser with no modal dialog keeps the drawer of today. The panel takes the focus, not the search field: else a phone would open its keyboard.
+- `src/lib` holds one more file of the library, `sheet.js`, at the same commit.
+- A new case and four planted faults; one of them is that the new drawer comes to all. Not in any test: the back button of Android.
+- The record of the proof is made again: one case more, and no look, text, picture or old case changed.
+- Not tested: a person with a screen reader, a real phone, Safari, Firefox.
+
 ## 25 Dec 2026 · Row W5, slices 3 and 4: a key reaches the cards and the rows of the exams
 
 Asked by the conductor session of Pedro's restructure run. The plan: `docs/plans/w5/README.md`. Models: not named here, by a rule of this run.
