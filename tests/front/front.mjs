@@ -5,7 +5,7 @@
 //   node tests/front/front.mjs write <commit>  make the record again, from a commit of main (never to make a red check green)
 //   node tests/front/front.mjs live            the real YouTube, and the real hosts of the page of the record, not the stand-ins (needs a network that is open)
 //   node tests/front/front.mjs live files      each file on the live site: those of the built site answer 200, all else of the repo 404 (seconds)
-//   --only a,b  addresses or cases that begin with a or b    --part first,again,wide,press-pt,press-en,cases    --shots <dir>  keep the pictures that differ
+//   --only a,b  addresses or cases that begin with a or b    --part first,again,wide,press-pt,press-en,cases (or its halves cases-page, cases-net)    --shots <dir>  keep the pictures that differ
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -20,7 +20,8 @@ import { live } from './live.mjs';
 const args = process.argv.slice(2), opt = k => { const i = args.indexOf(k); return i < 0 ? undefined : args.splice(i, 2)[1]; };
 const only = opt('--only')?.split(','), shots = opt('--shots'), part = opt('--part')?.split(',') ?? process.env.GATE_PART?.split(','), [command = 'check', from] = args;
 const PARTS = ['first', 'again', 'wide', 'press-pt', 'press-en', 'cases'], WORKERS = Number(process.env.FRONT_WORKERS) || 2 * availableParallelism();
-if (part?.some(p => ![...PARTS, 'live'].includes(p))) throw new Error(`no part ${part}: ${PARTS}`);
+const NET = /^(network|offline|pictures|keys)/, HALVES = { 'cases-net': n => NET.test(n), 'cases-page': n => !NET.test(n) }; // the part `cases` on two machines: what the network and the worker do, and all else. A new case is in one of the two by itself
+if (part?.some(p => ![...PARTS, 'live', ...Object.keys(HALVES)].includes(p))) throw new Error(`no part ${part}: ${PARTS}`);
 const parts = part ?? PARTS, sha = b => createHash('sha256').update(b).digest('hex').slice(0, 16), at = f => join(HERE, 'record', f);
 
 // ---- what is opened ----
@@ -99,7 +100,7 @@ const NONE = {};
 const LONG = /^(network cut|offline: each|pictures|contrast: \w+, |sessions|filters: (each tag|sport))/, WAITS = /(a bad network|never ends|stands still|goes away|hang$)/;
 // The worker plays no part in these: they look at colours, names, keys and filters. All others have it but "pictures: the place", so each reload, link and way back goes through it.
 const ALONE = /^(contrast|lines|sessions|filters|library|names|states|cards|exam|mouse|drawer: its picture)/;
-async function feel(b, url, names, from, plant = NONE) { const list = Object.keys(CASES).filter(n => !names || names.some(o => n.startsWith(o)));
+async function feel(b, url, names, from, plant = NONE, half) { const list = Object.keys(CASES).filter(n => !names || names.some(o => n.startsWith(o))).filter(n => !half || half(n));
   const limit = (work, clock) => Promise.race([work, new Promise((_, no) => { clock = setTimeout(() => no(new Error('no end in 5 minutes')), 300000); })]).finally(() => clearTimeout(clock)); // a case that hangs is red, with its name
   const took = [], one = async n => { const t = Date.now(); try { return await tell(n); } finally { took.push([Math.round((Date.now() - t) / 1000), n]); } }, tell = async n => { try { return `## ${n}\n${(await limit(CASES[n]({ b, url, from, plant, ADDRESSES, KINDS, open: (how, at = url) => open(b, at, { worker: !ALONE.test(n), ...how }) }))).join('\n')}`; } catch (e) { return `## ${n}\nit stops: ${e.message.split('\n')[0].slice(0, 200)}`; } };
   // The cases of the worker wait for real seconds, so a busy machine makes them unsteady: they come after the others, six at a time, which is no work for the machine (they wait). The one that opens each address waits for nothing: it goes with the others.
@@ -150,7 +151,7 @@ async function check(b, from, plant, { list = parts, pick = {}, quiet = false } 
       const rest = k.filter(x => !own.test(x)); if (!rest.length) return;
       const again = blocks(await run(await before(), rest)); for (const x of rest) if (again[x] === is[x] && !/^it (stops|does not open):/m.test(is[x])) other++; /* a case that stops is no equal one, also when the page of the record stops too: a dead browser would be green */ else say(`${x}\n${show(0, lines(again[x], is[x]))}`); };
     if (list.some(p => /^press/.test(p))) { const j = pick.press ? PRESS.filter(j => pick.press.includes(`${j.lang} ${j.hash}`)) : pressed(list); if (j.length) { const now = await press(b, s.url, j); await compare(zip('press.txt.gz'), now, (u, k) => press(b, u, PRESS.filter(j => k.includes(`${j.lang} ${j.hash}`)))); if (!quiet) console.log(`${list.filter(p => /^press/.test(p))}: ${now.split('\n').length - 1 - j.length} controls on ${j.length} addresses; ${secs()} s`); } }
-    if (list.includes('cases')) { const now = await feel(b, s.url, pick.cases ?? only, from, plant); if (now.trim()) { await compare(read('behaviour.txt'), now, (u, k) => feel(b, u, k, `git:${rec.app}`)); if (!quiet) console.log(`cases: ${now.split(/^## /m).length - 1}; ${secs()} s`); } }
+    for (const name of list.filter(p => p === 'cases' || HALVES[p])) { const now = await feel(b, s.url, pick.cases ?? only, from, plant, HALVES[name]); if (now.trim()) { await compare(read('behaviour.txt'), now, (u, k) => feel(b, u, k, `git:${rec.app}`)); if (!quiet) console.log(`${name}: ${now.split(/^## /m).length - 1}; ${secs()} s`); } }
     if (!quiet && !only && !part) { const have = new Set(Object.values(LOOKS).flat().map(id)), lost = Object.keys(rec.states).filter(k => !have.has(k)); if (lost.length) say(`${lost.length} states of the record are opened no more: ${lost.slice(0, 5)}`); }
   } finally { s.close(); old?.close(); }
   if (other && !quiet) console.log(`  ${other} are not as in the record, and equal to the page of the record drawn on this machine`);

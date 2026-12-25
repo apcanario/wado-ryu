@@ -14,6 +14,8 @@ Asked by the conductor session of Pedro's restructure run. Models: not named her
 - In the case that opens each address with the network cut, the page for a comparison has no worker: each of its files comes from the network, so a wrong byte in the store can not be on both sides. It is one page for each pair of language and mode, where it was one for each address.
 - The cases that wait for the worker run six at a time and not three: they wait, the machine does not work. No wait and no limit is shorter.
 - A fresh reader found one thing that this had made weaker: a press that empties a shared page left nothing to measure on the addresses after it, and the case said "none". Now it stops with the address. Two new planted faults.
+- The second run on GitHub was red, and right: the case of the picture that a person waits for had half a second of room between its fixed waits. The server holds that picture now until the case lets it go. And a line that four shares wrote, each with another past, is written by one.
+- The cases can run as two halves, `cases-page` (46) and `cases-net` (23): `tests/front/front.mjs` knows the names. The gate does not use them yet: its list is in a guarded file.
 - Tried and left: fewer cases at one time (249 s against 235 s).
 
 **A lighter first visit.** Measured with `tests/front`'s browser on a line of 1.6 Mbit/s with 150 ms, processor four times slower, seven visits, two rounds, before and after in turns.
