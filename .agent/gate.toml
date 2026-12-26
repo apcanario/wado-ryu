@@ -20,16 +20,17 @@ command = "node tests/front/front.mjs"
 parts_env = "GATE_PART"
 parts = ["first", "again", "wide", "press-pt", "press-en", "cases-page", "cases-net", "live"]
 
+# Seconds on GitHub, middle values of the checks of 23 to 26 Dec 2026. The job `gate` prints the new ones: "measured, for [split.seconds]".
 [split.seconds]
-unit = 10
-first = 110
-again = 130
-wide = 60
-press-pt = 150
-press-en = 150
-cases-page = 170
-cases-net = 130
-live = 60
+unit = 5
+first = 52
+again = 54
+wide = 134
+press-pt = 115
+press-en = 140
+cases-page = 191
+cases-net = 142
+live = 21
 
 [seed]
 small = {}
