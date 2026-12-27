@@ -16,6 +16,7 @@ Asked by the conductor session. Pedro, 27 December 2026: "add the privacy promis
 - A page that the browser kept for the way back loads again when the language or the mode changed on `privacy.html`. The same reader found it. Proved one time in the full Chromium; the small browser of the tests keeps no page, so the case there sends the event itself.
 - Tests: `tests/privacy.test.mjs` (the words, the mark, each foot, no part of another host), five new cases and seven planted faults in `tests/front/`. The test of the deploy allows YouTube only as the address of a link now. The stand-in for a YouTube frame is gone.
 - Changed in the proof, with reason: the presses write down a link that leads out of the page and do not follow it; the new cases go there. The case of the tiles counts the tiles alone. The store of the worker has 12 files and not 11.
+- The title of `privacy.html` is flat in light mode, with no red run of colour as on the other pages: Pedro asked for flat.
 - The version stays v75: no other text changed.
 - Board item 21 is new: README and "All rights reserved" do not say the same about the use of the work.
 
