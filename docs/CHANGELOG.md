@@ -17,8 +17,12 @@ Asked by the conductor session. Pedro, 27 December 2026: "add the privacy promis
 - Tests: `tests/privacy.test.mjs` (the words, the mark, each foot, no part of another host), five new cases and seven planted faults in `tests/front/`. The test of the deploy allows YouTube only as the address of a link now. The stand-in for a YouTube frame is gone.
 - Changed in the proof, with reason: the presses write down a link that leads out of the page and do not follow it; the new cases go there. The case of the tiles counts the tiles alone. The store of the worker has 12 files and not 11.
 - The title of `privacy.html` is flat in light mode, with no red run of colour as on the other pages: Pedro asked for flat.
+- The case of the 30 drills under the sessions pressed the last control of the page. That is the link in the foot now, so the case leaves it out; its 30 drills are read as before.
+- The record of the proof is made again: all 960 looks changed, because each page has the new line. In the texts of the 320 addresses only the line, the arrow of a film and the names of the old frames differ. The same 167 pictures.
 - The version stays v75: no other text changed.
 - Board item 21 is new: README and "All rights reserved" do not say the same about the use of the work.
+
+PV-10 · 2026-12-27 · 20:57 to 21:47 UTC · 50 min
 
 ## 25 Dec 2026 · The three PDFs of others are kept privately (row WADO-PDF)
 

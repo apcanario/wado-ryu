@@ -261,134 +261,134 @@ en, another address typed, the word Back: #/kata "Kata Library" at 0, 12 in the 
 en, a tile, a swipe: #/kata "Kata Library" at 0, 12 in the history, lang=en
 ## sessions: the 30 drills under them
 pt: 60 more controls
-001 Kizami-tsuki — Entrada Deslizante Ofensivo 8–10 min ▼: 848 letters more, a7d81ed710021aae 7ad65ea054cc3843, again: as before
-▼: 848 letters more, a7d81ed710021aae 7ad65ea054cc3843, again: as before
-002 Gyaku-tsuki — Linha de Potência Ofensivo 10 min ▼: 735 letters more, 914fa32111bd905e ab74dcbfc9236058, again: as before
-▼: 735 letters more, 914fa32111bd905e ab74dcbfc9236058, again: as before
-003 Kizami → Gyaku — Soco Duplo Ofensivo 8 min ▼: 804 letters more, da23522d18191496 28bdde5f843cb59f, again: as before
-▼: 804 letters more, da23522d18191496 28bdde5f843cb59f, again: as before
-004 Gyaku-tsuki → Mawashi-geri Chudan Ofensivo 10 min ▼: 802 letters more, 67b791aaa82a9b7f e4cf4dcd83775d58, again: as before
-▼: 802 letters more, 67b791aaa82a9b7f e4cf4dcd83775d58, again: as before
-005 Kizami → Mawashi-geri Jodan da Perna da Frente Ofensivo 10 min ▼: 844 letters more, 14b4bf8262560790 e9c7f87abe48b976, again: as before
-▼: 844 letters more, 14b4bf8262560790 e9c7f87abe48b976, again: as before
-006 Finta Mae-geri → Mawashi-geri Jodan Ofensivo 10 min ▼: 821 letters more, c578403f2dffce23 927ef5813f205751, again: as before
-▼: 821 letters more, c578403f2dffce23 927ef5813f205751, again: as before
-007 Gyaku-tsuki em Avanço Longo Ofensivo 10 min ▼: 827 letters more, f9b82f058f15a6c3 01523c3844fcab73, again: as before
-▼: 827 letters more, f9b82f058f15a6c3 01523c3844fcab73, again: as before
-008 Troca de Passo Mae-geri → Kizami-tsuki Ofensivo 8 min ▼: 743 letters more, 1461dc2cc8e302a4 5d61d4ae17c1e55d, again: as before
-▼: 743 letters more, 1461dc2cc8e302a4 5d61d4ae17c1e55d, again: as before
-009 Deslize Gyaku → Saída Mawashi-geri Jodan Ofensivo 8 min ▼: 769 letters more, ff82448c7eb398d7 815f9d28565e180b, again: as before
-▼: 769 letters more, ff82448c7eb398d7 815f9d28565e180b, again: as before
-010 Mawashi-geri de Recuo com Empurrão Transição 8 min ▼: 752 letters more, 20fd1d30bcb53c31 5aad83aee58fadde, again: as before
-▼: 752 letters more, 20fd1d30bcb53c31 5aad83aee58fadde, again: as before
-011 Contra-ataque Nagashi-uke → Gyaku-tsuki Contra-ataque 12 min ▼: 911 letters more, 776999f89180eb3f 1f278a9769e3b8f8, again: as before
-▼: 911 letters more, 776999f89180eb3f 1f278a9769e3b8f8, again: as before
-012 Interceção Tai-sabaki vs Mawashi Jodan Contra-ataque 10 min ▼: 860 letters more, 608d52ad4b6b5d8b 2aa49a6a2e616004, again: as before
-▼: 860 letters more, 608d52ad4b6b5d8b 2aa49a6a2e616004, again: as before
-013 Contra-ataque Mawashi-geri com Recuo Contra-ataque 10 min ▼: 889 letters more, e09137c85c794c84 25c56ffc4b6e741e, again: as before
-▼: 889 letters more, e09137c85c794c84 25c56ffc4b6e741e, again: as before
-014 Bloqueio em Triângulo → Gyaku-tsuki Angulado Contra-ataque 10 min : 842 letters more, b590ea881cb1263c 0c60b992d7e808d7, again: as before
-▼: 842 letters more, b590ea881cb1263c 0c60b992d7e808d7, again: as before
-015 Contra-ataque Uraken-uchi com Esquiva Contra-ataque 10 min ▼: 891 letters more, 14c7c8112467d499 dc3af9e2b6e3446c, again: as before
-▼: 891 letters more, 14c7c8112467d499 dc3af9e2b6e3446c, again: as before
-016 Fluxo Contra-Contra (Kaeshi) Contra-ataque 12 min ▼: 751 letters more, 3835aec39b99d0cc fcec565e7be52931, again: as before
-▼: 751 letters more, 3835aec39b99d0cc fcec565e7be52931, again: as before
-017 Reação de Gyaku-tsuki à Luva Reativo 16 min ▼: 777 letters more, c010a4f25316a97a cd43e1c9b3912293, again: as before
-▼: 777 letters more, c010a4f25316a97a cd43e1c9b3912293, again: as before
-018 Exercício de Decisão Multi-Luva Reativo 10 min ▼: 772 letters more, 4f8ffeea0bfae9aa 554cdc50fa31e34e, again: as before
-▼: 772 letters more, 4f8ffeea0bfae9aa 554cdc50fa31e34e, again: as before
-019 Exercício de Reação à Queda da Bola Reativo 8 min ▼: 711 letters more, efa2a70a56636003 ebd0b3bb80a9f0be, again: as before
-▼: 711 letters more, efa2a70a56636003 ebd0b3bb80a9f0be, again: as before
-020 Exercício de Footwork em Espelho Defensivo 9 min ▼: 839 letters more, b5a0a21e88a9c636 43889cbeeff5f406, again: as before
-▼: 839 letters more, b5a0a21e88a9c636 43889cbeeff5f406, again: as before
-021 Técnica Chamada — Fogo Rápido Reativo 10 min ▼: 703 letters more, 783567fc1826fb5f 9899cd7737e1a034, again: as before
-▼: 703 letters more, 783567fc1826fb5f 9899cd7737e1a034, again: as before
-022 Precisão em Luva de Foco em Movimento Ofensivo 12 min ▼: 833 letters more, fd401815c72654d2 c79b548d75afafbd, again: as before
-▼: 833 letters more, fd401815c72654d2 c79b548d75afafbd, again: as before
-023 Kabe Kumite (Combate à Parede) Defensivo 12 min ▼: 765 letters more, 0b02cc99cb7dc706 a56a8eca4c16b19c, again: as before
-▼: 765 letters more, 0b02cc99cb7dc706 a56a8eca4c16b19c, again: as before
-024 Exercício em U (Pressão de Corte de Ângulo) Posicional 8 min ▼: 783 letters more, 8ee95e97c7f273e8 e9e8405ada5be1ac, again: as before
-▼: 783 letters more, 8ee95e97c7f273e8 e9e8405ada5be1ac, again: as before
-025 Exercício de Footwork em Pulsação Posicional 8 min ▼: 668 letters more, 58c2c3104a743180 8af3fa7e89ec293f, again: as before
-▼: 668 letters more, 58c2c3104a743180 8af3fa7e89ec293f, again: as before
-026 Exercício do Cinto em Círculo Posicional 12 min ▼: 628 letters more, 534d1573000a6218 490bcea94611ad01, again: as before
-▼: 628 letters more, 534d1573000a6218 490bcea94611ad01, again: as before
-027 Happo Kumite (8 Direções) Reativo 15 min ▼: 760 letters more, 4e83a81e78a23cf7 fb885b42412ff36f, again: as before
-▼: 760 letters more, 4e83a81e78a23cf7 fb885b42412ff36f, again: as before
-028 Exercício de Fuga do Canto Posicional 12 min ▼: 675 letters more, e33b2356a03b42de 82a4bcf6406359ae, again: as before
-▼: 675 letters more, e33b2356a03b42de 82a4bcf6406359ae, again: as before
-029 Exercício em Linha de Jiyu Kumite Transição 15 min ▼: 696 letters more, 44a4d21aa74a8df4 e40bea40fd06f77d, again: as before
-▼: 696 letters more, 44a4d21aa74a8df4 e40bea40fd06f77d, again: as before
-030 Aquecimento Dinâmico com Banda Elástica Aquecimento 12 min ▼: 695 letters more, 4811aad31c7e9406 5bc92c9b52dbfe9a, again: as before
-▼: 695 letters more, 4811aad31c7e9406 5bc92c9b52dbfe9a, again: as before
+001 Kizami-tsuki — Entrada Deslizante Ofensivo 8–10 min ▼: 848 letters more, 294f8cc4d61033fc 5076d5ad17fb3771, again: as before
+▼: 848 letters more, 294f8cc4d61033fc 5076d5ad17fb3771, again: as before
+002 Gyaku-tsuki — Linha de Potência Ofensivo 10 min ▼: 735 letters more, bacf11f3432099ee e4eea6aa86241b02, again: as before
+▼: 735 letters more, bacf11f3432099ee e4eea6aa86241b02, again: as before
+003 Kizami → Gyaku — Soco Duplo Ofensivo 8 min ▼: 804 letters more, 872ea4932f2debb4 04653fdf8c542bf3, again: as before
+▼: 804 letters more, 872ea4932f2debb4 04653fdf8c542bf3, again: as before
+004 Gyaku-tsuki → Mawashi-geri Chudan Ofensivo 10 min ▼: 802 letters more, 700a0f24747506ec 17e4062c6552712c, again: as before
+▼: 802 letters more, 700a0f24747506ec 17e4062c6552712c, again: as before
+005 Kizami → Mawashi-geri Jodan da Perna da Frente Ofensivo 10 min ▼: 844 letters more, b6c47e56a3472c71 5c81164275fb3d8a, again: as before
+▼: 844 letters more, b6c47e56a3472c71 5c81164275fb3d8a, again: as before
+006 Finta Mae-geri → Mawashi-geri Jodan Ofensivo 10 min ▼: 821 letters more, 74d0dc05c0a4056b f54e366e7afe7de8, again: as before
+▼: 821 letters more, 74d0dc05c0a4056b f54e366e7afe7de8, again: as before
+007 Gyaku-tsuki em Avanço Longo Ofensivo 10 min ▼: 827 letters more, 39976bb7dbfd7485 f509d99524b680f8, again: as before
+▼: 827 letters more, 39976bb7dbfd7485 f509d99524b680f8, again: as before
+008 Troca de Passo Mae-geri → Kizami-tsuki Ofensivo 8 min ▼: 743 letters more, 8f9ff81d0b05957f 9118023c945b9ad6, again: as before
+▼: 743 letters more, 8f9ff81d0b05957f 9118023c945b9ad6, again: as before
+009 Deslize Gyaku → Saída Mawashi-geri Jodan Ofensivo 8 min ▼: 769 letters more, 4cdbc5b81dd914dd 2f1c8160738d66f6, again: as before
+▼: 769 letters more, 4cdbc5b81dd914dd 2f1c8160738d66f6, again: as before
+010 Mawashi-geri de Recuo com Empurrão Transição 8 min ▼: 752 letters more, 40920fd45b88a522 e5069cfdc119e30a, again: as before
+▼: 752 letters more, 40920fd45b88a522 e5069cfdc119e30a, again: as before
+011 Contra-ataque Nagashi-uke → Gyaku-tsuki Contra-ataque 12 min ▼: 911 letters more, 2f75517e1ea65c65 eee8caa77afc38ad, again: as before
+▼: 911 letters more, 2f75517e1ea65c65 eee8caa77afc38ad, again: as before
+012 Interceção Tai-sabaki vs Mawashi Jodan Contra-ataque 10 min ▼: 860 letters more, aaeaadd0a7d073b7 20c87247645497c9, again: as before
+▼: 860 letters more, aaeaadd0a7d073b7 20c87247645497c9, again: as before
+013 Contra-ataque Mawashi-geri com Recuo Contra-ataque 10 min ▼: 889 letters more, cd83feefeb53e5b3 8c8eed52806751a8, again: as before
+▼: 889 letters more, cd83feefeb53e5b3 8c8eed52806751a8, again: as before
+014 Bloqueio em Triângulo → Gyaku-tsuki Angulado Contra-ataque 10 min : 842 letters more, 0388a4f2db475fd1 8e5b852c70350ee5, again: as before
+▼: 842 letters more, 0388a4f2db475fd1 8e5b852c70350ee5, again: as before
+015 Contra-ataque Uraken-uchi com Esquiva Contra-ataque 10 min ▼: 891 letters more, edc1620e464088b2 1ff7ddc8fdb0817b, again: as before
+▼: 891 letters more, edc1620e464088b2 1ff7ddc8fdb0817b, again: as before
+016 Fluxo Contra-Contra (Kaeshi) Contra-ataque 12 min ▼: 751 letters more, ec675d4c1211953e 49bc36362f7294c4, again: as before
+▼: 751 letters more, ec675d4c1211953e 49bc36362f7294c4, again: as before
+017 Reação de Gyaku-tsuki à Luva Reativo 16 min ▼: 777 letters more, ef318b5fc475902a ee80b1a162a38c26, again: as before
+▼: 777 letters more, ef318b5fc475902a ee80b1a162a38c26, again: as before
+018 Exercício de Decisão Multi-Luva Reativo 10 min ▼: 772 letters more, 9c409bd48135b105 ac164a961789fcfa, again: as before
+▼: 772 letters more, 9c409bd48135b105 ac164a961789fcfa, again: as before
+019 Exercício de Reação à Queda da Bola Reativo 8 min ▼: 711 letters more, 509bab5fbb56ccdb c9bee2026a36ac1f, again: as before
+▼: 711 letters more, 509bab5fbb56ccdb c9bee2026a36ac1f, again: as before
+020 Exercício de Footwork em Espelho Defensivo 9 min ▼: 839 letters more, c16366812164b3ba f362fb93a868ff28, again: as before
+▼: 839 letters more, c16366812164b3ba f362fb93a868ff28, again: as before
+021 Técnica Chamada — Fogo Rápido Reativo 10 min ▼: 703 letters more, 85a977db158cafb0 04312dafca400d5a, again: as before
+▼: 703 letters more, 85a977db158cafb0 04312dafca400d5a, again: as before
+022 Precisão em Luva de Foco em Movimento Ofensivo 12 min ▼: 833 letters more, d1bb51b9338a287b 2f92388001961ff7, again: as before
+▼: 833 letters more, d1bb51b9338a287b 2f92388001961ff7, again: as before
+023 Kabe Kumite (Combate à Parede) Defensivo 12 min ▼: 765 letters more, 45f6bb7f8fcb16af f4db6774068e0fdd, again: as before
+▼: 765 letters more, 45f6bb7f8fcb16af f4db6774068e0fdd, again: as before
+024 Exercício em U (Pressão de Corte de Ângulo) Posicional 8 min ▼: 783 letters more, df5f13e2911cc5c0 28737d01625f3eb7, again: as before
+▼: 783 letters more, df5f13e2911cc5c0 28737d01625f3eb7, again: as before
+025 Exercício de Footwork em Pulsação Posicional 8 min ▼: 668 letters more, dc190c53b57e38c5 132a7ec61cd37009, again: as before
+▼: 668 letters more, dc190c53b57e38c5 132a7ec61cd37009, again: as before
+026 Exercício do Cinto em Círculo Posicional 12 min ▼: 628 letters more, f5c123594043abe4 b6a0472681c5b7e6, again: as before
+▼: 628 letters more, f5c123594043abe4 b6a0472681c5b7e6, again: as before
+027 Happo Kumite (8 Direções) Reativo 15 min ▼: 760 letters more, 3fdc588da773a4e9 159661b14d529120, again: as before
+▼: 760 letters more, 3fdc588da773a4e9 159661b14d529120, again: as before
+028 Exercício de Fuga do Canto Posicional 12 min ▼: 675 letters more, 67ff83d2d6b4a314 bdf84da90086d69b, again: as before
+▼: 675 letters more, 67ff83d2d6b4a314 bdf84da90086d69b, again: as before
+029 Exercício em Linha de Jiyu Kumite Transição 15 min ▼: 696 letters more, d297b9b02c238b25 2a26870d301b67c3, again: as before
+▼: 696 letters more, d297b9b02c238b25 2a26870d301b67c3, again: as before
+030 Aquecimento Dinâmico com Banda Elástica Aquecimento 12 min ▼: 695 letters more, db51922917d53d08 0420866e49371fd5, again: as before
+▼: 695 letters more, db51922917d53d08 0420866e49371fd5, again: as before
 en: 60 more controls
-001 Kizami-tsuki Slide Entry Offensive 8–10 min ▼: 774 letters more, a2fe2cd9a26f762f 288dfd7d416e6e20, again: as before
-▼: 774 letters more, a2fe2cd9a26f762f 288dfd7d416e6e20, again: as before
-002 Gyaku-tsuki Power Line Offensive 10 min ▼: 631 letters more, 30095c26ca14dabc 11f5b166942c5259, again: as before
-▼: 631 letters more, 30095c26ca14dabc 11f5b166942c5259, again: as before
-003 Kizami → Gyaku Double-Punch Offensive 8 min ▼: 707 letters more, 5d8f1cd2078cc04e 093d3f6575beeb58, again: as before
-▼: 707 letters more, 5d8f1cd2078cc04e 093d3f6575beeb58, again: as before
-004 Gyaku-tsuki → Chudan Mawashi-geri Offensive 10 min ▼: 678 letters more, 9b5cf1960a31eacc b8af9387e5902de6, again: as before
-▼: 678 letters more, 9b5cf1960a31eacc b8af9387e5902de6, again: as before
-005 Kizami → Front-leg Jodan Mawashi-geri Offensive 10 min ▼: 684 letters more, 0a37167446aee09c 0220fa6fe70e2b45, again: as before
-▼: 684 letters more, 0a37167446aee09c 0220fa6fe70e2b45, again: as before
-006 Feint Mae-geri → Jodan Mawashi-geri Offensive 10 min ▼: 728 letters more, c67daeda08807007 e7a7806af2c1fbb9, again: as before
-▼: 728 letters more, c67daeda08807007 e7a7806af2c1fbb9, again: as before
-007 Long Gyaku-tsuki Lunge Offensive 10 min ▼: 701 letters more, 6253b5a7b9a34d94 8d440e910fce8156, again: as before
-▼: 701 letters more, 6253b5a7b9a34d94 8d440e910fce8156, again: as before
-008 Switch-step Mae-geri → Kizami-tsuki Offensive 8 min ▼: 632 letters more, ca78d6facbe8248f 2dc74f6a581275a7, again: as before
-▼: 632 letters more, ca78d6facbe8248f 2dc74f6a581275a7, again: as before
-009 Slide Gyaku → Mawashi-geri Jodan Exit Offensive 8 min ▼: 664 letters more, 6de65eff4ed15542 104a5bd63ffa0db3, again: as before
-▼: 664 letters more, 6de65eff4ed15542 104a5bd63ffa0db3, again: as before
-010 Push-off Retreat Mawashi-geri Transition 8 min ▼: 659 letters more, 15febf76836ab208 61b1c6b1d8fa3dd7, again: as before
-▼: 659 letters more, 15febf76836ab208 61b1c6b1d8fa3dd7, again: as before
-011 Nagashi-uke → Gyaku-tsuki Counter Counter 12 min ▼: 812 letters more, 634ed9f0de2e201b f0397239f489f174, again: as before
-▼: 812 letters more, 634ed9f0de2e201b f0397239f489f174, again: as before
-012 Tai-sabaki Interception vs Jodan Mawashi Counter 10 min ▼: 726 letters more, fd4ab2f26ad5bdc8 0b807d9780f9b3cc, again: as before
-▼: 726 letters more, fd4ab2f26ad5bdc8 0b807d9780f9b3cc, again: as before
-013 Step-back Counter Mawashi-geri Counter 10 min ▼: 795 letters more, b646068836996203 3bf2ef1bad891ed6, again: as before
-▼: 795 letters more, b646068836996203 3bf2ef1bad891ed6, again: as before
-014 Triangle Block → Angled Gyaku-tsuki Counter 10 min ▼: 719 letters more, 540cce4ecf288e71 9630efa140b03dab, again: as before
-▼: 719 letters more, 540cce4ecf288e71 9630efa140b03dab, again: as before
-015 Uraken-uchi Slip Counter Counter 10 min ▼: 763 letters more, c3f36ba8289892b7 6c01b348d83b25b0, again: as before
-▼: 763 letters more, c3f36ba8289892b7 6c01b348d83b25b0, again: as before
-016 Counter-Counter Flow (Kaeshi) Counter 12 min ▼: 666 letters more, 51622471148eb320 e14342b1b2127af4, again: as before
-▼: 666 letters more, 51622471148eb320 e14342b1b2127af4, again: as before
-017 Gyaku-tsuki Pad Reaction Reactive 16 min ▼: 668 letters more, ea5c396c8f23c24f 1212bf54bc189929, again: as before
-▼: 668 letters more, ea5c396c8f23c24f 1212bf54bc189929, again: as before
-018 Multi-Pad Decision Drill Reactive 10 min ▼: 701 letters more, b7fc32b2f43380ec 57c91cd5957f4ef8, again: as before
-▼: 701 letters more, b7fc32b2f43380ec 57c91cd5957f4ef8, again: as before
-019 Ball-Drop Reaction Drill Reactive 8 min ▼: 635 letters more, cb567f7b12916259 267665d03685bc3c, again: as before
-▼: 635 letters more, cb567f7b12916259 267665d03685bc3c, again: as before
-020 Mirror Footwork Drill Defensive 9 min ▼: 747 letters more, 1b6de531368f7b4b 185a0b57cd865811, again: as before
-▼: 747 letters more, 1b6de531368f7b4b 185a0b57cd865811, again: as before
-021 Called-Technique Rapid Fire Reactive 10 min ▼: 606 letters more, 0910bc0c2e0a89f9 6f27b6d6d58f7e2a, again: as before
-▼: 606 letters more, 0910bc0c2e0a89f9 6f27b6d6d58f7e2a, again: as before
-022 Moving Focus-Mitt Accuracy Offensive 12 min ▼: 713 letters more, 675811e3047ac6b2 a507f0bbf38c8b43, again: as before
-▼: 713 letters more, 675811e3047ac6b2 a507f0bbf38c8b43, again: as before
-023 Kabe Kumite (Wall Sparring) Defensive 12 min ▼: 663 letters more, 09100417aa8414e7 2a9090d4b8782672, again: as before
-▼: 663 letters more, 09100417aa8414e7 2a9090d4b8782672, again: as before
-024 U-Drill (Angle-Cutting Pressure) Positional 8 min ▼: 717 letters more, cbffd0a58186d884 d78babc55f5d8cc5, again: as before
-▼: 717 letters more, cbffd0a58186d884 d78babc55f5d8cc5, again: as before
-025 Pulse Footwork Drill Positional 8 min ▼: 618 letters more, fdafb5fbffc9fa4c b6ef3f25c3cc90da, again: as before
-▼: 618 letters more, fdafb5fbffc9fa4c b6ef3f25c3cc90da, again: as before
-026 Circle Belt Drill Positional 12 min ▼: 542 letters more, fefc537a37051224 1b08a691a64ba6e4, again: as before
-▼: 542 letters more, fefc537a37051224 1b08a691a64ba6e4, again: as before
-027 Happo Kumite (8-Direction) Reactive 15 min ▼: 699 letters more, a8e2944599a1e2be e28b4c5464b0a70e, again: as before
-▼: 699 letters more, a8e2944599a1e2be e28b4c5464b0a70e, again: as before
-028 Corner Escape Drill Positional 12 min ▼: 605 letters more, c42921d68a622049 a75e02850855bd17, again: as before
-▼: 605 letters more, c42921d68a622049 a75e02850855bd17, again: as before
-029 Jiyu Kumite Line Drill Transition 15 min ▼: 628 letters more, f4071fca0c2d205c a6d0c2a50e03aac7, again: as before
-▼: 628 letters more, f4071fca0c2d205c a6d0c2a50e03aac7, again: as before
-030 Resistance-Band Dynamic Warm-Up Warm-up 12 min ▼: 602 letters more, 5b5695c824fc5316 5abe68c9591bf43c, again: as before
-▼: 602 letters more, 5b5695c824fc5316 5abe68c9591bf43c, again: as before
+001 Kizami-tsuki Slide Entry Offensive 8–10 min ▼: 774 letters more, 0940b06a1678c41a 6683260e22604354, again: as before
+▼: 774 letters more, 0940b06a1678c41a 6683260e22604354, again: as before
+002 Gyaku-tsuki Power Line Offensive 10 min ▼: 631 letters more, cb57f0d2f4a943cd d2a037ec7befaf7d, again: as before
+▼: 631 letters more, cb57f0d2f4a943cd d2a037ec7befaf7d, again: as before
+003 Kizami → Gyaku Double-Punch Offensive 8 min ▼: 707 letters more, 1b8608708aafb2b3 d643e1f9a5407a1e, again: as before
+▼: 707 letters more, 1b8608708aafb2b3 d643e1f9a5407a1e, again: as before
+004 Gyaku-tsuki → Chudan Mawashi-geri Offensive 10 min ▼: 678 letters more, a6eac271f9e898b8 c23fcf6e400d3b00, again: as before
+▼: 678 letters more, a6eac271f9e898b8 c23fcf6e400d3b00, again: as before
+005 Kizami → Front-leg Jodan Mawashi-geri Offensive 10 min ▼: 684 letters more, 9f39463651c3e805 725f8856aecee539, again: as before
+▼: 684 letters more, 9f39463651c3e805 725f8856aecee539, again: as before
+006 Feint Mae-geri → Jodan Mawashi-geri Offensive 10 min ▼: 728 letters more, 2e2ccb96ebd4eb57 67d4db62fcc740a3, again: as before
+▼: 728 letters more, 2e2ccb96ebd4eb57 67d4db62fcc740a3, again: as before
+007 Long Gyaku-tsuki Lunge Offensive 10 min ▼: 701 letters more, c144783ba5952193 6a69fd75fd4ee2d0, again: as before
+▼: 701 letters more, c144783ba5952193 6a69fd75fd4ee2d0, again: as before
+008 Switch-step Mae-geri → Kizami-tsuki Offensive 8 min ▼: 632 letters more, 4a8577339c87ebdc 338b72d484cd5dbe, again: as before
+▼: 632 letters more, 4a8577339c87ebdc 338b72d484cd5dbe, again: as before
+009 Slide Gyaku → Mawashi-geri Jodan Exit Offensive 8 min ▼: 664 letters more, 65cc606ddea148c9 0cd4fdf611a16a91, again: as before
+▼: 664 letters more, 65cc606ddea148c9 0cd4fdf611a16a91, again: as before
+010 Push-off Retreat Mawashi-geri Transition 8 min ▼: 659 letters more, 67374d9633bf43ee 1c4d90e6480baa49, again: as before
+▼: 659 letters more, 67374d9633bf43ee 1c4d90e6480baa49, again: as before
+011 Nagashi-uke → Gyaku-tsuki Counter Counter 12 min ▼: 812 letters more, c935406e92f3faa8 3b8cde46ed8f7316, again: as before
+▼: 812 letters more, c935406e92f3faa8 3b8cde46ed8f7316, again: as before
+012 Tai-sabaki Interception vs Jodan Mawashi Counter 10 min ▼: 726 letters more, 778f7db83b48ed05 01b62aafff7f63eb, again: as before
+▼: 726 letters more, 778f7db83b48ed05 01b62aafff7f63eb, again: as before
+013 Step-back Counter Mawashi-geri Counter 10 min ▼: 795 letters more, c9d0eb9c2696ca15 fd67e46fd66bf52b, again: as before
+▼: 795 letters more, c9d0eb9c2696ca15 fd67e46fd66bf52b, again: as before
+014 Triangle Block → Angled Gyaku-tsuki Counter 10 min ▼: 719 letters more, 40739fc4b40eb679 4486d72da757220b, again: as before
+▼: 719 letters more, 40739fc4b40eb679 4486d72da757220b, again: as before
+015 Uraken-uchi Slip Counter Counter 10 min ▼: 763 letters more, 98737370d727c195 61e3592e47f38160, again: as before
+▼: 763 letters more, 98737370d727c195 61e3592e47f38160, again: as before
+016 Counter-Counter Flow (Kaeshi) Counter 12 min ▼: 666 letters more, b058281c81e7fd48 2c26d748875afe7c, again: as before
+▼: 666 letters more, b058281c81e7fd48 2c26d748875afe7c, again: as before
+017 Gyaku-tsuki Pad Reaction Reactive 16 min ▼: 668 letters more, 2dc9e5067b735b0b da247da1a529e329, again: as before
+▼: 668 letters more, 2dc9e5067b735b0b da247da1a529e329, again: as before
+018 Multi-Pad Decision Drill Reactive 10 min ▼: 701 letters more, 7d28e6625708b833 82c7cfb9556bf41f, again: as before
+▼: 701 letters more, 7d28e6625708b833 82c7cfb9556bf41f, again: as before
+019 Ball-Drop Reaction Drill Reactive 8 min ▼: 635 letters more, 219840ba9b1c4434 ba44b99389174c80, again: as before
+▼: 635 letters more, 219840ba9b1c4434 ba44b99389174c80, again: as before
+020 Mirror Footwork Drill Defensive 9 min ▼: 747 letters more, 3e0a3e4e75921c45 cd3baa78a69997e5, again: as before
+▼: 747 letters more, 3e0a3e4e75921c45 cd3baa78a69997e5, again: as before
+021 Called-Technique Rapid Fire Reactive 10 min ▼: 606 letters more, 855da847507026ee 373194857c806b2a, again: as before
+▼: 606 letters more, 855da847507026ee 373194857c806b2a, again: as before
+022 Moving Focus-Mitt Accuracy Offensive 12 min ▼: 713 letters more, 255d196fc9f8ba40 008ae75606112c01, again: as before
+▼: 713 letters more, 255d196fc9f8ba40 008ae75606112c01, again: as before
+023 Kabe Kumite (Wall Sparring) Defensive 12 min ▼: 663 letters more, 5a54248d49612015 0ea0cf3a952fe909, again: as before
+▼: 663 letters more, 5a54248d49612015 0ea0cf3a952fe909, again: as before
+024 U-Drill (Angle-Cutting Pressure) Positional 8 min ▼: 717 letters more, 109fd5c38b479438 4f473bd7d888b92f, again: as before
+▼: 717 letters more, 109fd5c38b479438 4f473bd7d888b92f, again: as before
+025 Pulse Footwork Drill Positional 8 min ▼: 618 letters more, 29bc55ab8e00c6c2 e70db0a0eb3001db, again: as before
+▼: 618 letters more, 29bc55ab8e00c6c2 e70db0a0eb3001db, again: as before
+026 Circle Belt Drill Positional 12 min ▼: 542 letters more, ad9304305a0235d2 5a7c542d09c2cf4c, again: as before
+▼: 542 letters more, ad9304305a0235d2 5a7c542d09c2cf4c, again: as before
+027 Happo Kumite (8-Direction) Reactive 15 min ▼: 699 letters more, 726f7833dc83563c 126a22988c405006, again: as before
+▼: 699 letters more, 726f7833dc83563c 126a22988c405006, again: as before
+028 Corner Escape Drill Positional 12 min ▼: 605 letters more, 060c1ac71c1112e6 99a6710c670fe503, again: as before
+▼: 605 letters more, 060c1ac71c1112e6 99a6710c670fe503, again: as before
+029 Jiyu Kumite Line Drill Transition 15 min ▼: 628 letters more, 71d15edb61a12510 6d0c6b934757a740, again: as before
+▼: 628 letters more, 71d15edb61a12510 6d0c6b934757a740, again: as before
+030 Resistance-Band Dynamic Warm-Up Warm-up 12 min ▼: 602 letters more, 24cb98b2bc5cfdda f24cd414924dbae7, again: as before
+▼: 602 letters more, 24cb98b2bc5cfdda f24cd414924dbae7, again: as before
 ## one kind, two addresses: what stays open
-as it comes: Shisei — Posicoes, 1066 letters
-the third card open: Shisei — Posicoes, 1205 letters
-the next address: Tsuki — Socos, 971 letters
-the same, from the list: Tsuki — Socos, 971 letters
-a card of a category open: Kumite Desportivo, 1779 letters
-the other category: Drills de Wado-Ryū, 1949 letters
+as it comes: Shisei — Posicoes, 1078 letters
+the third card open: Shisei — Posicoes, 1217 letters
+the next address: Tsuki — Socos, 983 letters
+the same, from the list: Tsuki — Socos, 983 letters
+a card of a category open: Kumite Desportivo, 1791 letters
+the other category: Drills de Wado-Ryū, 1961 letters
 a second search: the field says "geri"
 ## swipe: from the left edge, and those that do nothing
 edge, 100 px: #/kata
@@ -533,99 +533,99 @@ back: #/search/gyaku, the field says "gyaku", 11 results, 0 open
 another word in the page: #/search/gyaku, the field says "ki", 20 results, 0 open
 the word of the address again, from the drawer: #/search/gyaku, the field says "gyaku", 11 results, 0 open
 ## search: glossary and category
-#/glossary: 443 lines, no field: 0
+#/glossary: 444 lines, no field: 0
   a field with the cursor: Pesquisar em japonês ou português…
-  "geri": 52 lines, de cima para baixo | Mikazuki geri | Pontape em crescente | Ura mawashi geri | Pontape circular invertido | Kansetsu geri | Pontape ao joelho com o gume do pe | Kin geri | Pontape a virilha | Kizami geri | Pontape seco com a perna da frente | Mae tobi geri | Pontape frontal saltado | Mae r
-  "DACHI": 58 lines,  cerca de 90% do peso na perna de tras | Sanchin dachi | Posicao em ampulheta | Hangetsu dachi | Posicao de meia-lua | Fudo dachi | Posicao enraizada e imovel | Kosa dachi | Posicao de pernas cruzadas | Tsuru ashi dachi | Posicao da grua sobre uma perna | Renoji dachi | Posicao em forma de
-  "pé": 28 lines, ltar | All | Posicoes (Dachi) | Socos e Estocadas (Tsuki) | Golpes (Uchi) | Pontapes (Geri) | Defesas (Uke) | Corpo e Superficies de Impacto | Combate (Kumite) | Treino e Kata | Graus e Titulos | Zonas e Direcoes | Comandos e Etiqueta | Contagem (Numeros) | Cores dos Cintos | Budo e Concei
-  "zz": 28 lines, ltar | All | Posicoes (Dachi) | Socos e Estocadas (Tsuki) | Golpes (Uchi) | Pontapes (Geri) | Defesas (Uke) | Corpo e Superficies de Impacto | Combate (Kumite) | Treino e Kata | Graus e Titulos | Zonas e Direcoes | Comandos e Etiqueta | Contagem (Numeros) | Cores dos Cintos | Budo e Concei
-  the field away: 28 lines
-#/category/Wado-Ry%C5%AB+Drills: 70 lines, no field: 0
+  "geri": 53 lines, aixo | Mikazuki geri | Pontape em crescente | Ura mawashi geri | Pontape circular invertido | Kansetsu geri | Pontape ao joelho com o gume do pe | Kin geri | Pontape a virilha | Kizami geri | Pontape seco com a perna da frente | Mae tobi geri | Pontape frontal saltado | Mae ren geri | Pont
+  "DACHI": 59 lines, do peso na perna de tras | Sanchin dachi | Posicao em ampulheta | Hangetsu dachi | Posicao de meia-lua | Fudo dachi | Posicao enraizada e imovel | Kosa dachi | Posicao de pernas cruzadas | Tsuru ashi dachi | Posicao da grua sobre uma perna | Renoji dachi | Posicao em forma de L | Teiji dac
+  "pé": 29 lines, osicoes (Dachi) | Socos e Estocadas (Tsuki) | Golpes (Uchi) | Pontapes (Geri) | Defesas (Uke) | Corpo e Superficies de Impacto | Combate (Kumite) | Treino e Kata | Graus e Titulos | Zonas e Direcoes | Comandos e Etiqueta | Contagem (Numeros) | Cores dos Cintos | Budo e Conceitos Gerais | N
+  "zz": 29 lines, osicoes (Dachi) | Socos e Estocadas (Tsuki) | Golpes (Uchi) | Pontapes (Geri) | Defesas (Uke) | Corpo e Superficies de Impacto | Combate (Kumite) | Treino e Kata | Graus e Titulos | Zonas e Direcoes | Comandos e Etiqueta | Contagem (Numeros) | Cores dos Cintos | Budo e Conceitos Gerais | N
+  the field away: 29 lines
+#/category/Wado-Ry%C5%AB+Drills: 71 lines, no field: 0
   a field with the cursor: Filtrar…
-  "g": 70 lines,  de Arranque Explosivo de Seiza para a Ação | ▼ | San Mi-Ittai — Exercício de Contra-Ataque em Três Fases | ▼ | Go no Sen / Sen no Sen / Sen Sen no Sen — Escada de Timing | ▼ | Estabilidade de Kiba-dachi — Exercício de Empurrar a Pares (Posições Wado-Ryū) | ▼ | Potência de Empi-uchi — Lanç
-  "geri": 24 lines,  e Keri | Taisabaki e Princípios | Preparação para Formas de Kumite | Renraku Waza | Condição Física para Kata | Preparação para Nage-Waza | Defesa contra Armas | Jodan Mawashigeri — Exercício de Armar com Arco | ▼ | Chudan Ushirogeri — Progressão com Wall Drive | ▼ | Renraku Waza Ipponme 
-  "KIHON": 24 lines, isabaki e Princípios | Preparação para Formas de Kumite | Renraku Waza | Condição Física para Kata | Preparação para Nage-Waza | Defesa contra Armas | Kihon Kumite Ipponme — Rotação Kaishin Isolada | ▼ | Entrada de Kihon Kumite — Exercício de Nijiri-ashi com Cones | ▼ | San Mi-Ittai — Exer
-  "zz": 18 lines, tune | exercise | Drills de Wado-Ryū | 0 | ← Voltar | All | Kihon Tsuki e Keri | Taisabaki e Princípios | Preparação para Formas de Kumite | Renraku Waza | Condição Física para Kata | Prepara
-  the field away: 18 lines
-#/category/Sport+Kumite: 58 lines, no field: 0
+  "g": 71 lines, xplosivo de Seiza para a Ação | ▼ | San Mi-Ittai — Exercício de Contra-Ataque em Três Fases | ▼ | Go no Sen / Sen no Sen / Sen Sen no Sen — Escada de Timing | ▼ | Estabilidade de Kiba-dachi — Exercício de Empurrar a Pares (Posições Wado-Ryū) | ▼ | Potência de Empi-uchi — Lançamento Rotacio
+  "geri": 25 lines, abaki e Princípios | Preparação para Formas de Kumite | Renraku Waza | Condição Física para Kata | Preparação para Nage-Waza | Defesa contra Armas | Jodan Mawashigeri — Exercício de Armar com Arco | ▼ | Chudan Ushirogeri — Progressão com Wall Drive | ▼ | Renraku Waza Ipponme — Exercício de
+  "KIHON": 25 lines, cípios | Preparação para Formas de Kumite | Renraku Waza | Condição Física para Kata | Preparação para Nage-Waza | Defesa contra Armas | Kihon Kumite Ipponme — Rotação Kaishin Isolada | ▼ | Entrada de Kihon Kumite — Exercício de Nijiri-ashi com Cones | ▼ | San Mi-Ittai — Exercício de Contr
+  "zz": 19 lines, tune | exercise | Drills de Wado-Ryū | 0 | ← Voltar | All | Kihon Tsuki e Keri | Taisabaki e Princípios | Preparação para Formas de Kumite | Renraku Waza | Condição Física para Kata | Preparação para Nage-
+  the field away: 19 lines
+#/category/Sport+Kumite: 59 lines, no field: 0
   a field with the cursor: Filtrar…
-  "speed": 16 lines, tune | sports_mma | Kumite Desportivo | 0 | ← Voltar | All | Trabalho de Pés | Braços 
-  "ma": 50 lines, ircuito de Pernas Geri | ▼ | Reação ao Plastrão — Ataques de Perna e Braço | ▼ | Kizami + Gyaku na Escada | ▼ | Defesa de Zona — Estática | ▼ | Defesa de Zona + Movimento — Oito | ▼ | Reação ao Ataque NKS | ▼ | Regras do Karaté — O Que É o Kumite (Comité Olímpico) | ▼ | Regras do Karaté — 
-  the field away: 50 lines
+  "speed": 17 lines, tune | sports_mma | Kumite Desportivo | 0 | ← Voltar | All | Trabalho de Pés | Braços | Pernas | Fun
+  "ma": 51 lines, nas Geri | ▼ | Reação ao Plastrão — Ataques de Perna e Braço | ▼ | Kizami + Gyaku na Escada | ▼ | Defesa de Zona — Estática | ▼ | Defesa de Zona + Movimento — Oito | ▼ | Reação ao Ataque NKS | ▼ | Regras do Karaté — O Que É o Kumite (Comité Olímpico) | ▼ | Regras do Karaté — Sistema de Pon
+  the field away: 51 lines
 ## filters: sport-kumite/drills
 rows 6,4,3, 88 cards
-dd0fdf1ceea2375c All + All + All: 88, 06657b5cbe838920; the page says 88 drills
-b09690a5ca92dda0 All + All + Solo Drill: 30, da89b5d61a6157ef; the page says 30 drills
-95abd532d20e82a8 All + All + Partnered Drill: 58, 56d95189f3243cd5; the page says 58 drills
-ece4db105ba79b85 All + Beginner + All: 30, e573e48de52b2140; the page says 30 drills
-1bb33672b9ccffd4 All + Beginner + Solo Drill: 12, 274109bd2b04648b; the page says 12 drills
-1c73b4af38f88049 All + Beginner + Partnered Drill: 18, 7ba1cde3848acfcb; the page says 18 drills
-0d1fc3efdf13975c All + Intermediate + All: 33, ca3a7acfb3c3ccbd; the page says 33 drills
-ea3f6b26d2e70aca All + Intermediate + Solo Drill: 12, b62ad653439588ed; the page says 12 drills
-a48f3efc80a5cc6f All + Intermediate + Partnered Drill: 21, 7b5f4f23dc003296; the page says 21 drills
-2bb30a065be63293 All + Advanced + All: 25, f8b9120d6b4f99ca; the page says 25 drills
-59724fcfaa5b1dca All + Advanced + Solo Drill: 6, be9f3a6bd6107e8a; the page says 6 drills
-909bbd20144eed51 All + Advanced + Partnered Drill: 19, 4a8e2fb2f695232a; the page says 19 drills
-0c4025e12cc2c1bb Attack (Sen) + All + All: 21, fd6c8cdbbf19d695; the page says 21 drills
-0d91647f02d6c574 Attack (Sen) + All + Solo Drill: 9, 4883d4717cf7e556; the page says 9 drills
-9344ab76133201a0 Attack (Sen) + All + Partnered Drill: 12, 3b15be4f6dddaa86; the page says 12 drills
-e9528259bb589412 Attack (Sen) + Beginner + All: 7, 64cb77d874f408e3; the page says 7 drills
-bb448eb64bec442b Attack (Sen) + Beginner + Solo Drill: 3, 8ba193f4c4022181; the page says 3 drills
-9b33124b895d3fc2 Attack (Sen) + Beginner + Partnered Drill: 4, 2cac1bf06e6d1a5a; the page says 4 drills
-e9fa286802538452 Attack (Sen) + Intermediate + All: 8, 4b35e3bd6197f705; the page says 8 drills
-9b61dfe59347bde9 Attack (Sen) + Intermediate + Solo Drill: 4, 4c8bdcec9d9d9c6b; the page says 4 drills
-39dcdc70a759dd2b Attack (Sen) + Intermediate + Partnered Drill: 4, 0f59aac786004e77; the page says 4 drills
-a359d49b36caf639 Attack (Sen) + Advanced + All: 6, 8fefc5fdf849d426; the page says 6 drills
-68c4757b2b021511 Attack (Sen) + Advanced + Solo Drill: 2, 9863973c9890bdf4; the page says 2 drills
-e03d697682f03110 Attack (Sen) + Advanced + Partnered Drill: 4, 46c9f61bb05ec7b0; the page says 4 drills
-177736b40e8ff881 Defence (Uke) + All + All: 15, b02ae3f2fa9482c0; the page says 15 drills
-6534d01392b052b1 Defence (Uke) + All + Solo Drill: 5, 67ee94010304342d; the page says 5 drills
-dba40d67c3e516ac Defence (Uke) + All + Partnered Drill: 10, d69dd6f117a4d8c6; the page says 10 drills
-537dfb63b236671f Defence (Uke) + Beginner + All: 6, 1e3b0323bda35829; the page says 6 drills
-7b31855637a5cf8b Defence (Uke) + Beginner + Solo Drill: 2, 3b30cce1e088d25e; the page says 2 drills
-e0918adeea09017a Defence (Uke) + Beginner + Partnered Drill: 4, 7ee3cbac3420da4f; the page says 4 drills
-932fe72c3bc6a17d Defence (Uke) + Intermediate + All: 5, ae2b601ecc7b1169; the page says 5 drills
-31adae8c95f72ba0 Defence (Uke) + Intermediate + Solo Drill: 2, 019a6a456d6475e7; the page says 2 drills
-5948fd563d0c8f85 Defence (Uke) + Intermediate + Partnered Drill: 3, 0739f918069bb0b3; the page says 3 drills
-bc1dbbf4e7e6f884 Defence (Uke) + Advanced + All: 4, 082059bd1e8c6343; the page says 4 drills
-0a74cfa1beac4de2 Defence (Uke) + Advanced + Solo Drill: 1, 28ee8413c8266a91; the page says 1 drill
-ae044456c6003de1 Defence (Uke) + Advanced + Partnered Drill: 3, 8db35e6d03a35faf; the page says 3 drills
-03e3cdb04c1bdc07 Counter-Attack (Go no Sen) + All + All: 17, 76fe2a3719ce070f; the page says 17 drills
-e94fbc297df8594c Counter-Attack (Go no Sen) + All + Solo Drill: 5, 222124f73e53ba14; the page says 5 drills
-dc396f3537d4ed55 Counter-Attack (Go no Sen) + All + Partnered Drill: 12, d4dedf7393d2b3f6; the page says 12 drills
-93d23d1370b78a04 Counter-Attack (Go no Sen) + Beginner + All: 5, e9e03b3bdb610749; the page says 5 drills
-32f3231c2c410cf4 Counter-Attack (Go no Sen) + Beginner + Solo Drill: 2, b5567af707eef84b; the page says 2 drills
-f841b7be8c8fbdcd Counter-Attack (Go no Sen) + Beginner + Partnered Drill: 3, db5030c1ab33376f; the page says 3 drills
-1159063430f3adb5 Counter-Attack (Go no Sen) + Intermediate + All: 8, 332cd92da9dc16b9; the page says 8 drills
-b28ded0cce21d7f9 Counter-Attack (Go no Sen) + Intermediate + Solo Drill: 2, e6e47a456e17572f; the page says 2 drills
-29bf7cab5f4eae21 Counter-Attack (Go no Sen) + Intermediate + Partnered Drill: 6, b8a6c834ae3d2fd2; the page says 6 drills
-a91f979bf49370cd Counter-Attack (Go no Sen) + Advanced + All: 4, 811fc5e16a852939; the page says 4 drills
-7ddd7b8f4399c8f5 Counter-Attack (Go no Sen) + Advanced + Solo Drill: 1, 7c0209176f6428ce; the page says 1 drill
-b81bdbefda11a768 Counter-Attack (Go no Sen) + Advanced + Partnered Drill: 3, 9119977876ff9477; the page says 3 drills
-92feffb120e16e8e Anticipation (Sen no Sen) + All + All: 17, 862bd479e7753070; the page says 17 drills
-d119ec58c5c2f0f9 Anticipation (Sen no Sen) + All + Solo Drill: 5, 48dd70187f067a3f; the page says 5 drills
-a55936dda87add50 Anticipation (Sen no Sen) + All + Partnered Drill: 12, 4828ff621ced3bb5; the page says 12 drills
-6114a9d773c970e4 Anticipation (Sen no Sen) + Beginner + All: 6, 2441913497083bc7; the page says 6 drills
-ebc2e3285a044996 Anticipation (Sen no Sen) + Beginner + Solo Drill: 2, e628826fb7fabcfe; the page says 2 drills
-5d3d09a6f1d234a9 Anticipation (Sen no Sen) + Beginner + Partnered Drill: 4, 0ac81aa6cc3d9085; the page says 4 drills
-92170caf967de696 Anticipation (Sen no Sen) + Intermediate + All: 6, 21b67f153453dfa7; the page says 6 drills
-5471cb1c4a7bfe0a Anticipation (Sen no Sen) + Intermediate + Solo Drill: 2, efe32179f9e4389f; the page says 2 drills
-701cc15287e11b0c Anticipation (Sen no Sen) + Intermediate + Partnered Drill: 4, ce25ebebfce0d16d; the page says 4 drills
-1a47bccd6b9685cf Anticipation (Sen no Sen) + Advanced + All: 5, 6b233523426c0eb1; the page says 5 drills
-d7190605631d621b Anticipation (Sen no Sen) + Advanced + Solo Drill: 1, dd7ef596ab813dda; the page says 1 drill
-62f53c6296d409fe Anticipation (Sen no Sen) + Advanced + Partnered Drill: 4, 7140ac97e3416743; the page says 4 drills
-70ac48a8459db798 Positional & Strategic (Ma-ai) + All + All: 18, e70353c2ad7428ed; the page says 18 drills
-73920aa6d3bb5ef4 Positional & Strategic (Ma-ai) + All + Solo Drill: 6, 6dfd232d97533d9c; the page says 6 drills
-12230b7e46b25da2 Positional & Strategic (Ma-ai) + All + Partnered Drill: 12, 7b2aa4b66a0bfaa7; the page says 12 drills
-916347bd3c9f467b Positional & Strategic (Ma-ai) + Beginner + All: 6, 199e7899a2eabe88; the page says 6 drills
-8948ebc47e9f74bd Positional & Strategic (Ma-ai) + Beginner + Solo Drill: 3, eb0ecfba66c5d378; the page says 3 drills
-de25366b4dcfa561 Positional & Strategic (Ma-ai) + Beginner + Partnered Drill: 3, ccc642b737aea68c; the page says 3 drills
-853481f7ef78a5d6 Positional & Strategic (Ma-ai) + Intermediate + All: 6, c94dd504522acbf7; the page says 6 drills
-4b0370d461a9d038 Positional & Strategic (Ma-ai) + Intermediate + Solo Drill: 2, 90290e9e7c9a0f93; the page says 2 drills
-ee024351ff533200 Positional & Strategic (Ma-ai) + Intermediate + Partnered Drill: 4, 1d8cb567c75c0032; the page says 4 drills
-b2589f1fc5e4984f Positional & Strategic (Ma-ai) + Advanced + All: 6, 5eec0557643ad0ee; the page says 6 drills
-5a71ee1485c96eba Positional & Strategic (Ma-ai) + Advanced + Solo Drill: 1, 26fab66d80800da5; the page says 1 drill
-8a970aa650022e04 Positional & Strategic (Ma-ai) + Advanced + Partnered Drill: 5, d42e42a971e2e7eb; the page says 5 drills
+5be141e3f6ca4ee8 All + All + All: 88, 06657b5cbe838920; the page says 88 drills
+a8e8405ecfd0b6ef All + All + Solo Drill: 30, da89b5d61a6157ef; the page says 30 drills
+4a27a3c3f7e7b2ca All + All + Partnered Drill: 58, 56d95189f3243cd5; the page says 58 drills
+e0941f0461fe4528 All + Beginner + All: 30, e573e48de52b2140; the page says 30 drills
+6766d71e2e114a9b All + Beginner + Solo Drill: 12, 274109bd2b04648b; the page says 12 drills
+aead2ff6839e41f0 All + Beginner + Partnered Drill: 18, 7ba1cde3848acfcb; the page says 18 drills
+81ad0c8d168c5eb7 All + Intermediate + All: 33, ca3a7acfb3c3ccbd; the page says 33 drills
+f553fd8b2332c577 All + Intermediate + Solo Drill: 12, b62ad653439588ed; the page says 12 drills
+e69f70f4fb94e958 All + Intermediate + Partnered Drill: 21, 7b5f4f23dc003296; the page says 21 drills
+832c250ea978d51a All + Advanced + All: 25, f8b9120d6b4f99ca; the page says 25 drills
+5574c59e25810a70 All + Advanced + Solo Drill: 6, be9f3a6bd6107e8a; the page says 6 drills
+15f4aa8cb08958cf All + Advanced + Partnered Drill: 19, 4a8e2fb2f695232a; the page says 19 drills
+e4cfb1dcaf410480 Attack (Sen) + All + All: 21, fd6c8cdbbf19d695; the page says 21 drills
+005d984a01c86c3a Attack (Sen) + All + Solo Drill: 9, 4883d4717cf7e556; the page says 9 drills
+87c94b61935e7724 Attack (Sen) + All + Partnered Drill: 12, 3b15be4f6dddaa86; the page says 12 drills
+cf5ffaecf672613d Attack (Sen) + Beginner + All: 7, 64cb77d874f408e3; the page says 7 drills
+1a86cbf22d926233 Attack (Sen) + Beginner + Solo Drill: 3, 8ba193f4c4022181; the page says 3 drills
+fd7d32a21489956d Attack (Sen) + Beginner + Partnered Drill: 4, 2cac1bf06e6d1a5a; the page says 4 drills
+92139aa42ac656e2 Attack (Sen) + Intermediate + All: 8, 4b35e3bd6197f705; the page says 8 drills
+65c0d55f1ec4d1be Attack (Sen) + Intermediate + Solo Drill: 4, 4c8bdcec9d9d9c6b; the page says 4 drills
+747498a06d6a4b5d Attack (Sen) + Intermediate + Partnered Drill: 4, 0f59aac786004e77; the page says 4 drills
+8791e21a3bc16de7 Attack (Sen) + Advanced + All: 6, 8fefc5fdf849d426; the page says 6 drills
+874d42ae253635bd Attack (Sen) + Advanced + Solo Drill: 2, 9863973c9890bdf4; the page says 2 drills
+8d0cdfefd31c0756 Attack (Sen) + Advanced + Partnered Drill: 4, 46c9f61bb05ec7b0; the page says 4 drills
+1ca01c06c687960d Defence (Uke) + All + All: 15, b02ae3f2fa9482c0; the page says 15 drills
+6dcfabaa5ede6d92 Defence (Uke) + All + Solo Drill: 5, 67ee94010304342d; the page says 5 drills
+1fad5f58fdf8428c Defence (Uke) + All + Partnered Drill: 10, d69dd6f117a4d8c6; the page says 10 drills
+5af9051f96d0c413 Defence (Uke) + Beginner + All: 6, 1e3b0323bda35829; the page says 6 drills
+9c2b37a8cdb07739 Defence (Uke) + Beginner + Solo Drill: 2, 3b30cce1e088d25e; the page says 2 drills
+75230f165e23e3bf Defence (Uke) + Beginner + Partnered Drill: 4, 7ee3cbac3420da4f; the page says 4 drills
+1ce97da838777a07 Defence (Uke) + Intermediate + All: 5, ae2b601ecc7b1169; the page says 5 drills
+cc7eb724d5fc8a59 Defence (Uke) + Intermediate + Solo Drill: 2, 019a6a456d6475e7; the page says 2 drills
+292f587eed8bead7 Defence (Uke) + Intermediate + Partnered Drill: 3, 0739f918069bb0b3; the page says 3 drills
+1c8ca0d3b88bc298 Defence (Uke) + Advanced + All: 4, 082059bd1e8c6343; the page says 4 drills
+c7daff36ec74a0e7 Defence (Uke) + Advanced + Solo Drill: 1, 28ee8413c8266a91; the page says 1 drill
+c46ad02dcc3401b7 Defence (Uke) + Advanced + Partnered Drill: 3, 8db35e6d03a35faf; the page says 3 drills
+7931c65ef2bf518c Counter-Attack (Go no Sen) + All + All: 17, 76fe2a3719ce070f; the page says 17 drills
+8f1c3a85a3baa717 Counter-Attack (Go no Sen) + All + Solo Drill: 5, 222124f73e53ba14; the page says 5 drills
+6e37c0634da035d9 Counter-Attack (Go no Sen) + All + Partnered Drill: 12, d4dedf7393d2b3f6; the page says 12 drills
+0ed36c24196bb1f4 Counter-Attack (Go no Sen) + Beginner + All: 5, e9e03b3bdb610749; the page says 5 drills
+117273367449e1b2 Counter-Attack (Go no Sen) + Beginner + Solo Drill: 2, b5567af707eef84b; the page says 2 drills
+bc761659d2fff574 Counter-Attack (Go no Sen) + Beginner + Partnered Drill: 3, db5030c1ab33376f; the page says 3 drills
+b03b4b299d124a94 Counter-Attack (Go no Sen) + Intermediate + All: 8, 332cd92da9dc16b9; the page says 8 drills
+cdc86bc3a8563385 Counter-Attack (Go no Sen) + Intermediate + Solo Drill: 2, e6e47a456e17572f; the page says 2 drills
+833211c03b7a8761 Counter-Attack (Go no Sen) + Intermediate + Partnered Drill: 6, b8a6c834ae3d2fd2; the page says 6 drills
+b422a2b3e3ae2e1a Counter-Attack (Go no Sen) + Advanced + All: 4, 811fc5e16a852939; the page says 4 drills
+d1734f0e0deb7308 Counter-Attack (Go no Sen) + Advanced + Solo Drill: 1, 7c0209176f6428ce; the page says 1 drill
+cf2d6ecc5f133435 Counter-Attack (Go no Sen) + Advanced + Partnered Drill: 3, 9119977876ff9477; the page says 3 drills
+7f6641d491e75674 Anticipation (Sen no Sen) + All + All: 17, 862bd479e7753070; the page says 17 drills
+ea6f65c690c476a4 Anticipation (Sen no Sen) + All + Solo Drill: 5, 48dd70187f067a3f; the page says 5 drills
+6fce8a5c0b7690a1 Anticipation (Sen no Sen) + All + Partnered Drill: 12, 4828ff621ced3bb5; the page says 12 drills
+de7191e241bf26cd Anticipation (Sen no Sen) + Beginner + All: 6, 2441913497083bc7; the page says 6 drills
+4ee1795a561ba00f Anticipation (Sen no Sen) + Beginner + Solo Drill: 2, e628826fb7fabcfe; the page says 2 drills
+be1ed254d0b57f4a Anticipation (Sen no Sen) + Beginner + Partnered Drill: 4, 0ac81aa6cc3d9085; the page says 4 drills
+423766ee49775925 Anticipation (Sen no Sen) + Intermediate + All: 6, 21b67f153453dfa7; the page says 6 drills
+8f5ab05978434ef4 Anticipation (Sen no Sen) + Intermediate + Solo Drill: 2, efe32179f9e4389f; the page says 2 drills
+55edb39da26322b4 Anticipation (Sen no Sen) + Intermediate + Partnered Drill: 4, ce25ebebfce0d16d; the page says 4 drills
+ad0e43ff73c8adb3 Anticipation (Sen no Sen) + Advanced + All: 5, 6b233523426c0eb1; the page says 5 drills
+4363d74ac9571dc8 Anticipation (Sen no Sen) + Advanced + Solo Drill: 1, dd7ef596ab813dda; the page says 1 drill
+bbe65c536cbe50b0 Anticipation (Sen no Sen) + Advanced + Partnered Drill: 4, 7140ac97e3416743; the page says 4 drills
+bc28c4b5bb8cf661 Positional & Strategic (Ma-ai) + All + All: 18, e70353c2ad7428ed; the page says 18 drills
+01425f458bf31128 Positional & Strategic (Ma-ai) + All + Solo Drill: 6, 6dfd232d97533d9c; the page says 6 drills
+5acaac17435b06a9 Positional & Strategic (Ma-ai) + All + Partnered Drill: 12, 7b2aa4b66a0bfaa7; the page says 12 drills
+9792ebd6e0cc875d Positional & Strategic (Ma-ai) + Beginner + All: 6, 199e7899a2eabe88; the page says 6 drills
+97644f78ec7b61ed Positional & Strategic (Ma-ai) + Beginner + Solo Drill: 3, eb0ecfba66c5d378; the page says 3 drills
+b9f7e7f99f76d121 Positional & Strategic (Ma-ai) + Beginner + Partnered Drill: 3, ccc642b737aea68c; the page says 3 drills
+c078b644ce578d6a Positional & Strategic (Ma-ai) + Intermediate + All: 6, c94dd504522acbf7; the page says 6 drills
+fe524ead4fdcfb67 Positional & Strategic (Ma-ai) + Intermediate + Solo Drill: 2, 90290e9e7c9a0f93; the page says 2 drills
+d6729b734844158f Positional & Strategic (Ma-ai) + Intermediate + Partnered Drill: 4, 1d8cb567c75c0032; the page says 4 drills
+6c7283ff620596e1 Positional & Strategic (Ma-ai) + Advanced + All: 6, 5eec0557643ad0ee; the page says 6 drills
+ef1a2af87b28c183 Positional & Strategic (Ma-ai) + Advanced + Solo Drill: 1, 26fab66d80800da5; the page says 1 drill
+544a1c65ae49bf4b Positional & Strategic (Ma-ai) + Advanced + Partnered Drill: 5, d42e42a971e2e7eb; the page says 5 drills
 the same pill two times: 19
 shut: 0 high, beside it: tune Filters ⌄ CATEGORY All 88 Attack (Sen) 21 Defence (Uke)
 open: 343 high, beside it: tune Filters ⌄ CATEGORY All 88 Attack (Sen) 21 Defence (Uke)
@@ -634,62 +634,62 @@ the pill taken away: 88 cards
 clear all: 88 cards
 ## filters: strength-mobility/strength
 rows 4,14, 39 cards
-cda033235b8f74e9 All + All: 39, 59eab8cad303d8e3; the page says 39 exercises
-896e54444120c20f All + Hip Hinge: 3, 9b9269d74e721be2; the page says 3 exercises
-935edb7bd9264473 All + Bilateral Squat: 3, 8ce3d56ca9ea0605; the page says 3 exercises
-d699f2b41fad89e9 All + Unilateral Lunge: 3, c70edb07ff310d28; the page says 3 exercises
-065768742659bb1b All + Horizontal Push: 3, 1d2a337a5ca92534; the page says 3 exercises
-ae217cc156076cf3 All + Horizontal Pull: 3, 924d62dff90de520; the page says 3 exercises
-35c5e3de00e94921 All + Vertical Push: 3, a1eac7e56359ab37; the page says 3 exercises
-491da636f6e4c614 All + Vertical Pull: 3, c454d671d851241c; the page says 3 exercises
-111adc81afa24588 All + Anti-Rotation & Anti-Extension Core: 3, e2cd5d60aa4eb067; the page says 3 exercises
-2f144dc5accd24a6 All + Rotation Power: 3, e44c77a18415f5bc; the page says 3 exercises
-948c5be01e77b813 All + Hamstring Eccentric: 3, 837c147582c24039; the page says 3 exercises
-b5c5a1f0944d4df5 All + Hip Adduction: 3, 30d76027f2477d5c; the page says 3 exercises
-7ef21886e8103840 All + Calf & Ankle Stiffness: 3, 5aeccd1b251d28ec; the page says 3 exercises
-742e3488bc3aa56a All + Proprioception & Single-Leg Balance: 3, 837f7a2a6d81b169; the page says 3 exercises
-4c2a4020d079858c Foundation + All: 13, 9abb0e880778189e; the page says 13 exercises
-db79d0caba262111 Foundation + Hip Hinge: 1, 2b5b1dd07732617d; the page says 1 exercise
-191b016971d31af7 Foundation + Bilateral Squat: 1, f6bc026084853856; the page says 1 exercise
-fa60e94868fbe718 Foundation + Unilateral Lunge: 1, d1ef781ec08bf1a5; the page says 1 exercise
-910f774b24bfb981 Foundation + Horizontal Push: 1, 4d2d772fef04bfb5; the page says 1 exercise
-ff3d0f9a2bfe4168 Foundation + Horizontal Pull: 1, f6b33af5f1337b00; the page says 1 exercise
-3f1c0c0e665831dc Foundation + Vertical Push: 1, 2aa84634f40e2c7a; the page says 1 exercise
-93b808ac5bffb468 Foundation + Vertical Pull: 1, 5b632f8a41eb07e1; the page says 1 exercise
-d675143f1875d0f7 Foundation + Anti-Rotation & Anti-Extension Core: 1, 031d24a6b8f124d4; the page says 1 exercise
-a17695d209aeb088 Foundation + Rotation Power: 1, 2cc36af64074bbe9; the page says 1 exercise
-659b78c7965cfcfe Foundation + Hamstring Eccentric: 1, 07b4607cd3e9bdfb; the page says 1 exercise
-ddd6b140936a721d Foundation + Hip Adduction: 1, 9ac61972aa65548f; the page says 1 exercise
-65745b91c26bcaa7 Foundation + Calf & Ankle Stiffness: 1, ecb49fcf33c68d95; the page says 1 exercise
-9433fa82c4b6d921 Foundation + Proprioception & Single-Leg Balance: 1, e9f5d981eaff3e0e; the page says 1 exercise
-cfdc2bb56402c7c9 Performance + All: 13, 5d6b4f31832123a8; the page says 13 exercises
-2fc2cb095ac78344 Performance + Hip Hinge: 1, 3e0abcab17191cf6; the page says 1 exercise
-15fbfaa62ed12c43 Performance + Bilateral Squat: 1, b6029d53737278b0; the page says 1 exercise
-406f0ef3983af0e3 Performance + Unilateral Lunge: 1, 279ce935ad8b6a67; the page says 1 exercise
-445774e7d266a74e Performance + Horizontal Push: 1, 13e5e040e81fadf9; the page says 1 exercise
-30dda7dbbcd0572c Performance + Horizontal Pull: 1, cd7d1b8a38a87508; the page says 1 exercise
-7fb7a013f8dcd7ca Performance + Vertical Push: 1, d2546006db441591; the page says 1 exercise
-bf6d68e0cfad416a Performance + Vertical Pull: 1, d31b403fe3e50494; the page says 1 exercise
-2d12bb9bae40c757 Performance + Anti-Rotation & Anti-Extension Core: 1, 3e7975ca3b85a9f3; the page says 1 exercise
-3fa6831d843b8998 Performance + Rotation Power: 1, 19aabbb9eec23891; the page says 1 exercise
-e305665a704539a9 Performance + Hamstring Eccentric: 1, 0780d1055cb1eee5; the page says 1 exercise
-c7f93c7405f4be97 Performance + Hip Adduction: 1, 16426c09f6a51c7c; the page says 1 exercise
-afb093e3602a476d Performance + Calf & Ankle Stiffness: 1, 1da0854ad3df59d1; the page says 1 exercise
-d9a6712c018853e4 Performance + Proprioception & Single-Leg Balance: 1, 11b52e320543b4fb; the page says 1 exercise
-183e20341bd5668c Competition + All: 13, 53792bb34eed69b8; the page says 13 exercises
-d3bed428f604d6db Competition + Hip Hinge: 1, cc02e24961ac0ca0; the page says 1 exercise
-10c30d7888a35695 Competition + Bilateral Squat: 1, fe429fac82977ac7; the page says 1 exercise
-1b64de1ce002278e Competition + Unilateral Lunge: 1, 111a5d6fec3c4539; the page says 1 exercise
-c83a9d3d53ce10bf Competition + Horizontal Push: 1, f035c3db48e29b13; the page says 1 exercise
-c9325dfb83824aec Competition + Horizontal Pull: 1, 7be8ffc464f4b73a; the page says 1 exercise
-342f8cf8f5a1b239 Competition + Vertical Push: 1, 8c7ffbbae3dd45c0; the page says 1 exercise
-4f916eb2434fc32b Competition + Vertical Pull: 1, 9af46abe203bafb5; the page says 1 exercise
-ec8f3edc333ac426 Competition + Anti-Rotation & Anti-Extension Core: 1, 2a27f43237bd7bff; the page says 1 exercise
-8971d4d7195a3adf Competition + Rotation Power: 1, 8d90bcd6519023e3; the page says 1 exercise
-811e0e9b9e490053 Competition + Hamstring Eccentric: 1, a9bd30059cc96638; the page says 1 exercise
-88cba3eeb709a0e6 Competition + Hip Adduction: 1, 6ada1cd2f3a90131; the page says 1 exercise
-50e7d0cdd2b175e8 Competition + Calf & Ankle Stiffness: 1, 41653ab1692bc355; the page says 1 exercise
-0562b11a1668936a Competition + Proprioception & Single-Leg Balance: 1, 23085d96f644062d; the page says 1 exercise
+87122b3c95313b19 All + All: 39, 59eab8cad303d8e3; the page says 39 exercises
+bc891bbd4df56116 All + Hip Hinge: 3, 9b9269d74e721be2; the page says 3 exercises
+b99a502e3689664a All + Bilateral Squat: 3, 8ce3d56ca9ea0605; the page says 3 exercises
+f20d39fd03ca60e8 All + Unilateral Lunge: 3, c70edb07ff310d28; the page says 3 exercises
+a44ce08f5eb57691 All + Horizontal Push: 3, 1d2a337a5ca92534; the page says 3 exercises
+fe2d9132f5f69a24 All + Horizontal Pull: 3, 924d62dff90de520; the page says 3 exercises
+82f11f0c413c81d2 All + Vertical Push: 3, a1eac7e56359ab37; the page says 3 exercises
+6d604b47724ae19b All + Vertical Pull: 3, c454d671d851241c; the page says 3 exercises
+9c0580683c86d925 All + Anti-Rotation & Anti-Extension Core: 3, e2cd5d60aa4eb067; the page says 3 exercises
+314dc17b81ec0209 All + Rotation Power: 3, e44c77a18415f5bc; the page says 3 exercises
+4318b0ef6156931c All + Hamstring Eccentric: 3, 837c147582c24039; the page says 3 exercises
+6abe41463139b980 All + Hip Adduction: 3, 30d76027f2477d5c; the page says 3 exercises
+14f9b063e30c44ca All + Calf & Ankle Stiffness: 3, 5aeccd1b251d28ec; the page says 3 exercises
+062632078e2ab3b9 All + Proprioception & Single-Leg Balance: 3, 837f7a2a6d81b169; the page says 3 exercises
+323c41e9c648b268 Foundation + All: 13, 9abb0e880778189e; the page says 13 exercises
+c1cef231dbdf659e Foundation + Hip Hinge: 1, 2b5b1dd07732617d; the page says 1 exercise
+e20640e6d584e2cd Foundation + Bilateral Squat: 1, f6bc026084853856; the page says 1 exercise
+0def57a30bb19237 Foundation + Unilateral Lunge: 1, d1ef781ec08bf1a5; the page says 1 exercise
+0a4cde326f5c6954 Foundation + Horizontal Push: 1, 4d2d772fef04bfb5; the page says 1 exercise
+4ae2ed6dfc0939bb Foundation + Horizontal Pull: 1, f6b33af5f1337b00; the page says 1 exercise
+6f21cc67e5b846ae Foundation + Vertical Push: 1, 2aa84634f40e2c7a; the page says 1 exercise
+5d9d25f22837a2f4 Foundation + Vertical Pull: 1, 5b632f8a41eb07e1; the page says 1 exercise
+45d1fdac8056d319 Foundation + Anti-Rotation & Anti-Extension Core: 1, 031d24a6b8f124d4; the page says 1 exercise
+a6b2b4634616d811 Foundation + Rotation Power: 1, 2cc36af64074bbe9; the page says 1 exercise
+c0674ef1dd25a229 Foundation + Hamstring Eccentric: 1, 07b4607cd3e9bdfb; the page says 1 exercise
+ae70be7593ec0f2a Foundation + Hip Adduction: 1, 9ac61972aa65548f; the page says 1 exercise
+c4f310e423280aa1 Foundation + Calf & Ankle Stiffness: 1, ecb49fcf33c68d95; the page says 1 exercise
+902d4b9a01371012 Foundation + Proprioception & Single-Leg Balance: 1, e9f5d981eaff3e0e; the page says 1 exercise
+e96f2e602a8e6ce0 Performance + All: 13, 5d6b4f31832123a8; the page says 13 exercises
+9ddf3245da952678 Performance + Hip Hinge: 1, 3e0abcab17191cf6; the page says 1 exercise
+faa7dc1041d79c3a Performance + Bilateral Squat: 1, b6029d53737278b0; the page says 1 exercise
+3dd8100e3568b880 Performance + Unilateral Lunge: 1, 279ce935ad8b6a67; the page says 1 exercise
+2a20ed01ac900a12 Performance + Horizontal Push: 1, 13e5e040e81fadf9; the page says 1 exercise
+62f15fe8c589e7ee Performance + Horizontal Pull: 1, cd7d1b8a38a87508; the page says 1 exercise
+d51f19309848aad4 Performance + Vertical Push: 1, d2546006db441591; the page says 1 exercise
+b622de9a08e552ad Performance + Vertical Pull: 1, d31b403fe3e50494; the page says 1 exercise
+cb3f88189dd75049 Performance + Anti-Rotation & Anti-Extension Core: 1, 3e7975ca3b85a9f3; the page says 1 exercise
+a114460ee96f9a2f Performance + Rotation Power: 1, 19aabbb9eec23891; the page says 1 exercise
+9d93f321981f6b76 Performance + Hamstring Eccentric: 1, 0780d1055cb1eee5; the page says 1 exercise
+967b33747ed55ea3 Performance + Hip Adduction: 1, 16426c09f6a51c7c; the page says 1 exercise
+2ecfdbad94d1fb4f Performance + Calf & Ankle Stiffness: 1, 1da0854ad3df59d1; the page says 1 exercise
+8b2271ad92fc36bb Performance + Proprioception & Single-Leg Balance: 1, 11b52e320543b4fb; the page says 1 exercise
+b74f051113281fbb Competition + All: 13, 53792bb34eed69b8; the page says 13 exercises
+e03c5a9d65305bc8 Competition + Hip Hinge: 1, cc02e24961ac0ca0; the page says 1 exercise
+f9bb43e607b67abc Competition + Bilateral Squat: 1, fe429fac82977ac7; the page says 1 exercise
+1d51812470136953 Competition + Unilateral Lunge: 1, 111a5d6fec3c4539; the page says 1 exercise
+0ccb13e6e0661a17 Competition + Horizontal Push: 1, f035c3db48e29b13; the page says 1 exercise
+19f23021db4505d7 Competition + Horizontal Pull: 1, 7be8ffc464f4b73a; the page says 1 exercise
+31c264285781d99c Competition + Vertical Push: 1, 8c7ffbbae3dd45c0; the page says 1 exercise
+87451048efc4615b Competition + Vertical Pull: 1, 9af46abe203bafb5; the page says 1 exercise
+960ca5d6aea35214 Competition + Anti-Rotation & Anti-Extension Core: 1, 2a27f43237bd7bff; the page says 1 exercise
+81268abcfacfd5cc Competition + Rotation Power: 1, 8d90bcd6519023e3; the page says 1 exercise
+3101d2efaea20088 Competition + Hamstring Eccentric: 1, a9bd30059cc96638; the page says 1 exercise
+19da63926d1557e7 Competition + Hip Adduction: 1, 6ada1cd2f3a90131; the page says 1 exercise
+32a802c51fc063d0 Competition + Calf & Ankle Stiffness: 1, 41653ab1692bc355; the page says 1 exercise
+7123dc3d58426fe2 Competition + Proprioception & Single-Leg Balance: 1, 23085d96f644062d; the page says 1 exercise
 the same pill two times: 3
 shut: 0 high, beside it: tune Filters ⌄ LEVEL All 39 Foundation 13 Performance 13 Com
 open: 254 high, beside it: tune Filters ⌄ LEVEL All 39 Foundation 13 Performance 13 Com
@@ -698,50 +698,50 @@ the pill taken away: 39 cards
 clear all: 39 cards
 ## filters: strength-mobility/mobility
 rows 4,11, 30 cards
-2283a27ed77b6eec All + All: 30, eaea6faa4efd38b3; the page says 30 exercises
-27e580fa0786aad8 All + Hip Flexors: 3, 628a349ff79202df; the page says 3 exercises
-ca0684f65fb9aa86 All + Adductors (Groin): 3, e0a5b78c6febf186; the page says 3 exercises
-a58ccf649fdf66f8 All + Hip External Rotators (Glutes & Piriformis): 3, e41e7ba922b66588; the page says 3 exercises
-c59f7637c56eef58 All + Hamstrings: 3, 4882b7d0d66dd6f1; the page says 3 exercises
-bc73cb6fc464dfd1 All + Quadriceps & Anterior Chain: 3, b0279fb4838fd285; the page says 3 exercises
-58d00901a4b4e52e All + Thoracic Spine: 3, 5bf7bb5688795600; the page says 3 exercises
-15a2905ad9b1d2d0 All + Shoulders: 3, e6a161c50ac31284; the page says 3 exercises
-c13774b6e5770187 All + Ankle Dorsiflexion: 3, 19665602167f7f51; the page says 3 exercises
-d1901332f1c0e398 All + Calves & Achilles: 3, f008466b78dd44f6; the page says 3 exercises
-0f61e7122f5a78f5 All + Wrists & Forearms: 3, 33844c91d1a81169; the page says 3 exercises
-799d733e513d9353 Foundation + All: 10, 880ba03c9a2a05df; the page says 10 exercises
-1b4f37f2da2d6f03 Foundation + Hip Flexors: 1, 14622639342e43b6; the page says 1 exercise
-553d6f259acde59f Foundation + Adductors (Groin): 1, 735a5f216898cf16; the page says 1 exercise
-0800f306bd1bb1fd Foundation + Hip External Rotators (Glutes & Piriformis): 1, 9678bac140524ea4; the page says 1 exercise
-0686bd02530c3073 Foundation + Hamstrings: 1, 638641c82445fe4b; the page says 1 exercise
-8ec3f4c6c10e8f9d Foundation + Quadriceps & Anterior Chain: 1, 53ba018d1190e654; the page says 1 exercise
-61ac3b17d4b418bc Foundation + Thoracic Spine: 1, 974ea9ea495c0cc9; the page says 1 exercise
-6c84320633f127c8 Foundation + Shoulders: 1, 3dbdf6e545083770; the page says 1 exercise
-166eb5b90713e74c Foundation + Ankle Dorsiflexion: 1, 7d1365f5401c7fbd; the page says 1 exercise
-e01310ee14698d51 Foundation + Calves & Achilles: 1, 0129a8ef675e4bf2; the page says 1 exercise
-2a404c9e806e840b Foundation + Wrists & Forearms: 1, ddfe70d3b2f84971; the page says 1 exercise
-ad9416d6848b3c02 Performance + All: 10, 7fb920a222cfc804; the page says 10 exercises
-b346f854d47df851 Performance + Hip Flexors: 1, a7027c66a9b5d53b; the page says 1 exercise
-786f62224f0e5792 Performance + Adductors (Groin): 1, c9d9874573e2dce6; the page says 1 exercise
-5ff5098ed547d223 Performance + Hip External Rotators (Glutes & Piriformis): 1, cc57ee479805ebcc; the page says 1 exercise
-b9728b08614f78be Performance + Hamstrings: 1, 7ffd17bbb0730e13; the page says 1 exercise
-cb154d45eb9ee2aa Performance + Quadriceps & Anterior Chain: 1, 3f08edf5ab39b629; the page says 1 exercise
-c023ecb519b7e9ac Performance + Thoracic Spine: 1, e154b7240c9ce1ed; the page says 1 exercise
-7e1737ec92d677f3 Performance + Shoulders: 1, a96c569796e621f4; the page says 1 exercise
-f7f9a397433bf22e Performance + Ankle Dorsiflexion: 1, 21a2159723337bbb; the page says 1 exercise
-acb7f5d67d24addb Performance + Calves & Achilles: 1, fa3d73a1ebe532e0; the page says 1 exercise
-5dbba29e0bb6caac Performance + Wrists & Forearms: 1, 342eb8f04bb024f3; the page says 1 exercise
-330ae02f31dee4ad Competition + All: 10, 731748ae6357e8a1; the page says 10 exercises
-9e1b958a5b7bee84 Competition + Hip Flexors: 1, 077fc3a3b78fde85; the page says 1 exercise
-150c3c7311971ce4 Competition + Adductors (Groin): 1, 18afa8bb78dcd8f1; the page says 1 exercise
-e1d418597c62ed39 Competition + Hip External Rotators (Glutes & Piriformis): 1, 1218be828773bcb1; the page says 1 exercise
-458529580c5184ec Competition + Hamstrings: 1, e85b7b0a9c4f1dee; the page says 1 exercise
-ab93ec07462f571a Competition + Quadriceps & Anterior Chain: 1, 3fd696ecc7149d81; the page says 1 exercise
-974fbb0fe9a2d234 Competition + Thoracic Spine: 1, 3c9de11e06fe5b2a; the page says 1 exercise
-85672974ee8bd628 Competition + Shoulders: 1, 62527bcbacca0674; the page says 1 exercise
-a5a16468a31e40cd Competition + Ankle Dorsiflexion: 1, e655a8170543a832; the page says 1 exercise
-1c6bac0f050949f3 Competition + Calves & Achilles: 1, 6a12a99ccdb5c03e; the page says 1 exercise
-699e43be93de2e7c Competition + Wrists & Forearms: 1, 91e6e72f99ddd42c; the page says 1 exercise
+bc58f152f2d4a3d5 All + All: 30, eaea6faa4efd38b3; the page says 30 exercises
+3d16de8029fd15e2 All + Hip Flexors: 3, 628a349ff79202df; the page says 3 exercises
+a9477d4ce1261c4a All + Adductors (Groin): 3, e0a5b78c6febf186; the page says 3 exercises
+c09a9b42a87b07d5 All + Hip External Rotators (Glutes & Piriformis): 3, e41e7ba922b66588; the page says 3 exercises
+9d3131d91d3c3e63 All + Hamstrings: 3, 4882b7d0d66dd6f1; the page says 3 exercises
+b9a45c36d0e6d9b4 All + Quadriceps & Anterior Chain: 3, b0279fb4838fd285; the page says 3 exercises
+1aee44f8a26f903d All + Thoracic Spine: 3, 5bf7bb5688795600; the page says 3 exercises
+b5e5aa56e61958ba All + Shoulders: 3, e6a161c50ac31284; the page says 3 exercises
+222a84800c8a79a8 All + Ankle Dorsiflexion: 3, 19665602167f7f51; the page says 3 exercises
+1e29e927fd7fba23 All + Calves & Achilles: 3, f008466b78dd44f6; the page says 3 exercises
+7227914e3675c04b All + Wrists & Forearms: 3, 33844c91d1a81169; the page says 3 exercises
+ee2cb5190122e5c7 Foundation + All: 10, 880ba03c9a2a05df; the page says 10 exercises
+09d6a2f6e8c889c1 Foundation + Hip Flexors: 1, 14622639342e43b6; the page says 1 exercise
+86953cfffb3ce2e0 Foundation + Adductors (Groin): 1, 735a5f216898cf16; the page says 1 exercise
+7fd5b586dd6ba288 Foundation + Hip External Rotators (Glutes & Piriformis): 1, 9678bac140524ea4; the page says 1 exercise
+cdf638f47eae4d1c Foundation + Hamstrings: 1, 638641c82445fe4b; the page says 1 exercise
+db4d315315af4a02 Foundation + Quadriceps & Anterior Chain: 1, 53ba018d1190e654; the page says 1 exercise
+a2a1886b1920a8c2 Foundation + Thoracic Spine: 1, 974ea9ea495c0cc9; the page says 1 exercise
+1c942b6444394a37 Foundation + Shoulders: 1, 3dbdf6e545083770; the page says 1 exercise
+e3da8119b3ecf43a Foundation + Ankle Dorsiflexion: 1, 7d1365f5401c7fbd; the page says 1 exercise
+788f58b8e0f693ef Foundation + Calves & Achilles: 1, 0129a8ef675e4bf2; the page says 1 exercise
+027eec881c16d7e3 Foundation + Wrists & Forearms: 1, ddfe70d3b2f84971; the page says 1 exercise
+0c7f190046a518df Performance + All: 10, 7fb920a222cfc804; the page says 10 exercises
+c56f4c5cabdbc33a Performance + Hip Flexors: 1, a7027c66a9b5d53b; the page says 1 exercise
+2772ef0f212ef15b Performance + Adductors (Groin): 1, c9d9874573e2dce6; the page says 1 exercise
+2b04d79afa0a0fad Performance + Hip External Rotators (Glutes & Piriformis): 1, cc57ee479805ebcc; the page says 1 exercise
+3ed9d83778c5b14e Performance + Hamstrings: 1, 7ffd17bbb0730e13; the page says 1 exercise
+ea934439319e03e3 Performance + Quadriceps & Anterior Chain: 1, 3f08edf5ab39b629; the page says 1 exercise
+2b0520eed87773f1 Performance + Thoracic Spine: 1, e154b7240c9ce1ed; the page says 1 exercise
+1832e8ce381a7e65 Performance + Shoulders: 1, a96c569796e621f4; the page says 1 exercise
+8759b65929bf747b Performance + Ankle Dorsiflexion: 1, 21a2159723337bbb; the page says 1 exercise
+06ae1457ebe6d944 Performance + Calves & Achilles: 1, fa3d73a1ebe532e0; the page says 1 exercise
+3c62aa61b0ebc978 Performance + Wrists & Forearms: 1, 342eb8f04bb024f3; the page says 1 exercise
+f74ecd0a14873877 Competition + All: 10, 731748ae6357e8a1; the page says 10 exercises
+5e49568d10f6f521 Competition + Hip Flexors: 1, 077fc3a3b78fde85; the page says 1 exercise
+f7f2dbeec6e9f8ca Competition + Adductors (Groin): 1, 18afa8bb78dcd8f1; the page says 1 exercise
+e836368ee316eca1 Competition + Hip External Rotators (Glutes & Piriformis): 1, 1218be828773bcb1; the page says 1 exercise
+b7c7fba02f65f809 Competition + Hamstrings: 1, e85b7b0a9c4f1dee; the page says 1 exercise
+3e55c73771d8f67c Competition + Quadriceps & Anterior Chain: 1, 3fd696ecc7149d81; the page says 1 exercise
+9d708bfbd1a66dcc Competition + Thoracic Spine: 1, 3c9de11e06fe5b2a; the page says 1 exercise
+e570cfb5e139ab64 Competition + Shoulders: 1, 62527bcbacca0674; the page says 1 exercise
+7cf451fcda58d26b Competition + Ankle Dorsiflexion: 1, e655a8170543a832; the page says 1 exercise
+468026b2cc14b21c Competition + Calves & Achilles: 1, 6a12a99ccdb5c03e; the page says 1 exercise
+79b9a960a95c0cac Competition + Wrists & Forearms: 1, 91e6e72f99ddd42c; the page says 1 exercise
 the same pill two times: 3
 shut: 0 high, beside it: tune Filters ⌄ LEVEL All 30 Foundation 10 Performance 10 Com
 open: 254 high, beside it: tune Filters ⌄ LEVEL All 30 Foundation 10 Performance 10 Com
@@ -787,12 +787,12 @@ en, #/glossary: button "Search the glossary" [expanded], textbox "Search Japanes
 en, #/category/Wado-Ry%C5%AB+Drills: button "Filter the exercises" [expanded], textbox "Filter...", group "Groups of exercises":
 en, a filter and a tag are on: button "Remove filter: Attack (Sen)" ✕, button "Remove tag: Kizami-Zuki" Kizami-Zuki ✕
 ## states: what folds and what is on
-#/kihon/stances button[aria-expanded]: open false, 1115 letters, 0 fields; pressed: open true, 1218 letters, 0 fields; the second: open false and open true; again: open false, 1115 letters, 0 fields; 0 say nothing
-#/category/Wado-Ry%C5%AB+Drills .lvgrid button: open false, 1734 letters, 0 fields; pressed: open true, 2263 letters, 0 fields; the second: open false and open true; again: open false, 1734 letters, 0 fields; 0 say nothing
-#/category/Wado-Ry%C5%AB+Drills button:has-text("tune"): open false, 1734 letters, 0 fields; pressed: open true, 1734 letters, 1 fields; again: open false, 1734 letters, 0 fields; 0 say nothing
-#/glossary button:has-text("tune"): open false, 8009 letters, 0 fields; pressed: open true, 8009 letters, 1 fields; again: open false, 8009 letters, 0 fields; 0 say nothing
-#/search/geri .content-card button: open false, 508 letters, 1 fields; pressed: open true, 987 letters, 1 fields; the second: open false and open true; again: open false, 508 letters, 1 fields; 0 say nothing
-#/sport-kumite/drills .lib-grid button[aria-pressed]: on false, 14982 letters, 0 fields; pressed: on true, 992 letters, 0 fields; again: on false, 14982 letters, 0 fields; 0 say nothing
+#/kihon/stances button[aria-expanded]: open false, 1125 letters, 0 fields; pressed: open true, 1228 letters, 0 fields; the second: open false and open true; again: open false, 1125 letters, 0 fields; 0 say nothing
+#/category/Wado-Ry%C5%AB+Drills .lvgrid button: open false, 1744 letters, 0 fields; pressed: open true, 2273 letters, 0 fields; the second: open false and open true; again: open false, 1744 letters, 0 fields; 0 say nothing
+#/category/Wado-Ry%C5%AB+Drills button:has-text("tune"): open false, 1744 letters, 0 fields; pressed: open true, 1744 letters, 1 fields; again: open false, 1744 letters, 0 fields; 0 say nothing
+#/glossary button:has-text("tune"): open false, 8019 letters, 0 fields; pressed: open true, 8019 letters, 1 fields; again: open false, 8019 letters, 0 fields; 0 say nothing
+#/search/geri .content-card button: open false, 518 letters, 1 fields; pressed: open true, 997 letters, 1 fields; the second: open false and open true; again: open false, 518 letters, 1 fields; 0 say nothing
+#/sport-kumite/drills .lib-grid button[aria-pressed]: on false, 14992 letters, 0 fields; pressed: on true, 1002 letters, 0 fields; again: on false, 14992 letters, 0 fields; 0 say nothing
 ## cards: a key opens them, a finger as before
 #/sport-kumite/drills "Kizami-Zuki Entry — Step and Jab", one of 88, 0 with no name; Enter: open, 1160 letters more, the focus stays; Enter: shut, 0 letters more, the focus stays; Space: open, 1160 letters more, the focus stays; Space: shut, 0 letters more, the focus stays; a finger on the sign: 1160; on the words: 0
 #/strength-mobility/strength "Glute Bridge", one of 39, 0 with no name; Enter: open, 811 letters more, the focus stays; Enter: shut, 0 letters more, the focus stays; Space: open, 811 letters more, the focus stays; Space: shut, 0 letters more, the focus stays; a finger on the sign: 811; on the words: 0
@@ -809,425 +809,425 @@ en, a filter and a tag are on: button "Remove filter: Attack (Sen)" ✕, button 
 it starts: cards 88,21,88, an arrow moves the focus, 0 errors
 it does not start: cards 88,21,88, an arrow does nothing to the focus, 0 errors
 ## filters: each tag
-Kizami-Zuki: 3, the page 9968434864b7b496, 61e96707ccc963ec
-Entrada: 6, the page 142f0f1ba50f762f, 1bed771a6fafa318
-Deslocamento: 11, the page acf281c936940a8e, b2567ed636bc6550
-Senshu: 5, the page 1388429dec99a1ad, e9721056da4148ff
-Tsugi-Ashi: 1, the page fb4076a6eff6a6d7, 83dc653f0e56b6b4
-Gyaku-Zuki: 6, the page d2af8ccfa05f3484, 6e6d67ad72422019
-Rotação da Anca: 1, the page 1d5933e2fd693be3, f34a4303d114147f
-Chudan: 3, the page 387cfdba85e4f473, 3bfc83b2a4b4e315
-Jodan: 3, the page 457eb6612decb660, 062110294437529b
-Mawashi-Geri: 8, the page ae9c22902bca5480, 94a12c9cd1fd1132
-Chuto: 3, the page 534b5cf321a21f44, db11801517ec5607
-Waza-Ari: 2, the page a41567659ef709d2, d61bb9c0cc862903
-Camara da Anca: 1, the page aa4637e25ea2d705, 8ae44997acda2984
-Combinação: 2, the page de6bf07d7b1bb533, 59eae86649f786b2
-Trabalho de Mitt: 5, the page f7acaab28fdbfc61, 1195b8ef8c0726dd
-Reação: 11, the page 6d5750554c124507, 46d6c9c946d081ac
-Timing: 6, the page 58b8c324effa1d32, 03c97b2812b4c478
-Alimentado pelo Treinador: 2, the page 8c837633a91212d7, 87edb13c450c6aa0
-Soco-Chuto: 1, the page 009f192cdefce8c1, 86f17fa7e2b2caa2
-Mudança de Nível: 3, the page 4d24bc92b12562ce, b51c5bdf1d41cf9d
-Sombra: 8, the page a3b1f562bd146915, 5481b5063eb0ae5e
-Combinações: 5, the page 3b736497f5b4484b, 0b33e00ff5666ede
-Ciclo: 3, the page fba2179b7daab976, db62373d2943deef
-Multi-Técnica: 1, the page ae175420c63788ba, f23204e4d49cef57
-Ritmo: 3, the page 006964c800ab36a6, 5dca2bd25ebc3922
-Trabalho de Saco: 1, the page 34544aa3e5f746a4, 1a8e02bdada672d4
-Impacto: 1, the page 4132bbaadd939673, 1a8e02bdada672d4
-Condicionamento: 5, the page 0c1566f272739ca2, 038e9d8f86de2988
-Finta: 8, the page c0ffceb20f66996c, ab59af764f42446a
-Engano: 3, the page d342297cfa5ba8e6, cef99ecb2dd24e6a
-Quebra de Ritmo: 1, the page 6c6464d6a4b5660b, ad2b817b7f3704d0
-Menu Completo: 1, the page 686a3f33ebe26f0c, 73bdd2ea016d1554
-Kizami: 3, the page a94e512f8ddcf4bf, a839642720f9c92e
-Gyaku: 1, the page 650fbc67132fecfa, 73bdd2ea016d1554
-Ura-Mawashi-Geri: 3, the page 45bfc9d7601061ea, 34eb7ed414b0f939
-Exercício em Linha: 1, the page 351bfb1147f008b9, 80748c042185be3a
-Rotação: 1, the page b85b9102fe2c38c0, 80748c042185be3a
-Grupo: 1, the page 9883cc96882b833c, 80748c042185be3a
-Sen: 2, the page 8d497d05c65b0c6a, b88d3fb36d442294
-Iniciativa: 2, the page 1bbab6897d7ecf1f, 84575740f1d618f6
-Te-Waza: 4, the page 203b578c1ebd4b07, ecd6a074ece3b2c7
-Nishimura: 9, the page 4f048b4d61e88002, 208457fbe8e52eff
-Forma Livre: 1, the page ba3bced5a295842f, f939a8427216f94a
-Ângulo: 5, the page a5610e005ab9faf7, ba33c892c9ba8b22
-Avancado: 5, the page 9c6e5a555f53be66, 9960eb79f2f29907
-Estimulo Visual: 2, the page 5837b87e35d701f6, 8213b443884f4608
-Tomada de Decisao: 2, the page 5ab69c6cf601e735, 3a38f09b925c9697
-Velocidade: 3, the page 9d5f66e189e39aac, 551071be19112b3b
-HIIT: 1, the page dc47e068ab36c0f3, 902f5094e6757016
-Combate Restrito: 1, the page e49d4b2df1df85ac, 902f5094e6757016
-Area Reduzida: 1, the page 6e0ef78026011073, 902f5094e6757016
-Tsuki Jodan: 1, the page 7c8fc7f0f8dea3d3, 902f5094e6757016
-Gestao de Combate: 4, the page c7d1790b32b1e346, 42b0f0dbcd6c9224
-Recuperação: 4, the page 176826f189151393, 756fc62394cb0bce
-Pressão: 6, the page 79c11a8acc1ed43a, ddf8414e2861b6d7
-Desvantagem: 1, the page a47ff39d5cb3e51a, 96459f57ba1ad8a0
-Ashi-Waza: 5, the page c449ec848016a175, 5e20bf21f84afcad
-Guarda: 2, the page b7a23753334473b6, 6f1027d195e479d3
-Passo-Pulso: 2, the page 2538807e5e3df90f, 04739a4530b07961
-Newby: 9, the page eaed46fbc9b5b62e, 880c806e5e075725
-Price: 1, the page 51cc2ada6fa332a6, 903b69e757be4393
-Ma-ai: 3, the page 59a8250747fa286f, f37780c3c27dad89
-Distância: 5, the page 009dd6b03e5808e1, dc746e458cc34f79
-Recuo: 1, the page 300f2937aece77b1, 6f02c40454d35452
-Tai-Sabaki: 3, the page b40dc86d45c8bf87, dc3100163c6305b6
-Evasao: 4, the page 065a2f5535e14466, c524426b6ad1eda3
-Fora da Linha: 1, the page baa2253648a971ef, 8eb208c899b17b68
-Bloqueio: 2, the page 55f2b82def28d99e, 98a19052430c7e03
-Nagashi-Uke: 3, the page 6c8607cd5e8b59ed, 699d627f1b66e610
-Quadrado: 1, the page debaa311bc184c79, 6bd2dc20928de227
-Multidirecional: 1, the page c336f5a8df12960e, 6bd2dc20928de227
-Drill em U: 1, the page db2c47dfe99a2747, 1e9b1dfda8f0111a
-Tomar a Linha: 2, the page 6cd2391183556e0f, f52cd118f5d55b5c
-Semi-Aberto: 2, the page a9e57e1e115778f2, 5dbc973a17f5bd30
-Anti-Agressor: 1, the page ede6fc2eb388e837, a8943ac4e8c85d26
-Atrair: 1, the page 3443dd25a3204f90, a8943ac4e8c85d26
-Tático: 3, the page 28e7a4c52c777592, 2e179e2069762b88
-Zona: 1, the page 17989d95093175ce, bffda4c3e2c98935
-Controlo do Tatami: 1, the page 30e3bf10194f393f, bffda4c3e2c98935
-Movimento Lateral: 1, the page 554b5b5f037bc960, bffda4c3e2c98935
-8 Direcoes: 1, the page dfa245960a9d939b, 070dc73230258469
-3-contra-1: 1, the page c4e2e4f3c98e9792, 83b29cf1dc0f8a83
-RHKA: 3, the page 5f3de47946a9cdd7, da3b87d068556fff
-Defesa de Senshu: 1, the page 445ab00720354526, 83b29cf1dc0f8a83
-Bordo: 1, the page 720337cfd7ed06ca, 60b3d55a63eb1b30
-Jogai: 1, the page ba30ccecb8fc4ef1, 60b3d55a63eb1b30
-Fronteira: 2, the page c319a559a84b6da7, 5a61a14e88167e6c
-Fuga: 1, the page 8c4b10fd4ee49b99, 60b3d55a63eb1b30
-Corredor: 2, the page f2dbfc6d66f8754b, 27fa5a05faead22c
-Misto: 1, the page b45d1e2a835ae3cb, e818e5c92ada0153
-Contra-Ataque: 7, the page b784b88bd19c020c, 5ff4f2e4376e3df5
-Go-no-Sen: 7, the page d9ccf63095e845ee, 41c3a8237a422927
-Contra-Ataque Fixo: 1, the page 507fd7ba8b67071d, a33a0cb8b97d9894
-Defesa ao Kizami: 1, the page 8840dd971fd409d3, a33a0cb8b97d9894
-Kotaka: 1, the page 7406adb49affba26, 9b1b71315c716b6f
-Defesa ao Chuto: 1, the page cc5daa21e5d84ec5, 9b1b71315c716b6f
-Mae-Geri: 1, the page 79a3c5befe9f51ca, 9b1b71315c716b6f
-Padrões de Contra-Ataque: 1, the page 1357d4e92114c3e6, 45998e44cd977e44
-Multi-Resposta: 1, the page 334ed734c74de9d7, 45998e44cd977e44
-De-Ashi-Barai: 3, the page 82f1587dafdcb1e0, 42858040413f9a1b
-Varrimento: 4, the page 9183444d3cca59fc, c0ab098ac2ded185
-Pontuação: 3, the page f982be75a3efbc73, 42858040413f9a1b
-IPPON: 5, the page d9fde9625a7a3033, ccee7a1b7e5bd1f6
-Selecao de Contra-Ataque: 1, the page 132805ac6325c94a, e363f9907467c6b0
-Contra-Ataque de Chuto: 1, the page b95cde848f3031c5, 97f804bba43728f1
-Luva-Drop: 1, the page 328924e6fac7ae51, 6c066457b6f0094f
-De-ai: 5, the page 8f629f6156b939bf, 466bf3d346f09832
-Fadiga: 1, the page 1ef9b1447b842eb2, dc25f0bc64e5f8fe
-Final de Combate: 2, the page 83b0b45106facf1e, c5b1336d436dbb55
-Defesa de Vantagem: 1, the page 4e59929beefa17ad, 136b026cbe6f0287
-Apenas Contra-Ataque: 2, the page 77072cec3191266b, caa6189a94fcd616
-TORIMASEN: 1, the page 18e0a674d6676d39, 136b026cbe6f0287
-Combate Aberto: 3, the page 914739787921a2d0, fe865fee20ea5a86
-Restricao: 3, the page e65038587dd452e1, fe865fee20ea5a86
-Timing ao Vivo: 1, the page 24335e87710925f4, b0f3ad17e67e4ba7
-Visual: 3, the page eabe15abb1f7c05d, 26d21d1332d1a65b
-Processamento: 2, the page c0cd583565698484, 769e346190d889aa
-Individual: 2, the page 055eed3215808083, f61d750f9f37730d
-Espelho: 1, the page 68d67bd024ba1336, 91df7a3233e3ccd4
-Leitura: 5, the page 70ec99ffcb64be21, 3ddd92a12a9f9194
-Copiar: 1, the page d283f48f8b334dd9, 91df7a3233e3ccd4
-Antecipação: 4, the page 244621df5fa47f8b, 1f99c422729d0a40
-Sen-no-Sen: 6, the page be47e602d53e1d20, 5e649a5d762e8004
-Intercecao: 6, the page 275b8424c3f29f19, b90083902f90c42a
-Pre-Anunciado: 1, the page 2f34521a9b2c592a, 6784d7b63e5c0e54
-Sinais: 1, the page 12e42cf92f7f9deb, c741f8572d501219
-Ombro: 1, the page 6da265e99e562474, c741f8572d501219
-Transferencia de Peso: 1, the page 7851cadd3c1ec064, c741f8572d501219
-Visualização: 2, the page af4c799ac0311433, eeef9d1618dd38b5
-Estimulo Auditivo: 1, the page 32b7f06537075832, 9235114513cf535e
-Discriminação: 1, the page 57119e7ca4dc979d, 67062ba532561eef
-Real: 1, the page 677740720e2aefea, 67062ba532561eef
-Explosao: 1, the page 60d63049b7193bad, 01b4a47226ca03dd
-Relaxamento: 1, the page 1f6d4e01ee5ac1e5, 01b4a47226ca03dd
-Datsu-Ryoku: 1, the page 3f7bac98af7684b4, 01b4a47226ca03dd
-Apenas Intercecao: 1, the page ab8f9fb60118d9e3, 5467b0c9e8bde503
-Provocação: 1, the page a04a6ec58911ba10, 1117d9c4337b2131
-Armadilha: 1, the page 4a9bceb102904811, 1117d9c4337b2131
-1-Ataque: 1, the page 5313c8e90fc8f95b, 33161f0f25e1c23e
-Paciencia: 1, the page e2bd79040719acb7, 33161f0f25e1c23e
-Troca: 2, the page c92f4dd1f7297daa, 55e16b66a121d463
-Mudança de Perna: 1, the page 1d1a8879c41395df, d9d448b4dd92c646
-Calibração: 1, the page f7fdf11ef250110d, 15e866f6d302f2ac
-Velocidade Variavel: 1, the page b6bef7c58527960b, 89de4869b7d45a25
-Jogo: 1, the page e367efc9c392e696, 808078f0fa8bee8b
-Toque: 1, the page 6306ce0e0e451eed, 808078f0fa8bee8b
-Mover: 1, the page 738e1e681b44b314, 0c226c52094bcdab
-L4-L5: 1, the page 7c76fce932ab473f, 0c226c52094bcdab
-Mapa do Tatami: 1, the page fc96b88288630501, 291f05af924968b7
-Espacial: 1, the page 39eca9a53731ae91, 291f05af924968b7
-Prevencao de Jogai: 1, the page 04ab55e0c2989e4e, 291f05af924968b7
-Posicional: 2, the page 420e253a67b98180, 8a908043e1d92898
-Anti-Contra-Ataque: 1, the page a57db7a5ce8f1a3e, b87cc123ec90563a
-Forcar: 1, the page 00a8139c590a2d30, b87cc123ec90563a
-Corte do Tatami: 1, the page b078a17ca74adb66, 3a49b6cfd268fb7c
-Controlo: 1, the page d996908c67b3ceb9, 3a49b6cfd268fb7c
-Mental: 1, the page 139be1df729fd1b4, c058736fcb7af7a2
-Ensaio: 1, the page 9b47199d8155541a, c058736fcb7af7a2
-Ultimos 30s: 1, the page b9231f07eb51925d, 20ecc5722c4c6cd4
-Empatado: 1, the page dbbb2df1ad48f66d, 20ecc5722c4c6cd4
-Cenarios: 1, the page a37bd028cf2ac571, 4ab0555aec9850ba
-Ciclo Completo: 1, the page 33e7b683aeb519be, 4ab0555aec9850ba
-Wack-a-Mole: 1, the page d9fb8298d67c5a73, c6c8632d05a2552b
-Aleatório: 1, the page feacc11d464100f9, c6c8632d05a2552b
-Dupla: 1, the page f9a622599affcb1a, 58031997032f9526
-Mudança de Linha: 1, the page 5e876e03de1b2e37, 9384c1ff3381787f
-Ataque Posicional: 1, the page 1f32412b3a2d7611, 9384c1ff3381787f
-Finta de Joelho: 1, the page 07d590ab26f1ee46, 5f7d626c50a57e3b
-Ashi-Barai: 1, the page 0ec8c449abdbb794, 5f7d626c50a57e3b
-Preparação: 1, the page 2cf3850ce3c770fd, 5f7d626c50a57e3b
-Interior: 1, the page c285fa77e37cd528, 0d95c817b025f712
-Jodan-Zuki: 1, the page f8a47ca5f3572908, 0d95c817b025f712
-Kette: 1, the page b76d515eabfbac96, 0d95c817b025f712
-Cabeça: 1, the page 98effcfaa2aca828, 8ed2b7ecf8764c03
-Ushiro-Geri: 1, the page a7b002fff5de7040, 5373937d74ca9ff7
-Chuto para Trás: 1, the page c0b49129a0e31468, 5373937d74ca9ff7
-Alto Risco: 1, the page 64269eb148409ffb, 5373937d74ca9ff7
-Destruição: 1, the page 21ed8fada8cec55a, c5679818a0682c57
-Evasão: 1, the page dbae2f8ae417fa38, c5679818a0682c57
-Contra-Pontuação: 1, the page 74b15004dfa9383e, c5679818a0682c57
-Desvio de Cabeça: 1, the page 98609477aacc10ac, c5679818a0682c57
-Disrupção: 1, the page aea21812b1926dfd, c5679818a0682c57
-Gestão de Tatami: 1, the page 184eb8196f7db495, 97da102d9504fedb
-Pressão ao Canto: 1, the page af29cc6bd99e7035, 97da102d9504fedb
-Mawashi: 1, the page 26399f0a4d74cb1b, 97da102d9504fedb
-Tração: 1, the page d818d07bfb619e7c, 97da102d9504fedb
-Controlo de Ângulo: 1, the page afac4988ba3f2167, 97da102d9504fedb
-Preparação Tática: 1, the page ede27d30c29bb9a3, 97da102d9504fedb
-Yori-Ashi: 1, the page 8b9e7ffed1654f1a, 2f410c8908fa1b0e
-Alvo: 1, the page c05669a4b10a46c7, 2f410c8908fa1b0e
-Perceção de Espaço: 1, the page 390beaa835edd063, 2f410c8908fa1b0e
-Leitura de Entrada: 2, the page 19a4e76cbc007110, a8b116385e21c085
-Progressivo: 3, the page 7da655d666841bd5, f6a6ca9783acd86c
-Defesa: 1, the page 749406ae52a43f7b, c5c675106d8373a9
-Derivação: 2, the page f5e662660b195f42, 5ac6279b0bbe5d21
-Esquiva: 1, the page 181b5b0e954b33f8, c5c675106d8373a9
-Defesa de Sequência: 1, the page b3d047218556e6f3, c5c675106d8373a9
-Resposta a Chutos: 1, the page ddc42052edaed538, 42c5373e95014708
-Projeção: 1, the page 485ea7bffd42fd07, 42c5373e95014708
-Agarre: 1, the page fa7fc30b66e5a873, 9f00703ca13a9461
-Impasse: 1, the page e7b592b784b2cd36, 9f00703ca13a9461
-Gestão de Faltas: 1, the page 8f98af0ab08a2318, 9f00703ca13a9461
-Gestão de Resultado: 1, the page fa7cdff117364404, 9f00703ca13a9461
-Pulsação: 1, the page 91aba2e09a540045, ca0d108552118ee6
-Perseguição: 1, the page 247909737fb271b2, ca0d108552118ee6
-Duplo Chuto: 1, the page 6dd3a912d8556c86, ca0d108552118ee6
-Kizami-Zuki: 3, the page d46202106d97e25a, 832183d96ff975ff
-Entry: 6, the page 8f267638c330832d, 5569cdac7de7682e
-Footwork: 11, the page f062d5fb327e71ee, 200f65ff2c530558
-Senshu: 5, the page b36c7fae1b17a386, 760c0baf325dffe5
-Tsugi-Ashi: 1, the page e4691fb540101176, 86048575669b7cb8
-Gyaku-Zuki: 6, the page 826255a447fd102b, 5918122177fa1878
-Hip Rotation: 1, the page cf53fb2a32a0a7c7, 3b3bace245452e1e
-Chudan: 3, the page 0d10b06619386a8a, 849ba70883bcfce7
-Jodan: 3, the page 3250a1a7b78afec0, d21a0ad7f1db3d3a
-Mawashi-Geri: 8, the page 605ebdf07e05a2c4, 51103698c65d0f4a
-Kick: 3, the page cac7a41ccdd4328c, 4d6c005ec93dbb97
-Waza-Ari: 2, the page e6daab82c52fc570, 28b4390b938b1e55
-Hip Chamber: 1, the page b1777eff21bb88de, cb0dcc48470b8352
-Combination: 2, the page 82f37736d5bf7d00, e43db7921e8809f9
-Pad Work: 5, the page 0e76b6414527469e, 9159feef3fbc6736
-Reaction: 11, the page 7cdbe1aed7b6ca05, a27945be1b77cf2d
-Timing: 6, the page 787fe0d8d5be3a1f, 1fc1f5ca7ddde98b
-Coach-Fed: 2, the page a225556635f788ad, 85cfb62ef5d4f173
-Punch-Kick: 1, the page 9e956fd4805c282c, eaec8d29c88f956f
-Level Change: 3, the page c67edd7cd85c0b2b, 2351e1000ebf3333
-Shadow: 8, the page 9fee6f59d85c3e51, f47e807a570b8642
-Combinations: 5, the page e7bffcaf136ba072, c506fcd30037b30e
-Cycling: 3, the page 7153017a6626a034, 97dcff9dd23d98d6
-Multi-Technique: 1, the page 825748740a0142f8, 3b3c40af020ff983
-Rhythm: 3, the page 6c4661ffb50006d7, 3d13738fc4e4c03d
-Bag Work: 1, the page 01533d4d793d2839, 1e55c8ed18da1f07
-Impact: 1, the page cae640b6dc305def, 1e55c8ed18da1f07
-Conditioning: 5, the page 9f23a451244114c8, 8114ef5839927b4b
-Feint: 8, the page 6da42fbab093c838, 36137ad4bb2ef471
-Deception: 3, the page c550a40f24dbbe7f, bb0f847277627979
-Rhythm-Breaking: 1, the page 240a28c4bb6078b8, e680f877846327e9
-Full Menu: 1, the page 43c6ce91e99854aa, e71dc641df077d6f
-Kizami: 3, the page edbe06f55dbb60ee, d44a5608acbb9065
-Gyaku: 1, the page f4344a5477f767d9, e71dc641df077d6f
-Ura-Mawashi-Geri: 3, the page a26ddf3fed12d045, 25b5df265517ef62
-Line Drill: 1, the page b4537eb78ba7792e, c66678fe506d8157
-Rotation: 1, the page 7a60cd6b0beeb2fa, c66678fe506d8157
-Group: 1, the page 565d08f7883ad26b, c66678fe506d8157
-Sen: 2, the page 27650d3f6d1965dc, 2c7f2df417925e98
-Initiative: 2, the page b8076df4eb3002d1, 44ec92e3cc6f8921
-Te-Waza: 4, the page 4a7a2e90e8030cc8, 1b46d8dba4a32251
-Nishimura: 9, the page e18276b7bd919c06, 5ba401d74cfc60d3
-Free-Form: 1, the page cb5c464977aaa32f, c50ef480f1346eac
-Angle: 5, the page 1b65e390cdfdf97e, 2f72f6a556e7f107
-Advanced: 5, the page b8d49b73835896eb, 5c2fd0408148eba5
-Visual Cue: 1, the page c29d33a9716a11e9, 388e78be2b3a1753
-Decision-Making: 2, the page f61c7d1c6df66bb4, 0e5c57acb9aa61b4
-Speed: 3, the page 2da15a5038ade891, 518a3b0b2d8626be
-HIIT: 1, the page e6a61243b8a80e70, 1642c406d87989e3
-Constrained Sparring: 1, the page 19935dfa6eb5f85a, 1642c406d87989e3
-Reduced Area: 1, the page 300ec411aab5a0e9, 1642c406d87989e3
-Jodan Tsuki: 1, the page 91bac764bbfcbd32, 1642c406d87989e3
-Match Management: 4, the page 1513d2fec5a6816f, ca64311565410506
-Comeback: 1, the page 1e18a023603ad154, b14eef817fb85f9a
-Pressure: 6, the page a7fb81ab1d374041, c84e21b2326c771a
-Disadvantage: 1, the page 487e7014a4799022, b14eef817fb85f9a
-Ashi-Waza: 5, the page f69feea56d7a12ad, c98c4dce55dd725f
-Guard: 2, the page c347edd8fa611322, 95e77a05fb55492b
-Pulse Step: 2, the page a33f61ca1b49f904, 3b30cce1e088d25e
-Newby: 9, the page 68b7d111157a7a26, 106b0835058194ad
-Price: 1, the page 9717d33388c9674a, 7b2a3d8fd962d795
-Ma-ai: 3, the page ac37257060da6484, b3da27b58a24ade4
-Distance: 5, the page 31408b9acba8883d, b40195715e0486bf
-Retreat: 1, the page 987b7f43137d94bb, 8b53205c36d5ae85
-Tai-Sabaki: 3, the page ae4c0fe787132d0e, b382aef9bf8cfac6
-Evasion: 6, the page d6dcea67ef3da0ca, 0d6a6e70d286b7b9
-Offline: 1, the page 9ed2b5f4f7501a83, c5ebff6a4f81c961
-Block: 2, the page 30bad83565a950a7, 28d53473ddc5b43f
-Nagashi-Uke: 3, the page c0bbb125f77b6437, 10b14437c6ce97fe
-Recovery: 3, the page e409a13ac8bd257d, 17549ec53863c464
-Square: 1, the page 115371102440a839, 8441d73921731684
-Multi-Direction: 1, the page 5fb52873bcb9c8e2, 8441d73921731684
-U-Drill: 1, the page 7742bb2692fb3528, 2fc72e01b697b38a
-Taking Line: 2, the page 0a8d326b9f84255c, c9d075308b929e79
-Semi-Open: 2, the page 33b94e6ce241b1e3, 3948e8f2dd65c322
-Anti-Aggressor: 1, the page 92b6ec97f5b7ddac, 6efa84a305b5db52
-Draw: 1, the page 12f8dddbc7ba94f9, 6efa84a305b5db52
-Tactical: 3, the page 21b17bdca8e54108, 1e2c0735dbc1ffe5
-Zone: 1, the page 768fa6dd76ea9599, 81cf7d6440e03520
-Ring Control: 1, the page 7108be6a36662496, 81cf7d6440e03520
-Lateral Movement: 1, the page c1acd797221046f2, 81cf7d6440e03520
-8-Direction: 1, the page 7b2435ff7c074d27, 28ee8413c8266a91
-3-on-1: 1, the page ecff2d885195798a, 11f8b601c5d04826
-RHKA: 3, the page 43a42efbc3f580f4, ccc2d89ed719f9fa
-Senshu Defence: 1, the page 8b7d280a60559aa6, 11f8b601c5d04826
-Ring Edge: 1, the page 72ffa5cde7af091b, 2a6952c15cedea5b
-Jogai: 1, the page a5f3edf793d31fc5, 2a6952c15cedea5b
-Boundary: 2, the page 299e95ba1f5f536a, 4539d10d5b0c945c
-Escape: 1, the page 974a361a1e2feea3, 2a6952c15cedea5b
-Gauntlet: 1, the page 3cb2fdfdce9cfbc4, 9bd3ce085f7b7102
-Mixed: 1, the page 8a1a6720b7b9aed5, 9bd3ce085f7b7102
-Counter: 6, the page e4b61b3e194d5e31, ea6fa05683ce3405
-Go-no-Sen: 7, the page ce1eb4de543539d0, d5f41b3acccd168d
-Fixed Counter: 1, the page 2b190db96fed9ed0, 4de273f0bd1f0657
-Kizami Defence: 1, the page b7aef660ded9d428, 4de273f0bd1f0657
-Kotaka: 1, the page 12a4315a252af05b, 06019d8d678d3616
-Kick Defence: 1, the page b6280e82c33b73b0, 06019d8d678d3616
-Mae-Geri: 1, the page 4b41dcea5da8cf5f, 06019d8d678d3616
-Counter Patterns: 1, the page e4ef0a55870999f6, 603bf22482fc7f50
-Multi-Response: 1, the page 37b871ca200d57c6, 603bf22482fc7f50
-De-Ashi-Barai: 3, the page 1298aebecd444a32, 44466aa8cd002082
-Sweep: 5, the page 99ff5bce80f48e9e, 8b4d3d92e71c7902
-Score: 3, the page 573ff6481d30b1f6, 44466aa8cd002082
-IPPON: 5, the page ac4daae0c3e9bd2d, 35b16306f66eca7b
-Counter Selection: 1, the page 8101574b19ba270e, cdb00a01e8861f6f
-Kick Counter: 1, the page 3ecec20b6e654d37, dfd7e0ccbf217ca7
-Glove Drop: 1, the page 1ec6d94ffdff5e61, 67ac8e9d09b7dd29
-De-ai: 5, the page 405df00246bd8a87, 5bf00554353e70e6
-Visual Trigger: 1, the page ed388e0fb82a6a9e, 67ac8e9d09b7dd29
-Fatigue: 1, the page 05441e53192f5404, 7c0209176f6428ce
-Late-Bout: 2, the page 8b26782707d83d82, 977e1042d055b3f6
-Lead Defence: 1, the page b1c5b2320a29f8ba, 81d53df928561cbf
-Counter-Only: 2, the page 95748ca97c2beff9, e0ac318fbcc527c8
-TORIMASEN: 1, the page 22a6d8600b9035c3, 81d53df928561cbf
-Open Sparring: 3, the page 251607ff42d22b17, 0705be3b618b4fba
-Constraint: 3, the page f3bbae338ffe3e8c, 0705be3b618b4fba
-Live Timing: 1, the page 8d5f690e4357dbc6, cd7dafec8fc41237
-Visual: 3, the page d2ff946bd052da2a, eeac16615c3ed1fe
-Processing: 2, the page b2a0ab0bb4a217bb, 4aa5b2fd36d923ff
-Solo: 2, the page c4b534b9dfb9b70b, e6a16772aa20f0f9
-Mirror: 1, the page 2b3244f00d537dd1, 0e417c952ab63c8b
-Reading: 5, the page a2b7b1a12bd2ccca, 9403f60c27bb7cbd
-Copy: 1, the page faf9ee974e108501, 0e417c952ab63c8b
-Anticipation: 4, the page 3ba280be64a94dc4, 85b24119a384f05a
-Sen-no-Sen: 6, the page 8a3c8524db5b1c34, c7c0fb1b947d81c3
-Interception: 6, the page f78ed73762f708e8, 50733afc8c75238a
-Pre-Announced: 1, the page 198223892d024560, 06f16154a55402b9
-Tells: 1, the page e04a775a7233fe7f, e4557530d0179d81
-Shoulder: 1, the page 91ab0a90f46dc823, e4557530d0179d81
-Weight Shift: 1, the page c0a897d77bda42fc, e4557530d0179d81
-Visualisation: 2, the page f19dc736a70deb4f, f8d7f470d494ed18
-Audio Cue: 1, the page 6bc2c888c98cd99d, c3ed469bad55df25
-Discrimination: 1, the page 4e14240546655c14, de983cfe7889a7b1
-Real: 1, the page 40b8c15615563129, de983cfe7889a7b1
-Explosion: 1, the page e5bfdd3fc17f5901, dd7ef596ab813dda
-Relaxation: 1, the page 11800d947d4da6d3, dd7ef596ab813dda
-Datsu-Ryoku: 1, the page 6c791139b9ac4178, dd7ef596ab813dda
-Interception-Only: 1, the page f4e30da56cbea8ca, 0564c824f91f153a
-Provocation: 1, the page 6efaab4f95c4b73a, ddbcf73697390504
-Trap: 1, the page 227b76fa3d2204dc, ddbcf73697390504
-1-Attack: 1, the page 7a69ef6172cc635a, abdf825f83409e38
-Patience: 1, the page f2e759eb81e1fbf6, abdf825f83409e38
-Stance Switch: 1, the page 10355301ae8d9ed1, 245766b3be4b6591
-Lead Change: 1, the page b92d36835b325621, 245766b3be4b6591
-Calibration: 1, the page fb81a43cbf476b26, 01ac4e09643da836
-Variable Speed: 1, the page 2e693ed1328fc900, d34a560d10db0660
-Game: 1, the page 5d96ab8272cdef21, dee904b016dbba5d
-Touch: 1, the page 8489039b2e6c51a5, dee904b016dbba5d
-Move: 1, the page 9ef6e73d81ee4980, 3b4bb7c1986e2ca0
-L4-L5: 1, the page 972cb515ad65b367, 3b4bb7c1986e2ca0
-Tatami Map: 1, the page 1e3ec4a3dc686eca, 794eb5736dc1ba9d
-Spatial: 1, the page df333eb88617902b, 794eb5736dc1ba9d
-Jogai Prevention: 1, the page d417ab21505d90ff, 794eb5736dc1ba9d
-Positional: 2, the page 28f9e2ed770fee71, d21b92efa0bdf0c7
-Anti-Counter: 1, the page 4ade0ab369ad3ca8, b12cb112f6f2757e
-Forcing: 1, the page a816fbe282cf7c1c, b12cb112f6f2757e
-Corridor: 1, the page 04c6130e6d471d25, cebb01603d97d271
-Ring Cut: 1, the page 00ad60ea6dcd0c2a, cebb01603d97d271
-Control: 1, the page 56f2859689b4ebbd, cebb01603d97d271
-Mental: 1, the page da8d7a24a8222eb3, 26fab66d80800da5
-Rehearsal: 1, the page 967f4290bf20c6ed, 26fab66d80800da5
-Last 30s: 1, the page d2c9897499a94521, 222e8e8461de6f35
-Tied: 1, the page 2e744a740d282ade, 222e8e8461de6f35
-Scenários: 1, the page 09d1cc17f781b827, a92c5bfea3911f50
-Full Cycle: 1, the page 7f39f1ac64143440, a92c5bfea3911f50
-Wack-a-Mole: 1, the page 1a945caa12b1bb24, 2fe74458cf7cb323
-Random: 1, the page 7815a2a54289ac1a, 2fe74458cf7cb323
-Double: 1, the page 37e24a4b1eb32500, bfeb33986d8b4e48
-Switch: 1, the page 1d9ae4c13c30f654, bc485026134a272b
-Line Change: 1, the page fc3cc752c0112460, bc485026134a272b
-Positional Attack: 1, the page e040caa9b2ad440a, bc485026134a272b
-Knee Feint: 1, the page f0eb4ee547a57567, 393af2671cf3e052
-Ashi-Barai: 1, the page 391f422b46600e9e, 393af2671cf3e052
-Setup: 1, the page a252457a6eb1fc56, 393af2671cf3e052
-Inside: 1, the page 6816b7f344b2416d, a28345bc57e8fa10
-Jodan-Zuki: 1, the page d6800edc08619ca7, a28345bc57e8fa10
-Kette: 1, the page b2aab7ec53e1688d, a28345bc57e8fa10
-Head: 1, the page 4ceb98b173f6302d, ecee46b5133d8075
-Ushiro-Geri: 1, the page 2a368aa205dd0766, e26c32aae44d42bb
-Back Kick: 1, the page f6a6f34b86d714a0, e26c32aae44d42bb
-High-Risk: 1, the page b1fc34da4e8eab82, e26c32aae44d42bb
-Destruction: 1, the page 9c6fb7d46e25b5db, d2c0fd2fb0759366
-Counter-Score: 1, the page eb76d7162e39a9ac, d2c0fd2fb0759366
-Head Slip: 1, the page 8c69526e279edec3, d2c0fd2fb0759366
-Disruption: 1, the page 345b9583f26f0334, d2c0fd2fb0759366
-Ring Management: 1, the page dbbe618e72305bdd, 85c47ef2baa67946
-Corner Pressure: 1, the page 06c1c0456b314085, 85c47ef2baa67946
-Mawashi: 1, the page 1e523b9488c5e67c, 85c47ef2baa67946
-Angle Control: 1, the page da85590a5c5f3cc9, 85c47ef2baa67946
-Tactical Setup: 1, the page 6ee210b6bf8d5cdf, 85c47ef2baa67946
-Yori-Ashi: 1, the page 8c66964e9a629532, 3d0e9d3ccd5d0cb2
-Target: 1, the page 2e991dc4b32902d6, 3d0e9d3ccd5d0cb2
-Space Perception: 1, the page 6e49286ff4455a5f, 3d0e9d3ccd5d0cb2
-Entry Reading: 2, the page 4b4667b85acd812d, 92ad7b70b20f4df2
-Progressive: 3, the page 8a339535e46103b7, 8b551454001d116b
-Defence: 1, the page 4393b4486cd74da4, a68469c64ec43b6e
-Deflection: 2, the page d5fd79d924fde3dd, c321bea192779488
-Sequence Defence: 1, the page cd55330e2343763e, a68469c64ec43b6e
-Counter-Attack: 1, the page e99e16a694478576, b9ea9afc116bf679
-Kick Response: 1, the page 03bd2de3ccacf224, b9ea9afc116bf679
-Throw: 1, the page de0c82471c1eb2f9, b9ea9afc116bf679
-Clinch: 1, the page 94c7dcbc5f822ef6, 69acc258f60a8ac3
-Stalemate: 1, the page 3dedf8a607c03c83, 69acc258f60a8ac3
-Foul Management: 1, the page c38028d6405659f1, 69acc258f60a8ac3
-Result Management: 1, the page b25c6880cc15c940, 69acc258f60a8ac3
-Pulsing: 1, the page e8ff0cc1c7add200, 33bcbd54ebf4b91f
-Pursuit: 1, the page 1f5ba37b3b24211b, 33bcbd54ebf4b91f
-Double Kick: 1, the page fcc7c70b238f8fa6, 33bcbd54ebf4b91f
+Kizami-Zuki: 3, the page 7385c3e399cfb266, 61e96707ccc963ec
+Entrada: 6, the page 8bd9e746424ec46d, 1bed771a6fafa318
+Deslocamento: 11, the page e93218b6ff71deaf, b2567ed636bc6550
+Senshu: 5, the page 0b0d40c2a7a49000, e9721056da4148ff
+Tsugi-Ashi: 1, the page 3a3fc5bfa5693033, 83dc653f0e56b6b4
+Gyaku-Zuki: 6, the page 45682e0d849e51ce, 6e6d67ad72422019
+Rotação da Anca: 1, the page c3ed66fc2db87f55, f34a4303d114147f
+Chudan: 3, the page 3ae93c843b90562b, 3bfc83b2a4b4e315
+Jodan: 3, the page f5a4d6310bfdc1d9, 062110294437529b
+Mawashi-Geri: 8, the page 20e250cc3faf0988, 94a12c9cd1fd1132
+Chuto: 3, the page 200039826ce5a781, db11801517ec5607
+Waza-Ari: 2, the page 41748e7e98e2076f, d61bb9c0cc862903
+Camara da Anca: 1, the page d76750baaa94f34c, 8ae44997acda2984
+Combinação: 2, the page 7c0df67a8443e0d1, 59eae86649f786b2
+Trabalho de Mitt: 5, the page 289a07034af772a5, 1195b8ef8c0726dd
+Reação: 11, the page 4eebc8c4a2a17035, 46d6c9c946d081ac
+Timing: 6, the page 2ebdc0421bd8a588, 03c97b2812b4c478
+Alimentado pelo Treinador: 2, the page a5576e08925bc9c8, 87edb13c450c6aa0
+Soco-Chuto: 1, the page 21b75a81408644bf, 86f17fa7e2b2caa2
+Mudança de Nível: 3, the page 88003496275f74b4, b51c5bdf1d41cf9d
+Sombra: 8, the page e59199c2ee9eac7d, 5481b5063eb0ae5e
+Combinações: 5, the page fdbd03a3263deca1, 0b33e00ff5666ede
+Ciclo: 3, the page 6f84786504805818, db62373d2943deef
+Multi-Técnica: 1, the page 4ae52ee70f16fcd6, f23204e4d49cef57
+Ritmo: 3, the page fb2337e3c6d620da, 5dca2bd25ebc3922
+Trabalho de Saco: 1, the page e29bdaf0d2da1e43, 1a8e02bdada672d4
+Impacto: 1, the page e112e68c72dafae3, 1a8e02bdada672d4
+Condicionamento: 5, the page c6ca6436c88ba23a, 038e9d8f86de2988
+Finta: 8, the page 8542c3a650ec8c59, ab59af764f42446a
+Engano: 3, the page e5bd460901c42fee, cef99ecb2dd24e6a
+Quebra de Ritmo: 1, the page 642ed7376ab30ff3, ad2b817b7f3704d0
+Menu Completo: 1, the page 4aed8d5bdbeee2c0, 73bdd2ea016d1554
+Kizami: 3, the page e0ab72814d009f15, a839642720f9c92e
+Gyaku: 1, the page 3bb60cfe5de946d4, 73bdd2ea016d1554
+Ura-Mawashi-Geri: 3, the page 2d6557a6af5f94d7, 34eb7ed414b0f939
+Exercício em Linha: 1, the page 36b36d1364fd209b, 80748c042185be3a
+Rotação: 1, the page 11aeb665c10a3736, 80748c042185be3a
+Grupo: 1, the page d279f9f5e20d3909, 80748c042185be3a
+Sen: 2, the page 73380b91373ad58b, b88d3fb36d442294
+Iniciativa: 2, the page 6c0a47c952248ee4, 84575740f1d618f6
+Te-Waza: 4, the page 51846b0e5df9a142, ecd6a074ece3b2c7
+Nishimura: 9, the page ecece160282b0047, 208457fbe8e52eff
+Forma Livre: 1, the page 080dd15a5e87d301, f939a8427216f94a
+Ângulo: 5, the page 467d45cde311ecbf, ba33c892c9ba8b22
+Avancado: 5, the page 954a5cd6b223711a, 9960eb79f2f29907
+Estimulo Visual: 2, the page c43e373392d03be3, 8213b443884f4608
+Tomada de Decisao: 2, the page 6e841e41f3abbd01, 3a38f09b925c9697
+Velocidade: 3, the page 452514a9ecbe7419, 551071be19112b3b
+HIIT: 1, the page bd4989c228fee9fc, 902f5094e6757016
+Combate Restrito: 1, the page 2a9dd234b0ed5c63, 902f5094e6757016
+Area Reduzida: 1, the page 5985c7ef4bb30a1c, 902f5094e6757016
+Tsuki Jodan: 1, the page 4092f6d3ce3bad63, 902f5094e6757016
+Gestao de Combate: 4, the page dde5d5feaf7a96ff, 42b0f0dbcd6c9224
+Recuperação: 4, the page 4ce997b94e10c53d, 756fc62394cb0bce
+Pressão: 6, the page ddae42f2859bc785, ddf8414e2861b6d7
+Desvantagem: 1, the page a9bd1ea59203376a, 96459f57ba1ad8a0
+Ashi-Waza: 5, the page 43c1945b9b1546fc, 5e20bf21f84afcad
+Guarda: 2, the page 210ba5b791594ca5, 6f1027d195e479d3
+Passo-Pulso: 2, the page b09615a02ae23e64, 04739a4530b07961
+Newby: 9, the page eb9f7c6fcfd3a2e3, 880c806e5e075725
+Price: 1, the page 1ab6bce67da191f8, 903b69e757be4393
+Ma-ai: 3, the page db4758a06a9aa357, f37780c3c27dad89
+Distância: 5, the page 902d1f88717770e0, dc746e458cc34f79
+Recuo: 1, the page 4b8d2258364baf92, 6f02c40454d35452
+Tai-Sabaki: 3, the page 0a5b96e4717d76a5, dc3100163c6305b6
+Evasao: 4, the page db730b8d22325290, c524426b6ad1eda3
+Fora da Linha: 1, the page 60e85dc973041b08, 8eb208c899b17b68
+Bloqueio: 2, the page ed969b547e2b42a8, 98a19052430c7e03
+Nagashi-Uke: 3, the page dff83b47067f9362, 699d627f1b66e610
+Quadrado: 1, the page f2b363eddbd330c2, 6bd2dc20928de227
+Multidirecional: 1, the page dd15c34d91f94448, 6bd2dc20928de227
+Drill em U: 1, the page 8e61b6a7222cd0df, 1e9b1dfda8f0111a
+Tomar a Linha: 2, the page 0ecfb4dc7218dd7b, f52cd118f5d55b5c
+Semi-Aberto: 2, the page 7c2e0b5e8bd4b9ae, 5dbc973a17f5bd30
+Anti-Agressor: 1, the page 5be0d94ad0b80fa3, a8943ac4e8c85d26
+Atrair: 1, the page b6cb43bf9ea97363, a8943ac4e8c85d26
+Tático: 3, the page 2eae5a7e5a467a9a, 2e179e2069762b88
+Zona: 1, the page 1b229b2d76db42a0, bffda4c3e2c98935
+Controlo do Tatami: 1, the page 8393c12e86664d44, bffda4c3e2c98935
+Movimento Lateral: 1, the page ff3f73588a4cd794, bffda4c3e2c98935
+8 Direcoes: 1, the page d9b90e72434525ca, 070dc73230258469
+3-contra-1: 1, the page 94e59f25ea7bbb91, 83b29cf1dc0f8a83
+RHKA: 3, the page adceeceb1f302dcf, da3b87d068556fff
+Defesa de Senshu: 1, the page 9974d80dd42a77aa, 83b29cf1dc0f8a83
+Bordo: 1, the page c953f1c42f773b09, 60b3d55a63eb1b30
+Jogai: 1, the page 839db56d3a34a857, 60b3d55a63eb1b30
+Fronteira: 2, the page 7c242802df20d041, 5a61a14e88167e6c
+Fuga: 1, the page c30486da0db539e1, 60b3d55a63eb1b30
+Corredor: 2, the page a1b158a8ce523b14, 27fa5a05faead22c
+Misto: 1, the page 5f1938733374a17e, e818e5c92ada0153
+Contra-Ataque: 7, the page 38cf9ed28e0e101b, 5ff4f2e4376e3df5
+Go-no-Sen: 7, the page ced5a918a8573f93, 41c3a8237a422927
+Contra-Ataque Fixo: 1, the page 6ba7e61e421c4b9b, a33a0cb8b97d9894
+Defesa ao Kizami: 1, the page d2fa8783a643d122, a33a0cb8b97d9894
+Kotaka: 1, the page 5d4a3ff573667a7b, 9b1b71315c716b6f
+Defesa ao Chuto: 1, the page 14a7a545c462ad81, 9b1b71315c716b6f
+Mae-Geri: 1, the page 6d0dbd7924aa3c72, 9b1b71315c716b6f
+Padrões de Contra-Ataque: 1, the page b134cbfd9af57e91, 45998e44cd977e44
+Multi-Resposta: 1, the page f94e492a3aac8c69, 45998e44cd977e44
+De-Ashi-Barai: 3, the page c2cce71e65a43251, 42858040413f9a1b
+Varrimento: 4, the page 2a4a1e3a2508c755, c0ab098ac2ded185
+Pontuação: 3, the page c415cb42678a8cb4, 42858040413f9a1b
+IPPON: 5, the page 4babbe3e89fc4715, ccee7a1b7e5bd1f6
+Selecao de Contra-Ataque: 1, the page 04a0b03ed5186d19, e363f9907467c6b0
+Contra-Ataque de Chuto: 1, the page 589e1aa7c7e1cd9b, 97f804bba43728f1
+Luva-Drop: 1, the page b96fb8bc7fca6ede, 6c066457b6f0094f
+De-ai: 5, the page aa6e90f4ba0250df, 466bf3d346f09832
+Fadiga: 1, the page 4bdeaa3f6df91744, dc25f0bc64e5f8fe
+Final de Combate: 2, the page 3e2aa9057c19e26e, c5b1336d436dbb55
+Defesa de Vantagem: 1, the page 187bb6d4301b8285, 136b026cbe6f0287
+Apenas Contra-Ataque: 2, the page ad765052844ee55b, caa6189a94fcd616
+TORIMASEN: 1, the page ad3ff4efeb00c434, 136b026cbe6f0287
+Combate Aberto: 3, the page 3a184f0a966e5fe5, fe865fee20ea5a86
+Restricao: 3, the page 70c295a8a8f954f2, fe865fee20ea5a86
+Timing ao Vivo: 1, the page 3ced2c1ccd84fe32, b0f3ad17e67e4ba7
+Visual: 3, the page 5892a5f9bcda3ee3, 26d21d1332d1a65b
+Processamento: 2, the page c39b8cd1d6d2a605, 769e346190d889aa
+Individual: 2, the page f2a0ea44136da26d, f61d750f9f37730d
+Espelho: 1, the page db0b9e1e59132587, 91df7a3233e3ccd4
+Leitura: 5, the page 9523ca9a94bf8913, 3ddd92a12a9f9194
+Copiar: 1, the page bdfa8f00849f8bae, 91df7a3233e3ccd4
+Antecipação: 4, the page c16973b7e9a4c3ee, 1f99c422729d0a40
+Sen-no-Sen: 6, the page 38f14e7f94bc9027, 5e649a5d762e8004
+Intercecao: 6, the page 1d68086b893fbe7d, b90083902f90c42a
+Pre-Anunciado: 1, the page 3f8184cf039b70db, 6784d7b63e5c0e54
+Sinais: 1, the page 8cdbcf4406c7aad0, c741f8572d501219
+Ombro: 1, the page 268a147cdbbdfb20, c741f8572d501219
+Transferencia de Peso: 1, the page 7d7c8df7fe7900e7, c741f8572d501219
+Visualização: 2, the page 82e836c6ba4db4ef, eeef9d1618dd38b5
+Estimulo Auditivo: 1, the page b755901dbcccb65e, 9235114513cf535e
+Discriminação: 1, the page 2d2c09e0a4fd9ccc, 67062ba532561eef
+Real: 1, the page 79ac70a529747015, 67062ba532561eef
+Explosao: 1, the page 36bc3077967afb57, 01b4a47226ca03dd
+Relaxamento: 1, the page cd6851bed3ffbf73, 01b4a47226ca03dd
+Datsu-Ryoku: 1, the page 8d08964e6d30e8da, 01b4a47226ca03dd
+Apenas Intercecao: 1, the page b040acf0d3a18672, 5467b0c9e8bde503
+Provocação: 1, the page d47fe9b8c6223001, 1117d9c4337b2131
+Armadilha: 1, the page 2b719090993f0471, 1117d9c4337b2131
+1-Ataque: 1, the page 5ec95cfea2515f2b, 33161f0f25e1c23e
+Paciencia: 1, the page 70ef672da4d17de6, 33161f0f25e1c23e
+Troca: 2, the page 3d2baed89626ac00, 55e16b66a121d463
+Mudança de Perna: 1, the page 2d6ce526308efd15, d9d448b4dd92c646
+Calibração: 1, the page 6d6d5129ebf1b149, 15e866f6d302f2ac
+Velocidade Variavel: 1, the page a067859d27dfe600, 89de4869b7d45a25
+Jogo: 1, the page 5c7149d01fcb7152, 808078f0fa8bee8b
+Toque: 1, the page af1690cc9947357a, 808078f0fa8bee8b
+Mover: 1, the page e570cb576fed3b51, 0c226c52094bcdab
+L4-L5: 1, the page 541ccf3efb41f304, 0c226c52094bcdab
+Mapa do Tatami: 1, the page bbf06daf7a2e90ce, 291f05af924968b7
+Espacial: 1, the page 687ee7e69877c9a9, 291f05af924968b7
+Prevencao de Jogai: 1, the page 33020678ce9f86c2, 291f05af924968b7
+Posicional: 2, the page 1371ac57849beed4, 8a908043e1d92898
+Anti-Contra-Ataque: 1, the page a233f8cd30c1df62, b87cc123ec90563a
+Forcar: 1, the page d590706818e99d22, b87cc123ec90563a
+Corte do Tatami: 1, the page 91d6e2c08c7b51b3, 3a49b6cfd268fb7c
+Controlo: 1, the page 6e617bce3c15be86, 3a49b6cfd268fb7c
+Mental: 1, the page 638bc5f3cc78ffad, c058736fcb7af7a2
+Ensaio: 1, the page 1584b2315a40227b, c058736fcb7af7a2
+Ultimos 30s: 1, the page 012b6f8fb5eb5358, 20ecc5722c4c6cd4
+Empatado: 1, the page 8cdbb70104b0bf60, 20ecc5722c4c6cd4
+Cenarios: 1, the page 7e67a8803958a0c5, 4ab0555aec9850ba
+Ciclo Completo: 1, the page 07317fc32f98292a, 4ab0555aec9850ba
+Wack-a-Mole: 1, the page 8f26f03a45da6c3a, c6c8632d05a2552b
+Aleatório: 1, the page 9f9414ddf010f2a2, c6c8632d05a2552b
+Dupla: 1, the page 8d0fae7a6174112a, 58031997032f9526
+Mudança de Linha: 1, the page b2ac4ffafdaa37b0, 9384c1ff3381787f
+Ataque Posicional: 1, the page 6a25d9fb0a89f7bb, 9384c1ff3381787f
+Finta de Joelho: 1, the page d3ac267c097e97bf, 5f7d626c50a57e3b
+Ashi-Barai: 1, the page 198a61dd6ab1a5dd, 5f7d626c50a57e3b
+Preparação: 1, the page 2bfd1432d17cef27, 5f7d626c50a57e3b
+Interior: 1, the page a1d9349417382315, 0d95c817b025f712
+Jodan-Zuki: 1, the page ce114184ce40f6c5, 0d95c817b025f712
+Kette: 1, the page 20be49426a3f21dd, 0d95c817b025f712
+Cabeça: 1, the page a45265513cc3a2af, 8ed2b7ecf8764c03
+Ushiro-Geri: 1, the page 3d170ef43e5f7ddf, 5373937d74ca9ff7
+Chuto para Trás: 1, the page 7f61546b24fb7acb, 5373937d74ca9ff7
+Alto Risco: 1, the page 91e12fff9a2bc247, 5373937d74ca9ff7
+Destruição: 1, the page b3e8bcdfe2e8a2ce, c5679818a0682c57
+Evasão: 1, the page e1d7e0ee34ac64d7, c5679818a0682c57
+Contra-Pontuação: 1, the page 6aad86416938c7a2, c5679818a0682c57
+Desvio de Cabeça: 1, the page 0ceb73e34c473912, c5679818a0682c57
+Disrupção: 1, the page c61f2c803a902276, c5679818a0682c57
+Gestão de Tatami: 1, the page ae2ce2b1538a9462, 97da102d9504fedb
+Pressão ao Canto: 1, the page ffc39d63672c03b5, 97da102d9504fedb
+Mawashi: 1, the page d9dd9f77a7a8efbe, 97da102d9504fedb
+Tração: 1, the page 385387561b07dff5, 97da102d9504fedb
+Controlo de Ângulo: 1, the page 17034f935af3c00f, 97da102d9504fedb
+Preparação Tática: 1, the page 151bfca956db1b50, 97da102d9504fedb
+Yori-Ashi: 1, the page 539cf224b45b0677, 2f410c8908fa1b0e
+Alvo: 1, the page ba8799d0543fb0d3, 2f410c8908fa1b0e
+Perceção de Espaço: 1, the page a1c36db969b4433e, 2f410c8908fa1b0e
+Leitura de Entrada: 2, the page cf63067a74b0f051, a8b116385e21c085
+Progressivo: 3, the page 633f2281bbe28c89, f6a6ca9783acd86c
+Defesa: 1, the page 59db77e2ae47bed8, c5c675106d8373a9
+Derivação: 2, the page 628ec0a4826a33c2, 5ac6279b0bbe5d21
+Esquiva: 1, the page c3d2bb6d6a536261, c5c675106d8373a9
+Defesa de Sequência: 1, the page 3c5508cdb4ffc234, c5c675106d8373a9
+Resposta a Chutos: 1, the page ec2da1d2b44aa16d, 42c5373e95014708
+Projeção: 1, the page 942b20250cc10d35, 42c5373e95014708
+Agarre: 1, the page 3484624c5c1ef290, 9f00703ca13a9461
+Impasse: 1, the page b89b012854502455, 9f00703ca13a9461
+Gestão de Faltas: 1, the page e075871e58adb319, 9f00703ca13a9461
+Gestão de Resultado: 1, the page 649abb46e66dc1ab, 9f00703ca13a9461
+Pulsação: 1, the page 6945da658439ba23, ca0d108552118ee6
+Perseguição: 1, the page 12126bf0e2143398, ca0d108552118ee6
+Duplo Chuto: 1, the page 68d5f28ca8ec8d17, ca0d108552118ee6
+Kizami-Zuki: 3, the page 81507acb6f9157ce, 832183d96ff975ff
+Entry: 6, the page 5dc5cc8074c768cf, 5569cdac7de7682e
+Footwork: 11, the page f0d0c4edf00cd1e3, 200f65ff2c530558
+Senshu: 5, the page bd680ee43e3bd4b7, 760c0baf325dffe5
+Tsugi-Ashi: 1, the page 5b9edcb66d31fee1, 86048575669b7cb8
+Gyaku-Zuki: 6, the page 3cff2eef9d0010f9, 5918122177fa1878
+Hip Rotation: 1, the page a9ab9bdfdfff3a04, 3b3bace245452e1e
+Chudan: 3, the page 156b5fb38a4d3b89, 849ba70883bcfce7
+Jodan: 3, the page 1af993640e314d0e, d21a0ad7f1db3d3a
+Mawashi-Geri: 8, the page 0e33638656329485, 51103698c65d0f4a
+Kick: 3, the page 0f45c8142c9d2bd6, 4d6c005ec93dbb97
+Waza-Ari: 2, the page 96f3044b5596c77e, 28b4390b938b1e55
+Hip Chamber: 1, the page 91d839202fc529d3, cb0dcc48470b8352
+Combination: 2, the page 8e73e6414fb594fd, e43db7921e8809f9
+Pad Work: 5, the page 8017bd0cf6159c55, 9159feef3fbc6736
+Reaction: 11, the page 0a655cc30860ee93, a27945be1b77cf2d
+Timing: 6, the page 902ebb9dd6f383a4, 1fc1f5ca7ddde98b
+Coach-Fed: 2, the page e90c0f7311274e58, 85cfb62ef5d4f173
+Punch-Kick: 1, the page 7156df41a703bb2e, eaec8d29c88f956f
+Level Change: 3, the page 896b852317d9a079, 2351e1000ebf3333
+Shadow: 8, the page 544cdaee19772384, f47e807a570b8642
+Combinations: 5, the page fec7b6f4072a6856, c506fcd30037b30e
+Cycling: 3, the page ef9397175f442e22, 97dcff9dd23d98d6
+Multi-Technique: 1, the page 73c2dc28596baceb, 3b3c40af020ff983
+Rhythm: 3, the page dc0ba897a1536558, 3d13738fc4e4c03d
+Bag Work: 1, the page dcd2d40e4bd55a59, 1e55c8ed18da1f07
+Impact: 1, the page b27f1233ad9fecd0, 1e55c8ed18da1f07
+Conditioning: 5, the page bff27c44e015fc56, 8114ef5839927b4b
+Feint: 8, the page 28920095b4958db1, 36137ad4bb2ef471
+Deception: 3, the page 352184e6a88506d4, bb0f847277627979
+Rhythm-Breaking: 1, the page 5c2eb1b88395451e, e680f877846327e9
+Full Menu: 1, the page 3fa62c21834ba246, e71dc641df077d6f
+Kizami: 3, the page fd6c9670a1d5fbb0, d44a5608acbb9065
+Gyaku: 1, the page bd139e9180bd2acb, e71dc641df077d6f
+Ura-Mawashi-Geri: 3, the page 6edcf6efabeb65c8, 25b5df265517ef62
+Line Drill: 1, the page 553328ed664639d3, c66678fe506d8157
+Rotation: 1, the page fc557811fc37d4c4, c66678fe506d8157
+Group: 1, the page c8cb41e33515d0ed, c66678fe506d8157
+Sen: 2, the page 0b9dc4be3a9fe2e7, 2c7f2df417925e98
+Initiative: 2, the page e56f4ef27208f240, 44ec92e3cc6f8921
+Te-Waza: 4, the page b1ed1079b4c82942, 1b46d8dba4a32251
+Nishimura: 9, the page 6e6edade457b5900, 5ba401d74cfc60d3
+Free-Form: 1, the page 21f4bda52919cc94, c50ef480f1346eac
+Angle: 5, the page 647e6e4b73ced5c3, 2f72f6a556e7f107
+Advanced: 5, the page 8e16c256a6eddaad, 5c2fd0408148eba5
+Visual Cue: 1, the page 37be39e20e7adc95, 388e78be2b3a1753
+Decision-Making: 2, the page 29022aecd5ecb2ec, 0e5c57acb9aa61b4
+Speed: 3, the page a1db69aaca1f7cab, 518a3b0b2d8626be
+HIIT: 1, the page 3da035f39bd0ed7f, 1642c406d87989e3
+Constrained Sparring: 1, the page dc19303296aaaa15, 1642c406d87989e3
+Reduced Area: 1, the page 235d61c21ad123f7, 1642c406d87989e3
+Jodan Tsuki: 1, the page a2e3422c4dea99dd, 1642c406d87989e3
+Match Management: 4, the page e56871556233a776, ca64311565410506
+Comeback: 1, the page 255b480ae4fd2690, b14eef817fb85f9a
+Pressure: 6, the page c162efd66a7aa799, c84e21b2326c771a
+Disadvantage: 1, the page 0a6fc228890e1bd0, b14eef817fb85f9a
+Ashi-Waza: 5, the page ad832e6b25e72116, c98c4dce55dd725f
+Guard: 2, the page fb4cfb2d43e81575, 95e77a05fb55492b
+Pulse Step: 2, the page 95dcb0a4062a9f64, 3b30cce1e088d25e
+Newby: 9, the page fa923c4640a9aaa9, 106b0835058194ad
+Price: 1, the page 1ad7ee0ef10d44d6, 7b2a3d8fd962d795
+Ma-ai: 3, the page 74e8379d4ca6db20, b3da27b58a24ade4
+Distance: 5, the page ac8f10acb8dbe58c, b40195715e0486bf
+Retreat: 1, the page df334d79b83b0234, 8b53205c36d5ae85
+Tai-Sabaki: 3, the page ed35d7751a396e0a, b382aef9bf8cfac6
+Evasion: 6, the page 9309ae30911f4858, 0d6a6e70d286b7b9
+Offline: 1, the page 1d190aad468e1dbc, c5ebff6a4f81c961
+Block: 2, the page 2f17f9e1035d4727, 28d53473ddc5b43f
+Nagashi-Uke: 3, the page 5a185f0feaed6651, 10b14437c6ce97fe
+Recovery: 3, the page 8fc3ead0123e1209, 17549ec53863c464
+Square: 1, the page 9bd510458c2c6dae, 8441d73921731684
+Multi-Direction: 1, the page aa144741fbd713d8, 8441d73921731684
+U-Drill: 1, the page 58a32d885d23236c, 2fc72e01b697b38a
+Taking Line: 2, the page 83b62c670e87ccca, c9d075308b929e79
+Semi-Open: 2, the page 3958c4824cadba40, 3948e8f2dd65c322
+Anti-Aggressor: 1, the page 6f144134c5460cca, 6efa84a305b5db52
+Draw: 1, the page 3d3a2cacc964688f, 6efa84a305b5db52
+Tactical: 3, the page 595a433247225a64, 1e2c0735dbc1ffe5
+Zone: 1, the page 97c35f90f24dbdce, 81cf7d6440e03520
+Ring Control: 1, the page 4387436d18db7564, 81cf7d6440e03520
+Lateral Movement: 1, the page c8c92857491bc2f6, 81cf7d6440e03520
+8-Direction: 1, the page ee778ffda82aa9dc, 28ee8413c8266a91
+3-on-1: 1, the page 8c556c9299a7eb0a, 11f8b601c5d04826
+RHKA: 3, the page 298cc89790d3d39c, ccc2d89ed719f9fa
+Senshu Defence: 1, the page 5fb6ac723a884666, 11f8b601c5d04826
+Ring Edge: 1, the page fe359e8306ef2975, 2a6952c15cedea5b
+Jogai: 1, the page b536861c44071564, 2a6952c15cedea5b
+Boundary: 2, the page 3dd92b6fc66bb624, 4539d10d5b0c945c
+Escape: 1, the page bbf6c97a5e755536, 2a6952c15cedea5b
+Gauntlet: 1, the page 3bac9e1987d87bf4, 9bd3ce085f7b7102
+Mixed: 1, the page 3c4b63c8cc25bf80, 9bd3ce085f7b7102
+Counter: 6, the page 91252aea7f2b2f87, ea6fa05683ce3405
+Go-no-Sen: 7, the page c91c0884fe04563b, d5f41b3acccd168d
+Fixed Counter: 1, the page 066ec36a1f0a0037, 4de273f0bd1f0657
+Kizami Defence: 1, the page 043c3bd5ce187046, 4de273f0bd1f0657
+Kotaka: 1, the page e2ff5e1353d655cf, 06019d8d678d3616
+Kick Defence: 1, the page 9e862084f5f44ac1, 06019d8d678d3616
+Mae-Geri: 1, the page ed8090b0ed5d59e2, 06019d8d678d3616
+Counter Patterns: 1, the page 38b729f435374bfb, 603bf22482fc7f50
+Multi-Response: 1, the page 365744367aa33cb0, 603bf22482fc7f50
+De-Ashi-Barai: 3, the page 1ca983aea08f9ae0, 44466aa8cd002082
+Sweep: 5, the page abcbe0ec16f9652d, 8b4d3d92e71c7902
+Score: 3, the page ab66d6fb88c59212, 44466aa8cd002082
+IPPON: 5, the page 6d4fc1ee1bffc7c9, 35b16306f66eca7b
+Counter Selection: 1, the page 64ff6abaf2836519, cdb00a01e8861f6f
+Kick Counter: 1, the page a8c3bb065ae40e79, dfd7e0ccbf217ca7
+Glove Drop: 1, the page 2a425e6ffa296f20, 67ac8e9d09b7dd29
+De-ai: 5, the page 126ec9abd8ccf7ac, 5bf00554353e70e6
+Visual Trigger: 1, the page 30ab32b4175a2228, 67ac8e9d09b7dd29
+Fatigue: 1, the page 49abdf6dc38df9c0, 7c0209176f6428ce
+Late-Bout: 2, the page ba71b7cbeaeab44f, 977e1042d055b3f6
+Lead Defence: 1, the page 09b153ee5d3c9b77, 81d53df928561cbf
+Counter-Only: 2, the page 3ce3f85740e85344, e0ac318fbcc527c8
+TORIMASEN: 1, the page e358b640dbffb9f1, 81d53df928561cbf
+Open Sparring: 3, the page 4edc7202472eded7, 0705be3b618b4fba
+Constraint: 3, the page 1a6f117106688de8, 0705be3b618b4fba
+Live Timing: 1, the page 7c5d48a705751370, cd7dafec8fc41237
+Visual: 3, the page c7bc2b626436416d, eeac16615c3ed1fe
+Processing: 2, the page 7943ca9f93476f70, 4aa5b2fd36d923ff
+Solo: 2, the page 99d7fc2fa2301f23, e6a16772aa20f0f9
+Mirror: 1, the page b24d35ee727bc940, 0e417c952ab63c8b
+Reading: 5, the page abe65897d2032925, 9403f60c27bb7cbd
+Copy: 1, the page 48a5f423d15a4865, 0e417c952ab63c8b
+Anticipation: 4, the page bccbf9ad3b23718d, 85b24119a384f05a
+Sen-no-Sen: 6, the page 651256616c0dbd2b, c7c0fb1b947d81c3
+Interception: 6, the page 55d03f0e26b12bac, 50733afc8c75238a
+Pre-Announced: 1, the page ce5f01bbde5823b7, 06f16154a55402b9
+Tells: 1, the page 28e0621afd8aec35, e4557530d0179d81
+Shoulder: 1, the page 89fe131bd45bf08f, e4557530d0179d81
+Weight Shift: 1, the page 12dacf3d23fd7c23, e4557530d0179d81
+Visualisation: 2, the page c4dca90d48d7b501, f8d7f470d494ed18
+Audio Cue: 1, the page bbc97e7a6a0ae51e, c3ed469bad55df25
+Discrimination: 1, the page f09e4fe2ed3ab915, de983cfe7889a7b1
+Real: 1, the page 0cff623a1a40ac1f, de983cfe7889a7b1
+Explosion: 1, the page 1196d4a565df788c, dd7ef596ab813dda
+Relaxation: 1, the page 72310ab802218440, dd7ef596ab813dda
+Datsu-Ryoku: 1, the page 4744225b0cd67ab9, dd7ef596ab813dda
+Interception-Only: 1, the page f3b47d152ed2fe48, 0564c824f91f153a
+Provocation: 1, the page d43c45b499f76410, ddbcf73697390504
+Trap: 1, the page 6ecb31f6b6dc777e, ddbcf73697390504
+1-Attack: 1, the page 83075679c3ff7dcb, abdf825f83409e38
+Patience: 1, the page fd7dee90505538c3, abdf825f83409e38
+Stance Switch: 1, the page 19931377c562a8dd, 245766b3be4b6591
+Lead Change: 1, the page 9d86d60ba27da921, 245766b3be4b6591
+Calibration: 1, the page 094da466fc0bdf3c, 01ac4e09643da836
+Variable Speed: 1, the page 5d9e67e60eeb76a9, d34a560d10db0660
+Game: 1, the page f1e9b7863eea499b, dee904b016dbba5d
+Touch: 1, the page 7f30882fc70b2c0d, dee904b016dbba5d
+Move: 1, the page 6238521ced4b4599, 3b4bb7c1986e2ca0
+L4-L5: 1, the page dd687019bf533db7, 3b4bb7c1986e2ca0
+Tatami Map: 1, the page ddd82f3a44693c7b, 794eb5736dc1ba9d
+Spatial: 1, the page 1e7106b77b8ad01a, 794eb5736dc1ba9d
+Jogai Prevention: 1, the page 0ffd997a09bc480c, 794eb5736dc1ba9d
+Positional: 2, the page 0cdcde5a9b24bab6, d21b92efa0bdf0c7
+Anti-Counter: 1, the page ca3d2fb636e46aad, b12cb112f6f2757e
+Forcing: 1, the page dba789b83f7855d4, b12cb112f6f2757e
+Corridor: 1, the page 0666b615eeafdee1, cebb01603d97d271
+Ring Cut: 1, the page b75c742113bf2e92, cebb01603d97d271
+Control: 1, the page 93c347718512f31a, cebb01603d97d271
+Mental: 1, the page 5777634dbff6ceba, 26fab66d80800da5
+Rehearsal: 1, the page 366dab4f65b7ae22, 26fab66d80800da5
+Last 30s: 1, the page 297d04891cacc426, 222e8e8461de6f35
+Tied: 1, the page 2343b7dd7810ea15, 222e8e8461de6f35
+Scenários: 1, the page b2076be658e8d5a4, a92c5bfea3911f50
+Full Cycle: 1, the page 69d71f828e70654f, a92c5bfea3911f50
+Wack-a-Mole: 1, the page 37ebc667f8553a3f, 2fe74458cf7cb323
+Random: 1, the page 1f8e082b189303c6, 2fe74458cf7cb323
+Double: 1, the page 1f5f4ee17bd10cce, bfeb33986d8b4e48
+Switch: 1, the page f82a22262678b199, bc485026134a272b
+Line Change: 1, the page 24b1c7f9df1f97a8, bc485026134a272b
+Positional Attack: 1, the page 78b064c8f4f8ed69, bc485026134a272b
+Knee Feint: 1, the page 91a14d3b3a2b66fe, 393af2671cf3e052
+Ashi-Barai: 1, the page 10d7c7aa8d3bbd53, 393af2671cf3e052
+Setup: 1, the page 6f455351417ea438, 393af2671cf3e052
+Inside: 1, the page 834f4f4c68801023, a28345bc57e8fa10
+Jodan-Zuki: 1, the page bf9d15988135dde5, a28345bc57e8fa10
+Kette: 1, the page d43fef2fa68ac663, a28345bc57e8fa10
+Head: 1, the page 1df77592fbb90157, ecee46b5133d8075
+Ushiro-Geri: 1, the page a209742681d7610f, e26c32aae44d42bb
+Back Kick: 1, the page 9919278921904faa, e26c32aae44d42bb
+High-Risk: 1, the page 096353854457d530, e26c32aae44d42bb
+Destruction: 1, the page 9d17213563edd4b1, d2c0fd2fb0759366
+Counter-Score: 1, the page fcc7327480c573fb, d2c0fd2fb0759366
+Head Slip: 1, the page 226e35deafb11551, d2c0fd2fb0759366
+Disruption: 1, the page 3a8f377234f86efd, d2c0fd2fb0759366
+Ring Management: 1, the page 4578eb762722ea91, 85c47ef2baa67946
+Corner Pressure: 1, the page 37d35f818f355c3c, 85c47ef2baa67946
+Mawashi: 1, the page 49afbdc4e42359ca, 85c47ef2baa67946
+Angle Control: 1, the page c239e805c565a379, 85c47ef2baa67946
+Tactical Setup: 1, the page d871adbde2448cf3, 85c47ef2baa67946
+Yori-Ashi: 1, the page cac9c5518bd5b8e5, 3d0e9d3ccd5d0cb2
+Target: 1, the page 7e4bf64dc2480701, 3d0e9d3ccd5d0cb2
+Space Perception: 1, the page 33b2e2162681b512, 3d0e9d3ccd5d0cb2
+Entry Reading: 2, the page fe0ab5d06722aef2, 92ad7b70b20f4df2
+Progressive: 3, the page 285d73c63e381676, 8b551454001d116b
+Defence: 1, the page 5bda0fa24ef11264, a68469c64ec43b6e
+Deflection: 2, the page 908713907dc5c5ea, c321bea192779488
+Sequence Defence: 1, the page c7df50f69776cf24, a68469c64ec43b6e
+Counter-Attack: 1, the page 98d784c51358cb92, b9ea9afc116bf679
+Kick Response: 1, the page 9640af1058da9530, b9ea9afc116bf679
+Throw: 1, the page a6018f2c85f00b0b, b9ea9afc116bf679
+Clinch: 1, the page a679d53298a3509c, 69acc258f60a8ac3
+Stalemate: 1, the page ece06a5a1464db7c, 69acc258f60a8ac3
+Foul Management: 1, the page df9ba1553ccfd707, 69acc258f60a8ac3
+Result Management: 1, the page db28164a9b525c83, 69acc258f60a8ac3
+Pulsing: 1, the page 33db8d125522cbd3, 33bcbd54ebf4b91f
+Pursuit: 1, the page 170ca5e837c1687b, 33bcbd54ebf4b91f
+Double Kick: 1, the page fcd75ac45e0111ec, 33bcbd54ebf4b91f
 ## filters: a tag, and two cards
 a tap on the second: 88 cards, 1 open
 then the fourth: 88 cards, 1 open
 the fourth again: 88 cards, 0 open
-tag Kizami-Zuki: 3 cards, 0 open, looks like 00539f3b324030c1
+tag Kizami-Zuki: 3 cards, 0 open, looks like 95ca41750af70f5c
 the tag in Portuguese: 3 cards, 0 open
 the tag away: 88 cards, 0 open
 ## cards with a warning: each one opens and says it
@@ -1293,9 +1293,9 @@ dark: when the body begins, the page says dark
 #/ Princípios, a click that slides 8 px: #/principles
 #/ Princípios, a finger: #/principles "" at 0, 3 in the history, the same page
 #/ Princípios, back: #/ "MANUAL DE WADO-RYŪ" at 0, 3 in the history, the same page
-#/history Joaquim, the middle button: another tab at #/history/joaquim, this one #/history "" at 965, 2 in the history, the same page
-#/history Joaquim, Ctrl and a click: another tab at #/history/joaquim, this one #/history "" at 965, 2 in the history, the same page
-#/history Joaquim, Shift and a click: another tab at #/history/joaquim, this one #/history "" at 965, 2 in the history, the same page
+#/history Joaquim, the middle button: another tab at #/history/joaquim, this one #/history "" at 1009, 2 in the history, the same page
+#/history Joaquim, Ctrl and a click: another tab at #/history/joaquim, this one #/history "" at 1009, 2 in the history, the same page
+#/history Joaquim, Shift and a click: another tab at #/history/joaquim, this one #/history "" at 1009, 2 in the history, the same page
 #/history Joaquim, the right button: the menu for #/history/joaquim, #/history
 #/history Joaquim, a click: #/history/joaquim "" at 0, 3 in the history, the same page
 #/history Joaquim, back: #/history "" at 0, 3 in the history, the same page
@@ -1321,12 +1321,12 @@ dark: when the body begins, the page says dark
 #/kihon/stances: Menu (solid 2px rgb(255, 77, 107)) > Início (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Mudar entre modo claro e escuro (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > 1 Heisoku-dachi Posicao de pes juntos › (solid 2px rgb(255, 77, 107)) > 2 Musubi-dachi (Fudo-Tai) Posicao do no / corpo imovel › (solid 2px rgb(255, 77, 107)) > 3 Hachiji-dachi (Shizentai / Yoi) Posicao natural / de prontidao › (solid 2px rgb(255, 77, 107)) > 4 Zenkutsu-dachi (Junzuki-dachi) Posicao avancada › (solid 2px rgb(255, 77, 107))
 #/sport-kumite/drills: Menu (solid 2px rgb(255, 77, 107)) > Início (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Mudar entre modo claro e escuro (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > tune Filtros ⌄ (solid 2px rgb(255, 77, 107)) > ⌄ (solid 2px rgb(255, 77, 107)) > Kizami-Zuki (solid 2px rgb(255, 77, 107)) > Entrada (solid 2px rgb(255, 77, 107))
 #/exam/8th+Kyu: Menu (solid 2px rgb(255, 77, 107)) > Início (solid 2px rgb(255, 77, 107)) > Switch language / Mudar idioma (solid 2px rgb(255, 77, 107)) > Mudar entre modo claro e escuro (solid 2px rgb(255, 77, 107)) > ← Voltar (solid 2px rgb(255, 77, 107)) > Junzuki › Soco avancado com passo — mao e pe do mesmo lado avancam jun (solid 2px rgb(255, 77, 107)) > Gyakuzuki › Soco invertido — a mao de tras soca a partir de uma posica (solid 2px rgb(255, 77, 107)) > Maegeri › Pontape frontal seco — a base dos dedos golpeia a frente com (solid 2px rgb(255, 77, 107)) > Surikomi Maegeri › Pontape frontal deslizante — entrada em deslize fec (solid 2px rgb(255, 77, 107))
-#/search/kick: the page > Menu (solid 2px rgb(63, 184, 168)) > Início (solid 2px rgb(63, 184, 168)) > Switch language / Mudar idioma (solid 2px rgb(63, 184, 168)) > Mudar entre modo claro e escuro (solid 2px rgb(63, 184, 168)) > ← Voltar (solid 2px rgb(63, 184, 168)) > Pesquisar… (solid 2px rgb(63, 184, 168)) > the page > Menu (solid 2px rgb(63, 184, 168))
+#/search/kick: Privacidade (solid 2px rgb(63, 184, 168)) > the page > Menu (solid 2px rgb(63, 184, 168)) > Início (solid 2px rgb(63, 184, 168)) > Switch language / Mudar idioma (solid 2px rgb(63, 184, 168)) > Mudar entre modo claro e escuro (solid 2px rgb(63, 184, 168)) > ← Voltar (solid 2px rgb(63, 184, 168)) > Pesquisar… (solid 2px rgb(63, 184, 168)) > Privacidade (solid 2px rgb(63, 184, 168))
 Enter: #/exams "Programa de Exames" at 0, 15 in the history, focus on the page
 Tab, Space: open, 320 wide at 0, field "", focus on MANUAL DE WADO-RYŪ Manual interativo de Karate para atletas e treinado (none 3px rgb(240, 238, 235))
 Tab in the drawer: Pesquisar exercícios… (solid 2px rgb(255, 77, 107))
 PageDown: down #/history/otsuka
-End: 528 #/history/otsuka
+End: 572 #/history/otsuka
 Home: 0 #/history/otsuka
 ArrowDown: down #/history/otsuka
 Backspace: 40 #/history/otsuka
@@ -1421,6 +1421,25 @@ the drawer opens:
 ## motion: a person who wants less
 moves: nothing
 not there yet: 0
+## privacy: the foot of each address leads there, and no address asks another host
+160 addresses, wrong: none
+asked of another host: nothing
+links to another host: 60, not a film in a tab of its own: none
+## privacy: the page, its language, its mode, and back
+p390 lang=pt dark "Privacidade", 4 parts in 1 columns, margins 22 and 22, as wide as the screen, smaller than a finger: none, broken: none, asked of another host: nothing
+p390 lang=en light "Privacy", 4 parts in 1 columns, margins 22 and 22, as wide as the screen, smaller than a finger: none, broken: none, asked of another host: nothing
+d1024 lang=pt dark "Privacidade", 4 parts in 2 columns, margins 93 and 93, as wide as the screen, smaller than a finger: none, broken: none, asked of another host: nothing
+d1024 lang=en light "Privacy", 4 parts in 2 columns, margins 93 and 93, as wide as the screen, smaller than a finger: none, broken: none, asked of another host: nothing
+d1440 lang=pt dark "Privacidade", 4 parts in 2 columns, margins 118 and 118, as wide as the screen, smaller than a finger: none, broken: none, asked of another host: nothing
+d1440 lang=en light "Privacy", 4 parts in 2 columns, margins 118 and 118, as wide as the screen, smaller than a finger: none, broken: none, asked of another host: nothing
+a tap in the foot: lang=pt dark "Privacidade", 4 parts in 1 columns, margins 22 and 22, as wide as the screen
+the two buttons: lang=en light "Privacy", 4 parts in 1 columns, margins 22 and 22, as wide as the screen, stored wrh-lang=en wrh-theme=light
+the word Back: #/kata/chinto, lang=en light
+a link in a message, then the word Back: WADO-RYŪ HANDBOOK
+## privacy: back to a page that the browser kept as it was
+nothing changed: #/kata "Biblioteca de Kata" lang=pt dark, the same page
+the other language: #/kata "Kata Library" lang=en dark, loaded again
+the other mode: #/kata "Kata Library" lang=en light, loaded again
 ## network: each file that is asked for
 at the start: the page
 at the start: assets/i7dMIFZifjKcF5UAWdDRaPpZUFWaHg.woff2
@@ -1434,14 +1453,11 @@ at the start: assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2
 later: assets/chinto_photo.jpg
 later: assets/ohyo-1.jpg
 later: assets/suzuki.jpg
-later: https://www.youtube.com/embed/KfdAQnWqHtk
-later: https://www.youtube.com/embed/Q435vgXtmi8
-later: https://www.youtube.com/embed/Rs1qhnZ1jjA
 not answered: none
 in the page: 2 caches, 1 workers, manifest none, cookies none, session 0, stored 0
 ## network cut: what is left
 cut while the page is open: 149 of 149 addresses say the same, with their pictures
-its films: 2 frames, they do not load
+its films: 2 links, 0 frames
 a reload while the network is cut: the page, 2
 a new tab within ten minutes, the network cut: it opens, 15 tiles, with its faces
   then a reload: it opens
@@ -1465,27 +1481,27 @@ en dark: a worker with 167 pictures; all of its addresses open and look as with 
 en light: a worker with 167 pictures; all of its addresses open and look as with the network
 ## offline: what is asked for, and how often
 a worker
-11 files with the page
+12 files with the page
 167 pictures
-the first visit: a picture 200 167 times, assets/i7dMIFZifjKcF5UAWdDRaPpZUFWaHg.woff2 200, assets/i7dMIFZifjKcF5UAWdDRaPpZUFqaHjyV.woff2 200, assets/i7dMIFZifjKcF5UAWdDRaPpZUFuaHjyV.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYE58RWq7.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYE98RWq7.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYEF8RQ.woff2 200, assets/index.js 200, assets/material-symbols-rounded.woff2 200, assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2 200, assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2 200, index.html 200 2 times
+the first visit: a picture 200 167 times, assets/i7dMIFZifjKcF5UAWdDRaPpZUFWaHg.woff2 200, assets/i7dMIFZifjKcF5UAWdDRaPpZUFqaHjyV.woff2 200, assets/i7dMIFZifjKcF5UAWdDRaPpZUFuaHjyV.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYE58RWq7.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYE98RWq7.woff2 200, assets/i7dPIFZifjKcF5UAWdDRYEF8RQ.woff2 200, assets/index.js 200, assets/material-symbols-rounded.woff2 200, assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2 200, assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2 200, index.html 200 2 times, privacy.html 200
 the second visit: index.html 304
 the third: index.html 304
-a second version: assets/index.js 200, index.html 200 2 times
+a second version: assets/index.js 200, index.html 200 2 times, privacy.html 200
 ## offline: a second version, with a tab open
 two tabs: version 1, page file 1
 the first tab opens the page again: version 2, page file 2
-  the stores: 11 files with the page + 11 files with the page
+  the stores: 12 files with the page + 12 files with the page
 the other tab goes on: version 1, page file 1
   its faces: 0 did not come
 the network cut, the first tab: version 2, page file 2
 the other tab: version 2, page file 2
-a third version, the stores: 11 files with the page + 11 files with the page
+a third version, the stores: 12 files with the page + 12 files with the page
 the first version comes back: version 1, page file 1
   the network cut: version 1, page file 1
-  the stores: 11 files with the page + 11 files with the page
+  the stores: 12 files with the page + 12 files with the page
 ## offline: the network goes away while a new version comes
 the new page file comes, then nothing more: version 1, page file 1
-  the stores: 11 files with the page
+  the stores: 12 files with the page
 all but the script came, then a cut: version 1, page file 1
 the page of a hotel in place of each file: no page of ours
   then a cut: version 1, page file 1
@@ -1525,7 +1541,7 @@ the site says 503, visit 1: version 1, page file 1, soon
 the site says 503, visit 2: version 1, page file 1, soon
   the network is good again: version 2, page file 2
 ## offline: a face that never ends
-the first visit: a worker, 10 files with the page
+the first visit: a worker, 11 files with the page
   the network cut: version 1, page file 1
 the way back while it hangs: the worker is gone
 ## offline: the way back, while a script stands still
@@ -1533,18 +1549,18 @@ the second version, half of its script: version 1, page file 1
 the way back: the worker is gone, stores none
 ## offline: a version that was taken back
 the first, the second, the first again, a third with no script, a cut: version 1, page file 1
-  the stores: 11 files with the page + 9 files without the page
+  the stores: 12 files with the page + 10 files without the page
 ## offline: another site takes all stores away
 the next visit: version 1, page file 1
-  the network cut: version 1, page file 1, 11 files with the page
+  the network cut: version 1, page file 1, 12 files with the page
 ## offline: the first visit is cut in the middle
 the script does not come: an empty page, tries again for ever: no
   the network cut: an empty page
 the next visit: version 1, page file 1, a worker
   the network cut: version 1, page file 1
-one face does not come: version 1, page file 1, a worker, 10 files with the page
+one face does not come: version 1, page file 1, a worker, 11 files with the page
   the network cut: version 1, page file 1
-  the next visit: 11 files with the page
+  the next visit: 12 files with the page
 ## offline: a phone with a full store
 full at the first visit: version 1, page file 1, no worker comes, errors none
   the network cut: version 1, page file 1
@@ -1553,8 +1569,15 @@ room for the page and some pictures: version 1, page file 1, a worker, some pict
   the next visit asks for a few again
   a second version, a cut: version 2, page file 2
 no room for the second version: version 2, page file 2, errors none
-  the stores: 11 files with the page
+  the stores: 12 files with the page
   the network cut: version 1, page file 1
+## offline: the page on privacy
+never opened before, the network cut: 27 de dezembro de 2026
+a new date on the site: 1 de janeiro de 2030
+  the network cut: 1 de janeiro de 2030
+the site has an error: 1 de janeiro de 2030
+## offline: a bad network, the page on privacy
+the site does not answer: 27 de dezembro de 2026, soon
 ## offline: a browser with no worker
 has none: version 1, page file 1, errors none
   a second version, a reload: version 2, page file 2
@@ -1588,7 +1611,7 @@ a third version, one picture is another one: 168 pictures, asked for assets/chin
   a tab with the second version: its picture is there
 a fourth version: 167 pictures, asked for 0
   the network cut: version 2, page file 2, its picture is there
-back to step 2, a cut: version 1, page file 1, its picture is there, 11 files with the page + 11 files with the page, 0 pictures
+back to step 2, a cut: version 1, page file 1, its picture is there, 12 files with the page + 11 files with the page, 0 pictures
 ## offline: a new version while pictures hang
 the second version comes, a cut: version 2, page file 2
 the way back: the worker is gone, stores none, 0 pictures
