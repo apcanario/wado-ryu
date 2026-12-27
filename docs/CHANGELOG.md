@@ -23,7 +23,7 @@ Asked by the conductor session. Pedro, 27 December 2026: "add the privacy promis
 - The version stays v75: no other text changed.
 - Board item 21 is new: README and "All rights reserved" do not say the same about the use of the work.
 
-PV-10 · 2026-12-27 · 20:57 to 22:01 UTC · 64 min
+PV-10 · 2026-12-27 · 20:57 to 22:33 UTC · 96 min
 
 ## 25 Dec 2026 · The three PDFs of others are kept privately (row WADO-PDF)
 

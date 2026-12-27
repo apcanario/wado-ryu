@@ -1421,10 +1421,10 @@ the drawer opens:
 ## motion: a person who wants less
 moves: nothing
 not there yet: 0
-## privacy: the foot of each address leads there, and no address asks another host
+## privacy: the foot of each address leads there, and no address asks another host but for the films
 160 addresses, wrong: none
-asked of another host: nothing
-links to another host: 60, not a film in a tab of its own: none
+films of YouTube in the pages: 60, other links or frames to another host: none
+asked of another host, but for the films: nothing
 ## privacy: the page, its language, its mode, and back
 p390 lang=pt dark "Privacidade", 4 parts in 1 columns, margins 22 and 22, as wide as the screen, smaller than a finger: none, broken: none, asked of another host: nothing
 p390 lang=en light "Privacy", 4 parts in 1 columns, margins 22 and 22, as wide as the screen, smaller than a finger: none, broken: none, asked of another host: nothing
@@ -1453,11 +1453,14 @@ at the start: assets/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6h9Q.woff2
 later: assets/chinto_photo.jpg
 later: assets/ohyo-1.jpg
 later: assets/suzuki.jpg
+later: https://www.youtube.com/embed/KfdAQnWqHtk
+later: https://www.youtube.com/embed/Q435vgXtmi8
+later: https://www.youtube.com/embed/Rs1qhnZ1jjA
 not answered: none
 in the page: 2 caches, 1 workers, manifest none, cookies none, session 0, stored 0
 ## network cut: what is left
 cut while the page is open: 149 of 149 addresses say the same, with their pictures
-its films: 2 links, 0 frames
+its films: 2 frames, they do not load
 a reload while the network is cut: the page, 2
 a new tab within ten minutes, the network cut: it opens, 15 tiles, with its faces
   then a reload: it opens
