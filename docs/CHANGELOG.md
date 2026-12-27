@@ -9,16 +9,17 @@ Asked by the conductor session. Pedro, 27 December 2026: "add the privacy promis
 - New page `privacy.html`, in the look of the site, in both languages and both modes. The English words are Pedro's, word for word. **The Portuguese words are a draft and wait for his yes.**
 - The foot of each page has one line more that leads there. Six files hold a foot, not two: a test found the other four.
 - `<meta name="tdm-reservation" content="1">` stands in the head of both pages.
-- **Found: 60 YouTube frames** (30 on the kata pages, 30 on the kumite forms). A frame asks YouTube when a person gets near it, so "no tracking" was not true. Each one is a link now, with the words that stood over the frame, and opens in a tab of its own. The film no longer plays in the page.
-- Rejected: a frame that loads after a tap (the site would still ask YouTube), and the films as files of the site (they belong to others).
+- **Found: 60 YouTube frames** (30 on the kata pages, 30 on the kumite forms). They are the only thing that the pages ask of another host, and only when a person gets near one.
+- **The frames stay as they were.** The first version of this row made them links. Pedro, 27 December 2026: "Fix it and keep all video embeds as they were". His promise is that he as the developer does not track; a film that a person plays may. The two screens are byte for byte those of before.
+- Rejected by Pedro: links in place of the frames (picture: `archive/2026-12-27-privacy-films-390.jpg`). A frame that loads after a tap was begun and dropped for the same reason.
 - Found nothing else: no account, no form, no analytics, no script or face of another host. The host is GitHub Pages. The page keeps the language and the mode on the phone and sends them nowhere.
 - The worker keeps `privacy.html` too and gives it when there is no network. It asks the network first, and waits four seconds at most. A new version never takes the page from the store of the old one: a fresh reader found that the first try did, and an old date would have stayed on phones.
 - A page that the browser kept for the way back loads again when the language or the mode changed on `privacy.html`. The same reader found it. Proved one time in the full Chromium; the small browser of the tests keeps no page, so the case there sends the event itself.
-- Tests: `tests/privacy.test.mjs` (the words, the mark, each foot, no part of another host), five new cases and seven planted faults in `tests/front/`. The test of the deploy allows YouTube only as the address of a link now. The stand-in for a YouTube frame is gone.
-- Changed in the proof, with reason: the presses write down a link that leads out of the page and do not follow it; the new cases go there. The case of the tiles counts the tiles alone. The store of the worker has 12 files and not 11.
+- Tests: `tests/privacy.test.mjs` (the words, the mark, each foot, no part of another host), five new cases and seven planted faults in `tests/front/`. The test of the deploy is as before.
+- Changed in the proof, with reason: the presses write down a link that leaves the page and do not follow it; the new cases go there. The case of the tiles counts the links to an address of the handbook. The store of the worker has 12 files and not 11.
 - The title of `privacy.html` is flat in light mode, with no red run of colour as on the other pages: Pedro asked for flat.
 - The case of the 30 drills under the sessions pressed the last control of the page. That is the link in the foot now, so the case leaves it out; its 30 drills are read as before.
-- The record of the proof is made again: all 960 looks changed, because each page has the new line. In the texts of the 320 addresses only the line, the arrow of a film and the names of the old frames differ. The same 167 pictures.
+- The record of the proof is made again: all 960 looks changed, because each page has the new line. In the texts of the 320 addresses only the line differs. The same 167 pictures.
 - The version stays v75: no other text changed.
 - Board item 21 is new: README and "All rights reserved" do not say the same about the use of the work.
 

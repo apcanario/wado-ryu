@@ -18,7 +18,7 @@ The process is defined in `apcanario/personal-assistant-vault`, `system/pipeline
 - The worker is `tools/sw.js`. It lives on the phones: read `docs/plans/w2/way-back.md` before you change or take away anything at the address `sw.js`.
 - `npm run gate` runs it only when a changed file can break it (`.agent/gate.toml`). `sh scripts/guard/verify.sh` is what the check `gate` runs on a pull request.
 - `npm run front` is the proof that the page looks and acts the same (`tests/front/`, about 10 minutes here; the gate shares it out). `--only '#/kata' --part first` for one place, `plant` for the planted faults. Plan of the refactor: `docs/plans/2026-12-23-refactor.md`.
-- The pages ask no other host for anything: no frame, no script, no face of others (`privacy.html` promises it). A film is a link (`Film` in `src/parts/link.jsx`). The English words of `privacy.html` are Pedro's; `tests/privacy.test.mjs` holds both languages.
+- The pages ask no other host for anything but the films: no script, no face, no analytics of others. The YouTube frames on the kata and kumite pages stay (Pedro, 27 December 2026). The English words of `privacy.html` are Pedro's; `tests/privacy.test.mjs` holds both languages.
 - `backlog/` is the queue, one file per item; `docs/BACKLOG.md` is made from it, never edited. `python3 .agent/board.py next --agent` names the item. `board.py add`, `claim`, `done <id>`, then `board.py view`.
 - The guard files (`scripts/guard/`, `.claude/`, `.agent/`, `.github/`) change with the label `guard-change` on the pull request. Change them in `apcanario/toolkit`, not here.
 

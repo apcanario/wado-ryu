@@ -40,9 +40,10 @@ test("each foot has the link", () => {
   assert.match(files["src/parts/page.jsx"], /function PrivacyLink\(\)\{return <a href="privacy\.html"/);
 });
 
-test("no page loads a part of another host, or sends one a form", () => {
+test("no page loads a part of another host but for the films, or sends one a form", () => {
   const all = { "index.html": bare(read("index.html")), "privacy.html": bare(read("privacy.html")), ...source(undefined, /\.(jsx?|css|json|txt)$/) }, found = [];
   assert.ok(Object.keys(all).length > 60, "the search is broken");
   for (const [f, text] of Object.entries(all)) for (const m of text.matchAll(/<(iframe|form|embed|object|video|audio)\b|\b(?:src|srcset|action|poster)=["'{]*https?:|url\(["']?(?:https?:)?\/\/|@import ["']https?:|\b(?:fetch|sendBeacon|WebSocket|EventSource|XMLHttpRequest)\(/g)) found.push(`${f}: ${m[0]}`);
-  assert.deepEqual(found, []);
+  // The films of YouTube are frames in these two screens (Pedro, 27 December 2026: "keep all video embeds as they were").
+  assert.deepEqual(found, ["Kata", "KumiteForm"].flatMap((s) => [`src/screens/${s}DetailView.jsx: <iframe`, `src/screens/${s}DetailView.jsx: src={"https:`]));
 });

@@ -76,6 +76,7 @@ function outside(q, broken) { // what the stand-in says to one request
   const { host, pathname, searchParams } = new URL(q.url, `https://${q.headers.host}`), at = host + pathname;
   if (broken.some(b => at.includes(b) || q.url.includes(b))) return [404, 'text/plain', 'no-store', 'planted'];
   if (at === 'fonts.googleapis.com/css2') return [200, 'text/css; charset=utf-8', 'private, max-age=86400, stale-while-revalidate=604800', readFileSync(here(searchParams.get('family').startsWith('Material') ? 'icons.css' : 'text.css'))];
+  if (at.startsWith('www.youtube.com/embed/')) return [200, 'text/html', 'no-cache', '<!doctype html><title>a film</title><body style="background:#000">'];
   return OUTSIDE[at] ? [200, TYPES[extname(OUTSIDE[at])], YEAR, readFileSync(OUTSIDE[at])] : [404, 'text/plain', 'no-store', 'the stand-in does not have it'];
 }
 

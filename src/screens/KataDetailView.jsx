@@ -4,7 +4,6 @@ import { KATA_IMAGES } from '../pictures.js';
 import { mono, monoLight } from '../parts/fonts.js';
 import { glabel, LANG } from '../language.js';
 import { PageShell } from '../parts/page.jsx';
-import { Film } from '../parts/link.jsx';
 import { gradeColor } from '../parts/grade.js';
 
 export function KataDetailView({id,onMenu,onHome}){
@@ -37,6 +36,6 @@ export function KataDetailView({id,onMenu,onHome}){
       <div style={{fontSize:"var(--text-3xl)",marginBottom:"var(--sp-4)"}}>{"\ud83d\udcf7"}</div>
       <p style={{color:"var(--text-muted)",fontSize:"var(--text-base)"}}>No photo sequence available for this kata yet.</p>
     </div>}
-  {(KATA_VIDEOS[k.id]&&KATA_VIDEOS[k.id].length>0)?<div style={{marginTop:"0.8rem"}}><div style={{display:"flex",alignItems:"center",gap:"var(--sp-3)",marginBottom:"var(--sp-4)"}}><span style={{fontFamily:mono,fontSize:"var(--text-sm)",color:"var(--accent-red)",fontWeight:700,letterSpacing:"0.05em"}}>{LANG==='pt'?'VÍDEO':'VIDEO'}</span><div style={{flex:1,height:1,background:"var(--border)"}}></div></div>{KATA_VIDEOS[k.id].map(v=><div key={v.id} style={cardStyle}><Film id={v.id} style={{...labelStyle,padding:"0 0.8rem"}}>{v.label}</Film></div>)}</div>:null}
+  {(KATA_VIDEOS[k.id]&&KATA_VIDEOS[k.id].length>0)?<div style={{marginTop:"0.8rem"}}><div style={{display:"flex",alignItems:"center",gap:"var(--sp-3)",marginBottom:"var(--sp-4)"}}><span style={{fontFamily:mono,fontSize:"var(--text-sm)",color:"var(--accent-red)",fontWeight:700,letterSpacing:"0.05em"}}>{LANG==='pt'?'VÍDEO':'VIDEO'}</span><div style={{flex:1,height:1,background:"var(--border)"}}></div></div>{KATA_VIDEOS[k.id].map(v=><div key={v.id} style={cardStyle}><div style={labelStyle}>{v.label}</div><iframe src={"https://www.youtube.com/embed/"+v.id} loading="lazy" allowFullScreen title={k.name+" — "+v.label} style={{width:"100%",aspectRatio:"16 / 9",border:0,display:"block"}}></iframe></div>)}</div>:null}
   </PageShell>
 }

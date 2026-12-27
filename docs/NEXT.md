@@ -1,6 +1,6 @@
 Row PV-10, the promise on data and AI: BLOCKED, the Portuguese words wait for Pedro's yes
 Ran in: C-cloud (model not named, by a rule of this run)
-Did: `privacy.html`, a link in each foot, the mark `tdm-reservation`, the 60 YouTube frames as links.
+Did: `privacy.html`, a link in each foot, the mark `tdm-reservation`. The 60 YouTube frames stay as they were.
 Evidence: docs/CHANGELOG.md, 27 Dec 2026; `tests/privacy.test.mjs`; the cases "privacy" and "offline: the page on privacy" of `tests/front/`.
 Not verified (from row WADO-BACK): a real phone, Safari, Firefox, a screen reader. One look at a phone: hold a finger on a tile, choose "open in a new tab", tap Back there; then tap a tile and go back. Light mode, open the drawer, type a word. And the older one: open the site, wait one minute, flight mode, reload, open three kata.
 For Pedro: (0) Read the Portuguese words of `privacy.html` in the pull request of row PV-10, and say yes or give other words. Board item 21: README or "All rights reserved", which one holds? (1) Board item 13: a control for the 21 exercises of #/category/Sport+Kumite; say where it stands and its words. (2) Say yes or no, by name, to `archive/html-versions/` leaving `main` (docs/plans/2026-12-23-refactor.md, part 3). (3) From row WADO-CASE: the check "A phone, in my hand" says more than the record shows. (4) Board item 19: do the 72 pictures of `images/` leave the public repo too? (5) Board item 20: do two old pages with the exercises of another coach stay public? (6) The git history and the old branches still hold the three PDFs.

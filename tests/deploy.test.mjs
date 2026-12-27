@@ -36,9 +36,9 @@ test("each file that the page asks of its own site is in dist/", () => {
   for (const file of own) assert.ok(existsSync(new URL(`../dist/${file.split("?")[0]}`, import.meta.url)), `${file} is not in dist/`);
 });
 
-test("the pages and their script name no outside host but YouTube, and that only as a link", () => {
+test("the pages and their script name no outside host but YouTube", () => {
   // Text in the libraries, never asked for: the names of XML, the page of React that explains an error, the comment of marked.
-  const known = /^https?:\/\/(www\.w3\.org\/|reactjs\.org\/docs\/error-decoder|github\.com\/markedjs\/marked|www\.youtube\.com\/watch$|$)/;
+  const known = /^https?:\/\/(www\.w3\.org\/|reactjs\.org\/docs\/error-decoder|github\.com\/markedjs\/marked|www\.youtube\.com\/embed\/|$)/;
   const hosts = dist.filter((f) => /\.(html|js|css)$/.test(f)).flatMap((f) => read(`dist/${f}`).match(/https?:\/\/[\w./-]*/g) ?? []);
   assert.deepEqual(hosts.filter((h) => !known.test(h)), []);
 });
