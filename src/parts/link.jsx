@@ -10,3 +10,7 @@ export function Go({to,onNav,className,children,...rest}){
   // a hand that slides some pixels while it clicks would drag the link away, and no click would come: a button never did that
   return <a draggable={false} {...rest} className={"go"+(className?" "+className:"")} href={viewToHash(to)} onClick={click}>{children}</a>;
 }
+/** A film on YouTube, as a link in a tab of its own. Not a frame in the page: that asks YouTube at each visit, and privacy.html says that no other host is asked. */
+export function Film({id,style,children}){
+  return <a href={"https://www.youtube.com/watch?v="+id} target="_blank" rel="noreferrer" style={{...style,display:"flex",alignItems:"center",justifyContent:"space-between",gap:"var(--sp-4)",minHeight:44,textDecoration:"none"}}><span>{children}</span><span aria-hidden="true">{"→"}</span></a>;
+}

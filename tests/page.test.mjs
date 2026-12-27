@@ -52,7 +52,7 @@ export function sets(list) {
 }
 
 test("the page defines no custom property of its own: in no style sheet, no style of a part and no script", () => {
-  const all = { "index.html": read("index.html"), ...files(undefined, /\.(jsx?|json|txt|css)$/) };
+  const all = { "index.html": read("index.html"), "privacy.html": read("privacy.html"), ...files(undefined, /\.(jsx?|json|txt|css)$/) };
   delete all["src/tokens.css"]; // the one place, built from design/tokens.json
   assert.ok(Object.keys(all).length > 60 && all["src/app.jsx"] && all["src/fonts/text.css"], "the search is broken");
   assert.deepEqual(sets(all), [], "these belong in design/tokens.json");

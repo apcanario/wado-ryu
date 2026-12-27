@@ -1,4 +1,4 @@
-// The real outside hosts, not the stand-ins. The page asks YouTube alone; the page of the record (v75) asked cdnjs and Google too: are their
+// The real outside hosts, not the stand-ins. The page asks none of them since 27 December 2026; the page of v75 asked cdnjs, Google and YouTube: are their
 // files still the ones that the proof uses, and does the page of today open on an open network?
 // Needs an open network, so it runs on GitHub (the part `live` of the gate). A host that gives no answer is told and is no failure: it says
 // nothing about the change. A wrong file, a page that does not open or a picture that does not load is a failure.
@@ -43,7 +43,7 @@ export async function live(ADDRESSES, KINDS, see, id, differ, what) {
   const b = await browser({ live: true }), s = await serve(), own = await browser();
   try { const jobs = KINDS.map(({ hash }) => ({ screen: 'p390', lang: 'pt', mode: 'dark', hash, fresh: true }));
     for (let round = 0; round < ROUNDS; round++) { const [got, stand] = [await see(b, s.url, jobs, true), await see(own, s.url, jobs, true)]; let n = 0;
-      for (const j of jobs) { const g = got[id(j)], w = g.broken.filter(x => !/youtube|doubleclick|google\.com|Permissions policy|play\.google/i.test(x)); if (w.length) { fail(`${id(j)} with the real hosts: ${w}`); continue; }
+      for (const j of jobs) { const g = got[id(j)], w = g.broken; if (w.length) { fail(`${id(j)} with the real hosts: ${w}`); continue; }
         const l = differ(stand[id(j)], g); if (!l.length) n++; else fail(`${j.hash}: ${l.length} values are others with the real hosts (stand-in -> real)\n${l.slice(0, 12).map(x => `    ${x}`).join('\n')}`); }
       console.log(`${jobs.length} addresses opened with the real network: ${n} look as with the stand-ins`); }
     if (what === 'site') await whole(b, ADDRESSES);

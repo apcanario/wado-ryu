@@ -103,10 +103,12 @@ export function PageShell({title,subtitle,accent,onMenu,onHome,children}){
       </div>
       <BackLink/>
       {children}
-      <div style={{textAlign:"center",padding:"var(--sp-6) 0 var(--sp-3)",color:"var(--text-dim)",fontSize:"var(--text-xs)",fontFamily:mono}}>Wado-Ryū Handbook v75 · AWIKP (EN+PT)<br/><span style={{color:"var(--text-ghost)"}}>{LANG==='pt'?"Projeto criado e desenvolvido por Pedro Canário":"Project created and curated by Pedro Canário"}</span></div>
+      <div style={{textAlign:"center",padding:"var(--sp-6) 0 var(--sp-3)",color:"var(--text-dim)",fontSize:"var(--text-xs)",fontFamily:mono}}>Wado-Ryū Handbook v75 · AWIKP (EN+PT)<br/><span style={{color:"var(--text-ghost)"}}>{LANG==='pt'?"Projeto criado e desenvolvido por Pedro Canário":"Project created and curated by Pedro Canário"}</span><br/><PrivacyLink/></div>
     </div>
   </div>
 }
+/** The line in the foot that leads to the promise on data and AI: a page of its own, privacy.html, that needs no script to be read. */
+export function PrivacyLink(){return <a href="privacy.html" style={{display:"inline-flex",alignItems:"center",justifyContent:"center",minWidth:44,minHeight:44,color:"var(--text-dim)"}}>{LANG==='pt'?"Privacidade":"Privacy"}</a>;}
 export function NavTile({icon,name,desc,color,to,onNav,big,className,gradClass,badge,row}){
   var c=color||"var(--accent-red)";
   return <Go className={"nav-tile "+(big?"nav-tile-big ":"")+(row?"nav-tile-row ":"")+(gradClass||"tile-grad-red")+" "+(className||"")} to={to} onNav={onNav}>

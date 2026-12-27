@@ -12,7 +12,7 @@
 // This file stays at its address for ever. A phone that has it asks for it again; an answer 404 leaves the old one at work. To take it away: docs/plans/w2/way-back.md.
 const FILES = __FILES__; // address: what its bytes must be. A page of a hotel network that comes in place of a file does not get into the store
 const OURS = 'wado-ryu-', STORE = OURS + '__VERSION__'; // the host has other sites, and all of them see one list of stores
-const full = file => new URL(file, self.registration.scope).href, PAGE = full('./'), SINCE = full('assets/since'), LIST = full('assets/pictures'); // since when a version is at work, and its pictures: small texts in its store
+const full = file => new URL(file, self.registration.scope).href, PAGE = full('./'), PRIVACY = full('privacy.html'), SINCE = full('assets/since'), LIST = full('assets/pictures'); // since when a version is at work, and its pictures: small texts in its store
 const PICTURES = OURS + 'pictures';
 const needed = file => file === './' || file.endsWith('.js'), picture = file => file.endsWith('.jpg'); // without the first the page does not open
 const FEW = 4, SOON = 4000, LONG = 20000, AGAIN = 5000; // pictures at one time; then milliseconds: for the page when a store has one, for a face or for the next part of a script, and for a new try after a script that failed
@@ -186,6 +186,7 @@ self.addEventListener('fetch', e => {
   if (self.registration.waiting && navigator.onLine !== false) return; // a new version is about to take over, and Chromium can end this worker in the middle of an answer: then the browser asks the site itself
   const url = e.request.url.split(/[?#]/)[0];
   if (e.request.mode === 'navigate') {
+    if (url === PRIVACY) e.respondWith(fetch(e.request).catch(async err => { const own = await kept(url); if (own) return own; throw err; })); // the site's own word first; with no network the one in the store
     if (url !== PAGE && url !== PAGE + 'index.html') return;
     e.respondWith(page(e.request));
     e.waitUntil(fill().then(() => stamp()).catch(() => {}).then(pictures)); // a file that did not come at the first visit

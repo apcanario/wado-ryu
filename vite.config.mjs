@@ -1,4 +1,4 @@
-// The build: index.html, src/ and tools/sw.js -> dist/, the folder that the deploy sends. `npm run build`.
+// The build: index.html, privacy.html, src/ and tools/sw.js -> dist/, the folder that the deploy sends. `npm run build`.
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { defineConfig } from 'vite';
@@ -9,6 +9,7 @@ export default defineConfig({
   // In the script an address is as the page sees it (all addresses of the app are one page). Without this it is made with import.meta, and a phone that does not know that gets an empty page.
   experimental: { renderBuiltUrl: (file, { hostType }) => (hostType === 'js' ? { runtime: JSON.stringify(file) } : { relative: true }) },
   build: {
+    rolldownOptions: { input: ['index.html', 'privacy.html'] },
     target: 'es2015', // no phone that opened the page of v75 is lost: that is what its scripts needed too
     assetsInlineLimit: 0,
     cssMinify: false, // the CSS stays as it is written, with each -webkit- line

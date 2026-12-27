@@ -178,5 +178,10 @@ export const PLANTS = [
   { name: 'the edge of the filter button is nearly black in light mode', files: page('[data-theme="light"] .line-edge {', '[data-theme="light"] .line-none {'), looks: [L + '#/sport-kumite/drills'] },
   { name: 'the line in an open card is nearly black in light mode', files: page('[data-theme="light"] .line-in {', '[data-theme="light"] .line-none {'), cases: ['lines: none'] },
   { name: 'the line under the title is hard to read when the clouds move', files: page('[data-theme="light"] .hero-line{color:var(--text-primary)}', ''), cases: ['contrast: light, the moving'] },
+  { name: 'one screen has no link to the page on privacy', files: { page: t => { const i = t.indexOf('<br/><PrivacyLink/>', t.indexOf('function GlossaryView(')); return t.slice(0, i) + t.slice(i + 19); } }, cases: ['privacy: the foot'] },
+  { name: 'a film is a frame of YouTube in the page again', files: page('<Film id={v.id} style={{...labelStyle,padding:"0 0.8rem"}}>{v.label}</Film>', '<iframe src={"https://www.youtube.com/embed/"+v.id}/>'), cases: ['privacy: the foot'] },
+  { name: 'the page on privacy is wider than a phone', files: { '/privacy.html': t => t.replace('.parts{display:grid;', '.parts{display:grid;min-width:420px;') }, cases: ['privacy: the page'] },
+  { name: 'the word Back of the page on privacy forgets where a person came from', files: { '/privacy.html': t => t.replace('history.back()', "location.href='./'") }, cases: ['privacy: the page'] },
+  { name: 'the page on privacy does not open with no network', files: worker('if (url === PRIVACY)', 'if (false)'), cases: ['offline: the page on privacy'] },
   { name: 'the worker asks a hotel for each picture', files: worker(' || bad >= 12', ''), cases: ['offline: a picture that fails'] },
 ];
