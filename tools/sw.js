@@ -2,7 +2,7 @@
 //
 // The page comes from the network first, then from the store. The store also answers when the network does not within some seconds, and when the
 // script of a new page does not come. The files with letters in their name come from the store first: a new text
-// has a new name, so an old page can never meet a new file, or a new page an old one. A new version takes over only when its store can open
+// has a new name, so an old page can never meet a new file, or a new page an old one. The two pages have no such letters: a new version never takes them from the store of the one before. A new version takes over only when its store can open
 // the page; until then the version before stays whole, and after that its files stay until the next one, for a tab that is still open.
 //
 // The pictures come last, when the page is open and its worker is at work, a few at a time. They have one store for all versions: a picture that did
@@ -14,7 +14,7 @@ const FILES = __FILES__; // address: what its bytes must be. A page of a hotel n
 const OURS = 'wado-ryu-', STORE = OURS + '__VERSION__'; // the host has other sites, and all of them see one list of stores
 const full = file => new URL(file, self.registration.scope).href, PAGE = full('./'), PRIVACY = full('privacy.html'), SINCE = full('assets/since'), LIST = full('assets/pictures'); // since when a version is at work, and its pictures: small texts in its store
 const PICTURES = OURS + 'pictures';
-const needed = file => file === './' || file.endsWith('.js'), picture = file => file.endsWith('.jpg'); // without the first the page does not open
+const needed = file => file === './' || file.endsWith('.js'), picture = file => file.endsWith('.jpg'), html = file => file === './' || file.endsWith('.html'); // without the first the page does not open
 const FEW = 4, SOON = 4000, LONG = 20000, AGAIN = 5000; // pictures at one time; then milliseconds: for the page when a store has one, for a face or for the next part of a script, and for a new try after a script that failed
 let failed = -AGAIN; // when a script did not come
 let waited = 0; // pictures that the page waits for now
@@ -69,8 +69,8 @@ async function fill() {
     const url = full(file);
     try {
       if (await store.match(url)) return;
-      const old = file === './' ? undefined : await kept(url);
-      await store.put(url, old || await (file === './' ? get(file, 'reload') : good(file)));
+      const old = html(file) ? undefined : await kept(url);
+      await store.put(url, old || await (html(file) ? get(file, 'reload') : good(file)));
     } catch (e) { out.lost.push(file); if (e.name === 'QuotaExceededError') out.full = true; }
   };
   const list = Object.keys(FILES).filter(file => file !== './' && !picture(file));
@@ -139,8 +139,8 @@ async function stamp(again) {
   } catch { /* a full phone */ }
 }
 
-async function page(request) {
-  const own = await kept(PAGE);
+async function page(request, url) {
+  const own = await kept(url);
   if (own && Date.now() - failed < AGAIN) return own; // the page asks again because its script did not come
   const stop = new AbortController(), clock = own && setTimeout(() => stop.abort(), SOON); // a question that hangs is given up: it would hold the next visit too
   let answer = await fetch(request.url, { cache: 'no-cache', redirect: 'manual', signal: stop.signal }).catch(() => undefined);
@@ -186,9 +186,9 @@ self.addEventListener('fetch', e => {
   if (self.registration.waiting && navigator.onLine !== false) return; // a new version is about to take over, and Chromium can end this worker in the middle of an answer: then the browser asks the site itself
   const url = e.request.url.split(/[?#]/)[0];
   if (e.request.mode === 'navigate') {
-    if (url === PRIVACY) e.respondWith(fetch(e.request).catch(async err => { const own = await kept(url); if (own) return own; throw err; })); // the site's own word first; with no network the one in the store
+    if (url === PRIVACY) e.respondWith(page(e.request, url));
     if (url !== PAGE && url !== PAGE + 'index.html') return;
-    e.respondWith(page(e.request));
+    e.respondWith(page(e.request, PAGE));
     e.waitUntil(fill().then(() => stamp()).catch(() => {}).then(pictures)); // a file that did not come at the first visit
   } else if (url.startsWith(full('assets/'))) e.respondWith(asset(e.request, url));
 });

@@ -11,13 +11,14 @@
 The process is defined in `apcanario/personal-assistant-vault`, `system/pipeline/`. This repo holds only what is special to it.
 
 ## Branch, check, board
-- Work on a branch and open a pull request: the checks `gate` and `guard` run there. A merge to `main` builds `dist/` from `index.html`, `src/` and `tools/sw.js`, and deploys that folder to GitHub Pages, and nothing else.
+- Work on a branch and open a pull request: the checks `gate` and `guard` run there. A merge to `main` builds `dist/` from `index.html`, `privacy.html`, `src/` and `tools/sw.js`, and deploys that folder to GitHub Pages, and nothing else.
 - A new session runs `npm ci` first. `npm run dev` shows the page, `npm run build` writes `dist/`. `npm test` builds and checks; the Stop hook of the guard runs it.
 - A file imports each name that it uses; `npm test` finds a lost one. Never write `typeof X!=='undefined'` before a text: with a lost import the page is then English in Portuguese, with no error.
 - A text or an exercise: `src/content/`. A new content file also goes into `src/content/index.js`. A text file ends in `.txt`, not `.md`: the gate calls each `.md` a document and runs no test for it.
 - The worker is `tools/sw.js`. It lives on the phones: read `docs/plans/w2/way-back.md` before you change or take away anything at the address `sw.js`.
 - `npm run gate` runs it only when a changed file can break it (`.agent/gate.toml`). `sh scripts/guard/verify.sh` is what the check `gate` runs on a pull request.
 - `npm run front` is the proof that the page looks and acts the same (`tests/front/`, about 10 minutes here; the gate shares it out). `--only '#/kata' --part first` for one place, `plant` for the planted faults. Plan of the refactor: `docs/plans/2026-12-23-refactor.md`.
+- The pages ask no other host for anything: no frame, no script, no face of others (`privacy.html` promises it). A film is a link (`Film` in `src/parts/link.jsx`). The English words of `privacy.html` are Pedro's; `tests/privacy.test.mjs` holds both languages.
 - `backlog/` is the queue, one file per item; `docs/BACKLOG.md` is made from it, never edited. `python3 .agent/board.py next --agent` names the item. `board.py add`, `claim`, `done <id>`, then `board.py view`.
 - The guard files (`scripts/guard/`, `.claude/`, `.agent/`, `.github/`) change with the label `guard-change` on the pull request. Change them in `apcanario/toolkit`, not here.
 
@@ -47,6 +48,7 @@ A comprehensive Wado-Ryu karate training reference for AWIKP (Associação Wado 
 
 ```
 index.html                                  # The page: its head, all the CSS in its order, the bar on top and the cards that come
+privacy.html                                # The promise on data and AI, in both languages; needs no script to be read. Each foot leads to it (PrivacyLink in src/parts/page.jsx)
 src/
   app.jsx                                   # The start: which screen an address shows
   routes.js, language.js                    # The addresses; LANG, and setLang, the one place that writes it

@@ -183,5 +183,7 @@ export const PLANTS = [
   { name: 'the page on privacy is wider than a phone', files: { '/privacy.html': t => t.replace('.parts{display:grid;', '.parts{display:grid;min-width:420px;') }, cases: ['privacy: the page'] },
   { name: 'the word Back of the page on privacy forgets where a person came from', files: { '/privacy.html': t => t.replace('history.back()', "location.href='./'") }, cases: ['privacy: the page'] },
   { name: 'the page on privacy does not open with no network', files: worker('if (url === PRIVACY)', 'if (false)'), cases: ['offline: the page on privacy'] },
+  { name: 'a new version keeps the old page on privacy', files: worker('const old = html(file) ?', "const old = file === './' ?"), cases: ['offline: the page on privacy'] },
+  { name: 'back from the page on privacy shows the old language', files: page("addEventListener('pageshow'", "addEventListener('none'"), cases: ['privacy: back to'] },
   { name: 'the worker asks a hotel for each picture', files: worker(' || bad >= 12', ''), cases: ['offline: a picture that fails'] },
 ];

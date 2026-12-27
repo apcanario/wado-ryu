@@ -2,6 +2,23 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 27 Dec 2026 · The promise on data and AI (row PV-10)
+
+Asked by the conductor session. Pedro, 27 December 2026: "add the privacy promise to the sites too". Models: not named here, by a rule of this run.
+
+- New page `privacy.html`, in the look of the site, in both languages and both modes. The English words are Pedro's, word for word. **The Portuguese words are a draft and wait for his yes.**
+- The foot of each page has one line more that leads there. Six files hold a foot, not two: a test found the other four.
+- `<meta name="tdm-reservation" content="1">` stands in the head of both pages.
+- **Found: 60 YouTube frames** (30 on the kata pages, 30 on the kumite forms). A frame asks YouTube when a person gets near it, so "no tracking" was not true. Each one is a link now, with the words that stood over the frame, and opens in a tab of its own. The film no longer plays in the page.
+- Rejected: a frame that loads after a tap (the site would still ask YouTube), and the films as files of the site (they belong to others).
+- Found nothing else: no account, no form, no analytics, no script or face of another host. The host is GitHub Pages. The page keeps the language and the mode on the phone and sends them nowhere.
+- The worker keeps `privacy.html` too and gives it when there is no network. It asks the network first, and waits four seconds at most. A new version never takes the page from the store of the old one: a fresh reader found that the first try did, and an old date would have stayed on phones.
+- A page that the browser kept for the way back loads again when the language or the mode changed on `privacy.html`. The same reader found it. Proved one time in the full Chromium; the small browser of the tests keeps no page, so the case there sends the event itself.
+- Tests: `tests/privacy.test.mjs` (the words, the mark, each foot, no part of another host), five new cases and seven planted faults in `tests/front/`. The test of the deploy allows YouTube only as the address of a link now. The stand-in for a YouTube frame is gone.
+- Changed in the proof, with reason: the presses write down a link that leads out of the page and do not follow it; the new cases go there. The case of the tiles counts the tiles alone. The store of the worker has 12 files and not 11.
+- The version stays v75: no other text changed.
+- Board item 21 is new: README and "All rights reserved" do not say the same about the use of the work.
+
 ## 25 Dec 2026 · The three PDFs of others are kept privately (row WADO-PDF)
 
 Asked by the conductor session of Pedro's restructure run. Pedro's answer to "Do other people's karate PDFs stay in your public code?": "Move them to a private place". Models: not named here, by a rule of this run.

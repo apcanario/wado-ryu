@@ -54,7 +54,8 @@ The handbook was developed iteratively in numbered versions (v7 → v75 today), 
 
 ### Tech, in one breath
 
-- **One page, built by [Vite](https://vite.dev)** in a second: `index.html` (with all the CSS), `src/` (one file for each screen, one for each part of the content) go to `dist/`. No server, no backend.
+- **One page, built by [Vite](https://vite.dev)** in a second: `index.html` (with all the CSS), `src/` (one file for each screen, one for each part of the content) go to `dist/`. No server, no backend. A second small page, `privacy.html`, holds the promise on data and AI; the foot of each page leads to it.
+- **No other host is asked for anything.** The films are links to YouTube, each in a tab of its own.
 - **Design values** come from [`design/tokens.json`](design/tokens.json). Edit it, run `npm run tokens`, commit it with `src/tokens.css`. `npm test` builds the site and fails on drift, on a name that a script uses and does not define or import, and on an icon that is not in the icon face (`npm ci` first); it runs before each deploy.
 - **React 18.2.0** and **marked 12.0.1** from npm, in the one script of the page. Until 24 December 2026 they came from cdnjs, and Babel compiled the page on each visit, on the phone.
 - **Faces** are files of the site: DM Sans and Space Mono (SIL Open Font License 1.1), and Material Symbols Rounded (Apache License 2.0) with only the icons of `src/fonts/icons.txt`. A new icon: put its name in that list, get the face again from Google Fonts with `icon_names=` and the list, put it in `tests/front/outside/`, and run `tools/faces.py`: it takes out the outlines that the page never asks for and puts the faces in `src/fonts/`. `npm test` fails while the list and `src/` differ.
@@ -76,6 +77,7 @@ The two largest libraries in `src/content/both/` have 240 and 290 kB, so editors
 ```
 .
 ├── index.html                 The page: its head, all the CSS, the bar on top
+├── privacy.html              The promise on data and AI, in both languages
 ├── src/
 │   ├── app.jsx                The start: which screen an address shows
 │   ├── routes.js, language.js The addresses; the language and its switch

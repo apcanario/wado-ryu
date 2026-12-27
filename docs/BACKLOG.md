@@ -43,6 +43,10 @@ Question for Pedro: do the 72 pictures of images/ also go to a private place? Th
 
 Question for Pedro: do these two files stay in the public repo? archive/html-versions/prototypes/coach-pedro-miguel-compendium.html and archive/html-versions/prototypes/exercise-compendium.html hold the exercises of the website of another coach. The second one says that they were reproduced with the owner's consent, for personal study. Rule 4 of AGENTS.md says never delete from archive/html-versions/, so they leave only when Pedro says so by name.
 
+### 21-two-lines-of-the-readme-and-the-words-all-rights · Two lines of the README and the words All rights reserved (S)
+
+Found 27 December 2026 by row PV-10. privacy.html says: All rights reserved. README.md says that the handbook stays editable and forkable by anyone in the community (Why it exists, 4), and that it is for educational, non-commercial use (Use and licence). The repo has no licence file. Question for Pedro: which one holds?
+
 ## Done
 
 ### 18-the-word-back-does-nothing-in-a-new-tab · The word Back does nothing in a new tab (S · closed 2026-12-25)

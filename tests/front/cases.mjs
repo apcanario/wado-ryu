@@ -197,8 +197,8 @@ export const CASES = {
 
   // ---- tiles are links (board item 16) ----
   async 'tiles: each one is a link with the address that it leads to'({ open, ADDRESSES, KINDS }) { // one address of each kind, and the one other that has a link
-    const out = [], known = new Set(ADDRESSES.map(a => a.hash)); await shares(3, (_, mine) => inside(open, { flat: true, low: true }, async a => { await a.load(); for (const [i, { hash }] of [...KINDS, { hash: '#/wkf-rules/terminology' }].entries()) { if (!mine(i)) continue; await a.go(hash); const wrong = [], n = await a.page.evaluate(() => document.querySelectorAll('#root a.go').length); if (!n) continue;
-      for (let k = 0; k < n; k++) { const l = a.page.locator('#root a.go').nth(k), to = await l.getAttribute('href'); if (!known.has(to)) wrong.push(`${to} is no address`); await l.evaluate(e => e.click()); await a.call('settle'); if (await a.where() !== to) wrong.push(`${to} leads to ${await a.where()}`); await a.go(hash); }
+    const out = [], known = new Set(ADDRESSES.map(a => a.hash)); await shares(3, (_, mine) => inside(open, { flat: true, low: true }, async a => { await a.load(); for (const [i, { hash }] of [...KINDS, { hash: '#/wkf-rules/terminology' }].entries()) { if (!mine(i)) continue; await a.go(hash); const wrong = [], n = await a.page.evaluate(() => document.querySelectorAll('#root a[href^="#"]').length); if (!n) continue;
+      for (let k = 0; k < n; k++) { const l = a.page.locator('#root a[href^="#"]').nth(k), to = await l.getAttribute('href'); if (!known.has(to)) wrong.push(`${to} is no address`); await l.evaluate(e => e.click()); await a.call('settle'); if (await a.where() !== to) wrong.push(`${to} leads to ${await a.where()}`); await a.go(hash); }
       out[i] = `${hash}: ${n} links, wrong: ${wrong.join('; ') || 'none'}`; } })); return out.filter(Boolean); },
   async 'tiles: a new tab, the menu, a key, a finger, and back'({ open }) { // one tile of each kind of code. The menu is that of the right button: this browser has none for a long press, so no case here sees that
     // This browser loses 1 of 20 new tabs, also on an empty page with one plain link (7 of 144; 25 December 2026). So a click that the page let through is made again, five times at most; one that the page keeps for itself is not.
@@ -250,9 +250,11 @@ export const CASES = {
       await a.page.locator('.back:visible').click(); await a.page.waitForURL(/chinto$/); await a.call('settle'); out.push(`the word Back: ${await a.where()}, ${await a.page.evaluate(() => `lang=${document.documentElement.lang} ${document.documentElement.dataset.theme}`)}`);
       await a.page.goto('about:blank'); await a.page.goto(a.url + 'privacy.html'); await a.page.locator('.back:visible').click(); await a.page.waitForURL(a.url); await a.call('settle'); out.push(`a link in a message, then the word Back: ${await title(a)}`); });
     return out; },
-  async 'offline: the page on privacy'({ open }) {
-    return inside(open, { lasting: true }, async a => { await a.load(); await ready(a.page); await kept(a.page); await a.context.setOffline(true); const say = async () => a.page.evaluate(() => document.querySelector('.frame h1')?.innerText ?? 'no page').catch(() => 'no page');
-      await a.page.goto(a.url + 'privacy.html', { waitUntil: 'load' }).catch(() => {}); return [`never opened before, the network cut: ${await say()}`]; }); },
+  async 'privacy: back to a page that the browser kept as it was'({ open }) { // the small browser of the tests keeps no page for the way back, so the case gives the page the event that a browser gives it then
+    return inside(open, { flat: true, low: true }, async a => { const out = []; await a.load('#/kata');
+      for (const [w, set] of [['nothing changed', {}], ['the other language', { 'wrh-lang': 'en' }], ['the other mode', { 'wrh-theme': 'light' }]]) { await a.page.evaluate(set => { window.__same = 1; for (const [k, v] of Object.entries(set)) localStorage.setItem(k, v); dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })); }, set); await wait(1000); await a.call('settle');
+        out.push(`${w}: ${await a.where()} "${await title(a)}" lang=${await a.page.evaluate(() => `${document.documentElement.lang} ${document.documentElement.dataset.theme ?? 'dark'}, ${window.__same ? 'the same page' : 'loaded again'}`)}`); }
+      return out; }); },
 
   // ---- what the page asks the network for, keeps, and does without it ----
   async 'network: each file that is asked for'({ open }) {
