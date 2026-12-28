@@ -2,19 +2,23 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
-## 28 Dec 2026 · The README gives no right to fork (row PV-10.2, board item 21)
+## 28 Dec 2026 · The README gives no right to fork, and the privacy page names the YouTube players (row PV-10.2, board item 21)
 
 Asked by the conductor session. The question was: `privacy.html` says "All rights reserved" and the README said "forkable by anyone in the community"; which one holds? Pedro's answer, 28 December 2026: the reservation holds, and the line goes out. Models: not named here, by a rule of this run.
 
 - Point 4 of "Why it exists" is out of `README.md`: "Stays editable and forkable by anyone in the community — no proprietary CMS, no database, no server." It was the last point, so no other number changed.
-- No word of the privacy page changed. The part "Use and licence" of the README is as it was.
+- The part "Use and licence" of the README is as it was.
 - Board item 21 is closed. It went from the inbox to ready by Pedro's answer, then to done.
 - This row stands on the branch of row PV-10 and holds all of it. Its pull request replaces the one of PV-10.
 
-- **Open, for Pedro:** each sentence of the privacy page, both languages, was read against the site with its 60 YouTube frames. One is not true as it stands: "There is no account, and no ads, analytics or tracking." / "Não há conta, nem anúncios, nem ferramentas de análise, nem rastreio." It speaks of the whole site, and the frames are players of www.youtube.com, not of the variant without cookies. On three kata pages at 390 px the browser asked YouTube when the page opened, with no scroll and no tap. YouTube itself was not reachable from the test, so what it stores was not measured. Not repaired: other words need Pedro's yes.
-- No sentence more was found untrue. The promises for the future, and what GitHub does, cannot be proved from the code.
+- **Found:** each sentence of the privacy page, both languages, was read against the site with its 60 YouTube frames. One was not true: it said of the whole site that there are no ads, analytics or tracking, and the frames are players of www.youtube.com. On three kata pages at 390 px the browser asked YouTube when the page opened, with no scroll and no tap. What YouTube stores was not measured: it was not reachable from the test.
+- **New words in `privacy.html`,** Pedro's yes to exactly these, 28 December 2026:
+  - "There is no account, and I use no ads, analytics or tracking." / "Não há conta, e eu não uso anúncios, ferramentas de análise nem rastreio." They replace the sentence that was not true.
+  - A new paragraph at the end of "What the host sees" / "O que o alojamento vê": "The films are YouTube players. When you open a page with films, YouTube gets the address of your connection and may store data. I don't get it." / "Os filmes são leitores do YouTube. Quando abres uma página com filmes, o YouTube recebe o endereço da tua ligação e pode guardar dados. Eu não os recebo."
+- No other word of the page, no player and no look changed. The date on the page stays 27 December 2026. `tests/privacy.test.mjs` holds the new words. Pictures: `archive/2026-12-28-privacy-*.jpg`.
+- No sentence more was found untrue. The promises for the future, and what GitHub and YouTube do, cannot be proved from the code.
 
-PV-10.2 · 2026-12-28 · 08:19 to 08:24 UTC · 5 min
+PV-10.2 · 2026-12-28 · 08:19 to 08:24 and 08:38 to 08:41 UTC · 8 min
 
 ## 27 Dec 2026 · The promise on data and AI (row PV-10)
 
