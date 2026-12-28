@@ -1,7 +1,7 @@
 import React from 'react';
 import { mono } from '../parts/fonts.js';
 import { MI } from '../parts/icon.jsx';
-import { Logo, TopBar, NavTile, SecLabel } from '../parts/page.jsx';
+import { Logo, TopBar, NavTile, SecLabel, PrivacyLink } from '../parts/page.jsx';
 import { LANG, t } from '../language.js';
 import { TOPO_SVG } from '../parts/art.js';
 
@@ -53,7 +53,7 @@ export function Home({onNav,onMenu}){
       </div>
       
 
-      <div style={{textAlign:"center",padding:"var(--sp-5) 0 0.4rem",color:"var(--text-dim)",fontSize:"var(--text-xs)",fontFamily:mono}}>Wado-Ryū Handbook v75 · AWIKP (EN+PT)<br/><span style={{color:"var(--text-ghost)"}}>{LANG==='pt'?"Projeto criado e desenvolvido por Pedro Canário":"Project created and curated by Pedro Canário"}</span></div>
+      <div style={{textAlign:"center",padding:"var(--sp-5) 0 0.4rem",color:"var(--text-dim)",fontSize:"var(--text-xs)",fontFamily:mono}}>Wado-Ryū Handbook v75 · AWIKP (EN+PT)<br/><span style={{color:"var(--text-ghost)"}}>{LANG==='pt'?"Projeto criado e desenvolvido por Pedro Canário":"Project created and curated by Pedro Canário"}</span><br/><PrivacyLink/></div>
     </div>
   </div>;
 }

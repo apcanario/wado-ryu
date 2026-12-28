@@ -24,7 +24,7 @@ test("dist/ holds the files of the app and no other", () => {
   const faces = readdirSync(new URL("../src/fonts/", import.meta.url)).filter((f) => f.endsWith(".woff2")).map((f) => `assets/${f}`);
   const pictures = readdirSync(new URL("../src/pictures/", import.meta.url), { recursive: true }).filter((f) => f.endsWith(".jpg")).map((f) => `assets/${f.split("/").pop()}`);
   assert.ok(pictures.length >= 167, "no pictures found: the search is broken");
-  assert.deepEqual(dist.map(plain).sort(), [...faces, ...pictures, "assets/index.js", "index.html", "sw.js", "tokens.css"].sort());
+  assert.deepEqual(dist.map(plain).sort(), [...faces, ...pictures, "assets/index.js", "index.html", "privacy.html", "sw.js", "tokens.css"].sort());
 });
 
 test("tokens.css stays at its address for a page of v75 in a cache", () => assert.equal(read("dist/tokens.css"), read("src/tokens.css")));
@@ -36,7 +36,7 @@ test("each file that the page asks of its own site is in dist/", () => {
   for (const file of own) assert.ok(existsSync(new URL(`../dist/${file.split("?")[0]}`, import.meta.url)), `${file} is not in dist/`);
 });
 
-test("the page and its script name no outside host but YouTube", () => {
+test("the pages and their script name no outside host but YouTube", () => {
   // Text in the libraries, never asked for: the names of XML, the page of React that explains an error, the comment of marked.
   const known = /^https?:\/\/(www\.w3\.org\/|reactjs\.org\/docs\/error-decoder|github\.com\/markedjs\/marked|www\.youtube\.com\/embed\/|$)/;
   const hosts = dist.filter((f) => /\.(html|js|css)$/.test(f)).flatMap((f) => read(`dist/${f}`).match(/https?:\/\/[\w./-]*/g) ?? []);

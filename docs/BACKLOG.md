@@ -45,6 +45,12 @@ Question for Pedro: do these two files stay in the public repo? archive/html-ver
 
 ## Done
 
+### 21-two-lines-of-the-readme-and-the-words-all-rights · Two lines of the README and the words All rights reserved (S · closed 2026-12-28)
+
+Found 27 December 2026 by row PV-10. privacy.html says: All rights reserved. README.md says that the handbook stays editable and forkable by anyone in the community (Why it exists, 4), and that it is for educational, non-commercial use (Use and licence). The repo has no licence file. Question for Pedro: which one holds?
+
+Answer, 28 December 2026: the reservation holds, and the line on forks goes out of the README. The part "Use and licence" stays as it is.
+
 ### 18-the-word-back-does-nothing-in-a-new-tab · The word Back does nothing in a new tab (S · closed 2026-12-25)
 
 Found 25 December 2026 by the fresh reader of row W7. The word Back does nothing when the tab has no page before it (BackLink in src/parts/page.jsx looks at history.length). A link in a message always had this; since the tiles are links, each tile that is opened in a new tab has it too. First idea: go to the list that the page belongs to, or to the start. It changes what a person meets, so Pedro decides.

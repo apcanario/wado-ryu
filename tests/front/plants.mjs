@@ -178,5 +178,12 @@ export const PLANTS = [
   { name: 'the edge of the filter button is nearly black in light mode', files: page('[data-theme="light"] .line-edge {', '[data-theme="light"] .line-none {'), looks: [L + '#/sport-kumite/drills'] },
   { name: 'the line in an open card is nearly black in light mode', files: page('[data-theme="light"] .line-in {', '[data-theme="light"] .line-none {'), cases: ['lines: none'] },
   { name: 'the line under the title is hard to read when the clouds move', files: page('[data-theme="light"] .hero-line{color:var(--text-primary)}', ''), cases: ['contrast: light, the moving'] },
+  { name: 'one screen has no link to the page on privacy', files: { page: t => { const i = t.indexOf('<br/><PrivacyLink/>', t.indexOf('function GlossaryView(')); return t.slice(0, i) + t.slice(i + 19); } }, cases: ['privacy: the foot'] },
+  { name: 'the pages ask another host for a picture', files: page('<BackLink/>\n      {children}', '<BackLink/><img src="https://other.example/a.png" alt=""/>\n      {children}'), cases: ['privacy: the foot'] },
+  { name: 'the page on privacy is wider than a phone', files: { '/privacy.html': t => t.replace('.parts{display:grid;', '.parts{display:grid;min-width:420px;') }, cases: ['privacy: the page'] },
+  { name: 'the word Back of the page on privacy forgets where a person came from', files: { '/privacy.html': t => t.replace('history.back()', "location.href='./'") }, cases: ['privacy: the page'] },
+  { name: 'the page on privacy does not open with no network', files: worker('if (url === PRIVACY)', 'if (false)'), cases: ['offline: the page on privacy'] },
+  { name: 'a new version keeps the old page on privacy', files: worker('const old = html(file) ?', "const old = file === './' ?"), cases: ['offline: the page on privacy'] },
+  { name: 'back from the page on privacy shows the old language', files: page("addEventListener('pageshow'", "addEventListener('none'"), cases: ['privacy: back to'] },
   { name: 'the worker asks a hotel for each picture', files: worker(' || bad >= 12', ''), cases: ['offline: a picture that fails'] },
 ];

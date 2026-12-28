@@ -4,7 +4,7 @@ import { mono, monoLight } from '../parts/fonts.js';
 import { MI } from '../parts/icon.jsx';
 import { PillRow, pillState } from '../parts/choice.jsx';
 import { LANG } from '../language.js';
-import { TopBar, BackLink } from '../parts/page.jsx';
+import { TopBar, BackLink, PrivacyLink } from '../parts/page.jsx';
 
 export function GlossaryView({onMenu,onHome}){
   const [q,setQ]=useState("");const [showSearch,setShowSearch]=useState(false);const [cat,setCat]=useState("All");
@@ -23,6 +23,6 @@ export function GlossaryView({onMenu,onHome}){
       {g.terms.map((t,j)=><div key={j} style={{padding:"0.4rem 0",borderTop:j===0?"none":"var(--surface-border)"}}><div style={{fontWeight:700,fontSize:"var(--text-base)",color:"var(--text-primary)"}}>{t.jp}</div><div style={{fontSize:"var(--text-base)",color:"var(--text-secondary)",marginTop:"0.1rem",lineHeight:1.5}}>{t.en}</div></div>)}
     </div>)}</div>
     {total===0&&<p style={{color:"var(--text-muted)",textAlign:"center",padding:"var(--sp-7) 0",fontSize:"var(--text-base)"}}>No terms match your search.</p>}
-    <div style={{textAlign:"center",padding:"0.8rem",color:"var(--text-dim)",fontSize:"var(--text-xs)",fontFamily:mono}}>Wado-Ryū Handbook v75 · AWIKP (EN+PT)<br/><span style={{color:"var(--text-ghost)"}}>{LANG==='pt'?"Projeto criado e desenvolvido por Pedro Canário":"Project created and curated by Pedro Canário"}</span></div>
+    <div style={{textAlign:"center",padding:"0.8rem",color:"var(--text-dim)",fontSize:"var(--text-xs)",fontFamily:mono}}>Wado-Ryū Handbook v75 · AWIKP (EN+PT)<br/><span style={{color:"var(--text-ghost)"}}>{LANG==='pt'?"Projeto criado e desenvolvido por Pedro Canário":"Project created and curated by Pedro Canário"}</span><br/><PrivacyLink/></div>
   </div></div>
 }

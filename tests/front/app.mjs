@@ -33,7 +33,7 @@ function make(from, plant) {
   const dir = mkdtempSync(join(tmpdir(), 'site-')), take = d => { for (const f of readdirSync(d, { recursive: true, withFileTypes: true })) if (f.isFile()) { const p = join(f.parentPath, f.name); out.set(relative(d, p).split(sep).join('/'), readFileSync(p)); } };
   try {
     if (in_('vite.config.mjs')) {
-      const WANT = ['index.html', 'src', 'tools', 'vite.config.mjs', 'package.json'];
+      const WANT = ['index.html', 'src', 'tools', 'vite.config.mjs', 'package.json', ...['privacy.html'].filter(in_)]; // a commit from before 27 December 2026 has no page on privacy
       if (commit) execFileSync('tar', ['-x', '-C', dir], { input: git('archive', commit, ...WANT) }); else for (const f of WANT) cpSync(join(from, f), join(dir, f), { recursive: true });
       for (const [f, how] of Object.entries(plant)) { if (f[0] === '/') continue; const list = f === 'page' ? parts(dir) : [f], now = change(f, list.map(x => readFileSync(join(dir, x), 'utf8')).join('\0'), how).split('\0'); list.forEach((x, i) => writeFileSync(join(dir, x), now[i])); }
       symlinkSync(join(ROOT, 'node_modules'), join(dir, 'node_modules'));
@@ -107,7 +107,7 @@ export async function browser({ live = false, broken = [], slow = {}, many = 8 }
 }
 
 const phone = (width, height) => ({ viewport: { width, height }, isMobile: true, hasTouch: true });
-export const SCREENS = { p390: phone(390, 844), w580: phone(580, 900), t768: phone(768, 1024), w1000: { viewport: { width: 1000, height: 800 } }, d1440: { viewport: { width: 1440, height: 900 } } };
+export const SCREENS = { p390: phone(390, 844), w580: phone(580, 900), t768: phone(768, 1024), d1024: { viewport: { width: 1024, height: 768 } }, w1000: { viewport: { width: 1000, height: 800 } }, d1440: { viewport: { width: 1440, height: 900 } } };
 
 /** One person with one browser: a screen, a language, a mode. worker: false is a browser that has none (then nothing fetches the 167 pictures beside the page). A new page has an empty storage but for `saved`. */
 export async function open(b, url, { screen = 'p390', saved = {}, low = false, flat = false, blocked = false, held = true, lasting = false, worker = true } = {}) {

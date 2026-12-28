@@ -2,6 +2,47 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 28 Dec 2026 · The README gives no right to fork, and the privacy page names the YouTube players (row PV-10.2, board item 21)
+
+Asked by the conductor session. The question was: `privacy.html` says "All rights reserved" and the README said "forkable by anyone in the community"; which one holds? Pedro's answer, 28 December 2026: the reservation holds, and the line goes out. Models: not named here, by a rule of this run.
+
+- Point 4 of "Why it exists" is out of `README.md`: "Stays editable and forkable by anyone in the community — no proprietary CMS, no database, no server." It was the last point, so no other number changed.
+- The part "Use and licence" of the README is as it was.
+- Board item 21 is closed. It went from the inbox to ready by Pedro's answer, then to done.
+- This row stands on the branch of row PV-10 and holds all of it. Its pull request replaces the one of PV-10.
+
+- **Found:** each sentence of the privacy page, both languages, was read against the site with its 60 YouTube frames. One was not true: it said of the whole site that there are no ads, analytics or tracking, and the frames are players of www.youtube.com. On three kata pages at 390 px the browser asked YouTube when the page opened, with no scroll and no tap. What YouTube stores was not measured: it was not reachable from the test.
+- **New words in `privacy.html`,** Pedro's yes to exactly these, 28 December 2026:
+  - "There is no account, and I use no ads, analytics or tracking." / "Não há conta, e eu não uso anúncios, ferramentas de análise nem rastreio." They replace the sentence that was not true.
+  - A new paragraph at the end of "What the host sees" / "O que o alojamento vê": "The films are YouTube players. When you open a page with films, YouTube gets the address of your connection and may store data. I don't get it." / "Os filmes são leitores do YouTube. Quando abres uma página com filmes, o YouTube recebe o endereço da tua ligação e pode guardar dados. Eu não os recebo."
+- No other word of the page, no player and no look changed. The date on the page stays 27 December 2026. `tests/privacy.test.mjs` holds the new words. Pictures: `archive/2026-12-28-privacy-*.jpg`.
+- No sentence more was found untrue. The promises for the future, and what GitHub and YouTube do, cannot be proved from the code.
+
+PV-10.2 · 2026-12-28 · 08:19 to 08:41 UTC · 22 min (8 min of work, a wait for Pedro's words between)
+
+## 27 Dec 2026 · The promise on data and AI (row PV-10)
+
+Asked by the conductor session. Pedro, 27 December 2026: "add the privacy promise to the sites too". Models: not named here, by a rule of this run.
+
+- New page `privacy.html`, in the look of the site, in both languages and both modes. The English words are Pedro's, word for word. The Portuguese words were a draft; Pedro said yes to them as they stand (28 December 2026, UTC).
+- The foot of each page has one line more that leads there. Six files hold a foot, not two: a test found the other four.
+- `<meta name="tdm-reservation" content="1">` stands in the head of both pages.
+- **Found: 60 YouTube frames** (30 on the kata pages, 30 on the kumite forms). They are the only thing that the pages ask of another host, and only when a person gets near one.
+- **The frames stay as they were.** The first version of this row made them links. Pedro, 27 December 2026: "Fix it and keep all video embeds as they were". His promise is that he as the developer does not track; a film that a person plays may. The two screens are byte for byte those of before.
+- Rejected by Pedro: links in place of the frames (picture: `archive/2026-12-27-privacy-films-390.jpg`). A frame that loads after a tap was begun and dropped for the same reason.
+- Found nothing else: no account, no form, no analytics, no script or face of another host. The host is GitHub Pages. The page keeps the language and the mode on the phone and sends them nowhere.
+- The worker keeps `privacy.html` too and gives it when there is no network. It asks the network first, and waits four seconds at most. A new version never takes the page from the store of the old one: a fresh reader found that the first try did, and an old date would have stayed on phones.
+- A page that the browser kept for the way back loads again when the language or the mode changed on `privacy.html`. The same reader found it. Proved one time in the full Chromium; the small browser of the tests keeps no page, so the case there sends the event itself.
+- Tests: `tests/privacy.test.mjs` (the words, the mark, each foot, no part of another host), five new cases and seven planted faults in `tests/front/`. The test of the deploy is as before.
+- Changed in the proof, with reason: the presses write down a link that leaves the page and do not follow it; the new cases go there. The case of the tiles counts the links to an address of the handbook. The store of the worker has 12 files and not 11.
+- The title of `privacy.html` is flat in light mode, with no red run of colour as on the other pages: Pedro asked for flat.
+- The case of the 30 drills under the sessions pressed the last control of the page. That is the link in the foot now, so the case leaves it out; its 30 drills are read as before.
+- The record of the proof is made again: all 960 looks changed, because each page has the new line. In the texts of the 320 addresses only the line differs. The same 167 pictures.
+- The version stays v75: no other text changed.
+- Board item 21 is new: README and "All rights reserved" do not say the same about the use of the work.
+
+PV-10 · 2026-12-27 · 20:57 to 22:33 UTC · 96 min
+
 ## 25 Dec 2026 · The three PDFs of others are kept privately (row WADO-PDF)
 
 Asked by the conductor session of Pedro's restructure run. Pedro's answer to "Do other people's karate PDFs stay in your public code?": "Move them to a private place". Models: not named here, by a rule of this run.
