@@ -18,7 +18,7 @@ Asked by the conductor session. The question was: `privacy.html` says "All right
 - No other word of the page, no player and no look changed. The date on the page stays 27 December 2026. `tests/privacy.test.mjs` holds the new words. Pictures: `archive/2026-12-28-privacy-*.jpg`.
 - No sentence more was found untrue. The promises for the future, and what GitHub and YouTube do, cannot be proved from the code.
 
-PV-10.2 · 2026-12-28 · 08:19 to 08:24 and 08:38 to 08:41 UTC · 8 min
+PV-10.2 · 2026-12-28 · 08:19 to 08:41 UTC · 22 min (8 min of work, a wait for Pedro's words between)
 
 ## 27 Dec 2026 · The promise on data and AI (row PV-10)
 
