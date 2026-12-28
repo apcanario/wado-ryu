@@ -2,6 +2,17 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 28 Dec 2026 · The README gives no right to fork (row PV-10.2, board item 21)
+
+Asked by the conductor session. The question was: `privacy.html` says "All rights reserved" and the README said "forkable by anyone in the community"; which one holds? Pedro's answer, 28 December 2026: the reservation holds, and the line goes out. Models: not named here, by a rule of this run.
+
+- Point 4 of "Why it exists" is out of `README.md`: "Stays editable and forkable by anyone in the community — no proprietary CMS, no database, no server." It was the last point, so no other number changed.
+- No word of the privacy page changed. The part "Use and licence" of the README is as it was.
+- Board item 21 is closed. It went from the inbox to ready by Pedro's answer, then to done.
+- This row stands on the branch of row PV-10 and holds all of it. Its pull request replaces the one of PV-10.
+
+PV-10.2 · 2026-12-28 · 08:19 to 08:19 UTC · 0 min
+
 ## 27 Dec 2026 · The promise on data and AI (row PV-10)
 
 Asked by the conductor session. Pedro, 27 December 2026: "add the privacy promise to the sites too". Models: not named here, by a rule of this run.

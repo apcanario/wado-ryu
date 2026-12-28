@@ -34,7 +34,6 @@ AWIKP students and instructors needed one trustworthy reference that pulls toget
 1. Respects the lineage and doesn't sanitise the chain of teachers.
 2. Works on any phone, in any dojo, with no install. After the first visit it opens with no data connection (see below).
 3. Lives in two languages from the start, so Portuguese students aren't reading machine-translated English.
-4. Stays editable and forkable by anyone in the community — no proprietary CMS, no database, no server.
 
 ---
 
