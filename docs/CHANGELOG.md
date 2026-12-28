@@ -11,7 +11,10 @@ Asked by the conductor session. The question was: `privacy.html` says "All right
 - Board item 21 is closed. It went from the inbox to ready by Pedro's answer, then to done.
 - This row stands on the branch of row PV-10 and holds all of it. Its pull request replaces the one of PV-10.
 
-PV-10.2 · 2026-12-28 · 08:19 to 08:19 UTC · 0 min
+- **Open, for Pedro:** each sentence of the privacy page, both languages, was read against the site with its 60 YouTube frames. One is not true as it stands: "There is no account, and no ads, analytics or tracking." / "Não há conta, nem anúncios, nem ferramentas de análise, nem rastreio." It speaks of the whole site, and the frames are players of www.youtube.com, not of the variant without cookies. On three kata pages at 390 px the browser asked YouTube when the page opened, with no scroll and no tap. YouTube itself was not reachable from the test, so what it stores was not measured. Not repaired: other words need Pedro's yes.
+- No sentence more was found untrue. The promises for the future, and what GitHub does, cannot be proved from the code.
+
+PV-10.2 · 2026-12-28 · 08:19 to 08:24 UTC · 5 min
 
 ## 27 Dec 2026 · The promise on data and AI (row PV-10)
 
