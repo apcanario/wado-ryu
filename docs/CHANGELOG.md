@@ -6,7 +6,7 @@ Every session and every change to this repo, newest first: date, what was done, 
 
 Asked by the conductor session. Pedro, 27 December 2026: "add the privacy promise to the sites too". Models: not named here, by a rule of this run.
 
-- New page `privacy.html`, in the look of the site, in both languages and both modes. The English words are Pedro's, word for word. **The Portuguese words are a draft and wait for his yes.**
+- New page `privacy.html`, in the look of the site, in both languages and both modes. The English words are Pedro's, word for word. The Portuguese words were a draft; Pedro said yes to them as they stand (28 December 2026, UTC).
 - The foot of each page has one line more that leads there. Six files hold a foot, not two: a test found the other four.
 - `<meta name="tdm-reservation" content="1">` stands in the head of both pages.
 - **Found: 60 YouTube frames** (30 on the kata pages, 30 on the kumite forms). They are the only thing that the pages ask of another host, and only when a person gets near one.
