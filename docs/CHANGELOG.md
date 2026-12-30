@@ -2,6 +2,12 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 30 Dec 2026 · The Minto Pyramid Principle (row MP-1)
+
+MP-1 · 2026-12-30 · 13:36 to 13:41 UTC · 5 min
+
+`AGENTS.md` has one rule more: all text for Pedro follows the Minto Pyramid Principle.
+
 ## 28 Dec 2026 · The README gives no right to fork, and the privacy page names the YouTube players (row PV-10.2, board item 21)
 
 Asked by the conductor session. The question was: `privacy.html` says "All rights reserved" and the README said "forkable by anyone in the community"; which one holds? Pedro's answer, 28 December 2026: the reservation holds, and the line goes out. Models: not named here, by a rule of this run.
