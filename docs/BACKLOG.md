@@ -3,29 +3,23 @@
 
 ## Inbox
 
-### 03-phase-7a-design-foundation-what-is-left · Phase 7A: design foundation, what is left
-
-Source: docs/PLAN.md, Phase 7 (deferred) and section 7A: rename, zero border radius, 1200px width, topo background, bird watermark, animations, AWIKP history and credits. Parts may be in the page already; compare before work.
-
-### 04-phase-7b-layout-and-exam-syllabus-visual-overhau · Phase 7B: layout and exam syllabus visual overhaul
-
-Source: docs/PLAN.md, section 7B: desktop grids for all list views; exam syllabus grid with belt progression; collapsible headers. The PDF has no source image for the exam syllabus.
-
 ### 05-phase-7d-global-polish · Phase 7D: global polish
 
 Source: docs/PLAN.md, section 7D: audits of radius, background, watermark, back links, grids; drawer, typography, footer, animation.
 
-### 06-phase-13-homepage-and-hub-restructure-what-is-le · Phase 13: homepage and hub restructure, what is left
-
-Source: docs/PLAN.md, What's Pending (Phase 13): homepage Wado-Ryū Syllabus and Physical Conditioning sections, hero upgrade, hero and grid on Strength & Mobility and Sport Kumite. The 88 drills and 5 sessions of the same list are in README.md as built.
+1 January 2027: most of it is there (items 03 and 04). Left: one look over all pages. And one contradiction: `AGENTS.md`, Design, orders "BORDER RADIUS: ZERO everywhere" while the page has rounded cards, as README.md says; that rule is changed only on Pedro's word.
 
 ### 07-pwa-and-android-app · PWA and Android app
 
 Source: docs/PLAN.md, Phase TBD: manifest, service worker, icons, offline cache, TWA wrapper. The worker and the offline copy are done (24 Dec 2026, `tools/sw.js`); the build makes its list. Left: manifest, icons, TWA wrapper.
 
+1 January 2027: still so: `index.html` has no manifest. The TWA wrapper is only for Google Play, and that waits until hikiteOS is an MVP (Pedro, 1 January 2027).
+
 ### 08-portraits-for-wikf-and-goncalves-awikp-history-p · Portraits for WIKF and Gonçalves/AWIKP history pages
 
 Source: docs/PLAN.md, What's Missing. The source PDF has no portrait for either (Phase 4A), so a picture must come from elsewhere.
+
+1 January 2027: `src/pictures/history/joaquim.jpg` is in. Left: a picture for the WIKF page and one for the AWIKP page, with permission.
 
 ### 13-the-page-says-that-it-is-english-while-it-is-in · The page says that it is English while it is in Portuguese (S)
 
@@ -35,6 +29,8 @@ Left of item 10. The attribute lang of the page stays en in Portuguese, so a scr
 
 The first half is done: the attribute lang is pt or en, as the page is shown, and the Japanese signs have the same pixels before and after. Left: a control that leads to #/category/Sport+Kumite. That is new on the page, so Pedro decides where it stands and what it says.
 
+1 January 2027: still so: `src/screens/SportKumiteHub.jsx` has four tiles, and none leads there. Recommendation: a fifth tile, "More exercises".
+
 ### 19-do-the-pictures-of-images-leave-the-public-repo · Do the pictures of images/ leave the public repo (S)
 
 Question for Pedro: do the 72 pictures of images/ also go to a private place? They are the work of others: 63 from the handbook of WIKF Belgium (nine of them old photos of throws from Funakoshi's Karate-do Kyohan) and 9 kata posters of wadokarate.hu. The site does not read this folder. But 55 of them are byte for byte pictures that the site shows with credits, from src/pictures/. So the move cleans the folder; it does not take the pictures off the site. His answer of 25 December 2026 was about the PDFs only. tests/front/map.mjs reads the folder and must then say that it is gone.
@@ -42,6 +38,14 @@ Question for Pedro: do the 72 pictures of images/ also go to a private place? Th
 ### 20-do-two-old-pages-with-the-exercises-of-another-c · Do two old pages with the exercises of another coach stay public (S)
 
 Question for Pedro: do these two files stay in the public repo? archive/html-versions/prototypes/coach-pedro-miguel-compendium.html and archive/html-versions/prototypes/exercise-compendium.html hold the exercises of the website of another coach. The second one says that they were reproduced with the owner's consent, for personal study. Rule 4 of AGENTS.md says never delete from archive/html-versions/, so they leave only when Pedro says so by name.
+
+### 22-one-kata-has-two-names-and-some-grades-differ · One kata has two names, and some grades differ (S)
+
+Found 1 January 2027. The page of the kata says "Pinan Yondan" (`src/content/both/kata.json`, `syllabus.txt`); the exams and the kihon page say "Pinan Yodan" (`exams.json`, `kihon.json`, both languages).
+
+The grades differ too: `exams.json` asks again at a later grade for some kata that `kata.json` gives one grade (Pinan Sandan: 6th and 5th Kyu; Pinan Yondan: 5th and 4th; Kūshankū: 3rd and 2nd). Bassai, Rōhai and Wanshū have a dan grade in `kata.json` and are not named in `exams.json`.
+
+Question for Pedro, or his sensei: which file is right? Rule 3 of `AGENTS.md`: do not reconcile without him.
 
 ## Done
 
@@ -118,6 +122,24 @@ Found by the front end proof. SearchView keeps its first word (useState(query)),
 ### 09-five-cards-of-strength-and-mobility-empty-the-wh · Five cards of Strength and Mobility empty the whole page (S · closed 2026-12-23)
 
 Found by the front end proof (step 0 of the refactor), on the live page. `contraindications` is a list in STRENGTH_MOBILITY; `smL(e.contraindications)` (index.html lines 3471 and 3568) gives React a list of objects, React stops and the page stays empty until a reload. Five cards, both languages: two in Strength, three in Mobility, exactly those with a warning about injuries.
+
+### 06-phase-13-homepage-and-hub-restructure-what-is-le · Phase 13: homepage and hub restructure, what is left (closed 2027-01-01)
+
+Source: docs/PLAN.md, What's Pending (Phase 13): homepage Wado-Ryū Syllabus and Physical Conditioning sections, hero upgrade, hero and grid on Strength & Mobility and Sport Kumite. The 88 drills and 5 sessions of the same list are in README.md as built.
+
+Closed 1 January 2027, read in the code: `src/screens/Home.jsx` has the Wado-Ryū Syllabus and Physical Conditioning sections and the hero with its glow and divider; `SportKumiteHub.jsx` and `StrengthMobilityPage.jsx` have a hero and a two by two grid.
+
+### 04-phase-7b-layout-and-exam-syllabus-visual-overhau · Phase 7B: layout and exam syllabus visual overhaul (closed 2027-01-01)
+
+Source: docs/PLAN.md, section 7B: desktop grids for all list views; exam syllabus grid with belt progression; collapsible headers. The PDF has no source image for the exam syllabus.
+
+Closed 1 January 2027, read in the code: grids for the lists (`.lvgrid`, `.lvgrid3`, `.wgrid` in `index.html`), and the exam page has the kyu and dan grades in a grid under a bar of the belts (`src/screens/ExamListView.jsx`, `.beltbar`).
+
+### 03-phase-7a-design-foundation-what-is-left · Phase 7A: design foundation, what is left (closed 2027-01-01)
+
+Source: docs/PLAN.md, Phase 7 (deferred) and section 7A: rename, zero border radius, 1200px width, topo background, bird watermark, animations, AWIKP history and credits. Parts may be in the page already; compare before work.
+
+Closed 1 January 2027, read in the code: the title is "Wado Ryu Handbook" (`index.html`), the contour lines, the bird and their movement are there (`.bgfx-topo`, `.bgfx-bird`), the content is up to 1400 px wide (`.responsive-container`), and the history and credits of AWIKP are in (`src/content/en/credits.json`). Zero border radius was not kept: the cards are rounded, as README.md says. `AGENTS.md` still orders zero: see item 05.
 
 ### 02-tests-see-custom-properties-set-inline · Tests see custom properties set inline (S · closed 2026-12-25)
 

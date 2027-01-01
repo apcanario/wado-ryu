@@ -300,13 +300,13 @@ To modify: find the declaration by string search, then inject/replace entries. N
 | 4C Japanese Glossary | ✅ | v25 |
 | 5 Polish | ✅ | v26 |
 | 6 Visual Redesign | ✅ | v27-v31 |
-| 7A Design Foundation + Content | 🔲 | v32 |
-| 7B Layout Overhaul + Exam Polish | 🔲 | v33 |
-| 7C WKF Competition Rules | 🔲 | v34 |
+| 7A Design Foundation + Content | ✅ | v32 |
+| 7B Layout Overhaul + Exam Polish | ✅ | v33 |
+| 7C WKF Competition Rules | ✅ | v34 |
 | 7D Global Polish | 🔲 | v35 |
-| 8A Language Toggle + Design Polish | 🔲 | v37 |
-| 8B Translate Exercises | 🔲 | v38 |
-| 8C Translate Reference + Knowledge | 🔲 | v39 |
+| 8A Language Toggle + Design Polish | ✅ | v37 |
+| 8B Translate Exercises | ✅ | v38 |
+| 8C Translate Reference + Knowledge | ✅ | v39 |
 | 8D Translate Syllabus + WKF + Audit | ✅ | v39 |
 | 9 Kata + Kumite Video Embeds | ✅ | v41 |
 | 12 CSS Consolidation + WCAG | ✅ | v58-v60 |
