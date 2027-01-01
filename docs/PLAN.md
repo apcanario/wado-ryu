@@ -51,6 +51,7 @@
 - ❌ WIKF organisation and Joaquim Gonçalves/AWIKP portraits
 
 ### What's Pending (Phase 13)
+> 1 January 2027: all six are built (`backlog/`, item 06).
 - 🔲 Replace kumite drills data (80→88 drills) + levels UI for new multi-level drills
 - 🔲 Add 5 kumite sessions to Session Library
 - 🔲 Homepage restructure: Wado-Ryū Syllabus section (+ Weapons tile), Physical Conditioning section
@@ -59,6 +60,7 @@
 - 🔲 Sport Kumite page hero + grid
 
 ### What's Pending (Phase 7 — deferred)
+> 1 January 2027: built (`backlog/`, items 03 and 04; the WKF rules too), but for zero radius: the cards are rounded. Left: one look over all pages, item 05.
 - 🔲 Brutalist design overhaul (zero radius, 1200px, topo bg, bird watermark, animations)
 - 🔲 Site rename to "Wado Ryu Handbook"
 - 🔲 AWIKP history/credits updates

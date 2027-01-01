@@ -2,6 +2,16 @@
 
 Every session and every change to this repo, newest first: date, what was done, decided, rejected and why, models that ran (CLAUDE.md rule 6). History before 6 Dec 2026 is in the git log and docs/PLAN.md.
 
+## 1 Jan 2027 · The records brought up to the truth
+
+Order: Pedro, 1 January 2027: close or join the items that are built, double or overtaken, by a pull request. One agent, records only: no page, text, picture or test changed.
+
+- Closed as built, each read in the code: items 03, 04 and 06. Put right: 05, 07, 08 and 13. New: item 22, one kata with two names and grades that differ.
+- The phase table of `AGENTS.md` and the two lists "What's Pending" of `docs/PLAN.md` say what is built. `docs/NEXT.md` no longer asks for a merge that is done.
+- Out of the questions in `docs/NEXT.md`: the line "A phone, in my hand" of `portfolio/case.toml`. No page of the portfolio shows it since 31 December 2026; the file is as it was.
+- Found, not changed: `AGENTS.md` orders zero border radius, and the page has rounded cards (item 05).
+- Not checked: a browser, a phone, the tests.
+
 ## 30 Dec 2026 · The Minto Pyramid Principle (row MP-1)
 
 MP-1 · 2026-12-30 · 13:36 to 13:41 UTC · 5 min
